@@ -2,10 +2,10 @@
   "schema": "pnb-translation-decision-surfaces-qa/1",
   "status": "PASS",
   "scope": {
-    "translated_units": 74,
+    "translated_units": 349,
     "source_units_total": 722,
-    "decisions": 173,
-    "occurrences": 2743
+    "decisions": 718,
+    "occurrences": 15045
   },
   "shared_contract": {
     "commit": "811091d54be4989918864732073279a588340e6f",
@@ -16,10 +16,10 @@
   },
   "adapter": {
     "recording_mode": "derived",
-    "legacy_review_log_sha256": "807af49e8dde5cc6550ef0f4bf9b2fffdd031bf3ae6ef66db1efd6980fe3e2c1",
-    "term_decisions_sha256": "4c476c6cd6d5dcdfda9a10d15b2bc15d98deaf53c632e788786baa2210bccae5",
-    "segment_canon_use_sha256": "eef9a10ae27a5175bc8ac4f0ef8500d44a44e9fa847c033007f2f6ca8a146aab",
-    "source_corrections_sha256": "d39042e34eef3ce218ffca3cff25b616a53cf812adc6529415f43183166b6c48",
+    "legacy_review_log_sha256": "191d74020d1ccc04da7f229229fc665c3c228713d1deb76e8c80f70633b7d62b",
+    "term_decisions_sha256": "b08e1c5213ae53db60bb1f9064b198bab7e6eb8d32fb2910dbee11975a8a9ff7",
+    "segment_canon_use_sha256": "9036aa52c51df877d54f038b50a5ba04f43c26db95964153c507274d9f80fd45",
+    "source_corrections_sha256": "5ac316a61ffe3373590d075f490e02cccf6a047d7447ae5ffaa9728d365a0e8f",
     "accepted_translation_reworded_by_adapter": false
   },
   "checks": {
@@ -37,56 +37,61 @@
   },
   "reader_pages": {
     "occurrences_with_accepted_profile_pages": 0,
-    "occurrences_pending_reader_pagination": 2743,
+    "occurrences_pending_reader_pagination": 15045,
     "profiles_available_for_current_public_text": [],
     "semantic_text_identity": "one pnb-Arab-PK Shahmukhi edition; profiles change typography only",
     "historical_v0_1_0_naskh_pdf_sha256": "b2fcb323e4b49630320e2fb7a40ee52c8f6646e6e772566e62338aac427708dc",
     "historical_v0_1_0_nastaliq_pdf_sha256": "c124153ed3f721b5ac22078a933e7304e8aadd4d4f832614122be9f42cc8ae50",
-    "mapping_method": "No current page mapping: historical PDF bytes predate the repaired text and are not reused. Exact profile pages will be recorded only for a public byte-identical reader."
+    "mapping_method": "Exact accepted profile pages are copied only from the occurrence ledger; all other locations remain pending without inferred page numbers."
   },
   "regression": {
-    "path_or_uri": "provenance/AUDIT-REGRESSION-0074.json",
-    "bytes": 31199,
-    "sha256": "28ebba4da42882b9e6521c763cb842f5788ac819e7c4d81dc84a487f7d12d6b7",
-    "version_or_ref": "through-OLP-0074"
+    "path_or_uri": "provenance/MODEL-REDO-REGRESSION-0349-R10.json",
+    "bytes": 147905,
+    "sha256": "c8942af4c88649dca6382d272597c98558b7cdbae6acb240568a6db609d7efdf",
+    "version_or_ref": "through-OLP-0349"
+  },
+  "localization": {
+    "navigation_and_headings_localized": true,
+    "decision_rationales_and_metadata_fully_localized": false,
+    "release_ready": false
   },
   "aggregate_audits": {
     "path_or_uri": "provenance/ALL_TRANSLATION_AUDITS.json",
-    "bytes": 68593,
-    "sha256": "7d492657829cf55c9519ececcf093d332f7922da47bb44606312d89bd62be6fb",
-    "version_or_ref": "through-OLP-0074"
+    "bytes": 1485531,
+    "sha256": "9da369be22affb6c2523e9d784ca3e4eca235fc99347ee265a17867409dd43dc",
+    "version_or_ref": "through-OLP-0349"
   },
   "generator": {
     "path_or_uri": "durable:work/build_decision_surfaces.py",
-    "bytes": 32373,
-    "sha256": "d99c2f8dc76432e3d193f234d25af1dae2c12f8234a8fccfc65706d1a893afae",
-    "version_or_ref": "through-OLP-0074"
+    "bytes": 36622,
+    "sha256": "5af1b78af2e941ee1747d5481d887fea7455716ff45357c34785ad1679d211f3",
+    "version_or_ref": "through-OLP-0349"
   },
   "artifacts": [
     {
       "path": "START_HERE.md",
-      "bytes": 2135,
-      "sha256": "0d94f510f2b64f91fccca89648407f4c6b7a513f34851bdf11426a6983b3d148"
+      "bytes": 3192,
+      "sha256": "f6f5cb9bfb7051e4be4853bfd7bdfbbe370c9936bc39905ca3317b36bbd2eaf5"
     },
     {
       "path": "TRANSLATION_DECISIONS_FULL.md",
-      "bytes": 1267141,
-      "sha256": "b1de82d056db40051654c9574c0ad7d8c7d2031241b50ea1ea6f94c2756cbf44"
+      "bytes": 7241288,
+      "sha256": "caec87c3b9f73f61890b0558bf4867585250016a5fc019e6d32c46eae1c0b099"
     },
     {
       "path": "PRIORITY_REVIEW.md",
-      "bytes": 344130,
-      "sha256": "cdfc48f2821ed846e2581399d092fb5fa45c8c8c94a8dc0087bd40966de19c0a"
+      "bytes": 979345,
+      "sha256": "84842ff8d7edf40fd805de061cc0957b507a04e3016800b0a6c37ec4bbe1f110"
     },
     {
       "path": "DECISION_OCCURRENCES.csv",
-      "bytes": 1931594,
-      "sha256": "cb9496f3871ae7a37ef8ecef13c4a62d91ef9e2f023e5463e3fba1dcf75ca2d4"
+      "bytes": 12105584,
+      "sha256": "512b1f2ab1bbbae0aa7eebff2b4442332905a099207f5d772992d2902ef1ef27"
     },
     {
       "path": "DECISIONS.json",
-      "bytes": 14070164,
-      "sha256": "3ae8179f5e72dbcad8b71e1dabceed885e452672216c1642bd0caef4ac2429c7"
+      "bytes": 81793936,
+      "sha256": "895094d81605ac7bdd22e4d3e736ed83656cac2f5c5ac25cc9311e57501f318b"
     },
     {
       "path": "translation-decision.schema.json",

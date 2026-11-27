@@ -1,15 +1,15 @@
 {
   "schema": "pnb-current-main-qa/1",
-  "date_utc": "2026-09-15",
+  "date_utc": "2026-09-30",
   "full_edition_complete": false,
   "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
   "source_units_total": 722,
-  "translated_and_source_aligned_units": 74,
-  "translated_range": "OLP-0001 through OLP-0074, contiguous",
-  "remaining_units": 648,
-  "aligned_blocks": 1220,
-  "translated_linguistic_blocks": 802,
-  "unchanged_formal_blocks": 418,
+  "translated_and_source_aligned_units": 349,
+  "translated_range": "OLP-0001 through OLP-0349, contiguous",
+  "remaining_units": 373,
+  "aligned_blocks": 5405,
+  "translated_linguistic_blocks": 3386,
+  "unchanged_formal_blocks": 2019,
   "changed_blocks_without_canon": 0,
   "completed_source_translation_chapters": [
     "Sets",
@@ -19,53 +19,1286 @@
     "Arithmetization",
     "Infinite"
   ],
-  "current_chapter_progress": "Propositional Logic through the detailed Sequent Calculus chapter driver, rule foundations, propositional and quantifier rules, structural rules and worked derivations, OLP-0074",
+  "current_chapter_progress": "Contiguous source-aligned prefix through Introduction, OLP-0349",
   "visually_accepted_local_candidate_chapters": [
     "Sets"
   ],
   "aggregate_translation_audits": {
     "file": "ALL_TRANSLATION_AUDITS.json",
-    "units": 74,
-    "sha256": "7d492657829cf55c9519ececcf093d332f7922da47bb44606312d89bd62be6fb",
+    "units": 349,
+    "sha256": "9da369be22affb6c2523e9d784ca3e4eca235fc99347ee265a17867409dd43dc",
     "all_passed": true
   },
+  "audit_revision": null,
+  "audit_revisions": [
+    {
+      "batch": 1,
+      "historical_draft_audit": {
+        "file": "batch-audit.json",
+        "sha256": "a2ef5383cd3e7bef76ef482c50fd197f358341491093be8aeb9a2b5273964ce2"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0001-current-structural-projection-r1.json",
+        "sha256": "6ca282ac0c9c754403518a5bdc6125965266ddcae76a2891f90ab5e392a76827"
+      },
+      "exact_unit_ids": [
+        "OLP-0004",
+        "OLP-0005",
+        "OLP-0006",
+        "OLP-0007",
+        "OLP-0008",
+        "OLP-0009",
+        "OLP-0010"
+      ]
+    },
+    {
+      "batch": 2,
+      "historical_draft_audit": {
+        "file": "batch-0002-audit.json",
+        "sha256": "be54356ff0fedb55b80217667121eb589e2e1d33becdb931e30b8f7d914036c8"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0002-current-structural-projection-r1.json",
+        "sha256": "cbee0d737ea6a8715d811ef500db4a6af45f15f7417ed245cce4a9b8405da627"
+      },
+      "exact_unit_ids": [
+        "OLP-0001",
+        "OLP-0002",
+        "OLP-0003",
+        "OLP-0011",
+        "OLP-0012",
+        "OLP-0013"
+      ]
+    },
+    {
+      "batch": 3,
+      "historical_draft_audit": {
+        "file": "batch-0003-audit.json",
+        "sha256": "36fd1a475ffbc635a5a4a0c4ca07340012c98918e5a15a73691e9dc3416271cd"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0003-current-structural-projection-r1.json",
+        "sha256": "f8574b441817cd4e974c5fa07878d44181edd76ebffe9e8b50a97de14420b855"
+      },
+      "exact_unit_ids": [
+        "OLP-0014",
+        "OLP-0015"
+      ]
+    },
+    {
+      "batch": 4,
+      "historical_draft_audit": {
+        "file": "batch-0004-audit.json",
+        "sha256": "2d1a73b6c9ec54a57fa0b0519efff9d6a343b015d27ce27573d720b15205847f"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0004-current-structural-projection-r1.json",
+        "sha256": "aa0b84eba401fa05c9c9e7e56a179bd2ff9806f92fedd99ba6b8285852fa9b0e"
+      },
+      "exact_unit_ids": [
+        "OLP-0016"
+      ]
+    },
+    {
+      "batch": 5,
+      "historical_draft_audit": {
+        "file": "batch-0005-audit.json",
+        "sha256": "c9853d5a6c1182b87cd3a1e9429cbe09f5c1765d42f797ccca70330e28e0a227"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0005-current-structural-projection-r1.json",
+        "sha256": "8ed9ccaa003ee197654d85e6708ad7b3c6852ff616c3df02645037706e0dfa34"
+      },
+      "exact_unit_ids": [
+        "OLP-0017"
+      ]
+    },
+    {
+      "batch": 6,
+      "historical_draft_audit": {
+        "file": "batch-0006-audit.json",
+        "sha256": "a92ff0825de130470863354eef2003be582abb08a839b9519b1e6eaf845dfd38"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0006-current-structural-projection-r1.json",
+        "sha256": "288a66567326b985efa9d738a469d209948d570cb6cb8b3b58492c84db83ae70"
+      },
+      "exact_unit_ids": [
+        "OLP-0018",
+        "OLP-0019"
+      ]
+    },
+    {
+      "batch": 7,
+      "historical_draft_audit": {
+        "file": "batch-0007-audit.json",
+        "sha256": "070415baccacddb87d4c9c015532eedc5d5baa92b7ff2d50f2a041a1b56b17e2"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0007-current-structural-projection-r1.json",
+        "sha256": "2fcb28f21910730f3cfe97776cb8c41caf93be406258ac9c845e9d2d8497d7d0"
+      },
+      "exact_unit_ids": [
+        "OLP-0020",
+        "OLP-0021"
+      ]
+    },
+    {
+      "batch": 8,
+      "historical_draft_audit": {
+        "file": "batch-0008-audit.json",
+        "sha256": "ce4605f96eb6414809122495701926ee6f6fc544315e6fe7070fbd2ef9289564"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0008-current-structural-projection-r1.json",
+        "sha256": "bbd210962fc55c809c749d8cf7c1736b81d356e8798492a7d369dfc02f2f33d1"
+      },
+      "exact_unit_ids": [
+        "OLP-0022",
+        "OLP-0023"
+      ]
+    },
+    {
+      "batch": 9,
+      "historical_draft_audit": {
+        "file": "batch-0009-audit.json",
+        "sha256": "78e3dfd86bb8869c1b9a423fb2b250814c520b00fa3f590d0b1da6ae62b36f43"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0009-current-structural-projection-r1.json",
+        "sha256": "acf53e7ee79a567f07c55a9121417cb00bbd40016d3123ce80e53d63722be7d1"
+      },
+      "exact_unit_ids": [
+        "OLP-0024",
+        "OLP-0025"
+      ]
+    },
+    {
+      "batch": 10,
+      "historical_draft_audit": {
+        "file": "batch-0010-audit.json",
+        "sha256": "9511a4589137c537106290816b3e3199efe31f2195519fcb78d9e5d991ae33e6"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0010-current-structural-projection-r1.json",
+        "sha256": "4428d13147b5a876b531b07faa724a24adc8c47482f5d34579d6ce81dab94df5"
+      },
+      "exact_unit_ids": [
+        "OLP-0026"
+      ]
+    },
+    {
+      "batch": 11,
+      "historical_draft_audit": {
+        "file": "batch-0011-audit.json",
+        "sha256": "ebdf10f2427def4e1ab68689cf3254af3989610341540f495f815550412f76e8"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0011-current-structural-projection-r1.json",
+        "sha256": "e64c24cc7a2a5582efc204f57068674e426d94a66e30452f80fedc88fb78c65e"
+      },
+      "exact_unit_ids": [
+        "OLP-0027",
+        "OLP-0028"
+      ]
+    },
+    {
+      "batch": 12,
+      "historical_draft_audit": {
+        "file": "batch-0012-audit.json",
+        "sha256": "17001b360f33231d3d4943c6c8d6243cb0d30e947931502eb87487e169b17189"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0012-current-structural-projection-r1.json",
+        "sha256": "d9b3ca47f830b2636029ba11efaa91fd9f0ce609268bd77fcc454e626d5716c1"
+      },
+      "exact_unit_ids": [
+        "OLP-0029",
+        "OLP-0030"
+      ]
+    },
+    {
+      "batch": 13,
+      "historical_draft_audit": {
+        "file": "batch-0013-audit.json",
+        "sha256": "f0265a6ce5d072dad7f3e2db280a5ebc04c52acf44e727776a3c7d7128ff856e"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0013-current-structural-projection-r1.json",
+        "sha256": "a81f769b91fe61ea5a3a4f8e8795229656f5a6bc19e447489de70d139757da81"
+      },
+      "exact_unit_ids": [
+        "OLP-0031",
+        "OLP-0032"
+      ]
+    },
+    {
+      "batch": 14,
+      "historical_draft_audit": {
+        "file": "batch-0014-audit.json",
+        "sha256": "aa5086e28201e67060a904eb5ef015f26349811d6599945029166f1fb06b8290"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0014-current-structural-projection-r1.json",
+        "sha256": "f6876df3a199b76d86a58e833607aa42f9ae9990a822fa90a9a0b2940c4bd6b4"
+      },
+      "exact_unit_ids": [
+        "OLP-0033",
+        "OLP-0034"
+      ]
+    },
+    {
+      "batch": 15,
+      "historical_draft_audit": {
+        "file": "batch-0015-audit.json",
+        "sha256": "be25a709a0158d2ed52384c647bb582f7e304da4a52c4023e534da0fdca98ac6"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0015-current-structural-projection-r1.json",
+        "sha256": "68b65241a5244a75c2abeac55329c7ae0c9f8741aac272e1c13d3c9f7a428290"
+      },
+      "exact_unit_ids": [
+        "OLP-0035",
+        "OLP-0036"
+      ]
+    },
+    {
+      "batch": 16,
+      "historical_draft_audit": {
+        "file": "batch-0016-audit.json",
+        "sha256": "ea30cef34103fdd5472495c77b310bd94b5ad73ccdd384bd9c9da7f938ffe2f1"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0016-current-structural-projection-r1.json",
+        "sha256": "e2784c4ad6d4a5c9cc6915f16fbf0eea1d24ad809ef7e32e76f04dd56992c795"
+      },
+      "exact_unit_ids": [
+        "OLP-0037",
+        "OLP-0038"
+      ]
+    },
+    {
+      "batch": 17,
+      "historical_draft_audit": {
+        "file": "batch-0017-audit.json",
+        "sha256": "71dde86cd36df640fe7295c2ae30a804298523ec0900409b0e5925da2a422905"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0017-current-structural-projection-r1.json",
+        "sha256": "b293a66ed72c0439db9b669063b9e1a67ec71becbd357fb65966048d1b398eb5"
+      },
+      "exact_unit_ids": [
+        "OLP-0039",
+        "OLP-0040"
+      ]
+    },
+    {
+      "batch": 18,
+      "historical_draft_audit": {
+        "file": "batch-0018-audit.json",
+        "sha256": "eab27254eb065748a52fc02228949200fdd0de740aecfc21709feb89f60a18af"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0018-current-structural-projection-r1.json",
+        "sha256": "972893c2ed3f4962e2a98b62b43f99046b247769d58cdb9d729e81b8119df42e"
+      },
+      "exact_unit_ids": [
+        "OLP-0041",
+        "OLP-0042"
+      ]
+    },
+    {
+      "batch": 41,
+      "historical_draft_audit": {
+        "file": "batch-0041-audit.json",
+        "sha256": "d4ad2cd34643db99ac884a8a34f3c4bbbf943e3ab679ab56d44bc7739a628e31"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0081-audit-projection.json",
+        "sha256": "3c1928b428ca2d4b44f672804fb7a0ab5108ad20a903e90489d9277c9bff2930"
+      },
+      "exact_unit_ids": [
+        "OLP-0081"
+      ]
+    },
+    {
+      "batch": 42,
+      "historical_draft_audit": {
+        "file": "batch-0042-audit.json",
+        "sha256": "8576231b89d456cddd4d14b5b2bc83983bb9b7586ac13e569da100bc763e1b50"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0082-audit-projection.json",
+        "sha256": "4c1722f84ec0b3f998c774b91d98ffefa8eade26e1ada28431c6d4272244d507"
+      },
+      "exact_unit_ids": [
+        "OLP-0082"
+      ]
+    },
+    {
+      "batch": 43,
+      "historical_draft_audit": {
+        "file": "batch-0043-audit.json",
+        "sha256": "61c1e6bc49e25d8d4baa63f013024e7bf7ca4ae229e27fc086933120c0038bbf"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0083-audit-projection.json",
+        "sha256": "43e5d686b877ddcd38d7b477b23e5cab6080ec29649c471a5e27c60130edafbd"
+      },
+      "exact_unit_ids": [
+        "OLP-0083"
+      ]
+    },
+    {
+      "batch": 44,
+      "historical_draft_audit": {
+        "file": "batch-0044-audit.json",
+        "sha256": "f4bacab783b796422d537b89bfaa168450adc531455138c6d3842ad767cf1cbf"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0084-audit-projection.json",
+        "sha256": "e78bcd389ea47b5b234f77c3058956233c9369f0b436e7434f0ec98d3b27426b"
+      },
+      "exact_unit_ids": [
+        "OLP-0084"
+      ]
+    },
+    {
+      "batch": 45,
+      "historical_draft_audit": {
+        "file": "batch-0045-audit.json",
+        "sha256": "8aa2ffbd48b283dd8c5c7ee37abf6c059eea50dc3d9c9ce3575c4945c75a14ed"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0085-audit-projection.json",
+        "sha256": "a59a59a619981f55392f6d0c15798a79206499bc19f823efa6473ebade83dee5"
+      },
+      "exact_unit_ids": [
+        "OLP-0085"
+      ]
+    },
+    {
+      "batch": 46,
+      "historical_draft_audit": {
+        "file": "batch-0046-audit.json",
+        "sha256": "e2a1a0b019dc414a84d45912e21717a905bfe87d41656aaa887224f1e5aa2642"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0086-audit-projection.json",
+        "sha256": "37bf704482b0bba496c3f7bfbc70f38539095006dc6e924aa391893a71b432ed"
+      },
+      "exact_unit_ids": [
+        "OLP-0086"
+      ]
+    },
+    {
+      "batch": 47,
+      "historical_draft_audit": {
+        "file": "batch-0047-audit.json",
+        "sha256": "b69613688aaa3bb7ce47e04d4cefb18eeb0af3b10682d6266e59480dfe1cf123"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0087-audit-projection.json",
+        "sha256": "1082b918e23e4cf7dc21a06f56470162949292801b353390986e62b7c4afa620"
+      },
+      "exact_unit_ids": [
+        "OLP-0087"
+      ]
+    },
+    {
+      "batch": 48,
+      "historical_draft_audit": {
+        "file": "batch-0048-audit.json",
+        "sha256": "354d39daa0355e1db2e8c95bbdbeb31c1451801cc6c7a00a2aac661cf35885df"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0088-audit-projection.json",
+        "sha256": "aa7135b34b4d512bf529c4b72f89893ad396e543234ee5cf6e5a51369fbbc733"
+      },
+      "exact_unit_ids": [
+        "OLP-0088"
+      ]
+    },
+    {
+      "batch": 49,
+      "historical_draft_audit": {
+        "file": "batch-0049-audit.json",
+        "sha256": "5e478f3bcc0d2894c1465669c0a2cba88eae9e23cb4e16d345f4dbd145c44f8c"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0089-audit-projection.json",
+        "sha256": "266b6ee00229be4ccfd344af4c63ba61556147fdcfeb19116cfcfb5b06a80ec8"
+      },
+      "exact_unit_ids": [
+        "OLP-0089"
+      ]
+    },
+    {
+      "batch": 50,
+      "historical_draft_audit": {
+        "file": "batch-0050-audit.json",
+        "sha256": "3f3aec0edeeb614bfec38e46e98cecd0043d9cf367fc3c565d288dc2051ee2f5"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0090-audit-projection.json",
+        "sha256": "458616ab849a26c23765a18e3b504787b42620b066640b01e67d9e47c0583b57"
+      },
+      "exact_unit_ids": [
+        "OLP-0090"
+      ]
+    },
+    {
+      "batch": 51,
+      "historical_draft_audit": {
+        "file": "batch-0051-audit.json",
+        "sha256": "be30e01778e673c66fa549fc33c3ac4aecb00ffa1a30109b3588ca77b72cebb0"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0091-audit-projection.json",
+        "sha256": "d917a785d77a96e4054b4dbd0afc7f69fc98e143c41c01540913445cfbb1bd8d"
+      },
+      "exact_unit_ids": [
+        "OLP-0091"
+      ]
+    },
+    {
+      "batch": 52,
+      "historical_draft_audit": {
+        "file": "batch-0052-audit.json",
+        "sha256": "a8cab4c5cef25754ce434448467ff63eb35fa8b079240ce7ff8798bc1ebfe92d"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0092-audit-projection.json",
+        "sha256": "0cc32ac18c459a770128a887e2e2151cfe48d71dbf6eb2d4c5b5c5e22cb14a9f"
+      },
+      "exact_unit_ids": [
+        "OLP-0092"
+      ]
+    },
+    {
+      "batch": 53,
+      "historical_draft_audit": {
+        "file": "batch-0053-audit.json",
+        "sha256": "d4969e4244dd26ca7fd237e19b6fc3134f08417f783a553f446cd18f4509a6d3"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0093-audit-projection.json",
+        "sha256": "0d47693e98b58754376eb493f74efb392fd724444a70e643a2a8a79fdb2857ef"
+      },
+      "exact_unit_ids": [
+        "OLP-0093"
+      ]
+    },
+    {
+      "batch": 54,
+      "historical_draft_audit": {
+        "file": "batch-0054-audit.json",
+        "sha256": "1ce8b1d7b9b2c0415668ccd9b86e9c0ecbbedea96ff7b3819d4ea61fa3717bf6"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0094-audit-projection.json",
+        "sha256": "927b2a0d7053525f1acf9ca27819c00ef02827816bdb32af274ed1e1e4dbed4d"
+      },
+      "exact_unit_ids": [
+        "OLP-0094"
+      ]
+    },
+    {
+      "batch": 55,
+      "historical_draft_audit": {
+        "file": "batch-0055-audit.json",
+        "sha256": "86e51e7094a981b885495b7746851b9785445d2523af262abe8a53aff3d72dfa"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0095-audit-projection.json",
+        "sha256": "9c9ed3b88e99dfcf14ea13f7ad3babe5a93afaf1a4ed54b2fe9ae065fbaf3e49"
+      },
+      "exact_unit_ids": [
+        "OLP-0095"
+      ]
+    },
+    {
+      "batch": 56,
+      "historical_draft_audit": {
+        "file": "batch-0056-audit.json",
+        "sha256": "7752b466d8d3be9eb19f947dd3ffdeca783a874ad6ba7f2142b2d51f48ed343b"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0096-audit-projection.json",
+        "sha256": "5a210d996ad409809501a38efe74638c783308c9470e705079d8359d71cc01a5"
+      },
+      "exact_unit_ids": [
+        "OLP-0096"
+      ]
+    },
+    {
+      "batch": 57,
+      "historical_draft_audit": {
+        "file": "batch-0057-audit.json",
+        "sha256": "ec01bcb4db46dd14fb47d01b8311f26cbe4bcd8104489206a80660b3f3485f81"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0097-audit-projection.json",
+        "sha256": "c521bc320c4e69f765bb023012638d4fe326c5ff13887c293c7a66341bae46fa"
+      },
+      "exact_unit_ids": [
+        "OLP-0097"
+      ]
+    },
+    {
+      "batch": 58,
+      "historical_draft_audit": {
+        "file": "batch-0058-audit.json",
+        "sha256": "bfdd0e0b50b7eb16aef7aafaf6d82a282b5c4f83faca843af41d58b3197b246f"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0098-audit-projection.json",
+        "sha256": "e696a47b75578362f9e792997535407094636720b5395a7be4873bdaec211081"
+      },
+      "exact_unit_ids": [
+        "OLP-0098"
+      ]
+    },
+    {
+      "batch": 59,
+      "historical_draft_audit": {
+        "file": "batch-0059-audit.json",
+        "sha256": "6c999cfda88ee5338f800ec6434eb7f9e9b8a7bbb38366ce4e0b68ec93c510da"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0099-audit-projection.json",
+        "sha256": "4eb56470a025ba33926e82796e596bb6e8bf24eb938477d41f719270e1e05e35"
+      },
+      "exact_unit_ids": [
+        "OLP-0099"
+      ]
+    },
+    {
+      "batch": 60,
+      "historical_draft_audit": {
+        "file": "batch-0060-audit.json",
+        "sha256": "0cecbd2186ce19d39f5405e6375b22709e8935f8848eae00276632f86fdd9f5c"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0100-audit-projection.json",
+        "sha256": "472308b0a27f6dda125a459f1562800c43179349e64b3c2ea7b91719d8fe3b69"
+      },
+      "exact_unit_ids": [
+        "OLP-0100"
+      ]
+    },
+    {
+      "batch": 61,
+      "historical_draft_audit": {
+        "file": "batch-0061-audit.json",
+        "sha256": "3571b7c6481040cb134543223acae81ad3f52923e3e78d9fa52d54ab63559919"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0101-audit-projection.json",
+        "sha256": "7d573fa70f88814426a8704eb0d3accaecf015aec0a85caa30054e37a455b04f"
+      },
+      "exact_unit_ids": [
+        "OLP-0101"
+      ]
+    },
+    {
+      "batch": 62,
+      "historical_draft_audit": {
+        "file": "batch-0062-audit.json",
+        "sha256": "db3b98533b77add4ee11fb6224efaac93dbcbd8efad348302daf6b6a5505f2e6"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0102-audit-projection.json",
+        "sha256": "8b8b6d2acbca4d85d7ada5a210f678ef592ce783d5e45208395b5bf279db2066"
+      },
+      "exact_unit_ids": [
+        "OLP-0102"
+      ]
+    },
+    {
+      "batch": 63,
+      "historical_draft_audit": {
+        "file": "batch-0063-audit.json",
+        "sha256": "af3ecf08579c5744606d023cc32ff3ae1d4b1491e709f633dc5ff72c33dd350e"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0103-audit-projection.json",
+        "sha256": "fe1867933fb66e7f6db09a320b49b6c23d002d2a8a8c15d8ce04f874ce19fab3"
+      },
+      "exact_unit_ids": [
+        "OLP-0103"
+      ]
+    },
+    {
+      "batch": 64,
+      "historical_draft_audit": {
+        "file": "batch-0064-audit.json",
+        "sha256": "905dc8a65e7f1c44430592c65126f2d1b35a519f13f40b47a0b2b736ac1b21b8"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0104-audit-projection.json",
+        "sha256": "55be15b5aff40b6cfd732202e07482eab01fcf6a395c401a5aca3120b120433a"
+      },
+      "exact_unit_ids": [
+        "OLP-0104"
+      ]
+    },
+    {
+      "batch": 65,
+      "historical_draft_audit": {
+        "file": "batch-0065-audit.json",
+        "sha256": "90cc0f05d9209fff8a86e515013942d12b9f84d03720be3ec8a40c6c874798dd"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0105-audit-projection.json",
+        "sha256": "4283166895d6951d4c2047d57b5458d57669338ccfbfab60f84bf8ed7ddd6b26"
+      },
+      "exact_unit_ids": [
+        "OLP-0105"
+      ]
+    },
+    {
+      "batch": 66,
+      "historical_draft_audit": {
+        "file": "batch-0066-audit.json",
+        "sha256": "8be704724141f00684e83a85e0e43f209685a89b46a6d666b83c63c8b7b36c38"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0106-audit-projection.json",
+        "sha256": "25d8a77b195743edad49b2d1d76d96ee3d481f9623a0b7bfc53a28a466fbafea"
+      },
+      "exact_unit_ids": [
+        "OLP-0106"
+      ]
+    },
+    {
+      "batch": 67,
+      "historical_draft_audit": {
+        "file": "batch-0067-audit.json",
+        "sha256": "2de28e3ab7c11e6b19334c18c5835b9cb35ec395f6af4d2d080bab3897e53751"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0107-audit-projection.json",
+        "sha256": "7629cd40761b4582eed254d6278870869877a14a50aa970f41066cd0cb6770a3"
+      },
+      "exact_unit_ids": [
+        "OLP-0107"
+      ]
+    },
+    {
+      "batch": 68,
+      "historical_draft_audit": {
+        "file": "batch-0068-audit.json",
+        "sha256": "1b2c696e0a3950d8269b5f22251a5608ef68ca26a72f34e761b53155025fc763"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0108-audit-projection.json",
+        "sha256": "c32f183deabdeef84cc6b333a31e7a14066ab66c6ed3887b8b180ad447e29f46"
+      },
+      "exact_unit_ids": [
+        "OLP-0108"
+      ]
+    },
+    {
+      "batch": 69,
+      "historical_draft_audit": {
+        "file": "batch-0069-audit.json",
+        "sha256": "b5bce34b4856465ab4a98630e03b16516d51705273e4e19946610223847cac66"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0109-audit-projection.json",
+        "sha256": "ea394de97e6020813400b1ad3c390a03683c7d0b692fbdf6247810e4fba89936"
+      },
+      "exact_unit_ids": [
+        "OLP-0109"
+      ]
+    },
+    {
+      "batch": 70,
+      "historical_draft_audit": {
+        "file": "batch-0070-audit.json",
+        "sha256": "ac21bdee7ab19ad0825601457c8666d09aeee435e671ca8a389b14d5f7f99075"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0110-audit-projection.json",
+        "sha256": "c1da7ca0a2b77fb40b59b78ae7426419a805307d31eba4d724824ef0184dbf9e"
+      },
+      "exact_unit_ids": [
+        "OLP-0110"
+      ]
+    },
+    {
+      "batch": 71,
+      "historical_draft_audit": {
+        "file": "batch-0071-audit.json",
+        "sha256": "b9d8c4bbed5692f41a6b876ad87429ce3c443534a53c2ae6f7ccb21717195cd4"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0111-audit-projection.json",
+        "sha256": "e450a79f78b19cf8510df7009336ff1eacc60270be18a341651e9784fc47b409"
+      },
+      "exact_unit_ids": [
+        "OLP-0111"
+      ]
+    },
+    {
+      "batch": 72,
+      "historical_draft_audit": {
+        "file": "batch-0072-audit.json",
+        "sha256": "8693597c792f254fc906a8f6a359e30cf7871f64be723a3d89b10bbec6375565"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0112-audit-projection.json",
+        "sha256": "67a7222454b29f085d685a183e8faecb9b3dca0a6c02c209938fff406ad3ac30"
+      },
+      "exact_unit_ids": [
+        "OLP-0112"
+      ]
+    },
+    {
+      "batch": 73,
+      "historical_draft_audit": {
+        "file": "batch-0073-audit.json",
+        "sha256": "5c836c9f0f3c97147feec75bc1cb85ff3cdc48c0bf07d0e6d9426a9386cd18f0"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0113-audit-projection.json",
+        "sha256": "854c82ac2e19ac619a4737d8abe473226a898011fa2d9236e1aee8965437001e"
+      },
+      "exact_unit_ids": [
+        "OLP-0113"
+      ]
+    },
+    {
+      "batch": 74,
+      "historical_draft_audit": {
+        "file": "batch-0074-audit.json",
+        "sha256": "50c4be295d78781074c5463170f07584bd60d4229343689f069d08588184bd7e"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0114-audit-projection.json",
+        "sha256": "4d133ce01fea8941cf2c6bfb1e1e22c4fa6e153f4c4d32fc9f0cc15956da8358"
+      },
+      "exact_unit_ids": [
+        "OLP-0114"
+      ]
+    },
+    {
+      "batch": 75,
+      "historical_draft_audit": {
+        "file": "batch-0075-audit.json",
+        "sha256": "57ce4865e191f526680b61c8685551d82f673b38f58370a73d9d575dad49c49c"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0115-audit-projection-r2.json",
+        "sha256": "98a57d477eab948022ac9e891122f57a61b0c04fc64528b86e33c1ea4b840847"
+      },
+      "exact_unit_ids": [
+        "OLP-0115"
+      ]
+    },
+    {
+      "batch": 76,
+      "historical_draft_audit": {
+        "file": "batch-0076-audit.json",
+        "sha256": "35749268a3d326566486713bf294e3a1492c7e77f9ef487936c904f93d25c62b"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0116-audit-projection.json",
+        "sha256": "4a212dbe0d2971115d46cd58aef905406270b9842136e45207ea3b9912100231"
+      },
+      "exact_unit_ids": [
+        "OLP-0116"
+      ]
+    },
+    {
+      "batch": 77,
+      "historical_draft_audit": {
+        "file": "batch-0077-audit.json",
+        "sha256": "9ef56a64b3824aa7d866ea6250574039f01b763a80e2332ed12ebc83ed354803"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0117-audit-projection.json",
+        "sha256": "cd8d0c2c132de1b7359ece4b48b66a044708facb83e0d36d1463fd1b315b851a"
+      },
+      "exact_unit_ids": [
+        "OLP-0117"
+      ]
+    },
+    {
+      "batch": 78,
+      "historical_draft_audit": {
+        "file": "batch-0078-audit.json",
+        "sha256": "b6dd7d52c2fb1d7582413cbc37498fd26d6125ec8188bf04be42a2e9dce53d7c"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0118-audit-projection-r2.json",
+        "sha256": "eacd270bc43116bbbec8c1a1e8278bf352406e836db027f6b9cd66490eb649d6"
+      },
+      "exact_unit_ids": [
+        "OLP-0118"
+      ]
+    },
+    {
+      "batch": 79,
+      "historical_draft_audit": {
+        "file": "batch-0079-audit.json",
+        "sha256": "bf22cfcacfdf6365d480574f54fb241944fdc46041460e15a316c164449e51fd"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0119-audit-projection.json",
+        "sha256": "4aee10bad6b831a19e0f238dd6279ba921b348b8b0255671bc290b65b448ee2c"
+      },
+      "exact_unit_ids": [
+        "OLP-0119"
+      ]
+    },
+    {
+      "batch": 80,
+      "historical_draft_audit": {
+        "file": "batch-0080-audit.json",
+        "sha256": "b69fac71d15c9100f6a5d28ff6d133aa010f01eca3707b75aa84a035ef3cc2e4"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0120-audit-projection.json",
+        "sha256": "ca85535d26aa40c0577d76959f25dc0da918c484de71db2c588a3b9b4c628d65"
+      },
+      "exact_unit_ids": [
+        "OLP-0120"
+      ]
+    },
+    {
+      "batch": 81,
+      "historical_draft_audit": {
+        "file": "batch-0081-audit.json",
+        "sha256": "05dda425ce9b5707fceb4140514a7628c2ebddba37d007e3bfd01da8647296bf"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0121-audit-projection.json",
+        "sha256": "25aae51462c43b3e247bcc957a2ea65381272b85ba171241faf28cb9f403099d"
+      },
+      "exact_unit_ids": [
+        "OLP-0121"
+      ]
+    },
+    {
+      "batch": 82,
+      "historical_draft_audit": {
+        "file": "batch-0082-audit.json",
+        "sha256": "d98bcff3700e719689292f2b6c501533aba23906caea16e228d5b662a5cf945b"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0122-audit-projection.json",
+        "sha256": "8163d9db8059dfbf8d8cec67dcb52e64c59db07ca5b0cf11d2f1de9f9af19d36"
+      },
+      "exact_unit_ids": [
+        "OLP-0122"
+      ]
+    },
+    {
+      "batch": 83,
+      "historical_draft_audit": {
+        "file": "batch-0083-audit.json",
+        "sha256": "09f60e3b735fbbbbce1d708f3d38ef9f195d78457e7a80b1ad2cad6013e54288"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0123-audit-projection.json",
+        "sha256": "60e046da607aaa5e4b2c25ebe1b6176a1c91331978a193844ce83fcfe4df7cda"
+      },
+      "exact_unit_ids": [
+        "OLP-0123"
+      ]
+    },
+    {
+      "batch": 84,
+      "historical_draft_audit": {
+        "file": "batch-0084-audit.json",
+        "sha256": "f83913332d2b8d357e1e0c2b975db60248708a107500092ec9c8df81367bf98c"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0124-audit-projection.json",
+        "sha256": "c462c23959b4407f67666041015ef3838185bd4e018c5873cbc3a6629a427f35"
+      },
+      "exact_unit_ids": [
+        "OLP-0124"
+      ]
+    },
+    {
+      "batch": 85,
+      "historical_draft_audit": {
+        "file": "batch-0085-audit.json",
+        "sha256": "10305a4847f458c806a651921497217e5dcb88c2727b01d260296222830d418f"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-olp0125-audit-projection.json",
+        "sha256": "2d247b6bf6a4d37e840e47bc91e5217d1eca000447214f1c70b924fa51353671"
+      },
+      "exact_unit_ids": [
+        "OLP-0125"
+      ]
+    },
+    {
+      "batch": 93,
+      "historical_draft_audit": {
+        "file": "batch-0093-audit.json",
+        "sha256": "3cba596929748eff1d7700519c3d439f3e16f15d180c97f483ddb4775731e0c6"
+      },
+      "accepted_final_audit": {
+        "file": "model-redo-batch-0093-current-structural-projection-r1.json",
+        "sha256": "845fcafa8568fc9fde528550bdf4a98e8c2656fc97bbc977d049ddb4884d63e2"
+      },
+      "exact_unit_ids": [
+        "OLP-0133"
+      ]
+    },
+    {
+      "batch": 298,
+      "historical_draft_audit": {
+        "file": "batch-0298-audit.json",
+        "sha256": "a65af71ac1c49d23f3b3510c16e85bc7f6b59e5a0d272d1ccd3fd08baa3fcdd5"
+      },
+      "accepted_final_audit": {
+        "file": "batch-0298-r1-audit.json",
+        "sha256": "9e15e6be8a973db071936e1b918f2dab11d77cee17d5d9528a8d9dda202e1bb0"
+      },
+      "exact_unit_ids": [
+        "OLP-0343"
+      ]
+    },
+    {
+      "batch": 299,
+      "historical_draft_audit": {
+        "file": "batch-0299-audit.json",
+        "sha256": "f5eb52930080a4ed38823f18178948c90f194ce35b5fcb4487afe35f8eafc927"
+      },
+      "accepted_final_audit": {
+        "file": "batch-0299-r1-audit.json",
+        "sha256": "9ff001ab3fd3dbc119cad3e3964a80e72672a24a05fc1be6176c9e57e7f991e8"
+      },
+      "exact_unit_ids": [
+        "OLP-0344"
+      ]
+    }
+  ],
   "current_regression": {
-    "file": "AUDIT-REGRESSION-0074.json",
-    "sha256": "28ebba4da42882b9e6521c763cb842f5788ac819e7c4d81dc84a487f7d12d6b7",
+    "file": "MODEL-REDO-REGRESSION-0349-R10.json",
+    "sha256": "c8942af4c88649dca6382d272597c98558b7cdbae6acb240568a6db609d7efdf",
     "all_passed": true
   },
   "semantic_repair_prefix": {
     "file": "REPAIRED_PREFIX_QA.json",
-    "through_unit": "OLP-0026",
-    "choice_groups": 438,
-    "formal_invariant_groups": 152,
-    "supported_provisional_groups": 286,
+    "through_unit": "OLP-0349",
+    "choice_groups": 5405,
+    "formal_invariant_groups": 2031,
+    "supported_provisional_groups": 3374,
     "unsupported_plus_needs_revision": 0,
     "unresolved_including_contentious": 0,
     "errors": 0,
     "valid": true,
-    "sha256": "75c28e26efac6f8e0c847f8ec7518707360a8c71347f40a777b8322adc78a030",
-    "next_repair_choice": "pnb-Arab-PK:OLP-0027-B004:C001",
-    "translated_draft_units_outside_accepted_prefix": 48,
+    "sha256": "00baca9878fca8b99ee63bda5a24df24533479d3e116a58103e01d65e6204536",
+    "next_repair_choice": null,
+    "translated_draft_units_outside_accepted_prefix": 0,
     "corpus_semantic_acceptance": false
   },
   "segment_canon_use": {
     "file": "ALL_TRANSLATED_SEGMENT_CANON_USE.jsonl",
-    "rows": 1220,
-    "sha256": "eef9a10ae27a5175bc8ac4f0ef8500d44a44e9fa847c033007f2f6ca8a146aab",
+    "rows": 5405,
+    "sha256": "9036aa52c51df877d54f038b50a5ba04f43c26db95964153c507274d9f80fd45",
     "canonical_unit_block_order": true
   },
   "term_decisions": {
     "file": "TERM_DECISIONS.jsonl",
-    "entries": 130,
-    "sha256": "4c476c6cd6d5dcdfda9a10d15b2bc15d98deaf53c632e788786baa2210bccae5"
+    "entries": 500,
+    "sha256": "b08e1c5213ae53db60bb1f9064b198bab7e6eb8d32fb2910dbee11975a8a9ff7"
+  },
+  "authored_unit_choices": {
+    "file": "AUTHORING_CHOICES.jsonl",
+    "rows": 4185,
+    "registered_units": [
+      "OLP-0075",
+      "OLP-0076",
+      "OLP-0077",
+      "OLP-0078",
+      "OLP-0079",
+      "OLP-0080",
+      "OLP-0081",
+      "OLP-0082",
+      "OLP-0083",
+      "OLP-0084",
+      "OLP-0085",
+      "OLP-0086",
+      "OLP-0087",
+      "OLP-0088",
+      "OLP-0089",
+      "OLP-0090",
+      "OLP-0091",
+      "OLP-0092",
+      "OLP-0093",
+      "OLP-0094",
+      "OLP-0095",
+      "OLP-0096",
+      "OLP-0097",
+      "OLP-0098",
+      "OLP-0099",
+      "OLP-0100",
+      "OLP-0101",
+      "OLP-0102",
+      "OLP-0103",
+      "OLP-0104",
+      "OLP-0105",
+      "OLP-0106",
+      "OLP-0107",
+      "OLP-0108",
+      "OLP-0109",
+      "OLP-0110",
+      "OLP-0111",
+      "OLP-0112",
+      "OLP-0113",
+      "OLP-0114",
+      "OLP-0115",
+      "OLP-0116",
+      "OLP-0117",
+      "OLP-0118",
+      "OLP-0119",
+      "OLP-0120",
+      "OLP-0121",
+      "OLP-0122",
+      "OLP-0123",
+      "OLP-0124",
+      "OLP-0125",
+      "OLP-0126",
+      "OLP-0127",
+      "OLP-0128",
+      "OLP-0129",
+      "OLP-0130",
+      "OLP-0131",
+      "OLP-0132",
+      "OLP-0133",
+      "OLP-0134",
+      "OLP-0135",
+      "OLP-0136",
+      "OLP-0137",
+      "OLP-0138",
+      "OLP-0139",
+      "OLP-0140",
+      "OLP-0141",
+      "OLP-0142",
+      "OLP-0143",
+      "OLP-0144",
+      "OLP-0145",
+      "OLP-0146",
+      "OLP-0147",
+      "OLP-0148",
+      "OLP-0149",
+      "OLP-0150",
+      "OLP-0151",
+      "OLP-0152",
+      "OLP-0153",
+      "OLP-0154",
+      "OLP-0155",
+      "OLP-0156",
+      "OLP-0157",
+      "OLP-0158",
+      "OLP-0159",
+      "OLP-0160",
+      "OLP-0161",
+      "OLP-0162",
+      "OLP-0163",
+      "OLP-0164",
+      "OLP-0165",
+      "OLP-0166",
+      "OLP-0167",
+      "OLP-0168",
+      "OLP-0169",
+      "OLP-0170",
+      "OLP-0171",
+      "OLP-0172",
+      "OLP-0173",
+      "OLP-0174",
+      "OLP-0175",
+      "OLP-0176",
+      "OLP-0177",
+      "OLP-0178",
+      "OLP-0179",
+      "OLP-0180",
+      "OLP-0181",
+      "OLP-0182",
+      "OLP-0183",
+      "OLP-0184",
+      "OLP-0185",
+      "OLP-0186",
+      "OLP-0187",
+      "OLP-0188",
+      "OLP-0189",
+      "OLP-0190",
+      "OLP-0191",
+      "OLP-0192",
+      "OLP-0193",
+      "OLP-0194",
+      "OLP-0195",
+      "OLP-0196",
+      "OLP-0197",
+      "OLP-0198",
+      "OLP-0199",
+      "OLP-0200",
+      "OLP-0201",
+      "OLP-0202",
+      "OLP-0203",
+      "OLP-0204",
+      "OLP-0205",
+      "OLP-0206",
+      "OLP-0207",
+      "OLP-0208",
+      "OLP-0209",
+      "OLP-0210",
+      "OLP-0211",
+      "OLP-0212",
+      "OLP-0213",
+      "OLP-0214",
+      "OLP-0215",
+      "OLP-0216",
+      "OLP-0217",
+      "OLP-0218",
+      "OLP-0219",
+      "OLP-0220",
+      "OLP-0221",
+      "OLP-0222",
+      "OLP-0223",
+      "OLP-0224",
+      "OLP-0225",
+      "OLP-0226",
+      "OLP-0227",
+      "OLP-0228",
+      "OLP-0229",
+      "OLP-0230",
+      "OLP-0231",
+      "OLP-0232",
+      "OLP-0233",
+      "OLP-0234",
+      "OLP-0235",
+      "OLP-0236",
+      "OLP-0237",
+      "OLP-0238",
+      "OLP-0239",
+      "OLP-0240",
+      "OLP-0241",
+      "OLP-0242",
+      "OLP-0243",
+      "OLP-0244",
+      "OLP-0245",
+      "OLP-0246",
+      "OLP-0247",
+      "OLP-0248",
+      "OLP-0249",
+      "OLP-0250",
+      "OLP-0251",
+      "OLP-0252",
+      "OLP-0253",
+      "OLP-0254",
+      "OLP-0255",
+      "OLP-0256",
+      "OLP-0257",
+      "OLP-0258",
+      "OLP-0259",
+      "OLP-0260",
+      "OLP-0261",
+      "OLP-0262",
+      "OLP-0263",
+      "OLP-0264",
+      "OLP-0265",
+      "OLP-0266",
+      "OLP-0267",
+      "OLP-0268",
+      "OLP-0269",
+      "OLP-0270",
+      "OLP-0271",
+      "OLP-0272",
+      "OLP-0273",
+      "OLP-0274",
+      "OLP-0275",
+      "OLP-0276",
+      "OLP-0277",
+      "OLP-0278",
+      "OLP-0279",
+      "OLP-0280",
+      "OLP-0281",
+      "OLP-0282",
+      "OLP-0283",
+      "OLP-0284",
+      "OLP-0285",
+      "OLP-0286",
+      "OLP-0287",
+      "OLP-0288",
+      "OLP-0289",
+      "OLP-0290",
+      "OLP-0291",
+      "OLP-0292",
+      "OLP-0293",
+      "OLP-0294",
+      "OLP-0295",
+      "OLP-0296",
+      "OLP-0297",
+      "OLP-0298",
+      "OLP-0299",
+      "OLP-0300",
+      "OLP-0301",
+      "OLP-0302",
+      "OLP-0303",
+      "OLP-0304",
+      "OLP-0305",
+      "OLP-0306",
+      "OLP-0307",
+      "OLP-0308",
+      "OLP-0309",
+      "OLP-0310",
+      "OLP-0311",
+      "OLP-0312",
+      "OLP-0313",
+      "OLP-0314",
+      "OLP-0315",
+      "OLP-0316",
+      "OLP-0317",
+      "OLP-0318",
+      "OLP-0319",
+      "OLP-0320",
+      "OLP-0321",
+      "OLP-0322",
+      "OLP-0323",
+      "OLP-0324",
+      "OLP-0325",
+      "OLP-0326",
+      "OLP-0327",
+      "OLP-0328",
+      "OLP-0329",
+      "OLP-0330",
+      "OLP-0331",
+      "OLP-0332",
+      "OLP-0333",
+      "OLP-0334",
+      "OLP-0335",
+      "OLP-0336",
+      "OLP-0337",
+      "OLP-0338",
+      "OLP-0339",
+      "OLP-0340",
+      "OLP-0341",
+      "OLP-0342",
+      "OLP-0343",
+      "OLP-0344",
+      "OLP-0345",
+      "OLP-0346",
+      "OLP-0347",
+      "OLP-0348",
+      "OLP-0349"
+    ],
+    "sha256": "2c1cba828b21068d16c4398d5c67a5660589938086c8b1a5a03b8ec7cc634fea"
   },
   "review_log": {
     "file": "TERMINOLOGY_REVIEW_LOG.jsonl",
-    "entries": 173,
-    "terminology_entries": 130,
-    "source_fidelity_entries": 43,
-    "sha256": "807af49e8dde5cc6550ef0f4bf9b2fffdd031bf3ae6ef66db1efd6980fe3e2c1",
+    "entries": 718,
+    "terminology_entries": 500,
+    "source_fidelity_entries": 218,
+    "sha256": "191d74020d1ccc04da7f229229fc665c3c228713d1deb76e8c80f70633b7d62b",
     "occurrence_source_target_line_ranges": true,
     "structural_section_scope": true,
     "language_script_locale": "Punjabi / Arabic (Shahmukhi) / pnb-Arab-PK",
@@ -75,13 +1308,13 @@
   "translation_decision_surfaces": {
     "directory": "translation-decisions",
     "shared_schema_sha256": "50e7fa407b62c711f92f8b93be591d3b4a6e1c4adb1386c398bb5f76844d9f90",
-    "decisions": 173,
-    "occurrences": 2743,
-    "high_priority_decisions": 134,
+    "decisions": 718,
+    "occurrences": 15045,
+    "high_priority_decisions": 341,
     "occurrences_with_accepted_reader_pages": 0,
-    "occurrences_pending_reader_pages": 2743,
-    "decisions_json_sha256": "3ae8179f5e72dbcad8b71e1dabceed885e452672216c1642bd0caef4ac2429c7",
-    "qa_sha256": "2d626442534a9a9b9929de276a48f837ac5405bede36578bd66cd18d39c83053",
+    "occurrences_pending_reader_pages": 15045,
+    "decisions_json_sha256": "895094d81605ac7bdd22e4d3e736ed83656cac2f5c5ac25cc9311e57501f318b",
+    "qa_sha256": "c19d6589e08b2c55c1430a73ca0869ba368be4ba14aa90c626e69f4b5f3693fc",
     "surfaces": [
       "START_HERE.md",
       "TRANSLATION_DECISIONS_FULL.md",
@@ -95,10 +1328,10 @@
   },
   "source_corrections": {
     "file": "SOURCE_CORRECTIONS.jsonl",
-    "entries": 37,
-    "applied_and_audited": 37,
+    "entries": 212,
+    "applied_and_audited": 212,
     "pending_until_unit_translation": 0,
-    "sha256": "d39042e34eef3ce218ffca3cff25b616a53cf812adc6529415f43183166b6c48"
+    "sha256": "5ac316a61ffe3373590d075f490e02cccf6a047d7447ae5ffaa9728d365a0e8f"
   },
   "shared_size_of_sets_audit": {
     "file": "OLSIZ-SHARED-AUDIT-ADOPTION.json",
@@ -148,21 +1381,60 @@
     "version": "v0.2.0",
     "integrated_reader_units": 7,
     "accepted_reader": "Sets reader OLP-0004 through OLP-0010 in Naskh PDF, Nastaliq PDF and reflowable EPUB",
-    "github_asset_count": 9,
+    "github_asset_count": 11,
     "release_assets_unchanged": true,
     "github_release": "https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.2.0",
     "tag_commit": "63de320e9de84714301503455439fbd77d3a3cc0",
     "source_correction_main_commit": "2caf79621ddb05a3dec5d2192f651539d4dea0f7",
-    "anonymous_readback": "work/GITHUB-PUBLIC-READBACK-v0.2.0-SOURCE-CORRECTION.json",
+    "current_public_main_commit": "4c407d7ba0e16909a5f7a2d4cff5e84737f31d66",
+    "anonymous_readback": "work/PUBLIC-DIRECT-TEX-READBACK-v0.2.1.json",
     "zenodo_concept_doi": "10.5281/zenodo.22308436",
-    "zenodo_successor_draft_id": 22730365,
-    "zenodo_v0_2_0_state": "unpublished_pending_user_sign-in_and_action-time_publish_confirmation",
-    "prior_published_version_doi": "10.5281/zenodo.22308437"
+    "zenodo_version": "v0.2.1",
+    "zenodo_record_id": 22848334,
+    "zenodo_record_doi": "10.5281/zenodo.22848334",
+    "zenodo_state": "public_and_anonymously_verified",
+    "zenodo_file_count": 11,
+    "zenodo_default_preview": "OpenLogic-Sets-Punjabi-Shahmukhi-Naskh-v0.2.0.pdf"
   },
   "limits": [
     "This branch checkpoint does not rebuild or replace the accepted GitHub v0.2.0 reader assets.",
     "Relations, Functions, Size of Sets, Arithmetization, Infinite and the current Propositional Logic units have source-aligned review but no integrated reader visual acceptance.",
     "Specialized terminology remains provisional and definition-governed; no independent human review is claimed.",
     "The semantic HTML reader, full 722-unit corpus and final integrated reader remain incomplete."
-  ]
+  ],
+  "model_work_redo": {
+    "status": "in_progress_not_complete",
+    "full_semantic_redo_units": 270,
+    "source_level_redone_units": 45,
+    "source_level_redo_remaining_units": 225,
+    "earlier_shared_impact_units": 80,
+    "supporting_scripts_total": 30,
+    "supporting_scripts_full_review_complete": false,
+    "next_semantic_unit": "OLP-0126",
+    "full_semantic_redo_complete": false,
+    "reader_redo_complete": false,
+    "publication_redo_complete": false,
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "queue_sha256": "d28a2d92f32570142f6c686767f1fe09b7ac49b51cf2bef1577ea495aa655833",
+    "unresolved_source_findings": [
+      {
+        "finding_id": "MODEL-REDO-AXD-FRESHNESS-20260930",
+        "status": "open_source_scope_resolution_required",
+        "affected_units": [
+          "OLP-0113",
+          "OLP-0115",
+          "OLP-0118",
+          "OLP-0119",
+          "OLP-0123"
+        ],
+        "record": "work/MODEL-REDO-AXD-FRESHNESS-FINDING-20260930.md",
+        "finding": "QR requires a absent from the entire premise set; literal proof reuse under arbitrary premise enlargement does not automatically preserve that condition. Compactness subset preservation is separately repaired.",
+        "next_action": "Read adjacent generalization/soundness and exact language conventions; resolve auxiliary-constant or arbitrary-premise scope by explicit source-grounded correction.",
+        "human_or_tex_hold": false,
+        "full_semantic_completion_requires_resolution": true
+      }
+    ],
+    "limits": "ایہ تاریخی prefix دی مشینی/ledger پڑتال اے؛پوری نویّں اصل-ترجمہ/canon نظرثانی دا بدل نہیں۔ source-level redo،reader redo،shared-script review تے پوری edition دے مقام وکھرے نیں۔"
+  }
 }

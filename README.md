@@ -1,73 +1,43 @@
-# OpenLogic in Punjabi Shahmukhi
+# اوپن لاجک — پنجابی شاہمکھی
 
-پنجابی شاہ مکھی وچ اوپن لاجک
+ایہ [The Open Logic Project](https://openlogicproject.org/) دی منطق تے ریاضیاتی بنیاداں والی کتاب دا غیر سرکاری، مشینی مدد نال تیار ہون والا پنجابی شاہمکھی ایڈیشن اے۔ زبان دا شناختی کوڈ pnb-Arab-PK اے۔ اصل کتاب تے اس دے لکھاریاں دی نسبت برقرار اے؛اصل منصوبے دی منظوری یا انسانی لسانی نظرثانی دا دعویٰ نہیں۔
 
-Independent machine translation and layout adaptation by Codex of **The Open Logic Project**. This is an ongoing full-edition project for `pnb-Arab-PK`, not an official upstream edition or an endorsed translation.
+## ہُن کِنا کم مکمل اے؟
 
-The latest bounded reader release, **v0.2.0**, makes the complete Sets chapter downloadable as a genuine reflowable EPUB 3 with native MathML, RTL metadata, embedded Naskh fonts, accessible set diagrams and exact source identities. It also includes visually accepted Naskh and Nastaliq PDFs. This remains a seven-unit chapter release, not the complete 722-unit edition.
+منجمد اصل دے کُل 722 متن-اکائیاں وچوں OLP-0001 توں OLP-0349 تک 349 اکائیاں دا ماخذ نال ملایا ہویا مقامی ترجمہ موجود اے؛373 باقی نیں۔ ایس مسلسل حصے دے 5,405 جوڑیاں وچ 2,031 رسمی/غیر لسانی تے 3,374 ماخذ تے شواہد نال سنبھالے ہوئے، پر اصطلاحی طور تے عارضی، فیصلے نیں۔ موجودہ مشینی پڑتال وچ کوئی کھلا prefix blocker یا audit error نہیں۔ ایہ پورے 722 اکائیاں دی تکمیل، پوری کتاب دے قاری PDF/EPUB، یا آزاد ماہرِ پنجابی دی منظوری دا دعویٰ نہیں۔ [موجودہ تفصیلی پڑتال](provenance/CURRENT_MAIN_QA.json)، [اکائی وار فیصلے](provenance/REPAIRED_PREFIX_QA.json) تے [اصل دی اصلاحات](provenance/SOURCE_CORRECTIONS.jsonl) ویکھو۔
 
-> **Canon-revalidation notice (2026-09-15):** The 74 translated units on the historical checkpoint and the immutable v0.1.0/Zenodo artifacts remain available for provenance, but only the repaired contiguous prefix is currently semantically accepted. That prefix now covers OLP-0001–OLP-0026: 438/438 choice groups, comprising 152 formal invariants and 286 explicit reversible supported-provisional choices, with zero unsupported, needs-revision, contentious, or validation-error rows. This closes the Sets, Relations, and Functions source/evidence tranche; forward translation remains frozen while repair continues at OLP-0027. This is a prefix result, not a corpus-success claim. See [the full notice](provenance/CANON_REVALIDATION_NOTICE.md) and [the repair ledger](provenance/SEMANTIC_REPAIR_CHOICES.jsonl).
+ہن تک جاری کیتا گیا قاری ایڈیشن v0.2.0 صرف سیٹاں دے مکمل باب دیاں ست اکائیاں رکھدا اے۔ اس دے پرانے EPUB/PDF تے موروثی v0.1.0 فائل برقرار نیں؛349 اکائیاں والا نواں متن ہن صرف قابلِ ترمیم ماخذ تے شواہد دا checkpoint اے، نواں قاری ایڈیشن نہیں۔ اگلے باباں دے قاری HTML،پورا PDF،reflowable EPUB3،مکمل براہِ راست LaTeX تے مکمل source ZIP ہن وی بننے تے جانچے جانے باقی نیں۔
 
-## Current scope
+## پڑھو تے ڈاؤن لوڈ کرو
 
-The v0.2.0 reader tranche is the **complete Sets chapter**: seven source units, six sections, three original diagrams, definitions, proofs and exercises. It is not the whole book. The immutable v0.1.0 release remains available as the earlier PDF/source snapshot; v0.2.0 supersedes it for reading this chapter because it uses the semantically repaired Sets text and adds EPUB. The repository snapshot contains 74 source-aligned translations, leaving 648 of the frozen 722-unit inventory; later chapters remain outside this reader release. The public canon-revalidation checkpoint represented here covers OLP-0001–OLP-0026, including the complete Sets, Relations, and Functions source/evidence tranche. Only Sets has an integrated visually accepted reader in both PDF and EPUB form. See `provenance/CURRENT_MAIN_QA.json` for the source-coverage, semantic-acceptance and release distinctions.
+- [سیٹاں دا reflowable EPUB 3،v0.2.0](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-v0.2.0.epub)
+- [سیٹاں دا Naskh PDF](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-Naskh-v0.2.0.pdf)
+- [ایس Naskh PDF دا براہِ راست مکمل LaTeX ماخذ](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-Naskh-v0.2.0.tex)
+- [سیٹاں دا Nastaliq PDF](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-Nastaliq-v0.2.0.pdf)
+- [ایس Nastaliq PDF دا براہِ راست مکمل LaTeX ماخذ](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-Nastaliq-v0.2.0.tex)
+- [ایس قاری ایڈیشن دا مکمل دوبارہ بنن جوگا source ZIP](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-reproducible-source-v0.2.0.zip)
+- [v0.2.0 دی پوری فائل فہرست](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.2.0)
 
-The chapter covers extensionality, subsets and power sets, important sets, unions and intersections, ordered pairs and products, and Russell's paradox. Both Naskh and Nastaliq reading profiles are provided. Punjabi prose is right-to-left; mathematical expressions preserve left-to-right order.
+ZIP وچ قبول شدہ Naskh/Nastaliq مجموعی TeX master،لازم project files،fonts تے build receipts نیں۔ ہر PDF دا متعلقہ مکمل TeX release وچ وکھری براہِ راست فائل وی اے؛2026-09-19 دی گمنام پڑتال وچ انہاں دے bytes تے SHA-256 ملے سن۔ ZIP اوس براہِ راست فائل دا بدل نہیں۔ متن دے چھاپے،صفحے تے آن لائن ماخذ اکّو ورژن دے ہون دی پڑتال لازمی اے۔
 
-## Read and inspect
+## ترجمہ،ثبوت تے حدّاں
 
-Release files include the reflowable EPUB, both PDF profiles, a complete reproducible-source ZIP, a QA-evidence ZIP and SHA-256 inventories. The reproducible-source ZIP contains both exact accepted cumulative TeX masters plus their accepted input/build receipts; the original editable ZIP is preserved unchanged as historical packaging but omitted those masters. See `provenance/SETS_EPUB_RELEASE_QA.json` for exact accepted reader bytes and `provenance/SETS_REPRODUCIBLE_SOURCE_QA.json` for the source-package correction. The entire English source is preserved in `upstream/`; translated source is separate in `translation/`. Git text normalization is disabled for `upstream/**`, so all 722 public source blobs retain the manifest-addressed bytes. `provenance/UPSTREAM-EOL-REPAIR.json` records the one-time repair of 84 historical newline-only Git representations and the staged 722/722 verification.
+[منجمد انگریزی ماخذ](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0) upstream/ وچ اصل bytes دے نال محفوظ اے؛پنجابی LaTeX translation/content/ وچ وکھرا اے۔ [شاہمکھی زبان/اصطلاح دے فیصلے](provenance/TERM_DECISIONS.jsonl)،[ہر حصے دا اصل-ترجمہ شواہد نقشہ](provenance/ALL_TRANSLATED_SEGMENT_CANON_USE.jsonl)،[فیصلے تے متبادل](provenance/SEMANTIC_REPAIR_CHOICES.jsonl)،[ماہر بعد-ازاں سوال](provenance/TERMINOLOGY_REVIEW_LOG.jsonl) تے [پڑھن والا فیصلہ اشاریہ](provenance/translation-decisions/START_HERE.md) دستیاب نیں۔ قاری صفحات دے نمبر صرف واقعی چھپے تے قبول شدہ قاری فائل لئی ملدے نیں؛غیر چھپے متن لئی کوئی فرضی صفحہ نہیں۔
 
-- [Download the v0.2.0 EPUB](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-v0.2.0.epub)
-- [Download the complete v0.2.0 reproducible source](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-reproducible-source-v0.2.0.zip)
-- [Inspect the complete v0.2.0 release](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.2.0)
+حاصل کیتا گیا پنجابی علمی مواد عمومی نثر تے علمِ منطق دے کجھ ناماں نوں سہارا دیندا اے۔ مغربی پنجابی community صفحے مقامی استعمال دی محدود گواہی نیں،peer-reviewed ماہرین دی سند نہیں؛PA2،دوجے درجے دی مکمل معنیات،قابلِ حسابیت تے ہور باریک اصطلاحاں دا پکا مقامی رواج ہن ثابت نہیں۔ فیصلے اصل تعریفاں،فارمولیاں تے قبول شدہ سابقہ حصیاں دے مطابق عارضی تے قابلِ واپسی رکھے گئے نیں۔ اصل HTML/PDF گواہیاں دے حقوق جتھے اجازت نہیں دیندے،اوتھے انہاں دے صرف لنک،hash تے محدود اقتباس شائع ہوندے نیں۔ انسانی رائے آوے تاں بہتری کیتی جا سکدی اے،پر اوہ ترجمے یا مشینی پڑتال لئی انتظار-شرط نہیں۔
 
-- [Original project](https://openlogicproject.org/) and [contributors](https://openlogicproject.org/people/)
-- [Frozen source revision](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0)
-- [OpenLogic translations hub](https://github.com/KokunoYumeto/OpenLogic-translations)
+ایس چیٹ دے اصل runtime ریکارڈ مطابق 2026-09-04 توں 2026-09-21 تک مقامی ترجمہ تے اصلاح OpenAI Codex — GPT-5.6 Sol، Ultra effort نال،تے 2026-09-25 توں 2026-09-30 دے پچھلے لکھائی مرحلے تک GPT-6 Sol، Ultra effort نال ہوئی۔ OLP-0081 دا پہلا مسودہ GPT-5.6 Sol نے لکھیا؛اوہدی بعد دی پڑتال تے قبولیت،تے OLP-0082–0350 دی لکھائی/رسمی نقل GPT-6 Sol دے مرحلے وچ اے۔ OLP-0350 ہن صرف مسودہ اے۔ OLP-0331–0349 لئی پہلے درج کیتی گئی “GPT-5” نسبت غلط سی؛ایہ تاریخی غلطی ہن درست کیتی گئی اے۔ 2026-09-30 دی نویّں نظرثانی GPT-6.1 Sol، Ultra effort نال شروع ہوئی اے؛ایہ وی انسانی تدوین یا آزاد انسانی منظوری نہیں۔ [اصل ماڈل نسبت تے حدّاں](provenance/MODEL_PROVENANCE.md) ویکھو۔
 
-## Evidence and limitations
+پچھلی مشینی QA رسیداں نوں نویّں پوری نظرثانی دا بدل نہیں منیا جا رہیا۔ GPT-6 Sol دے کم دا ماخذ تے اصل پنجابی گواہیاں نال دوبارہ موازنہ جاری اے؛پورے متاثرہ حصے دی دوبارہ قبولیت ہن باقی اے۔ OLP-0081 دے کمزور کرنے والے قاعدے دے ثبوت وچ کھبے تے سجے قاعدے دی شرط وکھری کیتی گئی اے؛ایس تبدیلی دے نال متعلقہ شواہد تے QA دی نویّں پڑتال لازم اے۔
 
-This is model-authored and model-reviewed translation. It has not received independent native-speaker review; no such review is claimed. Historical source-aligned semantic checks and reverse-paraphrase samples remain provenance evidence, but the independent canon revalidation supersedes their acceptance claims. The repair lane records an exact source/target group, exact narrowly scoped passages, alternatives, justification, confidence, and a precise review question for each language-bearing choice. Human feedback can inform later revisions but is not a hold.
+PDF وچ tagged accessibility نہیں۔ EPUB native MathML،RTL metadata،سمجھن جوگ خاکے تے embedded Naskh رکھدا اے؛قاری سافٹ ویئر وچ MathML دی مدد وکھ ہو سکدی اے۔ EPUB 3.3 package،ریاضی،لنک،ستاں اصل شناختاں،39 بیان/مشق سرخیاں تے تین SVG خاکیاں دی پڑتال [EPUB رسید](provenance/SETS_EPUB_RELEASE_QA.json) وچ اے۔ اصل قاری Naskh تے Nastaliq دونوں وچ بصری طور تے جانچیا گیا،پر پوری کتاب دا layout ہن باقی اے۔
 
-No current global benefit or priority rank is claimed. The 722-unit denominator measures frozen-source coverage only, not audience size or learning effect, and a census label such as “Punjabi” is not treated as an exact Shahmukhi readership denominator. Any future catch-up, foundational, pronunciation or oral companion must have its own manifest and receives no credit toward this corpus.
+## دوبارہ بناؤ
 
-`provenance/TERMINOLOGY_REVIEW_LOG.jsonl` gives exact units, structural sections, source/target files and line ranges, current choices, `pnb-Arab-PK` Shahmukhi identity, evidence actually checked, retrospective alternatives, confidence/priority status and precise questions for asynchronous expert review. The [translation-decision package](provenance/translation-decisions/START_HERE.md) projects that reversible ledger into the shared OpenLogic schema as a readable complete index, priority-only view, one-row-per-occurrence CSV and canonical machine JSON. Reader pages are recorded only for a public artifact whose text is byte-identical to the current repaired source. The historical v0.1.0 page map is therefore not reused, and all current page locators remain explicitly pending. `provenance/SOURCE_CORRECTIONS.jsonl` separately records upstream wording/mathematical corrections by stable finding ID. These logs cover translated material only and do not imply review or completion of the untranslated remainder. Provisional choices stay open to correction; expert response is not a publication hold.
+اصل ماخذ شناخت پڑتال: python tools/verify_source_identity.py۔ سیٹاں دے PDF لئی Python 3،PowerShell 7،درج شدہ MiKTeX packages تے ZIP دے fonts چاہیدے نیں۔ صرف guarded launcher ورتو؛اوہ Global\InterlanguageTeXSlotV1 mutex لے کے TeX دے سارے passes تے logs تک رکھدا اے۔ مصروف slot نال TeX نہ چلاؤ؛ترجمہ دا کام جاری رہندا اے۔ قابلِ تکرار build دے مکمل inputs تے حدّاں [PDF/source QA](provenance/SETS_REPRODUCIBLE_SOURCE_QA.json) وچ نیں۔ EPUB الگ non-TeX pipeline نال بن دا اے: tools/build_sets_epub.py؛پھر EPUBCheck،tools/audit_sets_epub.py تے tools/accept_sets_epub_runtime.mjs چل دے نیں۔ پرانے انگریزی build notes [ایتھے](README.en.md) صرف تاریخی اضافی رہنمائی نیں؛انہاں دے coverage عدد موجودہ نہیں۔
 
-The acquired scholarly Punjabi sources support native academic syntax and the disciplinary names for logic and mathematics. Revision-bound Western Punjabi Wikipedia pages additionally evidence actual community Shahmukhi mathematical/logic usage, but are **not peer-reviewed scholarly canon**. Neither class of source establishes most specialized set-theory terminology. Such terms remain explicit, reversible, definition- or source-governed provisional decisions, with English bridges where convention is unproven. Original restricted canon HTML/PDF files are not redistributed. Wikipedia excerpts and metadata retain their recorded CC BY-SA 4.0 terms; other public provenance is limited to links, exact hashes, precise locators, brief quotations and explanatory records.
+## اجازت تے نسبت
 
-The PDFs are not tagged accessible PDFs. The EPUB is reflowable, script-free and validated as EPUB 3.3; it uses native presentation MathML with TeX annotations and text alternatives for all three diagrams. Reading-system MathML support varies, and the checks are not a human accessibility certification. Full-book reader integration and the 80 units outside the ordinary 642-unit reader graph are still outstanding. The current chapter evaluates two source conditionals against its actual included labels; the editable translations preserve both alternatives.
+اصل Open Logic Text،[The Open Logic Project](https://openlogicproject.org/people/) دی تخلیق اے تے [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) تحت اے؛قانونی اصل متن [LICENSE.md](LICENSE.md) وچ برقرار اے۔ پنجابی ترجمہ تے project دے نئے مواد اُتے جہاں حقِ تصنیف لاگو ہووے،اوہی اجازت پیش کیتی جاندی اے۔ شامل fonts دا اپنا OFL 1.1 لائسنس اے،CC BY نہیں۔ تبدیلیاں وچ پنجابی ترجمہ،عارضی اصطلاحاں،RTL/LTR ترتیب،باب انتخاب تے typography نیں؛اصل منصوبے دی تائید مراد نہیں۔
 
-## Rebuild the chapter
-
-The v0.2.0 PDF bytes come from the verified relocatable Sets build. It reproduced byte-for-byte in both Naskh and Nastaliq under the shared TeX mutex, embeds its fonts, and all 29 generated pages passed visual review. The generator isolates all 65 explicit English terminology bridges so their internal LTR order survives RTL paragraph layout. See [`PORTABLE_CANDIDATE_QA.json`](provenance/PORTABLE_CANDIDATE_QA.json). The immutable v0.1.0 PDFs remain the historical reference-v3 artifacts. All source, font and accepted reader identities can be checked without TeX:
-
-```powershell
-python tools/verify_source_identity.py
-```
-
-The following commands regenerate the v0.2.0 PDF inputs. They require Python 3, PowerShell 7 and installed MiKTeX packages listed in `reader/sets-preamble.tex`. Fonts are loaded directly from the bundle, without system installation:
-
-```powershell
-python tools/build_sets_reader.py --output-dir output/rebuild --font-dir fonts
-pwsh -NoProfile -File tools/build_reader.ps1 -InputDirectory output/rebuild
-```
-
-The launcher acquires `Global\InterlanguageTeXSlotV1` once, waits at most 30 seconds, holds it continuously across the captured process trees, all passes and log checks, and releases it in `finally`. A busy slot launches no TeX process; do not substitute an unguarded engine command. The guard rejects output outside this checkout or this task's state directory. The verified byte-reproducibility claim is within the recorded reference toolchain; different TeX/package versions may change PDF bytes or pagination and require fresh QA.
-
-The generator inventories seven source identities, verifies pristine source hashes, checks references, preserves original TikZ assets, isolates explicit English bridges, and records every direction/layout transformation. Arabic language selection in the typesetter is a shaping mechanism, not a claim that the prose is Arabic.
-
-The EPUB build is separate and invokes no TeX engine. It requires Python 3, Pandoc and `lxml`; it creates a canonical build and an independent cold build, then requires the EPUB bytes and unpacked trees to match:
-
-```powershell
-python tools/build_sets_epub.py --output-dir output/epub-v0.2.0
-java -jar path/to/epubcheck.jar output/epub-v0.2.0/OpenLogic-Sets-Punjabi-Shahmukhi-v0.2.0.epub
-```
-
-`tools/audit_sets_epub.py` verifies package safety, manifest/spine order, 7/7 source identities, lexical preservation, 329 native MathML expressions, 39 statement/exercise headings, three described SVG diagrams and all internal links. `tools/accept_sets_epub_runtime.mjs` reuses the established English EPUB.js/Chromium runtime stack to load every archived spine document and render six representative locations with narrow-width, text-spacing and 200% probes. Exact accepted outputs are recorded under `provenance/SETS_EPUB_*.json`.
-
-## License and attribution
-
-The Open Logic Text is by **The Open Logic Project**, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE.md` and the preserved upstream license/readme. Punjabi translation, reader layout and project-authored supporting material are offered under the same license to the extent copyright applies. Changes include translation, provisional terminology, RTL/LTR layout, chapter selection and typography; no upstream endorsement is implied. Original mathematical notation and three chapter diagrams are retained. Component licenses continue to govern their respective files; bundled fonts remain under OFL 1.1, not CC BY.
-
-The edition and its mathematical/linguistic decisions are provided without warranties. This first tranche does not imply completion or QA acceptance of the remaining corpus.
+[دیگر OpenLogic ترجمے](https://github.com/KokunoYumeto/OpenLogic-translations)؛[پچھلی انگریزی اضافی وضاحت](README.en.md)۔
