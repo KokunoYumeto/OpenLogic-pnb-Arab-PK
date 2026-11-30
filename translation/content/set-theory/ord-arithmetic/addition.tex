@@ -33,7 +33,7 @@ $A$ تے $B$ دا \emph{وکھ وکھ حصیاں والا جوڑ} $A \disjointsu
 \beta = \ordtype{\alpha \disjointsum \beta, \rlexless}$ اے۔
 \end{defn}
 \noindent
-دھیان دیو کہ ایتھے اسیں لکھت نوں ذرا کھلّھ نال ورتیا اے۔ پورا ٹھیک لکھن لئی «$\Setabs{\tuple{x,y}\in \alpha\disjointsum\beta}{x \rlexless y}$» لکھنا چاہیدا اے، «$\rlexless$» دی تھاں۔ پر مختصر رکھن لئی اسیں اگے وی ایویں ای لکھاں گے۔
+دھیان دیو کہ ایتھے اسیں لکھت نوں ذرا کھلّھ نال ورتیا اے۔ پورا ٹھیک لکھن لئی «$\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)^2}{x \rlexless y}$» لکھنا چاہیدا اے، «$\rlexless$» دی تھاں۔ پر مختصر رکھن لئی اسیں اگے وی ایویں ای لکھاں گے۔
 
 ہِیٹھلا نتیجہ، \olref[ordinals][ordtype]{thmOrdinalRepresentation} نال رَل کے، پکا کردا اے کہ ساڈی تعریف ٹھیک بنی اے۔
 
@@ -54,7 +54,7 @@ $\alpha \ordplus  1 = \ordsucc{\alpha}$، کسے وی ترتیبی عدد $\alph
 \begin{proof}
 ہم ساخت نقشہ $f$ ویکھو، جیہڑا $\ordsucc{\alpha} = \alpha \cup
 \{\alpha\}$ توں $\alpha\disjointsum1 = (\alpha \times \{0\})
-\disjointsum (\{0\} \times \{1\})$ ول اے، تے $f(\gamma) =
+\cup (\{0\} \times \{1\})$ ول اے، تے $f(\gamma) =
 \tuple{\gamma, 0}$ نال دتا اے $\gamma \in \alpha$ لئی، تے $f(\alpha) = \tuple{0,
 1}$۔
 \end{proof}
@@ -75,7 +75,7 @@ $\alpha \ordplus  1 = \ordsucc{\alpha}$، کسے وی ترتیبی عدد $\alph
 \begin{align*}
 	\alpha \ordplus  0 
 	& = \ordtype{(\alpha \times \{0\}) \cup (0 \times \{1\}), \rlexless} \\
-	&= \ordtype{(\alpha \times \{0\}) \cup \{0\}, \rlexless}\\
+	&= \ordtype{\alpha \times \{0\}, \rlexless}\\
 	&= \alpha\\
 	\alpha \ordplus (\beta \ordplus  1) 
 	%&= \ordtype{(\alpha\times \{0\}) \cup (\ordtype{\beta \ordplus  1}\times \{1\}), \rlexless} \\
@@ -93,7 +93,7 @@ $\alpha \ordplus  1 = \ordsucc{\alpha}$، کسے وی ترتیبی عدد $\alph
 
 پر ایہ اک خاص گل اے۔ ترتیبی جوڑ دی تعریف کرن لئی اسیں \emph{اِس دی تھاں} بس لامتناہی درجیاں والی بازگشت دا قضیہ ورت سکدے ساں، تے بازگشت دیاں مساواتاں این اویویں رکھ سکدے ساں جیویں \olref{ordadditionrecursion} وچ دتیاں نیں (بھاویں «$\ordsucc{\beta}$» ورتدے، «$\beta \ordplus 1$» دی تھاں)۔
 
-سو ترتیبی عدداں اُتے عملاں دی تعریف دے دو وکھرے طریقے نیں۔ اسیں اک حُسنِ ترتیب والا سیٹ صاف صاف بنا کے تے اوہدی ترتیب دی قسم ویکھ کے، \emph{بناوٹ راہیں} عمل دی تعریف کر سکدے آں۔ یا بس بازگشت دیاں مساواتاں رکھ کے، \emph{بازگشت راہیں} تعریف کر سکدے آں۔ پر ٹھیک طرح کریے تاں حاصل اکّو اے۔ کیوں جے \olref[ordinals][ordtype]{thmOrdinalRepresentation} ضمانت دیندا اے کہ ایہ مساواتاں \emph{اکّو اک} ترتیبی عدد طے کردیاں نیں۔
+سو ترتیبی عدداں اُتے عملاں دی تعریف دے دو وکھرے طریقے نیں۔ اسیں اک حُسنِ ترتیب والا سیٹ صاف صاف بنا کے تے اوہدی ترتیب دی قسم ویکھ کے، \emph{بناوٹ راہیں} عمل دی تعریف کر سکدے آں۔ یا بس بازگشت دیاں مساواتاں رکھ کے، \emph{بازگشت راہیں} تعریف کر سکدے آں۔ پر ٹھیک طرح کریے تاں حاصل اکّو اے۔ کیوں جے سادہ لامتناہی استقرا وکھاندا اے کہ ایہ مساواتاں \emph{اکّو اک} ترتیبی عدد طے کردیاں نیں۔
 
 کئی طرحاں ترتیبی حساب، قدرتی عدداں دے جوڑ وانگ ای چلدا اے۔ مثلاً اسیں ایہ ثابت کر سکدے آں:
 

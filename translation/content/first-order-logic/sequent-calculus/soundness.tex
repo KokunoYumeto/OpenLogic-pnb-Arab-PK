@@ -158,10 +158,10 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   لئی $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$، تے $!C \in \Xi$ وی اے،
   کیوں جے $\Xi = \Delta$۔ سو ہر صورت وچ
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}، $!A \land !B, \Gamma
-  \Sequent \Delta$ نوں پورا کردا اے۔
+  \Sequent \Delta$، یعنی $\Theta \Sequent \Xi$، نوں پورا کردا اے۔
   % PNBSEQ-005: frozen source concludes Gamma -> Delta, but this rule case proves the displayed conclusion A and B, Gamma -> Delta.
   چونکہ \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} من مانا سی،
-  $!A \land !B, \Gamma \Sequent \Delta$ معتبر اے۔ $!A \land !B$ نوں
+  $\Theta \Sequent \Xi$ معتبر اے۔ $!A \land !B$ نوں
   $!B$ توں کڈھن والی صورت وی ایسے طرح، $!A$ نوں $!B$ نال بدل کے،
   سنبھالی جاندی اے۔
 \item آخرلا استنباط \RightR{\lor} اے۔ ایس دے دو روپ نیں: $!A \lor !B$
@@ -209,9 +209,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   \Gamma$ لئی $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$۔ صورت (d) وچ
   کسے $!C \in \Delta$ لئی $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$۔ ہر
   صورت وچ \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}، $\Gamma
-  \Sequent \Delta, !A \lif !B$ نوں پورا کردا اے۔ چونکہ
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} من مانا سی، $\Gamma
-  \Sequent \Delta, !A \lif !B$ معتبر اے۔ \iftag{FOL}{%
+  \Sequent \Delta, !A \lif !B$، یعنی $\Theta \Sequent \Xi$، نوں پورا کردا اے۔ چونکہ
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} من مانا سی، $\Theta
+  \Sequent \Xi$ معتبر اے۔ \iftag{FOL}{%
 \item آخرلا استنباط \LeftR{\lforall} اے۔ فیر کوئی !!a{formula}~$!A(x)$
   تے کوئی بند ٹرم~$t$ ایہو جہا اے کہ~$\pi$ دا آخر ایہ اے:
   \begin{prooftree}
@@ -230,7 +230,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   $\Sat/{M}{!A(t)}$، ایس لئی $\Sat/{M}{\lforall[x][!A(x)]}$۔ صورتاں (b)
   تے (c) وچ $\Struct{M}$، $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ نوں وی پورا کردا اے۔ چونکہ $\Struct M$ من مانا سی،
-  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ معتبر اے۔
+  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$، یعنی $\Theta \Sequent \Xi$، معتبر اے۔
 \item آخرلا استنباط \RightR{\lexists} اے: مشق۔
 \item آخرلا استنباط \RightR{\lforall} اے۔ فیر کوئی !!a{formula}~$!A(x)$
   تے کوئی !!a{constant}~$a$ ایہو جہا اے کہ~$\pi$ دا آخر ایہ اے:

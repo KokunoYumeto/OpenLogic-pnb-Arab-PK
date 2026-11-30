@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: propositional-logic
 % Chapter: syntax-and-semantics
 % Section: formation-sequences
 
@@ -35,6 +35,7 @@ $!A \ident !A_n$، تے ہر $i \leq n$ لئی یا تاں $!A_i$ ایٹمی ف�
 \end{enumerate}
 \end{defn}
 
+\iftag{notprvNot,notprvAnd,notprvIf}{}{%
 \begin{ex}
 \[
 \tuple{
@@ -61,6 +62,7 @@ sequence) اے، تے ایہ وی اے:
 (junk)' وی آ سکدا اے: اوہ فارمولے جیہڑے وادھو (redundant) ہون یا
 بناوٹ وچ کوئی حصہ نہ پاؤن (do not contribute to the construction)۔
 \end{ex}
+}
 
 \begin{prop}
 \ollabel{prop:formed}
@@ -128,8 +130,8 @@ $\Frm[L_0] \subseteq F$، سو ہُن اسیں اُلٹا رخ ثابت کردے
 منّو $!A$ دا تشکیل دا سلسلہ $\tuple{!A_0,\dotsc,!A_n}$ اے۔ اسیں ثابت
 کردے آں کہ $!A \in \Frm[L_0]$، تے ایہ کم~$n$ اُتے مضبوط استقرا
 (strong induction) نال کردے آں۔ ساڈا استقرائی مفروضہ (induction
-hypothesis) اے کہ علامتاں دی ہر اوہ لڑی جیہدے تشکیل دے سلسلے دی
-لمبائی $m < n$ اے،~$\Frm[L_0]$ وچ اے۔ تشکیل دے سلسلے دی تعریف موجب
+hypothesis) اے کہ علامتاں دی ہر اوہ لڑی جیہدے تشکیل دے سلسلے دا
+آخری اشاریہ $m < n$ اے، $\Frm[L_0]$ وچ اے۔ تشکیل دے سلسلے دی تعریف موجب
 یا تاں $!A_n$ ایٹمی اے، یا ایہو جہے $j,k < n$ لازماً موجود نیں کہ
 اگلیاں وچوں کوئی اک صورت اے:
 \begin{enumerate}
@@ -145,8 +147,8 @@ $!A_n \in \Frm[L_0]$۔ ایس دی بجائے منّو کہ $!A \equiv
 $\tuple{!A_0,\dotsc,!A_j}$ تے $\tuple{!A_0,\dotsc,!A_k}$ ترتیب وار
 $!A_j$ تے~$!A_k$ لئی تشکیل دے سلسلے نیں۔ کیوں جے ایہ~$!A$ دے تشکیل دے
 سلسلے دے پورے توں چھوٹے مُڈھلے ذیلی سلسلے (proper initial
-subsequences) نیں، ایس لئی دونیں دی
-لمبائی~$n$ توں گھٹ اے۔ سو استقرائی مفروضے موجب $!A_j$ تے~$!A_k$،
+subsequences) نیں، ایس لئی دونیں دے
+آخری اشاریے~$n$ توں گھٹ نیں۔ سو استقرائی مفروضے موجب $!A_j$ تے~$!A_k$،
 $\Frm[L_0]$ وچ نیں، تے ایس لئی !!a{formula} دی تعریف موجب
 $(!A_j \land !A_k)$ وی اوہدے وچ اے۔ ہور صورتاں ایسّے برابر دلیل
 (parallel reasoning) نال ملدیاں نیں۔

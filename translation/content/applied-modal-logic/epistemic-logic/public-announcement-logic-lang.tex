@@ -1,6 +1,6 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
-% Section: language-epistemic-logic
+% Section: public-announcement-logic-lang
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -23,13 +23,14 @@
 \begin{enumerate}
   \tagitem{prvFalse}{!!{falsity} لئی قضیاتی مستقل~$\lfalse$۔}{}
   \tagitem{prvTrue}{!!{truth} لئی قضیاتی مستقل~$\ltrue$۔}{}
-  \item !!{propositional variable}s دا اک !!{denumerable}s سیٹ: $\Obj
+  \item !!{propositional variable}s دا اک !!{denumerable} سیٹ: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item قضیاتی رابطے: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (نفی)}{}%
   \iftag{prvAnd}{\ycomma $\land$ (عطف)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (فصل)}{}%
-  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}۔
+  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}۔
   \item علم دا عامل $\Knows_a$ جتھے $a \in G$۔
   \item عام اعلان دا عامل $[!B]$، جتھے $!B$ اک !!a{formula} اے۔
 \end{enumerate}

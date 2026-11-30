@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: syntax
 % Section: term-revisited
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -48,7 +48,7 @@ FV(\rep{M}[1])$، جیویں \olref[alp]{thm:fv} وچ دکھایا اے۔
 طبقیاں وچ بدل لئی وی اوہی لکھت ورتدے آں۔
 \begin{defn} \ollabel{def:sub}
   $R$ نوں $y$ دی تھاں $M$ وچ رکھن والا \emph{بدل}، یعنی
-  $\Subst{M}{R}{y}$، دی تعریف $\Subst{\rep{M}}{\rep{R}}{y}$ اے،
+  $\Subst{M}{R}{y}$، دی تعریف اوہ $\alpha$-ہم ارزیتی طبقہ اے جیہدے وچ $\Subst{\rep{M}}{\rep{R}}{y}$ اے،
   کسے وی ایہو جیہے $\rep{M}$ تے $\rep{R}$ لئی جیہڑے بدل نوں
   معین کردے ہون۔
 \end{defn}
@@ -58,7 +58,7 @@ FV(\rep{M}[1])$، جیویں \olref[alp]{thm:fv} وچ دکھایا اے۔
 دھیان دیو کہ ایس تعریف نال ساڈا استدلال کِنّا سوکھا ہو جاندا
 اے۔ ایہدی اک مثال ہِٹھ اے۔
 \begin{align}
-  \Subst{\lambd[x][x]}{y}{x} & =\ollabel{eq:1}\\
+  \Subst{\lambd[x][x]}{y}{x} & \ollabel{eq:1}\\
   &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\
   &= \lambd[z][\Subst{z}{y}{x}] \\
   &= \lambd[z][z]

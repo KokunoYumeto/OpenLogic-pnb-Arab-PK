@@ -11,7 +11,7 @@
 \olsection{امکانی عامل تے مکمل بے تضاد سیٹ}
 
 \begin{explain}
-جدوں اسیں نمونہ~$\mModel{M^\Sigma}$ بناؤندے آں، جیہدے جہاناں دا سیٹ مکمل $\Sigma$-بے تضاد سیٹاں~$\Delta$ نال دِتّا جاندا اے، کسے نارمل امکانی منطق~$\Sigma$ وچ، تاں اینہاں «جہاناں» وچ رسائی دا تعلق~$R^\Sigma$ وی متعین کرنا پئے گا۔ اسیں چاہندے آں کہ رسائی دا تعلق (تے قدر بندی $V^\Sigma)$ ایویں متعین ہون کہ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
+جدوں اسیں نمونہ~$\mModel{M^\Sigma}$ بناؤندے آں، جیہدے جہاناں دا سیٹ مکمل $\Sigma$-بے تضاد سیٹاں~$\Delta$ نال دِتّا جاندا اے، کسے نارمل امکانی منطق~$\Sigma$ وچ، تاں اینہاں «جہاناں» وچ رسائی دا تعلق~$R^\Sigma$ وی متعین کرنا پئے گا۔ اسیں چاہندے آں کہ رسائی دا تعلق (تے قدر بندی $V^\Sigma$) ایویں متعین ہون کہ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
 \Delta$۔ ایہ کیویں کریے؟
 
 رسائی دا تعلق متعین ہو جان تے جہان وچ سچائی دی تعریف ایہ پکا کردی اے کہ \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$
@@ -37,7 +37,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
   \subseteq \Delta'$۔}{سجے توں کھبے والا رخ ویکھو۔ ایہ آکھدا اے
   کہ جے $!A \in \Delta'$، تاں $\Diamond!A \in \Delta$، کسے وی $!A$ تے
   ایسے $\Delta'$ لئی جیہدے لئی $R^\Sigma\Delta\Delta'$ ہووے۔ جے اسیں ایہ شرط رکھیے کہ
-  $R^\Sigma\Delta\Delta'$ جدوں وی $\Diamond!A \in \Delta$ ہر
+  $R^\Sigma\Delta\Delta'$ اُدوں تے صرف اُدوں جدوں $\Diamond!A \in \Delta$ ہر
   $!A \in \Delta'$ لئی ہووے، تاں ایہ گل پوری ہو جاندی اے۔ «اُدوں تے صرف اُدوں» دے سجے پاسے والی شرط اسیں مختصر ایویں لکھ سکدے آں۔
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$۔}
 
@@ -73,8 +73,8 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
 \begin{proof}
   جے $\Gamma \Proves[\Sigma] !A$، تاں ایسے $!B_1$، \dots، $!B_k
   \in \Gamma$ نیں کہ $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_n \lif !A)\cdots)$۔ کیوں جے $\Sigma$ نارمل اے، قاعدہ \RK{} مطابق
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
+  (!B_k \lif !A)\cdots)$۔ کیوں جے $\Sigma$ نارمل اے، قاعدہ \RK{} مطابق
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
   \Box!A)\cdots)$، جتھے صاف اے کہ $\Box!B_1$، \dots، $\Box!B_k \in
   \Box\Gamma$۔ سو تعریف مطابق $\Box\Gamma \Proves[\Sigma] \Box
   !A$۔

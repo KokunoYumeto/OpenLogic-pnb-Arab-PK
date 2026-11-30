@@ -13,7 +13,7 @@
 \begin{explain}
   تمامیت قضیے دا ثبوت وکھاؤندا اے کہ جے $\Entails !A$، تاں
   $\Proves !A$۔ ایہ~$!A$ لئی ردّی نمونہ بناؤن دا طریقہ وی دیندا اے،
-  جے $\Entails/ A$۔~$\Log{K}$ دی صورت وچ ایہ طریقہ \emph{فیصلہ کرن
+  جے $\Entails/ !A$۔~$\Log{K}$ دی صورت وچ ایہ طریقہ \emph{فیصلہ کرن
     دا طریقہ} اے۔ منّ لو $\Entails/ !A$۔ تاں
   \olref[cpl]{prop:complete-tableau} دے ثبوت توں مکمل !!{tableau}
   بناؤن دا اک طریقہ ملدا اے۔ ایہ طریقہ ہمیشہ مک جاندا اے۔
@@ -35,8 +35,8 @@
   \olref[cpl]{thm:tableau-completeness} دا ثبوت سانوں اوہ عین نمونہ
   دیندا اے جیہڑا اگیتے والے !!{formula}s دے اصل سیٹ نوں پورا کردا اے۔
   سو جے $\Gamma \Entails !A$، تاں بند !!{tableau} موجود اے تے
-  $\Gamma \Proves !A$۔ تے جے بند !!{tableau} نوں ٹھیک طریقے نال لبھدیاں
-  اک «مکمل» !!{tableau} ملے، تاں سانوں $\Gamma \Entails/ !A$ دا پتا
+  $\Gamma \Proves !A$۔ تے جے محدود $\Gamma$ لئی بند !!{tableau} نوں ٹھیک طریقے نال لبھدیاں
+  اک کھلی مکمل شاخ ملے، تاں سانوں $\Gamma \Entails/ !A$ دا پتا
   لگے گا تے اسیں ردّی نمونہ وی بنا سکاں گے۔
 \end{explain}
 
@@ -69,7 +69,7 @@
   \end{oltableau}
   !!{tableau} ہجے پورا نہیں ہویا۔ اگلے پڑا وچ اسیں اوہ اکّو سطر ویکھدے
   آں جیہدے اُتے صحیح دا نشان نہیں، یعنی اگیتے والا !!{formula}
-  $\sFmla{\True}{\Box(p \lor q)}[1]$ سطر~$2$ اُتے۔ بند تابلو بناؤن لئی
+  $\sFmla{\True}{\Box(p \lor q)}[1]$ سطر~$2$ اُتے۔ مکمل تابلو بناؤن لئی
   $\TRule{\True}{\Box}$ دا قاعدہ شاخ اُتے ورتے ہوئے ہر اگیتے لئی لانا
   اے، یعنی $1.1$ تے $1.2$ دونہاں لئی:
   \begin{oltableau}
@@ -197,11 +197,11 @@
   \end{oltableau}
   !!{tableau} ہجے پورا نہیں ہویا۔ اگلے پڑا وچ اسیں اوہ اکّو سطر ویکھدے
   آں جیہدے اُتے صحیح دا نشان نہیں، یعنی اگیتے والا !!{formula}
-  $\sFmla{\True}{\Diamond(p \land q)}[1]$ سطر~$3$ اُتے۔ بند تابلو بناؤن لئی
-  $\TRule{\True}{\Diamond}$ دا قاعدہ شاخ اُتے ورتے ہوئے ہر اگیتے لئی لانا
+  $\sFmla{\False}{\Diamond(p \land q)}[1]$ سطر~$3$ اُتے۔ مکمل تابلو بناؤن لئی
+  $\TRule{\False}{\Diamond}$ دا قاعدہ شاخ اُتے ورتے ہوئے ہر اگیتے لئی لانا
   اے، یعنی $1.1$ تے $1.2$ دونہاں لئی:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -275,7 +275,7 @@
   جہان $W = \{1, 1.1, 1.2\}$ نیں (کھلی شاخ اُتے آؤن والے ای اگیتے)،
   رسائی دا تعلق $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ اے، تے قدر بندی
   $V(p) = \{1.1\}$ اے (کیوں جے سطر 6 اُتے $\sFmla{\True}{p}[1.1]$ اے)
-  تے $V(q) = \{1.2\}$ اے (کیوں جے سطر 7 اُتے $\sFmla{\True}{q}[1.1]$ اے)۔
+  تے $V(q) = \{1.2\}$ اے (کیوں جے سطر 7 اُتے $\sFmla{\True}{q}[1.2]$ اے)۔
   نمونے دی تصویر \olref{fig:counter-Diamond} وچ اے، تے تسی پرکھ سکدے او کہ ایہ
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ دا ردّی نمونہ اے۔
   \begin{figure}

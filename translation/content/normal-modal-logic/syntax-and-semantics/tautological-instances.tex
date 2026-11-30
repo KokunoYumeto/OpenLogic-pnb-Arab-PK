@@ -50,7 +50,7 @@
       &\qquad \text{کیوں جے $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}} \ident !D_i$}.
       \end{align*}}
-  \tagitem{prvFalse}{\indcase{!A}{\lnot !B}{%
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
         &\qquad \text{$\pSat{v}{}$ دی تعریف مطابق};\\
@@ -60,7 +60,7 @@
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ دی تعریف مطابق}.
+        &\qquad \text{$\mSat{M}{}[w]$ دی تعریف مطابق}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -111,7 +111,7 @@
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{یا تاں } \pSat{v}{!B} \text{ تے } \pSat{v}{!C}\\
         & \text{or } \pSat/{v}{!B} \text{ تے } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ دی تعریف مطابق}\\

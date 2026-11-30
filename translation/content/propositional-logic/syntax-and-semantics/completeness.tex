@@ -29,7 +29,7 @@
 
 \begin{proof}
 \begin{enumerate}
-\item منّ لو $!A \in \Gamma$۔ جے $\lnot !A \in \Gamma$ وی اے، تاں $\Gamma$ تضاد والا اے۔ تے جے نہ $!A$ تے نہ $\lnot!A$، $ \Gamma$ وچ اے، تاں \olref[axd]{prop:phi} نال $\Gamma\cup\{!A\}$ تے $ \Gamma \cup \{\lnot !A\}$ وچوں اک بے تضاد اے، یعنی $\Gamma$ ودھ توں ودھ نہیں۔ دوجی سمت دا ثبوت وی ایویں اے۔
+\item منّ لو $!A \in \Gamma$۔ جے $\lnot !A \in \Gamma$ وی اے، تاں $\Gamma$ تضاد والا اے۔ تے جے نہ $!A$ تے نہ $\lnot!A$، $ \Gamma$ وچ اے، تاں \olref[pl][axd][prv]{prop:provability-exhaustive} نال $\Gamma\cup\{!A\}$ تے $ \Gamma \cup \{\lnot !A\}$ وچوں اک بے تضاد اے، یعنی $\Gamma$ ودھ توں ودھ نہیں۔ دوجی سمت دا ثبوت وی ایویں اے۔
 \item جے $!A \in \Gamma$، تاں صاف اے کہ $\Gamma \Proves !A$۔ دوجے پاسے، منّ لو $\Gamma \Proves !A$۔ جے $!A \notin \Gamma$، تاں \olref{lem:truth-1} نال $\lnot !A \in \Gamma$۔ سو $\Gamma \Proves
   !A$ تے $\Gamma \Proves \lnot !A$، یعنی تضاد۔
 \item مشق۔
@@ -64,7 +64,7 @@
 \]
 ہُن ثبوت ہِٹھلیاں گلاں واری واری ثابت کر کے اگے ودھدا اے:
 \begin{enumerate}
-\item ہر $n$ لئی سیٹ $\Gamma_n$ بے تضاد اے ($n$ اُتے استقرا نال، \olref[axd]{prop:phi} ورت کے)۔
+\item ہر $n$ لئی سیٹ $\Gamma_n$ بے تضاد اے ($n$ اُتے استقرا نال، \olref[pl][axd][prv]{prop:provability-exhaustive} ورت کے)۔
 \item $\Gamma^*$ بے تضاد اے۔
 \item $\Gamma^*$ ودھ توں ودھ اے۔
 \end{enumerate}
@@ -76,7 +76,7 @@
 \end{cor}
 
 \begin{proof}
-جے $\Gamma\Proves/ !A$، تاں $\Gamma \cup \{\lnot !A\}$ بے تضاد اے، \olref[axd]{prop:prov-incons} نال۔ سو تمامیت دے قضیے نال $\Gamma \cup
+جے $\Gamma\Proves/ !A$، تاں $\Gamma \cup \{\lnot !A\}$ بے تضاد اے، \olref[pl][axd][prv]{prop:prov-incons} نال۔ سو تمامیت دے قضیے نال $\Gamma \cup
 \{\lnot !A\}$ پورا ہون جوگا اے، تے $\Gamma \Entails/ !A$۔
 \end{proof}
 

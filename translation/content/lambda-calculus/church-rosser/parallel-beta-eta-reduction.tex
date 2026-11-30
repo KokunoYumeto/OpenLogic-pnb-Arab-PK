@@ -18,7 +18,7 @@
   استقرا نال ایویں متعین ہوندی اے۔
   \begin{enumerate}
     \item \ollabel{defn:beredpar1} $x \beredpar x$۔
-    \item \ollabel{defn:beredpar2} جے $N \xrightarrow{\beta} N'$، تاں $\lambd[x][N] \beredpar
+    \item \ollabel{defn:beredpar2} جے $N \beredpar N'$، تاں $\lambd[x][N] \beredpar
       \lambd[x][N']$۔
     \item \ollabel{defn:beredpar3} جے $P \beredpar P'$ تے $Q \beredpar Q'$، تاں $PQ \beredpar
       P'Q'$۔
@@ -46,7 +46,7 @@
   ملدی اے، ایویں متعین ہوندی اے۔
   \begin{align}
     \becd{x} &= x \ollabel{defn:becd1} \\
-    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
+    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] &&\text{جے $\lambd[x][N]$، $\eta$-ریڈیکس نہیں} \ollabel{defn:becd2}\\
     \becd{(PQ)} &= \becd{P}\becd{Q} && \text{جے $P$، $\lambd$ تجرید نہیں}
     \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
@@ -66,7 +66,7 @@
 
   پہلِیاں چار صورتاں عین \olref[pb]{lem:comp} والیاں نیں۔
   جے آخری قاعدہ \olref{defn:beredpar5} اے، تاں $M$ دی شکل
-  $\lambd[x][Nx]$ تے $M'$ دی شکل $N'$ اے، کجھ $x$ تے~$N'$ لئی
+  $\lambd[x][Nx]$ تے $M'$ دی شکل $N'$ اے، کجھ $x$، $N$ تے~$N'$ لئی
   جتھے $x \notin
   FV(N)$ تے $N \beredpar N'$۔ اسیں دکھاؤنا اے کہ
   $\Subst{(\lambd[x][Nx])}{R}{y} \beredpar \Subst{N'}{R'}{y}$، یعنی
@@ -79,15 +79,49 @@
 \end{lem}
 
 \begin{proof}
-  $M \beredpar M'$ دے !!{derivation} اُتے استقرا نال۔
+  $M$ دے آکار اُتے مضبوط استقرا ورتو، تے جدوں لوڑ ہووے نمائندے تازہ چنو۔
+  متوازی تقلیل دے اخذاں اُتے استقرا پہلاں ایہ دیندا اے کہ جدوں
+  $A\beredpar A'$ ہووے، تاں $\FV{A'}\subseteq\FV{A}$۔ نالے مکمل
+  تقلیل دیاں شقّاں اُتے ساختی استقرا نال $A\beredpar\becd{A}$ ملدا اے۔
+  ایہ گلّاں ہِٹھ ورتی ہر تازگی دی شرط قائم رکھدیاں نیں۔
 
-  پہلِیاں چار صورتاں \olref[pb]{lem:cont} والیاں وانگ نیں۔
-  جے آخری قاعدہ \olref{defn:beredpar5} اے، تاں $M$ دی شکل
-  $\lambd[x][Nx]$ تے $M'$ دی شکل $N'$ اے، کجھ $x$، $N$، $N'$ لئی
-  جتھے $x \notin FV(N)$ تے $N
-  \beredpar N'$۔ اسیں دکھاؤنا اے کہ $N' \beredpar
-  \becd{(\lambd[x][Nx])}$، یعنی $N' \beredpar \becd{N}$۔
-  ایہ استقرائی مفروضے توں سیدھا ملدا اے۔
+  متغیر والی صورت سیدھی اے۔ منّ لو $M=\lambd[x][N]$، $\eta$-ریڈیکس
+  نہیں۔ اوہدی متوازی تقلیل دا نتیجہ $\lambd[x][N']$ اے، جتھے
+  $N\beredpar N'$۔ استقرائی مفروضہ تے تجرید دا قاعدہ دیندے نیں:
+  $\lambd[x][N']\beredpar\lambd[x][\becd{N}]=\becd{M}$۔
+
+  ہن منّ لو $M=\lambd[x][Px]$ تے $x\notin\FV{P}$، سو
+  $\becd{M}=\becd{P}$۔ باہرلا $\eta$ قدم $P$ دی تقلیل دا نتیجہ
+  $P'$ دیندا اے، تے استقرا توں $P'\beredpar\becd{P}$ ملدا اے۔ تجرید
+  دا قدم $\lambd[x][N']$ دیندا اے، جتھے $Px\beredpar N'$۔ جے اندرلے
+  متن دا ایہ قدم اطلاق دا قاعدہ ورتدا اے، تاں $N'=P'x$، تے استقرا دے
+  مگروں $\eta$ قاعدہ لاؤن نال
+  $\lambd[x][P'x]\beredpar\becd{P}$ ملدا اے۔ جے اوہ $\beta$ قاعدہ
+  ورتدا اے، تاں $P=\lambd[y][T]$ تے $N'=\Subst{T'}{x}{y}$ لکھو،
+  جتھے $T\beredpar T'$۔ کیوں جے $x$ تازہ اے،
+  $\lambd[x][\Subst{T'}{x}{y}]\aeq\lambd[y][T']$۔ پچھلا ٹرم چھوٹے
+  ٹرم $P$ دی متوازی تقلیل دا نتیجہ اے، ایس لئی استقرا فیر
+  $\becd{P}$ ول متوازی تقلیل دیندا اے۔
+
+  اگے منّ لو $M=PQ$ تے $P$ تجرید نہیں۔ آخری قاعدہ صرف اطلاق ہو سکدا
+  اے، تے استقرا دیندا اے کہ
+  $P'Q'\beredpar\becd{P}\becd{Q}=\becd{M}$۔
+
+  آخر وچ $M=(\lambd[x][N])Q$ ہووے۔ جے آخری قاعدہ $\beta$ اے، تاں
+  استقرا تے \olref{lem:comp} توں
+  $\Subst{N'}{Q'}{x}\beredpar\Subst{\becd{N}}{\becd{Q}}{x}
+  =\becd{M}$ ملدا اے۔ جے آخری قاعدہ اطلاق اے، تاں نتیجہ $P'Q'$ اے،
+  جتھے $\lambd[x][N]\beredpar P'$ تے $Q\beredpar Q'$۔ جدوں فنکشن دی
+  تقلیل تجرید ورتے، $P'=\lambd[x][N']$؛ استقرا تے $\beta$ قاعدہ اوہی
+  ہدف دیندے نیں۔ فنکشن دی باقی تقلیل $\eta$ ورتدی اے: فیر $N=Sx$،
+  $x\notin\FV{S}$ تے $S\beredpar P'$۔ جے $S$ تجرید نہیں، تاں ہدف
+  $\becd{S}\becd{Q}$ اے، جیہڑا $P'Q'$ توں استقرا تے اطلاق نال ملدا
+  اے۔ جے $S=\lambd[y][T]$، تاں پابندی توں بچاؤندے بدل دی شناخت تے
+  $x$ دی تازگی مطابق ہدف $\Subst{\becd{T}}{\becd{Q}}{y}$ اے۔ پر
+  $P'Q'$، $SQ$ دی متوازی تقلیل دا نتیجہ اے، تے ایہ ٹرم اصل
+  $(\lambd[x][Sx])Q$ توں آکار وچ چھوٹا اے۔ $SQ$ لئی مضبوط استقرائی
+  مفروضہ عین اوہ ہدف دیندا اے۔ ایس طرح $\beta$ تے $\eta$ دے دوہاں
+  میل کھاندے سکڑاؤ دیاں صورتاں پوری ہو جاندیاں نیں۔
 \end{proof}
 
 \begin{thm}\ollabel{thm:cr}

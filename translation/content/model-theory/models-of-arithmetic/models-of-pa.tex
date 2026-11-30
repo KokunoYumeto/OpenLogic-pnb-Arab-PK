@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: models-of-arithmetic
 % Section: models-of-pa
 
@@ -59,7 +59,7 @@ $\Th{PA}$ ایہ ثابت کردا اے:
 \begin{enumerate}
 \item $\lforall[x][\lnot x < x]$
 \item $\lforall[x][\lforall[y][\lforall[z][((x < y \land y < z) \lif x < z)]]]$
-\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y]))]]$
+\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]$
 \end{enumerate}
 \end{proof}
 
@@ -128,7 +128,7 @@ $y \nsplus n = x$۔
 ایہو جیا سیٹ~$[x]$ ہمیشہ موجود اے، کیوں جے
 ہر غیر معیاری !!{element}~$y$ دا،~$\Domain{M}$ وچ، اک منفرد
 جانشین~$y^\nssucc$ تے اک منفرد پیشرو~$^\nssucc y$
-ہوندا اے۔ اک دوجے دے لگاتار !!{element}s $y$،
+ہوندا اے، تے دونے وی غیر معیاری نیں۔ اک دوجے دے لگاتار !!{element}s $y$،
 $y^\nssucc$ لئی $y \nsless y^\nssucc$، تے
 $y^\nssucc$، $\nsless$ دے لحاظ نال
 ~$\Domain{M}$ دا اوہ سب توں چھوٹا !!{element} اے
@@ -269,8 +269,8 @@ $y \nsless x$ تے $y \notin [x]$۔
 $x \nsplus y$ نوں دو نال ونڈیا جا سکدا اے
 (ممکن اے کجھ باقی بچ جائے): کوئی
 $z \in \Domain{M}$ ایہو جیا اے کہ یا
-$x \oplus y = z \oplus z$، یا
-$x \oplus y = (z \oplus
+$x \nsplus y = z \nsplus z$، یا
+$x \nsplus y = (z \nsplus
 z)^\nssucc$۔ عنصر $z$، $x$ تے~$y$ دا
 “درمیانی قدر” اے، تے $x \nsless z$ تے
 $z \nsless y$۔
@@ -285,9 +285,10 @@ $z \nsless y$۔
 \end{prob}
 
 \begin{explain}
-قابلِ شمار غیر معیاری نمونے وچ، غیر معیاری بلاک ناطق اعداد وانگ ترتیب وچ
-نیں: اوہ !!a{denumerable}، سِراں توں خالی،
-گھنی خطی ترتیب بناؤندے نیں۔ ایہ دکھایا جا سکدا اے کہ
+جے $\Struct{M}$ غیر معیاری اے، تاں اوہدے غیر معیاری بلاک
+سِراں توں خالی گھنی خطی ترتیب بناؤندے نیں۔ جے $\Struct{M}$
+!!{enumerable} وی اے، تاں ایہ ترتیب !!{denumerable} اے تے ایس لئی
+ناطق اعداد وانگ ترتیب وچ اے۔ ایہ دکھایا جا سکدا اے کہ
 ایہو جیہیاں کوئی دو !!{denumerable} ترتیباں
 ہم شکل ہوندیاں نیں۔ ایس توں نتیجہ نکلدا اے کہ
 سچے حساب دے کسے وی دو !!{enumerable} غیر معیاری

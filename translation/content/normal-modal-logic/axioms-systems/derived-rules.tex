@@ -55,14 +55,14 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
 \begin{proof}
   \begin{derivation}
     1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B)))$ & \RK, 1\\
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
 
 \begin{prop}\ollabel{prop:rewriting}
   جے $\Log{K} \Proves !A \liff !B$ تے $\Log{K} \Proves
-  \Subst{!C}{!A}{q}$، تاں $\Log{K} \Proves \Subst{!C}{B}{q}$۔
+  \Subst{!C}{!A}{q}$، تاں $\Log{K} \Proves \Subst{!C}{!B}{q}$۔
 \end{prop}
 
 \begin{proof}
@@ -74,7 +74,7 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
   تاں $\Log{K} \Proves \Subst{!C}{!A}{q} \liff \Subst{!C}{!B}{q}$۔
 \end{prob}
 
-ایہ قضیہ خاص کر اُدوں کم آؤندا اے جدوں اسیں $\Diamond$ نوں $\Box$ وچ بدلنا ہووے (یا اُلٹے پاسے)، یا کسے !!a{formula} دے اندر دوہری نفی ہٹاؤنی ہووے۔ اگے \olref{prop:rewriting} دی ورتوں اُتے اسیں «$!A$، $!B$ دی تھاں» لکھاں گے جدوں وی اک !!a{formula}~$!C(!B)$ نوں~$!C(!A)$ دی تھاں لکھدے آں۔ دوجے لفظاں وچ «$!A$، $!B$ دی تھاں» ایہدا اختصار اے۔
+ایہ قضیہ خاص کر اُدوں کم آؤندا اے جدوں اسیں $\Diamond$ نوں $\Box$ وچ بدلنا ہووے (یا اُلٹے پاسے)، یا کسے !!a{formula} دے اندر دوہری نفی ہٹاؤنی ہووے۔ اگے \olref{prop:rewriting} دی ورتوں اُتے اسیں «$!B$، $!A$ دی تھاں» لکھاں گے جدوں وی اک !!a{formula}~$!C(!B)$ نوں~$!C(!A)$ دی تھاں لکھدے آں۔ دوجے لفظاں وچ «$!B$، $!A$ دی تھاں» ایہدا اختصار اے۔
   \begin{derivation}
     & $\Proves !C(!A)$ \\
     & $\Proves !A \liff !B$\\

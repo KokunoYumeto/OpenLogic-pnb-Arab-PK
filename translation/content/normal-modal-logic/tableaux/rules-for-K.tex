@@ -15,7 +15,7 @@
 $\sFmla{S}{!A}[\sigma]$ اُتے قاعدہ لاؤن نال نویں !!{formula}s ملدے نیں
 جیہناں دا اگیتا وی~$\sigma$ اے۔ ایہ گل سِدھی اے۔ مثلاً جے $!A
 \land !B$،~$\sigma$ دے ناں والے جہان وچ سچ اے، تاں $!A$ تے $!B$
-اوسے~$\sigma$ وچ سچ نیں (کسی ہور جہان وچ نہیں)۔ قضیاتی قاعدے اسیں
+اوسے~$\sigma$ وچ سچ نیں (قاعدہ ہور جہاناں بارے کوئی دعویٰ نہیں کردا)۔ قضیاتی قاعدے اسیں
 \olref{tab:prop-rules} وچ اکٹھے دتے نیں۔
 
 \begin{table}
@@ -195,7 +195,7 @@ $\sFmla{S}{!A}[\sigma]$ اُتے قاعدہ لاؤن نال نویں !!{formula}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -223,7 +223,7 @@ $\sFmla{S}{!A}[\sigma]$ اُتے قاعدہ لاؤن نال نویں !!{formula}
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

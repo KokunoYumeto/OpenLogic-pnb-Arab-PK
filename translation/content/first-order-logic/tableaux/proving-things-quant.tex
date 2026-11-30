@@ -38,8 +38,8 @@ $\TRule{\False}{\lif}$ لاوندے آں:
 \end{oltableau}
 اگلی لکیر جِہدے نال نبڑنا اے، اوہ~$2$ اے۔ اسیں
 $\TRule{\True}{\lexists}$ ورتدے آں۔ ایس لئی اک نواں
-!!{constant} چاہیدا اے؛ کیونکہ ہجے کوئی !!{constant}s موجود
-نہیں، اسیں کوئی وی چُن سکدے آں، مثلاً~$a$۔
+!!{constant} چاہیدا اے؛ $a$ ایہو جہا چُنو جیہڑا اصل شاخ وچ کتے وی
+نہ آؤندا ہووے، $!A(x)$ وچ وی نہیں۔
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -114,8 +114,9 @@ $\TRule{\True}{\lforall}$ لکیر~$5$ اُتے لا کے اک بند
 \end{oltableau}
 ایگن متغیر دی شرط والا قاعدہ ہمیشہ پہلاں لاونا چاہیدا اے؛
 ایتھے اوہ $\TRule{\True}{\lexists}$ اے جیہڑا
-لکیر~$2$ اُتے لاگو ہووے گا۔ مفروضیاں وچ !!{constant}~$b$
-موجود اے، ایس لئی وکھرا مستقل ورتنا پینا اے؛ مُڑ~$a$ چُن لیندے آں۔
+لکیر~$2$ اُتے لاگو ہووے گا۔ $a$ سارے مفروضیاں توں غیر حاضر چُنو،
+$!A$، $!B$ تے~$!C$ نال ظاہر کیتے !!{formula}s توں وی؛ خاص طور تے،
+$a$ نوں~$b$ توں وکھرا ہونا چاہیدا اے۔
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -265,7 +266,8 @@ $\TRule{\True}{\land}$ لکیر~$4$ اُتے لاؤ:
   ]
 \end{oltableau}
 دونیں نویں !!{signed formula}s اُتے ایگن متغیر دی شرط والے
-قاعدے لاگو ہوندے نیں، ایس لئی اگلا کم ایہو اے:
+قاعدے لاگو ہوندے نیں۔ $b$ تے $c$ اوہ !!{constant}s چُنو جیہڑے
+مفروضیاں وچ نہ آؤندے ہون، تے اگے ایہ قاعدے لاؤ:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif

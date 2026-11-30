@@ -18,7 +18,7 @@
   \]
   دا بند !!{tableau} اے، تاں $!B_1, \dots, !B_n \Entails !A$۔ عکسِ نقیض
   ثابت کرنا سوکھا اے۔ جے کسے $\mModel{M}$ تے جہان~$w$ لئی
-  $\mSat{M}{!B_i}[w]$ ہر $i=1$، \dots،~$n$ لئی اے، پر $\mSat{M}{!A}[w]$،
+  $\mSat{M}{!B_i}[w]$ ہر $i=1$، \dots،~$n$ لئی اے، پر $\mSat/{M}{!A}[w]$،
   تاں کوئی !!{tableau} بند نہیں ہو سکدا۔ ایہو جیہا ردّی نمونہ وکھاندا اے
   کہ !!{tableau} دے شروع دے مفروضے اکٹھے پورے ہو سکدے نیں۔ ثبوت دا طریقہ
   ایہ اے کہ جدوں وی !!a{tableau} دی ٹہنی اُتے سارے اگیتے والے
@@ -27,7 +27,7 @@
   چونکہ بند ٹہنیاں پوریاں نہیں ہو سکدیاں، ایس لئی اگیتے والے !!{formula}s دے
   پورے ہو سکّن والے سیٹ لئی ہر !!{tableau} وچ گھٹ توں گھٹ اک کھُلّی ٹہنی ہووے گی۔
 
-  ایس طریقے نوں امکانی صورت وچ ورتن لئی سانوں ’پورا ہون جوگا‘ دی تعریف
+  ایس طریقے نوں وجدانیت پسند صورت وچ ورتن لئی سانوں ’پورا ہون جوگا‘ دی تعریف
   تعلقی نمونیاں تے اگیتیاں تک ودھاؤنی پئے گی۔ ایہ ہو جائے تاں ثبوت سدھا اے۔
 \end{explain}
 
@@ -35,7 +35,8 @@
   منّ لو $P$ اگیتیاں دا کوئی سیٹ اے، یعنی $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$، تے $\mModel{M}$ اک نمونہ اے۔
   فنکشن~$f\colon P \to W$،~$P$ دی~$\mModel{M}$ وچ \emph{تعبیر} اے جے
-  جدوں وی $\sigma$ تے $\sigma.n$ دونیں~$P$ وچ ہون، اوہدوں $Rf(\sigma)f(\sigma.n)$۔
+  جدوں وی $\sigma$ تے $\sigma'$ دونیں~$P$ وچ ہون تے $\sigma'$، $\sigma$
+  نوں ودھاؤندا ہووے، اوہدوں $Rf(\sigma)f(\sigma')$۔
 
   اگیتیاں~$P$ دی تعبیر دے لحاظ نال اسیں ایویں تعریف کر سکدے آں:
   \begin{enumerate}
@@ -46,9 +47,9 @@
   \end{enumerate}
 \end{defn}
 
-دھیان دیو کہ $R$ انعکاسی تے متعدی اے، تے $\sigma.{*}$ توں مراد
-$\sigma$، $\sigma.n_1$، $\sigma.n_1.n_2$، \dots نیں۔ ایس لئی ساڈے کول
-$Rf(\sigma)f(\sigma.{*})$ وی اے۔
+سو جدوں وی $\sigma$ تے $\sigma.{*}$،~$P$ وچ ہون، ساڈے کول
+$Rf(\sigma)f(\sigma.{*})$ اے؛ خالی ودھاؤ والی صورت وی~$R$ دے
+انعکاسی ہون توں نکلدی اے۔
 
 \begin{defn}
   منّ لو $\Gamma$ اگیتے والے !!{formula}s دا سیٹ اے، تے $P(\Gamma)$
@@ -69,12 +70,12 @@ $Rf(\sigma)f(\sigma.{*})$ وی اے۔
 
 \begin{proof}
   چونکہ ہمیشہ $\mSat/{M}{\lfalse}[f(\sigma)]$، ایس لئی اوہ $\Gamma$
-  جیہدے وچ $\sFmla{\True}{\lfalse}$ ہووے، پورا ہون جوگا نہیں۔
+  جیہدے وچ $\sFmla{\True}{\lfalse}[\sigma]$ ہووے، پورا ہون جوگا نہیں۔
 
-  کوئی نمونہ~$\mModel{M}$ تے تعبیر~$f$ وی نہیں ہو سکدی، جیہڑی $P(\Gamma)$ دی اے تے
-  جتھے دونیں شرطاں پوریاں ہون۔ جے $\mSat{M}{!A}[f(\sigma)]$، تاں
-  \olref[sem][rel]{prop:true-monotonic} مطابق، چونکہ $Rf(\sigma)(\sigma.{*})$،
-  ایس لئی $\mSat{M}{!A}[f(\sigma)]$۔ سو دونیں
+  جے کوئی نمونہ~$\mModel{M}$ تے $P(\Gamma)$ دی تعبیر~$f$،
+  $\mSat{M}{!A}[f(\sigma)]$ نوں پورا کرن، تاں
+  \olref[sem][rel]{prop:true-monotonic} مطابق، چونکہ $Rf(\sigma)f(\sigma.{*})$،
+  ایس لئی $\mSat{M}{!A}[f(\sigma.{*})]$۔ سو دونیں
   $\mSat{M}{!A}[f(\sigma)]$ تے $\mSat/{M}{!A}[f(\sigma.{*})]$ نہیں ہو سکدے۔
 \end{proof}
 
@@ -128,7 +129,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
   فیر $\mSat{M}{!B}[f(\sigma)]$ تے $\mSat{M}{!C}[f(\sigma)]$۔
   یعنی $\mModel{M}$ وچ $\sFmla{\True}{!B}[\sigma]$ تے
   $\sFmla{\True}{!C}[\sigma]$ دونیں~$f$ دے لحاظ نال پورے اتردے نیں۔
-\item $\TRule{\False}{\lor}$ نوں $\sFmla{\False}{!B \lor !C} \in \Gamma$
+\item $\TRule{\False}{\lor}$ نوں $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$
   اُتے لاؤن نال ٹہنی ودھدی اے۔ مشق۔
 \item $\TRule{\False}{\lif}$ نوں $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$
   اُتے لاؤن نال ٹہنی ودھدی اے۔ ایس نال ٹہنی اُتے دو نویں !!{signed formula}s ملدے نیں:
@@ -138,21 +139,24 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
   چونکہ $\Gamma$ پورا ہون جوگا اے، اک $\mModel{M}$ تے تعبیر~$f$ اے، جیہڑی
   $P(\Gamma)$ دی اے تے جیہدے لئی $\mSat{M}{\Gamma}[f]$، خاص کر کے
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$۔ اسیں وکھانا اے کہ
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ پورا ہون جوگا اے۔
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$ پورا ہون جوگا اے۔
   ایس لئی اسیں $P(\Gamma) \cup \{\sigma.n\}$ دی تعبیر ایویں تعریف کردے آں:
 
   چونکہ $\mSat/{M}{!B \lif !C}[f(\sigma)]$، ایس لئی اک $w \in W$ اے
   جیہڑا $Rf(\sigma)w$ پورا کردا اے تے جیہدے لئی $\mSat{M}{!B}[w]$ تے
   $\mSat/{M}{!C}[w]$۔ منّ لو $f'$، $f$ ورگا اے، بس $f'(\sigma.n) = w$۔
   چونکہ $f'(\sigma) = f(\sigma)$ تے $Rf(\sigma)w$، ایس لئی
-  $Rf'(\sigma)f'(\sigma.n)$۔ سو $f'$، $P(\Gamma) \cup \{\sigma.n\}$ دی
-  اک تعبیر اے۔ ظاہر اے کہ $\mSat{M}{!B}[f'(\sigma.n)]$ تے
+  $Rf'(\sigma)f'(\sigma.n)$۔ سانجھے مُڈھلے اگیتے توں بنی ٹہنی وچ
+  ہر وچکارلا اگیتا آؤندا اے۔ $\sigma.n$ نواں اے، سو اوہدا کوئی
+  ودھاؤ $P(\Gamma)$ وچ نہیں؛ اوہدے پرانے پیشرو~$\sigma$ دے پیشرو
+  نیں۔ ایس لئی~$R$ دی تعدّی وکھاؤندی اے کہ $f'$،
+  $P(\Gamma) \cup \{\sigma.n\}$ دی اک تعبیر اے۔ ظاہر اے کہ $\mSat{M}{!B}[f'(\sigma.n)]$ تے
   $\mSat/{M}{!C}[f'(\sigma.n)]$۔ چونکہ $f(\sigma') = f'(\sigma')$
   سارے اگیتیاں $\sigma' \in P(\Gamma)$ لئی، ایس لئی $\mSat{M}{\Gamma}[f']$۔
-  سو $\mModel{M}, f'$ وچ $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  سو $\mModel{M}, f'$ وچ $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$
   پورا اتردا اے۔
 \end{enumerate}
-ہُن دو مقدمیاں والے ممکن استنباط ویکھیے۔
+ہُن اوہ ممکن استنباط ویکھیے جیہڑے ٹہنی نوں دو ٹہنیاں وچ ونڈدے نیں۔
 \begin{enumerate}
 \item $\TRule{\False}{\land}$ نوں $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
   اُتے لاؤن نال ٹہنی ودھدی اے تے دو ٹہنیاں ملدیاں نیں۔ کھبے والی
@@ -189,7 +193,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
   منّ لو $f(1) = w$۔ فیر $f$،~$P(\Delta)$ دی~$\mModel{M}$ وچ تعبیر اے،
   تے $\mModel{M}$ وچ~$\Delta$،~$f$ دے لحاظ نال پورا اتردا اے۔
   پر \olref{thm:tableau-soundness} مطابق، $\Delta$ پورا ہون جوگا نہیں،
-  کیوں جے اوہدا بند !!{tableau} اے۔ ایہ تضاد اے۔ سو آخر $\Gamma \Proves !A$ ہونا اے۔
+  کیوں جے اوہدا بند !!{tableau} اے۔ ایہ تضاد اے۔ سو آخر $\Gamma \Entails !A$ ہونا اے۔
 \end{proof}
 
 \begin{cor}

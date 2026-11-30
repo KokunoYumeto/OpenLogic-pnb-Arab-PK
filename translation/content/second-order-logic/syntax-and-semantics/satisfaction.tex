@@ -82,14 +82,14 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   تاں~$\Subst{s}{m}{x}$ اوہ !!{variable}
   قدر بندی اے جیہڑی ایویں تعریف
   ہوندی اے:
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{جے } y \ident x\\
     s(y) & \text{ہور صورت وچ},
   \end{cases}\]
   جے $X$ اک $n$-رکنی تعلقی !!{variable} اے تے $M \subseteq
   \Domain{M}^n$، تاں $\Subst{s}{M}{X}$ !!{variable} قدر بندی
   ایویں تعریف ہوندی اے:
-  \[\Subst{s}{M}{y} = \begin{cases}
+  \[\Subst{s}{M}{X}(y) = \begin{cases}
     M & \text{جے } y \ident X\\
     s(y) & \text{ہور صورت وچ}.
   \end{cases}\]
@@ -97,7 +97,7 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   $f\colon \Domain{M}^n
   \to \Domain{M}$، تاں $\Subst{s}{f}{u}$ !!{variable} قدر بندی
   ایویں تعریف ہوندی اے:
-  \[\Subst{s}{f}{y} = \begin{cases}
+  \[\Subst{s}{f}{u}(y) = \begin{cases}
     f & \text{جے } y \ident u\\
     s(y) & \text{ہور صورت وچ}.
   \end{cases}\]
@@ -142,8 +142,8 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   اک-رکنی منّیا اے)۔ ایس دے مطابق پہلے درجے
   دا !!{sentence}
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$
-  آکھدا اے کہ جو شے~$P$ دی تعبیر وچ آؤندی اے،
-  اوہ~$R$ دی تعبیر وچ نہیں آؤندی، تے اُلٹا وی۔
+  آکھدا اے کہ ہر شے~$P$ دی تعبیر وچ اُدوں تے صرف اُدوں آؤندی اے
+  جدوں اوہ~$R$ دی تعبیر وچ نہیں آؤندی۔
   کسے !!a{structure} وچ !!a{predicate}~$P$
   دی تعبیر~$\Assign{P}{M}$ نال دتی جاندی اے۔
   پر $X$ تے~$Y$ ورگے دوجے درجے دے !!{variable}s
@@ -248,7 +248,7 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
     \item ثابت کرو کہ دوجے درجے دی منطق وچ
     $!A \land !B$،
     $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$ دے ہم ارز اے۔
+    \lforall[x][X(x)])]$ دے ہم ارز اے، جتھے $X$ اک-رُکنی تعلقی متغیر اے جیہڑا $!A$ یا~$!B$ وچ آزاد نہیں آؤندا۔
     \item صرف $\lforall$ تے $\lif$ ورت کے
     $!A \lor !B$ دے ہم ارز دوجے درجے دا
     اک فارمولا لبھو۔

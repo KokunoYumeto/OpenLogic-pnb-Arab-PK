@@ -1,0 +1,10 @@
+path	change
+translation/content/first-order-logic/axiomatic-deduction/provability.tex	\olref[qua]{} -> \olref[qua]{sec}: correction commit 8333737a named no label (fixed upstream on PR 452, a46d363)
+translation/content/content.tex	upstream's proof-theory import (5cf993d) left out: the edition already renders the proof-theory units elsewhere in its 722; driver back as before
+translation/content/lambda-calculus/syntax/conversion.tex	olref[alp]/[eta]{sec} -> olref[syn][alp]/[syn][eta]{sec}: correction 53b5e81 resolved them in chapter int (fixed upstream on PR 460, 4e5ef43) (2 replacement(s))
+open-logic-pnb-naskh.tex	olref[alp]/[eta]{sec} -> olref[syn][alp]/[syn][eta]{sec}: correction 53b5e81 resolved them in chapter int (fixed upstream on PR 460, 4e5ef43) (2 replacement(s))
+open-logic-pnb-nastaliq.tex	olref[alp]/[eta]{sec} -> olref[syn][alp]/[syn][eta]{sec}: correction 53b5e81 resolved them in chapter int (fixed upstream on PR 460, 4e5ef43) (2 replacement(s))
+open-logic-pnb-naskh.tex	maxwidth environment added (upstream 2e19d095 defines it in sty/open-logic.sty; the synced proof-theory/proof-search/tableaux.tex uses it twice): an lrbox, centred, scaled down only when wider than the text (add_maxwidth.py)
+open-logic-pnb-nastaliq.tex	maxwidth environment added (upstream 2e19d095 defines it in sty/open-logic.sty; the synced proof-theory/proof-search/tableaux.tex uses it twice): an lrbox, centred, scaled down only when wider than the text (add_maxwidth.py)
+open-logic-pnb-naskh.tex	title page and PDF keywords: a line naming this update's models (GPT-6.0 Astra (OpenAI), ChatGPT Pro; Claude Opus 5.5 (Anthropic), effort max) after the translation models, so the credits stay complete
+open-logic-pnb-nastaliq.tex	title page and PDF keywords: a line naming this update's models (GPT-6.0 Astra (OpenAI), ChatGPT Pro; Claude Opus 5.5 (Anthropic), effort max) after the translation models, so the credits stay complete

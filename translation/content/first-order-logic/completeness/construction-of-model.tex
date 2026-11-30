@@ -156,8 +156,8 @@
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$۔
     چونکہ $\Domain{M(\Gamma^*)}$،~$\Lang{L}$ دے
     بند ٹرماں توں بنیا اے، ایس لئی ایہ اُدوں
-    تے صرف اُدوں ہووے گا جدوں کوئی بند ٹرم~$t$
-    ایسا ہووے کہ $s(x) = t$ تے
+    تے صرف اُدوں ہووے گا جدوں متغیر-قدر بندی~$s$ تے بند ٹرم~$t$
+    موجود ہون جیہناں لئی $s(x) = t$ تے
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$۔
     \olref[fol][syn][ext]{prop:ext-formulas} مطابق
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ اُدوں تے صرف
@@ -302,6 +302,19 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
     (\olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}
     مطابق)۔}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {قضیاتی قاعدیاں تے \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}
+    مطابق، دوناں شرطیاں لئی \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}
+    نوں وی ورت کے، $(!B\liff !C)\in\Gamma^*$ اُدوں تے صرف اُدوں
+    جدوں $!B$ تے $!C$ دونیں~$\Gamma^*$ وچ ہون یا دونیں نہ ہون۔
+    استقرا دے مفروضیاں مطابق ایہ اُدوں تے صرف اُدوں اے جدوں
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$} وچ
+    $!B$ تے $!C$ دی صداقتی قدر اکّو ہووے، تے ایہی $!B\liff !C$
+    دے پورا ہون دی شرط اے۔}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
@@ -338,7 +351,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
 \end{proof}
 
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 \olref[fol][com][mod]{lem:truth} دا ثبوت مکمل کرو۔
@@ -346,7 +359,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 \olref[pl][com][mod]{lem:truth} دا ثبوت مکمل کرو۔

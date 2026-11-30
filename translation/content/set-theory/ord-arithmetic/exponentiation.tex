@@ -13,7 +13,7 @@
 \sqsubset g$ اُدوں تے صرف اُدوں جدوں $f \neq g$ تے $f(\gamma_0) < g(\gamma_0)$، جتھے
 $\gamma_0 = \text{max}\Setabs{\gamma \in \alpha}{f(\gamma) \neq
 g(\gamma)}$۔ فیر $\ordexpo{\alpha}{\beta}$ دی تعریف
-$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ وجوں دے سکدے آں۔ پوٹر ایہ صاف تعریف ورتدا اے تے نال ای سمجھاندا اے:
+$\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$ وجوں دے سکدے آں۔ پوٹر ایہ صاف تعریف ورتدا اے تے نال ای سمجھاندا اے:
 \begin{quote}
 	ایہ ترتیب بس ایس خواہش کرکے چُنی اے کہ ترتیبی گھات دی ایہو جیہی تعریف ملے جیہڑی ڈھکویں بازگشتی شرط اُتے پوری اُترے\ldots، تے ایہدی صورت ذہن وچ بناؤنی ترتیب والے جوڑ یا ترتیب والی ضرب نالوں کِتے اوکھی اے۔
 	\citep[p.~199]{Potter2004}
@@ -24,7 +24,8 @@ $\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ وجوں دے سکدے آں�
 \begin{align*}
 	\ordexpo{\alpha}{0} &= 1\\
 	\ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\
-	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{جدوں $\beta$ حدّی ترتیبی عدد اے}
+	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{جدوں $\beta$ حدّی ترتیبی عدد اے تے $\alpha \neq 0$}\\
+    \ordexpo{0}{\beta} &= 0 & & \text{جدوں $\beta$ حدّی ترتیبی عدد اے}
 \end{align*}
 \end{defn}
 
@@ -34,7 +35,7 @@ $\ordexpo{\omega}{2} = \omega \ordtimes \omega$۔ پر سانوں ایہ \emph{�
 
 \begin{prob}
 لامتناہی درجیاں اُتے استقرا ورت کے ثابت کرو کہ جے اسیں
-$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\alpha, \beta),
+$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\beta, \alpha),
 \sqsubset}$ تعریف کریے، تاں
 \olref[sth][ord-arithmetic][expo]{ordexporecursion} دیاں بازگشتی مساواتاں ملدیاں نیں۔
 \end{prob}

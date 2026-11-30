@@ -19,7 +19,7 @@ $\cardexpo{(\cardexpo{\cardfont{a}}{\cardfont{b}})}{\cardfont{c}} =
 \begin{proof}
 پہلے دعوے لئی اک فنکشن $f \colon
 (\cardfont{b}\disjointsum\cardfont{c}) \to \cardfont{a}$ ویکھو۔ ہُن ایہنوں «دو حصیاں وچ ونڈو»۔ $f_\cardfont{b}(\beta) = f(\beta, 0)$ ہر $\beta \in \cardfont{b}$ لئی، تے $f_\cardfont{c}(\gamma) = f(\gamma, 1)$ ہر $\gamma \in \cardfont{c}$ لئی تعریف کرو۔ نقشہ $f \mapsto
-(f_{\cardfont{b}} \times f_\cardfont{c})$ اک !!a{bijection}
+\tuple{f_{\cardfont{b}}, f_\cardfont{c}}$ اک !!a{bijection}
 $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ اے۔
@@ -30,7 +30,7 @@ $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 \cardfont{a}$ اے۔ ہُن $f^*(\beta, \gamma) = (f(\gamma))(\beta)$ ہر
 $\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$ لئی تعریف کرو۔ نقشہ $f \mapsto f^*$ اک !!a{bijection}
 $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
-\to \funfromto{\cardfont{b} \cardtimes \cardfont{c}}{\cardfont{a}}$ اے۔
+\to \funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$ اے۔
 \end{proof}
 
 ہُن اسیں ایہ \emph{چاہندے} آں کہ لامتناہی کارڈینل عدداں لئی
@@ -54,11 +54,11 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ کڈھن دا سوکھا طریقہ ہو
 \end{align*}
 \end{proof}
 
-سانوں ایہ آس نہیں رکھنی چاہیدی کہ اسیں ایہنوں ہور سادہ کر سکدے آں، کیوں جے $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$، \olref[card-arithmetic][opps]{lem:SizePowerset2Exp} مطابق۔ پر ایس توں سانوں پتا نہیں لگدا کہ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ بارے کی آکھیے جدوں $\cardfont{b} <
+سانوں ایہ آس نہیں رکھنی چاہیدی کہ اسیں ایہنوں ہور سادہ کر سکدے آں، کیوں جے $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$، \olref[card-arithmetic][opps]{cantorcor} مطابق۔ پر ایس توں سانوں پتا نہیں لگدا کہ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ بارے کی آکھیے جدوں $\cardfont{b} <
 \cardfont{a}$۔ بے شک جے $\cardfont{b}$ \emph{محدود} اے، سانوں پتا اے کہ کی کرنا اے۔
 
 \begin{prop}
-جے $\cardfont{a}$ لامتناہی اے تے $n \in \omega$، تاں
+جے $\cardfont{a}$ لامتناہی اے تے $0 < n \in \omega$، تاں
 $\cardexpo{\cardfont{a}}{n} = \cardfont{a}$۔
 \end{prop}
 

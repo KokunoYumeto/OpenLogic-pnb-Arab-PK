@@ -14,7 +14,7 @@
 \emph{!!{propositional
     variable}s}، یعنی قضیاتی متغیراں (propositional variables)، توں
 \iftag{prvFalse}{\iftag{prvTrue}{،}{ تے} قضیاتی مستقل~$\lfalse$}{}
-\iftag{prvTrue}{\iftag{prvFalse}{ تے}{} قضیاتی مستقل~$\ltrue$}{}
+\iftag{prvTrue}{\iftag{prvFalse}{ تے}{ تے} قضیاتی مستقل~$\ltrue$}{}
 \emph{منطقی رابطیاں (logical connectives)} نال بنائے جاندے نیں۔
 
 \begin{enumerate}
@@ -39,7 +39,7 @@
 اسیں قضیاتی منطق دی ایس زبان (language) نوں $\Lang L_0$ نال ظاہر کردے
 آں۔
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 اُتے متعارف کرائے ابتدائی رابطیاں (primitive connectives) دے نال نال،
 اسیں ایہ \emph{تعریف شدہ (defined)} علامات وی ورتدے آں:
 \startycommalist
@@ -50,9 +50,9 @@
   \iftag{defIff}{\ycomma $\liff$ (دو شرطیہ، !!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (کذب، !!{falsity})}{}%
 % PNBPL-001 ماخذ دی درستی: اندرلے defTrue شرطی حکم دی خالی تیسری شاخ ماخذ وچ رہ گئی اے؛ ایتھے اوہ عین خالی شاخ شامل اے۔
-  \iftag{defTrue}{\ycomma $\ltrue$ (صدق، !!{truth})}{}}{}۔
+  \iftag{defTrue}{\ycomma $\ltrue$ (صدق، !!{truth})}{}۔}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 تعریف شدہ علامت (defined symbol) باقاعدہ طور تے زبان دا حصہ (official
 part of the language) نہیں ہُندی، بلکہ اک غیر رسمی مخفف (informal
@@ -149,12 +149,12 @@ stage) وچ اسیں ایہناں قاعدیاں نال ایٹمی
 توں باہری قوسین دی جوڑی (outermost pair of parentheses) چھڈ کے صرف
 $!B \ast !C$ لکھاں گے۔
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 تعریف شدہ عامل (defined operators) ورت کے بنائے فارمولیاں نوں اینج
 سمجھیا جاوے:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$،
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$، کسے مقرر

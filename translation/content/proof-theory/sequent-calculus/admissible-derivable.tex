@@ -44,7 +44,7 @@
 \RightLabel{$\LeftR{\land}_2$}
 \UnaryInf$!A \land !B, !A \land !B, \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\Contraction}}
-\UnaryInf$!A \land !B \Gamma \fCenter \Delta$
+\UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 \end{ex}
@@ -84,7 +84,7 @@
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
+\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -93,7 +93,8 @@
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-(a)~\Log{G1c} تے (b)~\Log{G3c} وچ اخذ ہو سکدے نیں۔
+~\Log{G1c} وچ اخذ ہو سکدے نیں۔ ~\Log{G3c} وچ وکھاؤ کہ
+سجّا قاعدہ اخذ ہو سکدا اے تے دونے قاعدے قبول کرن جوگ نیں۔
 \end{prob}
 
 \begin{ex}\ollabel{ex:weak-adm}
@@ -104,7 +105,9 @@
 \UnaryInf$ \Gamma \fCenter \Delta, !A$
 \DisplayProof
 \]
-~\Log{G3c} وچ قبول کرن جوگ اے۔ ثبوت دا خیال سدھا اے۔ منّ لو !!a{proof}~$\pi$ اے، مقدمے $\Gamma \Sequent \Delta$ دا،~\Log{G3c} وچ۔ !!{formula}~$!A$ نوں ہر سیکوئنٹ دے سجّے پاسے شامل کرو،~$\pi$ وچ۔ مسلّمے مسلّمے رہندے نیں تے درست استنباط ہجے وی درست نیں۔ آخری !!{formula}، نویں !!{proof} دا، $ \Gamma \Sequent
+~\Log{G3c} وچ قبول کرن جوگ اے۔ ثبوت دا خیال سدھا اے۔ منّ لو !!a{proof}~$\pi$ اے، مقدمے $\Gamma \Sequent \Delta$ دا،~\Log{G3c} وچ۔ پہلاں~$\pi$ دے خاص متغیراں دے ناں
+ایویں بدلو کہ کوئی وی~$!A$ وچ نہ آوے، تے ثبوت دی اُچائی نہ
+بدلے۔ !!{formula}~$!A$ نوں ہر سیکوئنٹ دے سجّے پاسے شامل کرو،~$\pi$ وچ۔ مسلّمے مسلّمے رہندے نیں تے درست استنباط ہجے وی درست نیں۔ آخری سیکوئنٹ، نویں !!{proof} دا، $ \Gamma \Sequent
 \Delta, !A$ اے۔
 
 پر قاعدہ $\RightR{\Weakening}$،~\Log{G3c} وچ اخذ نہیں ہو سکدا۔ منّ لو ایہ ہو سکدا اے، یعنی کوئی !!a{proof} لبھیا جا سکدا اے $ \Gamma \Sequent
@@ -136,7 +139,8 @@ h_n)$۔
 \end{prop}
 
 \begin{proof}
-  سانوں وکھاؤنا پینا اے کہ جے $\Log{G3c} \Proves \Gamma \Sequent \Delta$، !!{proof}~$\pi$ نال جیہدی !!{height}~$\pheight{\pi} = n$ اے، تاں اک \Log{G3c}-!!{proof} $ \pi'$ اے $ \Gamma \Sequent \Delta, !A$ دا جیہدے لئی $\pheight{\pi'} = n$۔ اسیں~$n$ اُتے استقرا نال ایہ ثابت کردے آں۔ جے $n=0$، تاں $\pi$ صرف مسلّمہ $ \Gamma \Sequent \Delta$ اے (یعنی کوئی جوہری $!C$، $ \Gamma$ تے~$\Delta$ دوناں وچ آؤندا اے)، تے $ \Gamma
+  سانوں وکھاؤنا پینا اے کہ جے $\Log{G3c} \Proves \Gamma \Sequent \Delta$، !!{proof}~$\pi$ نال جیہدی !!{height}~$\pheight{\pi} = n$ اے، تاں اک \Log{G3c}-!!{proof} $ \pi'$ اے $ \Gamma \Sequent \Delta, !A$ دا جیہدے لئی $\pheight{\pi'} = n$۔ اسیں~$n$ اُتے استقرا نال ایہ ثابت کردے آں۔ جے $n=0$، تاں $\pi$ صرف مسلّمہ $ \Gamma \Sequent \Delta$ اے (یعنی کوئی جوہری $!C$، $ \Gamma$ تے~$\Delta$ دوناں وچ آؤندا اے،
+  یا $\lfalse$،~$\Gamma$ وچ آؤندا اے)، تے $ \Gamma
   \Sequent \Delta, !A$ وی مسلّمہ اے۔ جے $n = \pheight{\pi} >0$، تاں !!{proof}~$\pi$ دا آخری استنباط اے۔ ورتے گئے قاعدے دے حساب نال وکھ وکھ صورتاں ویکھدے آں۔ اسیں صرف اک مثال دیندے آں۔ منّ لو آخری استنباط $ \RightR{\land}$ سی۔ تاں $ \Delta = \Delta', !B \land !C$ تے آخری استنباط دے سدھے ذیلی !!{proof}s $ \pi_1$ تے~$\pi_2$ دے آخری سیکوئنٹ بالترتیب $ \Gamma \Sequent \Delta', !B$ تے $ \Gamma \Sequent
   \Delta', !C$ نیں۔ دوجے لفظاں وچ، $\pi$ ایویں دِسدا اے:
   \[

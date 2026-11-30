@@ -22,9 +22,16 @@
 
   جے $n = 0$، تاں $\pi$ مسلّمہ اے۔ مسلّمہ $\lfalse \Sequent
   \quad$،~\Log{G3c} وچ وی مسلّمہ اے (سیاق $ \Gamma,
-  \Delta$ خالی لو)۔ \Log{G3c} وچ مسلّمے $!A \Sequent !A$ ورتے جا سکدے نیں جیہناں وچ~$!A$ کوئی وی ہو سکدا اے، صرف جوہری نہیں۔ پر اسیں \olref[ex]{prop:G3c-axioms} وچ ثابت کیتا سی کہ ایہو جیہے سارے سیکوئنٹ !!{provable} نیں~\Log{G3c} وچ۔
+  \Delta$ خالی لو)۔ \Log{G1c} وچ مسلّمے $!A \Sequent !A$ ورتے جا سکدے نیں جیہناں وچ~$!A$ کوئی وی ہو سکدا اے، صرف جوہری نہیں۔ پر اسیں \olref[ex]{prop:G3c-axioms} وچ ثابت کیتا سی کہ ایہو جیہے سارے سیکوئنٹ !!{provable} نیں~\Log{G3c} وچ۔
 
-  جے $n>0$، تاں $\pi$ قاعدے~$R$ اُتے مُکدا اے۔ استقرا دا مفروضہ پکا کردا اے کہ اوس قاعدے دے مقدمیّاں دے !!{proof}s~\Log{G3c} وچ نیں، یعنی سدھے ذیلی !!{proof}s دے ترجمے~\Log{G3c} وچ نیں۔ جے قاعدہ~$R$، \Log{G3c} وچ وی قاعدہ اے، تاں اسیں اوہنوں مقدمیّاں دے ترجمہ ہوئے !!{proof}s اُتے لاؤنے آں۔ جیہڑے قاعدے~\Log{G3c} دے قاعدے وی نہیں، اوہناں لئی اسیں پہلاں ای وکھایا اے کہ گھٹّو گھٹ اوہ قبول کرن جوگ نیں۔ سو جے قاعدہ~$R$، $\LeftR{\land}$ یا $\RightR{\lor}$ سی، تاں \olref[adm]{prop:lor-G3-adm} لاؤ۔ جے کمزور کرن والا قاعدہ سی، تاں \olref[adm]{prop:weak-G3c-adm} لاؤ۔ جے سکڑاؤ دا قاعدہ سی، تاں \olref[inv]{prop:G3c-cont-adm} لاؤ۔
+  جے $n>0$، تاں $\pi$ قاعدے~$R$ اُتے مُکدا اے۔ استقرا دا مفروضہ پکا کردا اے کہ اوس قاعدے دے مقدمیّاں دے !!{proof}s~\Log{G3c} وچ نیں، یعنی سدھے ذیلی !!{proof}s دے ترجمے~\Log{G3c} وچ نیں۔ جے قاعدہ~$R$، \Log{G3c} وچ وی قاعدہ اے، تاں اسیں اوہنوں مقدمیّاں دے ترجمہ ہوئے !!{proof}s اُتے لاؤنے آں۔ جیہڑے قاعدے~\Log{G3c} دے قاعدے نہیں، اوہناں لئی اسیں قبول
+کرن جوگ کمزور کرن دا قاعدہ ورتدے آں۔ جے قاعدہ~$R$،
+$\LeftR{\land}$ یا $\RightR{\lor}$ سی، تاں پہلے
+\olref[adm]{prop:weak-G3c-adm} نال رہندا فعال عطف جزو یا
+فصل جزو شامل کرو، فیر \Log{G3c} دا قاعدہ لاؤ۔
+$\LeftR{\lforall}$ یا $\RightR{\lexists}$ لئی پہلے
+کمزور کر کے برقرار رہن والا مُکھ فارمولا شامل کرو، فیر
+\Log{G3c} دا قاعدہ لاؤ۔ جے کمزور کرن والا قاعدہ سی، تاں \olref[adm]{prop:weak-G3c-adm} لاؤ۔ جے سکڑاؤ دا قاعدہ سی، تاں \olref[inv]{prop:G3c-cont-adm} لاؤ۔
 \end{proof}
 
 \begin{prop}
@@ -48,7 +55,10 @@
   \Deduce$\lfalse, \Gamma \fCenter \Delta$
   \DisplayProof
   \]
-  جے $\pi$ قاعدے~$R$ اُتے مُکدا اے، تاں استقرا دا مفروضہ مقدمیّاں دے !!{proof}s \Log{G1c} وچ دیندا اے تے اسیں اوہی قاعدہ~$R$ اوہناں !!{proof}s اُتے لا سکدے آں۔ چھوٹ \LeftR{\land} تے \RightR{\lor} قاعدیاں دی اے، جیہڑے \Log{G1c} تے~\Log{G3c} وچ وکھرے نیں۔ \Log{G3c} دیاں شکلاں \Log{G1c} وچ ایویں اخذ ہو سکدیاں نیں:
+  جے $\pi$ قاعدے~$R$ اُتے مُکدا اے، تاں استقرا دا مفروضہ مقدمیّاں دے !!{proof}s \Log{G1c} وچ دیندا اے تے اسیں اوہی قاعدہ~$R$ اوہناں !!{proof}s اُتے لا سکدے آں۔ چھوٹ \LeftR{\land}، \RightR{\lor}، \LeftR{\lforall}
+تے \RightR{\lexists} قاعدیاں دی اے، جیہڑے \Log{G1c}
+تے~\Log{G3c} وچ وکھرے نیں۔ \Log{G3c} دے پہلے دو
+قاعدے \Log{G1c} وچ ایویں اخذ ہو سکدے نیں:
   \[
   \Axiom$!A, !B, \Gamma \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
@@ -63,11 +73,15 @@
   \RightLabel{\RightR{\lor}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !B$
   \RightLabel{\RightR{\lor}}
-  \UnaryInf$\Gamma \fCenter \Delta, , !A \lor !B, !A \lor !B$
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !A \lor !B$
   \RightLabel{\RightR{\Contraction}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof
   \]
+\LeftR{\lforall} تے \RightR{\lexists} لئی، برقرار مُکھ
+فارمولے نوں سیاق دا حصہ رکھ کے \Log{G1c} دا قاعدہ لاؤ۔
+ایس نال اوس فارمولے دیاں دو نقلاں بندیاں نیں؛ متعلقہ
+سکڑاؤ دا قاعدہ اک واری لاؤن نال مطلوبہ نتیجہ مل جاندا اے۔
 \end{proof}
 
 \end{document}

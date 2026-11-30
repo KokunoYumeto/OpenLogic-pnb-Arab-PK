@@ -36,8 +36,10 @@ $\lor$، $\lif$ دے صداقتی فنکشن جدوں $\{\True,\False\}$ تک
   \end{enumerate}
   فیر کسے وی قدر بندی $\pAssign v$ لئی جیہڑی~$V$ وچ ہووے
   تے جیہدے لئی $\pAssign
-  v(p) \in \{\True,\False\}$، ساڈے کول $\pValue v[\Log L](!A) = \pValue
-  v[\LogCL](!A)$ اے۔
+  v(p) \in \{\True,\False\}$ ہر !!{propositional variable}~$p$ لئی ہووے،
+  ساڈے کول $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$
+  ہر اوہ !!{formula}~$!A$ لئی اے جیہڑا !!{propositional variable}s توں
+  صرف ایہناں رابطیاں نال بنیا ہووے۔
 \end{prop}
 
 \begin{proof}
@@ -47,7 +49,7 @@ $\lor$، $\lif$ دے صداقتی فنکشن جدوں $\{\True,\False\}$ تک
   $\pValue v[\Log L](!A) =
   \pAssign v(p) = \pValue
   v[\LogCL](!A)$ اے۔
-  \item جے $!A \ident \lnot B$، تاں ساڈے کول
+  \item جے $!A \ident \lnot !B$، تاں ساڈے کول
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} مطابق}\\
     & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{استقرائی مفروضے مطابق}\\
@@ -90,8 +92,7 @@ $!A \ident (!B \lor !C)$ تے $!A \ident (!B \lif !C)$ والیاں
   مطابق $\pValue v[\Log L](!A) =
   \True$ ہر $!A \in \Gamma$ لئی، تے $\pValue v[\Log L](!B) = \False$۔
   کیوں جے $\True \in V^+$ تے $\False \notin V^+$، ایس دا
-  مطلب اے کہ $\pAssign v
-  \Entails[\Log L] \Gamma$ تے $\pAssign v \Entails/[\Log L] !B$،
+  مطلب اے کہ $\pSat{v}{\Gamma}[\Log L]$ تے $\pSat/{v}{!B}[\Log L]$،
   یعنی $\Gamma \Entails/[\Log L] !B$۔
 \end{proof}
 \end{document}

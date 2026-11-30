@@ -61,7 +61,10 @@ $\OCon[\Th{PA}] \lif
 !G_\Th{PA}$ نوں !!{derive}s کردا اے۔ ایس توں پتا لگے گا کہ
 $\Th{PA}$، $\OCon[\Th{PA}]$ نوں !!{derive} نہیں کردا۔
 ہِٹھاں $\Th{PA}$ دے اندر ایس ثبوت دا خاکہ اے۔ (سہولت لئی
-اسیں $\Th{PA}$ دے ذیلی اشاریے چھڈ دیندے آں۔)
+اسیں $\Th{PA}$ دے ذیلی اشاریے چھڈ دیندے آں۔) چونکہ $\Th{PA}$،
+$\eq[0][1]\liff\lfalse$ ثابت کردا اے، شرطاں P1 تے P2 اوہناں دے
+ثبوت پذیری والے بیانواں دی متعلقہ ہم ارزی دیندیاں نیں۔ سو $\Th{PA}$،
+$\OCon\liff\lnot\OProv(\gn{\lfalse})$ ثابت کردا اے۔
 \begin{align}
 & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$، گوڈل دا جملہ اے}\notag \\
@@ -88,7 +91,8 @@ $\Th{PA}$، $\OCon[\Th{PA}]$ نوں !!{derive} نہیں کردا۔
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{\olref{G2-6} تے \olref{G2-7} توں منطق نال}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{\olref{G2-8} دے عکسِ نقیض تے $\OCon \ident \lnot \OProv(\gn{\lfalse})$ نال}\notag \\
+  & \qquad\text{\olref{G2-8} دے عکسِ نقیض تے قابلِ ثبوت}\notag \\
+  & \qquad\text{ہم ارزی $\OCon \liff \lnot \OProv(\gn{\lfalse})$ نال}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{\olref{G2-1} تے \olref{G2-9} توں منطق نال}\notag
 \end{align}

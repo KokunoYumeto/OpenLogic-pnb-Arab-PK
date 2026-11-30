@@ -1,5 +1,5 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: properties-accessibility
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -72,15 +72,14 @@
 \ollabel{fig:Bsymm}
 \end{figure}
 
-دھیان دیو کہ \olref{thm:soundschemas} دے اُلٹے لزوم نہیں چلدے۔ ایہ گل سچی نہیں کہ جے کوئی نمونہ سانچے نوں پورا کردا اے، تاں اوس نمونے دے رسائی دے تعلق وچ سانچے نال جڑی خاصیت اے۔ \Ax{T} تے انعکاسی نمونیاں دے معاملے وچ اک نمونہ سوکھا لبھ جاندا اے جیہدے وچ \Ax{T} آپ جھوٹھا اے۔ منّ لو $W = \{w\}$ تے
+دھیان دیو کہ \olref{thm:soundschemas} دے اُلٹے لزوم نہیں چلدے۔ ایہ گل سچی نہیں کہ جے کوئی نمونہ سانچے نوں پورا کردا اے، تاں اوس نمونے دے رسائی دے تعلق وچ سانچے نال جڑی خاصیت اے۔ \Ax{T} تے انعکاسی نمونیاں دے معاملے وچ اک نمونہ سوکھا لبھ جاندا اے جیہدے وچ \Ax{T} آپ جھوٹھا اے۔ منّ لو $W = \{w\}$، $R = \emptyset$، تے
 $V(p) = \emptyset$۔ فیر $R$ انعکاسی نہیں، پر $\mSat{M}{\Box
   p}[w]$ تے $\mSat/{M}{p}[w]$۔ پر ایتھے \Ax{T} دی صرف اک مثال~$\mModel{M}$ وچ جھوٹھھی اے؛ ہور مثالاں، جیویں
 $\Box \lnot p \lif \lnot p$، سچیاں نیں۔ ایسی مثال لبھنی اوکھی اے جیہدے وچ~\Ax{T} دی \emph{بدل نال بنی ہر مثال}~$\mModel{M}$ وچ سچی ہووے تے $\mModel{M}$ انعکاسی نہ ہووے۔ پر ایسے نمونے وی نیں۔
 
 \begin{prop}\ollabel{prop:reflexive}
   منّ لو $\mModel{M} = \tuple{W, R, V}$ ایسا نمونہ اے جیہدے لئی $W = \{u, v
-  \}$ اے، جتھے جہان $u$ تے $v$، $R$ نال جُڑے نیں، یعنی $Ruv$
-  تے $Rvu$ دونیں۔ منّ لو ہر $p$ لئی $u \in V(p) \Leftrightarrow v
+  \}$ اے، جتھے جہان $u$ تے $v$، $R$ نال جُڑے نیں، یعنی $R = \{\tuple{u, v}, \tuple{v, u}\}$۔ منّ لو ہر $p$ لئی $u \in V(p) \Leftrightarrow v
   \in V(p)$۔ فیر
   \begin{enumerate}
   \item ہر $!A$ لئی $\mSat{M}{!A}[u]$ اُدوں تے صرف اُدوں جدوں

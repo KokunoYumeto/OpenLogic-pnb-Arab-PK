@@ -57,11 +57,9 @@ $\lforall$ دے قاعدیاں وچ $t$ اک بند ٹرم اے (ایہوجیہ�
 \emph{ایگن متغیر} آکھدے آں۔
 
 % PNBNTD-002: source says absent from premises, but universal introduction has premise A(a); use conclusion and undischarged assumptions.
-ایگن متغیر دا متعلقہ نتیجے وچ، وجودی اخراج دے وجودی مقدمے وچ،
-تے مقدمیاں تک جان والیاں
-!!{derivation}s دے اوہناں مفروضیاں وچ نہ آؤنا جیہڑے
-!!{undischarged} ہون، \Intro{\lforall} یا \Elim{\lexists}
-استنباط لئی \emph{ایگن متغیر دی شرط} آکھیا جاندا اے۔
+\Intro{\lforall} تے \Elim{\lexists} لئی اُتّے وکھ وکھ دتیاں
+نہ آؤن دیاں شرطاں، انہاں استنباطاں دیاں \emph{ایگن متغیر دیاں شرطاں}
+آکھیاں جاندیاں نیں۔
 
 \begin{explain}
 ایہ رواج یاد کرو: جے $!A$ اک !!a{formula} اے جیہدے وچ
@@ -101,7 +99,7 @@ $\Atom{\Obj P}{a,a}$ توں~$\Intro\lforall$ نال درست طور تے اخذ 
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 پر $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$۔

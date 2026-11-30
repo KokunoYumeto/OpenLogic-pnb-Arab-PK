@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -59,11 +59,14 @@ $\tuple{L, \models_L}$ وچ \emph{جملہ وار ہم ارز} ہوندیاں ن
 \item (\emph{توسیع دی خاصیت}) ہر $!E \in L(\Lang{L})$ لئی
   اک \emph{محدود} ذیلی سیٹ $\Lang{L'}$ موجود اے، جو
   $\Lang{L}$ دا اے،
-  ایس طرح کہ رشتہ $\Struct{M} \models_L !E$ صرف
+  ایس طرح کہ $!E \in L(\Lang{L'})$ تے رشتہ $\Struct{M} \models_L !E$ صرف
   $\Struct{M}$ دے $\Lang{L'}$ تک گھٹائے روپ اُتے منحصر ہووے؛
   یعنی جے $\Struct{M}$ تے $\Struct{N}$ دا $\Lang{L'}$ تک
   گھٹایا روپ اکّو ہووے، تاں $\Struct{M}
   \models_L !E$ جے تے صرف جے $\Struct{N} \models_L !E$۔
+  ہور عام طور اُتے، جے $!E \in L(\Lang{L'})$ تے $\Lang{L'} \subseteq \Lang{L}$،
+  تاں اک $\Lang{L}$-!!{structure}، $!E$ نوں اوہدوں تے صرف اوہدوں
+  پورا کردی اے جدوں اوہدا $\Lang{L'}$ تک گھٹایا روپ $!E$ نوں پورا کرے۔
 \item (\emph{ہم شکلی دی خاصیت}) جے $\Struct{M} \models_L !E$
   تے $\Struct{M} \simeq \Struct{N}$، تاں
   $\Struct{N} \models_L !E$ وی۔
@@ -148,7 +151,7 @@ $\tuple{L_2,
   دی خاصیت غیر متعلقہ علامتاں توں آزادی
   (Extensionality/Relevance) اُتے آ ٹکدی اے، تے !!a{sentence} $!E$
   دا $\Atom{R}{x, c_1, \dots, c_n}$ تک نسبتی روپ لبھن لئی
-  پہلاں وجودی مسوّراں نوں نفی تے عمومی مسوّر دے مساوی روپ وچ لکھو؛ فیر
+  پہلاں وجودی مسوّراں نوں نفی تے عمومی مسوّر دے مساوی روپ وچ لکھو؛ فیر تکراری طور اُتے
   ہر !!{subformula} $\lforall[x][!F]$ دی تھاں
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$
   رکھ کے لبھدا اے۔ ہور ایہ کہ جے

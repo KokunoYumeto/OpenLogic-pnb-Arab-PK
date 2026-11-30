@@ -20,25 +20,24 @@ $\Gamma \Entails/ !A$۔ ہیٹھلا بیان وکھاندا اے کہ $\Entails
 \end{thm}
 
 \begin{proof}
-  منّ لو $\mModel{M}=\tuple{W, R, V}$ ایہو جیہا اے کہ $\mSat/{M}{!A}$ تے $P$
-  اوہناں !!{propositional variable}s دا سیٹ اے جیہڑے~$!A$ وچ آندے نیں۔
+  منّ لو $\mModel{M}=\tuple{W, R, V}$ ایہو جیہا اے کہ $\mSat/{M}{!A}$ تے $\Sigma$
+  ~$!A$ دے !!{subformula}s دا سیٹ اے۔
   $\mModel{M'}=\tuple{W', R', V'}$ دی تعریف لئی $W' = \Setabs{[w]}{w \in W}$
-  رکھو، جتھے $[w] = \Setabs{p \in P}{w \in V(p)}$، $R'$ نوں ذیلی سیٹ ہون
+  رکھو، جتھے $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$، $R'$ نوں ذیلی سیٹ ہون
   دا تعلق رکھو تے $V'(p)=\Setabs{[w]}{p \in [w]}$ رکھو۔ ایہ صاف ہونا چاہیدا
   اے کہ $W'$ اک محدود سیٹ اے تے $\mModel{M'}$ !!a{relational model} اے۔
 
-  ~$!A$ اُتے استقرا نال وکھایا جا سکدا اے کہ
+  ~$!B$ اُتے استقرا نال وکھایا جا سکدا اے کہ
   \[
-    \mSat{M}{!A}[w] \text{ اُدوں تے صرف اُدوں جدوں } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ اُدوں تے صرف اُدوں جدوں } \mSat{M'}{!B}[{[w]}]
   \]
-  اوہناں سارے !!{formula}s $!A$ لئی جیہناں دے !!{propositional variable}s
-  صرف~$P$ وچوں ہون۔ ایہ پڑھّن والے لئی مشق چھڈّی اے۔
+  سارے $!B \in \Sigma$ لئی۔ ایہ پڑھّن والے لئی مشق چھڈّی اے۔
 \end{proof}
 
 \begin{prob}
 \olref[int][sc][dec]{thm:decidability} دا ثبوت مکمل کرو۔ وکھاؤ کہ
-$\mSat{M,w}{!A}$ اُدوں تے صرف اُدوں اے جدوں $\mSat{M',[w]}{!A}$، اوہناں
-سارے !!{formula}s~$!A$ لئی جیہناں دے قضیاتی متغیر صرف~$P$ وچوں ہون۔
+$\mSat{M,w}{!B}$ اُدوں تے صرف اُدوں اے جدوں $\mSat{M',[w]}{!B}$،
+سارے $!B \in \Sigma$ لئی۔
 \end{prob}
 
 \olref{thm:decidability} توں ایہ نتیجہ نکلدا اے کہ فیصلہ کرن لئی اک الگورتھم

@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: lindstrom-proof
 
@@ -20,7 +20,7 @@
 $\Struct{N}
 \models_L !E$ وی ہووے۔ تاں $!E$ پہلے درجے دے اک
 !!{sentence} دے ہم ارز اے؛ یعنی پہلے درجے دا کوئی $!D$
-موجود اے جس لئی $\Mod[L](L){!E} = \Mod[L](L){!D}$؛
+موجود اے جس لئی $\Mod[L](L){!E} = \Mod[L](F){!D}$؛
 ایہ دونوں نمونہ طبقے دتی زبان دیاں ساختاں لئی نیں۔
 \end{lem}
 
@@ -46,8 +46,8 @@ $\Struct{N}
 نمائندہ رکھو، سو ایہ واقعی محدود پہلے درجے دا جملہ اے۔ خالی
 عطف نوں ہمیشہ سچا جملہ تے خالی فصل نوں ہمیشہ جھوٹا جملہ سمجھو۔
 
-نتیجہ $\Mod[L](L){!E} = \Mod[L](L){!D}$ نکلدا اے۔
-واقعی، جے $\Struct{N} \models_L !D$، تاں کسے
+نتیجہ $\Mod[L](L){!E} = \Mod[L](F){!D}$ نکلدا اے۔
+واقعی، جے $\Struct{N} \models !D$، تاں کسے
 $\Struct{M} \models_L
 !E$ لئی $\Struct{N} \models !D_{\Struct{M}}$ ہووے گا،
 جس توں $\Struct{N} \models_L !E$ وی نکلدا اے
@@ -56,7 +56,7 @@ $\Struct{N} \models_L !E$، تاں $!D_\Struct{N}$
 $!D$ دا اک جزوِ انفصال اے، تے چونکہ
 $\Struct{N}
 \models !D_\Struct{N}$، ایس لئی
-$\Struct{N} \models_L !D$ وی۔
+$\Struct{N} \models !D$ وی۔
 \end{proof}
 
 \begin{thm}[Lindstr\"om دا قضیہ]
@@ -70,8 +70,7 @@ $\Struct{N} \models_L !D$ وی۔
 \begin{proof}
 ہر $!E \in L(\Lang{L})$ لوو۔ توسیع دی خاصیت توں اک
 محدود !!{language} $\Lang{L_0}\subseteq\Lang{L}$ ملدی اے
-جس دے گھٹائے روپ اُتے $!E$ دا صدق منحصر اے۔ ایہ صدقی وابستگی
-اے؛ اسیں $!E$ نوں چھوٹی زبان دا جملہ نہیں منّاں گے۔ ہر چھوٹی
+جس لئی $!E \in L(\Lang{L_0})$ اے تے جس دے گھٹائے روپ اُتے $!E$ دا صدق منحصر اے۔ ہر چھوٹی
 زبان دی ساخت نوں اصل زبان تک ودھایا جا سکدا اے، تے اکّو گھٹایا
 روپ رکھن والیاں ایس طرح دیاں ساختاں وچ $!E$ دا صدق اکّو اے۔
 سو \olref{lem:lindstrom} دے محدود نمائندیاں والے استدلال نوں

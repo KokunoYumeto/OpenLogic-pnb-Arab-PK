@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: lambda-definablity
+% Chapter: lambda-definability
 % Section: arithmetical-functions
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -26,8 +26,8 @@
     چرچ عدد ہووے، تاں ایہدی تقلیل نال چرچ عدد ملدا اے۔ ویکھو۔}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{اندرلا ٹرم $\num{n}fx$ اک ریڈیکس اے، کیوں جے
-     $\num{n}$، $\lambd[fx][f^nx]$ اے۔ سو $\num{n}fx \redone f^nx$،
+   \intertext{اندرلے ٹرم $\num{n}fx$ وچ اک ریڈیکس اے، کیوں جے
+     $\num{n}$، $\lambd[fx][f^nx]$ اے۔ سو $\num{n}fx \red f^nx$،
      تے سارے ٹرم لئی سانوں ایہ ملدا اے۔}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -70,14 +70,14 @@
   عدد $\num{n}$ تے $\num{m}$ ہون، تاں ایس دی تقلیل $f^{n+m}(x)$
   تک ہوندی اے، جیہڑا $f^{n}(f^{m}(x))$ دے عین برابر اے۔ ہولی ہولی
   قدم ویکھیے۔}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{جمع دا دوجا روپ $\fn{Add'}$ وکھرے طریقے نال کم کردا اے۔
   اینوں دو چرچ عدداں $\num{n}$ تے $\num{m}$ اُتے لائیے، تاں}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{پر $\num{n} f x$ دی تقلیل ہمیشہ $f^n(x)$ تک ہوندی اے۔
   ایس لئی}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
@@ -116,25 +116,32 @@
 پر فیر پہلاں $\eta$-تقلیل سمجھاؤنی پئے گی۔
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+ضرب تے گھات چڑھاؤن دی تعریف ہِٹھلے ٹرماں نال !!{lambda defined} ہو سکدی اے۔
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ تے}\\
+  \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+مشق۔
+\end{proof}
+
 \begin{prob}
-ضرب ہِٹھلے ٹرم نال !!{lambda defined} ہو سکدی اے۔
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
-\]
-دسو ایہ کیوں کم کردا اے۔
+دسو کہ \olref{prop:mult-exp-ld} وچ دِتّیاں ضرب تے گھات چڑھاؤن دیاں تعریفاں کیوں کم کردیاں نیں۔
 \end{prob}
 
+\begin{editorial}
 گھات چڑھاؤن دی تعریف $\lambd$-ٹرم دے طور اُتے حیرانی جوگی
 سادی اے۔
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 پہلی دلیل $b$ بُنیاد اے تے دوجی~$e$ گھات۔ ساڈی عددی لکھت
-مطابق سمجھ ایہ اے کہ $e f$، $f^e$ اے۔ جے ایہ سمجھنا اوکھا
-لگے، تاں گھات چڑھاؤن دی تعریف بار بار ضرب نال وی کر سکدے آں۔
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+مطابق سمجھ ایہ اے کہ $e b$، $b^e$ اے۔ پر $\eta$-تقلیل توں بنا
+ایہ تعریف گھات~$0$ لئی کم نہیں کردی۔
+\end{editorial}
 
 چرچ عدداں لئی پچھلا عدد تے گھٹاؤ اِنّے سوکھے نہیں جِنّے
 لگدے نیں۔ ایہناں لئی جوڑیاں نوں اک خاص روپ وچ لکھنا پیندا اے۔

@@ -33,7 +33,7 @@
       تے~$!C$ دا !!{undischarged} مفروضیاں~$\Delta$ توں مقدمے والے !!{derivation}s
       وکھاندے نیں کہ $\Gamma \Proves !B$ تے $\Delta \Proves !C$۔
       استقرائی مفروضے توں ساڈے کول $\Gamma \Entails !B$ تے $\Delta \Entails !C$ نیں۔
-      سانوں وکھانا اے کہ $\Gamma \cup \Delta \Entails !A \land !B$، کیوں جے
+      سانوں وکھانا اے کہ $\Gamma \cup \Delta \Entails !B \land !C$، کیوں جے
       پورے !!{derivation} دے !!{undischarged} مفروضے $\Gamma$ تے $\Delta$ نوں
       رلا کے ملدے نیں۔ سو فرض کرو $\mSat{M}{\Gamma \cup \Delta}[w]$۔
       فیر $\mSat{M}{\Gamma}[w]$ وی اے۔ چونکہ $\Gamma \Entails !B$، ایس لئی
@@ -73,10 +73,10 @@
     $\mSat{M}{\Gamma}[w]$ تے چونکہ $\Gamma \Entails !B \lor !C$، ایس لئی
     $\mSat{M}{!B \lor !C}[w]$۔ $\mSat{M}{}$ دی تعریف مطابق، یا
     $\mSat{M}{!B}[w]$ یا $\mSat{M}{!C}[w]$۔ سو دو صورتاں ویکھدے آں۔
-    (ا)~$\mSat{M}{!B}$[w]۔ فیر $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$۔
-    چونکہ $\Delta_1 \cup !B \Entails !D$، ایس لئی $\mSat{M}{!D}[w]$۔
+    (ا)~$\mSat{M}{!B}[w]$۔ فیر $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$۔
+    چونکہ $\Delta_1 \cup \{!B\} \Entails !D$، ایس لئی $\mSat{M}{!D}[w]$۔
     (ب)~$\mSat{M}{!C}[w]$۔ فیر $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$۔
-    چونکہ $\Delta_2 \cup !C \Entails !D$، ایس لئی $\mSat{M}{!D}[w]$۔
+    چونکہ $\Delta_2 \cup \{!C\} \Entails !D$، ایس لئی $\mSat{M}{!D}[w]$۔
     سو دوناں وچوں جیہڑی وی صورت ہووے، $\mSat{M}{!D}[w]$، جیہڑا اسیں وکھانا سی۔}
 
   \item !!{derivation} دا آخری قاعدہ $\Intro{\lif}$ اے تے اوہدا نتیجہ~$!B\lif

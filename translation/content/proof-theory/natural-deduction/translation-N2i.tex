@@ -12,7 +12,7 @@
 
 \begin{prop}\ollabel{prop:N2-to-G2}
 جے $\Log{N2c}\ (\Log{N2i}) \Proves
-\Gamma \Sequent !A$، تاں $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
+\Gamma \Sequent !A$، تاں $\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$، جتھے $\Gamma'$ اوہ !!{formula}s دا بہُ-سیٹ اے جیہڑا $\Gamma$ توں نشان ہٹا کے ملدا اے، تے $\Delta = \{!A\}$ جے $!A$،~$\lfalse$ نہیں، تے $\Delta = \emptyset$ جے ایہ اوہی اے۔
 \end{prop}
 
@@ -43,7 +43,9 @@
   \DisplayProof
   \]
 استقرا دا مفروضہ !!a{proof}~$\pi_1$ دیندا اے، $\Gamma'
-  \Sequent !C$ دا۔ ایہدے توں $\pi$ لیندے آں، \LeftR{\Weakening} نوں~$!B$ نال لا کے، تے فیر~\RightR{\lif} لا کے۔
+  \Sequent !C$ دا، یا $\Gamma'\Sequent\ $ دا جے $!C\ident\lfalse$۔
+پچھلی صورت وچ پہلاں~$!C$ نال \RightR{\Weakening} لاؤ۔ فیر
+$!B$ نال \LeftR{\Weakening} تے \RightR{\lif} لا کے~$\pi$ لو۔
 \item جے $R$، \Elim{\lif} اے، تاں $\delta$ ایتھے مُکدا اے:
 \[
   \AxiomC{}
@@ -56,7 +58,10 @@
   \BinaryInf$\Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-جتھے $\Gamma = \Gamma_1 \cup \Gamma_2$۔ استقرا دا مفروضہ !!{proof}s دیندا اے، $\pi_1$، $\Gamma_1' \Sequent !B \lif !A$ دا، تے $\pi_2$، $\Gamma_2' \Sequent !B$ دا۔ !!{proof}~$\pi$ ایویں لیندے آں:
+جتھے $\Gamma = \Gamma_1 \cup \Gamma_2$۔ استقرا دا مفروضہ !!{proof}s دیندا اے، $\pi_1$، $\Gamma_1' \Sequent !B \lif !A$ دا، تے $\pi_2$، $\Gamma_2' \Sequent !B$ دا، پر جے $!B\ident\lfalse$
+ہووے تاں پچھلے دا تالی خالی اے۔ اوس صورت وچ پہلے~$\pi_2$ نال
+$!B$ والا \RightR{\Weakening} لاؤ۔ جے $!A\not\ident\lfalse$،
+تاں !!{proof}~$\pi$ ایویں لیندے آں:
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -74,7 +79,18 @@
 بہُ-سیٹ $\Gamma_1' \cup \Gamma_2'$ شاید $\Gamma' =
   (\Gamma_1 \cup \Gamma_2)'$ دے برابر نہ ہووے۔ مثلاً جے $\Gamma_1$ تے $\Gamma_2$ دوہاں وچ $x:!C$ اے، تاں $\Gamma_1' \cup \Gamma_2'$ وچ $!C$ دیاں دو نکلاں نیں، پر $(\Gamma_1 \cup \Gamma_2)'$ وچ اکّو نقل اے۔ ڈھکدے \LeftR{\Contraction} استنباط شامل کر کے ایہ ٹھیک کر سکدے آں۔
 
-جے $!A \ident \lfalse$ ہووے، تاں استقرا دا مفروضہ $\delta_2$ اُتے لا کے !!a{proof} ملدا اے $\Gamma_2' \Sequent \ $ دا۔ ایہدے توں !!{proof}~$\pi$ لیندے آں، ڈھکدے \LeftR{\Weakening} استنباط تے اک \RightR{\Weakening}،~$!A$ نال، شامل کر کے۔
+جے $!A\ident\lfalse$ ہووے، تاں اوسے بناوٹ وچ $!A\Sequent !A$
+دی تھاں مسلّمہ $\lfalse\Sequent\ $ ورتو۔ اوہدے \LeftR{\lif}
+استنباط تے اگلے \Cut$\,$ دا تالی فیر خالی اے، جیویں چاہیدا اے۔
+مقدم دے اوہی سکیڑن لاؤ۔
+\item باقیاں قاعدیاں لئی، شامل کرن دے قاعدے میل کھاندے سجّے
+قاعدیاں نال، تے ہٹاؤن دے قاعدے میل کھاندے کھبّے قاعدیاں پچھوں
+\Cut لا کے بدلو۔ شرطیہ والیاں صورتاں وانگ، جھوٹ دے نتیجیاں لئی
+خالی تالی ورتو، لوڑ پئے تاں وچکارلا جھوٹ دا فارمولا سجّے کمزور
+کرن نال مُڑ لیاؤ، تے خالی مفروضہ خارج کرن لئی کھبّے کمزور کرنا
+ورتو۔ \FalseInt{} نوں سجّے کمزور کرن نال بدلو۔ دہرائے سیاقاں نوں
+سکیڑو، تے \Log{G2c} وچ \LeftR{\lor} توں دہرائے سانجھے تالی نوں وی،
+لوڑ مطابق۔ نشان ہٹاؤن پچھوں اصل خاص متغیر دیاں شرطاں برقرار نیں۔
 \item جے $R$، \FalseCl اے، تاں $\delta$ ایتھے مُکدا اے:
 \[
   \AxiomC{}
@@ -92,13 +108,22 @@
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$x: \lnot !A, \Gamma' \fCenter $
+  \Deduce$\lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
+جے $!A\ident\lfalse$، تاں مسلّمے $\lfalse\Sequent\ $ نال اک
+قطع شامل کرو، تاں جو لوڑ دا خالی تالی ملے۔ جے $\FalseCl$ استنباط
+کوئی مفروضہ خارج نہیں کردا، تاں اوہدے مقدمے وچ $x:\lnot !A$ نہیں۔
+استقرا دا مفروضہ فیر پہلے ای $\Gamma'\Sequent\ $ دیندا اے؛ جے
+$!A\ident\lfalse$ تاں اوہی ثبوت رکھو، نہیں تاں~$!A$ نال
+\RightR{\Weakening} لاؤ۔
 \end{enumerate}
-دھیان دیو، بس \FalseCl{} دی تبدیلی نال !!a{proof}~$\pi$ ملدا اے جیہدے سجّے اک توں ودھ !!{formula} اے۔ یعنی~\Log{N2i} دے !!{proof} دی تبدیلی \Log{G2i}-!!{proof} اے۔
+ساریاں غیرکلاسیکی صورتاں $\Log{G2i}+\Cut$ وچ سدھیاں بن سکدیاں
+نیں، اوہدے سانجھے تالی والے \LeftR{\lor} قاعدے نال۔ \FalseCl دی
+بناوٹ اک کلاسیکی سیکوئنٹ ورتدی اے جیہدے سجّے دو فارمولے نیں۔ سو
+\Log{N2i} دا !!{proof}، $\Log{G2i}+\Cut$ دے !!{proof} وچ بدلدا اے۔
 \end{proof}
 
 \end{document}

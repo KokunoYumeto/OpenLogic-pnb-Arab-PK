@@ -27,7 +27,7 @@
   دا اک بند !!{tableau} اے، تاں $!B_1, \dots, !B_n \Entails !A$۔
   اُلٹے نکار والا بیان ثابت کرنا سوکھا اے۔ جے کسے $\mModel{M}$ تے
   جہان~$w$ لئی، $\mSat{M}{!B_i}[w]$ سارے $i=1$, \dots,~$n$ لئی ہووے
-  پر $\mSat{M}{!A}[w]$ ہووے، تاں کوئی !!{tableau} بند نہیں ہو سکدا۔
+  پر $\mSat/{M}{!A}[w]$ ہووے، تاں کوئی !!{tableau} بند نہیں ہو سکدا۔
   اجیہا ردّی نمونہ وکھاؤندا اے کہ !!{tableau} دے شروع والے مفروضے پورے
   ہون جوگ نیں۔ ثبوت دا طریقہ ایہ اے کہ جدوں !!a{tableau} دی کسے شاخ
   اُتے سارے اگیتے والے !!{formula}s پورے ہون جوگ ہون، تاں قاعدہ لاؤن نال
@@ -110,8 +110,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
 کہ ودھی ہوئی شاخ، یعنی قاعدے دے نتیجیاں سنے $\Gamma$، ہُن وی پورا ہون
 جوگ اے۔ جے قاعدے نال شاخ دو حصیاں وچ ونڈی جاندی اے، تاں اسیں وکھانا
 اے کہ ملن والیاں دونہاں شاخاں وچوں گھٹ توں گھٹ اک پورا ہون جوگ اے۔
-\tagfalse{prvDiamond}
-پہلاں اوہ اخذ ویکھدے آں جیہناں دا صرف اک مقدمہ اے۔
+پہلاں اوہ قاعدے ویکھدے آں جیہڑے شاخ نہیں ونڈدے۔
 \begin{enumerate}
 \item شاخ، قاعدہ $\TRule{\True}{\lnot}$ نوں
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔
@@ -132,7 +131,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
   $\sFmla{\True}{!B}[\sigma]$ تے $\sFmla{\True}{!C}[\sigma]$
   دونہاں نوں~$f$ دے لحاظ نال پورا کردا اے۔
 \item شاخ، قاعدہ $\TRule{\False}{\lor}$ نوں
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$ اُتے لا کے ودھدی اے۔ مشق۔
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔ مشق۔
 \item شاخ، قاعدہ $\TRule{\False}{\lif}$ نوں
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔
   شاخ اُتے دو نویں !!{signed formula}s ملدے نیں،
@@ -159,9 +158,9 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ اوہ !!{signed formula} اے جیہدے ا�
 \item شاخ، قاعدہ $\TRule{\False}{\Box}$ نوں
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔
   \iftag{probBox}{مشق۔}{ایس نال نواں !!{signed
-      formula}~$\sFmla{\False}{!A}[\sigma.n]$ ملدا اے، جتھے $\sigma.n$
+      formula}~$\sFmla{\False}{!B}[\sigma.n]$ ملدا اے، جتھے $\sigma.n$
     شاخ لئی نواں اگیتا اے، یعنی $\sigma.n \notin P(\Gamma)$۔
-    $\Gamma$ پورا ہون جوگ اے، ایس لئی کوئی $\Struct{M}$ تے تعبیر~$f$، $P(\Gamma)$ لئی، موجود اے جیہدے لئی $\Sat{M}{\Gamma}[f]$، خاص کر کے
+    $\Gamma$ پورا ہون جوگ اے، ایس لئی کوئی $\mModel{M}$ تے تعبیر~$f$، $P(\Gamma)$ لئی، موجود اے جیہدے لئی $\mSat{M}{\Gamma}[f]$، خاص کر کے
     $\mSat/{M}{\Box !B}[f(\sigma)]$۔ اسیں وکھانا اے کہ
     $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$ پورا ہون جوگ اے۔
     ایس لئی اسیں $P(\Gamma) \cup \{\sigma.n\}$ دی تعبیر ایویں
@@ -182,9 +181,9 @@ $\mSat/{M}{\Box !B}[f(\sigma)]$ اے، ایس لئی کوئی $w \in W$ اے
 \item شاخ، قاعدہ $\TRule{\True}{\Diamond}$ نوں
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔
   \iftag{probDiamond}{مشق۔}{ایس نال نواں !!{signed
-      formula}~$\sFmla{\True}{!A}[\sigma.n]$ ملدا اے، جتھے $\sigma.n$
+      formula}~$\sFmla{\True}{!B}[\sigma.n]$ ملدا اے، جتھے $\sigma.n$
     شاخ لئی نواں اگیتا اے، یعنی $\sigma.n \notin P(\Gamma)$۔
-    $\Gamma$ پورا ہون جوگ اے، ایس لئی کوئی $\Struct{M}$ تے تعبیر~$f$، $P(\Gamma)$ لئی، موجود اے جیہدے لئی $\Sat{M}{\Gamma}[f]$، خاص کر کے
+    $\Gamma$ پورا ہون جوگ اے، ایس لئی کوئی $\mModel{M}$ تے تعبیر~$f$، $P(\Gamma)$ لئی، موجود اے جیہدے لئی $\mSat{M}{\Gamma}[f]$، خاص کر کے
     $\mSat{M}{\Diamond !B}[f(\sigma)]$۔ اسیں وکھانا اے کہ
     $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$ پورا ہون جوگ اے۔
     ایس لئی اسیں $P(\Gamma) \cup \{\sigma.n\}$ دی تعبیر ایویں
@@ -211,7 +210,7 @@ $\mSat{M}{\Diamond !B}[f(\sigma)]$ اے، ایس لئی کوئی $w \in W$ اے
     یعنی $\mModel{M}, f$، $\sFmla{\False}{!B}[\sigma.n]$ نوں پورا کردے نیں۔}
   }{}
 \end{enumerate}
-ہُن اوہ اخذ ویکھدے آں جیہناں دے دو مقدمے نیں۔
+ہُن اوہ قاعدے ویکھدے آں جیہڑے شاخ ونڈدے نیں۔
 \begin{enumerate}
 \item شاخ، قاعدہ $\TRule{\False}{\land}$ نوں
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$ اُتے لا کے ودھدی اے۔
@@ -251,7 +250,7 @@ $\mSat{M}{\Diamond !B}[f(\sigma)]$ اے، ایس لئی کوئی $w \in W$ اے
   ~$\Delta$ نوں~$f$ دے لحاظ نال پورا کردا اے۔ پر
   \olref{thm:tableau-soundness} مطابق، $\Delta$ دا بند !!{tableau} ہون
   کر کے اوہ پورا نہیں ہو سکدا۔ ایہ تضاد اے۔ سو آخرکار
-  $\Gamma \Proves !A$ ہونا لازمی اے۔
+  $\Gamma \Entails !A$ ہونا لازمی اے۔
 \end{proof}
 
 \begin{cor}

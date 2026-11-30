@@ -49,7 +49,11 @@
 
 ہُن کئی ممکن صورتاں وکھ کراں گے۔ فرق ایہ اے کہ $\pi_1$ تے $\pi_2$ مسلّمے نیں یا کسے استنباط اُتے مُکدے نیں، تے $!A$ اوس استنباط وچ مُکھ اے یا نہیں۔ صورتاں A تے B استقرا دی مُڈھلی صورت نوں سمیٹدیاں نیں۔ استقرا دے قدم وچ منّنے آں کہ $\cheight{\pi} > 0$ یا $\cutrank{\pi} > 0$ (یا دوویں)۔ اسیں استقرا دا مفروضہ ورت سکدے آں۔ یعنی آخری~\CutCS{} ہر اوہ !!{proof} وچوں ہٹایا جا سکدا اے جیہڑا اکّو~\CutCS{} اُتے مُکدا اے جیہدا قطع درجہ $= \cutrank{\pi}$ اے تے قطع !!{height} $< \cheight{\pi}$، یا جیہدا قطع درجہ~$<
 \cutrank{\pi}$ اے۔ جتھے $\cheight{\pi} = 0$ (دوویں مقدمے مسلّمے نیں)، اوہ صورت A تے B وچ آؤندی اے۔ جتھے $\cheight{\pi} >
-0$، اوہ صورتاں C--D وچ آؤندیاں نیں۔
+0$، اوہ صورتاں C--E وچ آؤندیاں نیں۔
+صورت A تے B دے پہلے روپ ایہ منّ کے چلدے نیں کہ مسلّمے
+اکّو جوہری فارمولا دوناں پاسیاں والے مسلّمے نیں؛ ہیٹھلے
+بدل روپ کذب دے مسلّمیاں نوں وی سمیٹدے نیں۔
+
 
 \paragraph{صورت A۔}
 کوئی $!B$، $\Gamma$ تے~$\Delta$ دوہاں وچ آؤندا اے۔ تاں $\Gamma \Sequent \Delta$ یا مسلّمہ اے (جے $!B$ جوہری اے) یا اوہدا \Log{G3c} وچ !!a{proof}~$\pi'$ اے، \CutCS{} توں بناں، \olref[seq][ex]{prop:G3c-axioms} مطابق۔ ایہ استقرا دی مُڈھلی صورت دا (a) اے، کیوں جے جے $!A$، $\Gamma
@@ -63,7 +67,7 @@
 \end{center}
 
 \paragraph{صورت A۔} قطع دا اک مقدمہ ایس شکل دا مسلّمہ اے: $!C, \Gamma' \Sequent \Delta', !C$، جتھے $!C$ جوہری اے۔ جے $!C$ قطع !!{formula}~$!A$ نہیں، تاں $!C$، $\Gamma$ تے~$\Delta$ دوہاں وچ ضرور آؤندا اے۔ ایس صورت وچ $\Gamma \Sequent \Delta$ مسلّمہ اے تے اسیں ایہنوں~$\pi'$ لے سکدے آں۔ جے $!C \ident !A$ قطع !!{formula} اے، تاں یا (جے کھبّا مقدمہ مسلّمہ اے) $!A \in \Gamma$ تے $\Gamma = \Gamma', !A$، یا (جے سجّا مقدمہ مسلّمہ اے) $!A \in
-\Delta$ تے $\Delta = \Delta', !A$۔ پہلی صورت وچ $\pi_2$ اک !!a{proof} اے $!A, !A, \Gamma' \Sequent \Delta$ دا، تے \LeftR{\Contraction} دی قبولیت نال (\olref[seq][inv]{prop:G3c-cont-adm}) اک !!a{proof} ملدا اے $\Gamma \Sequent \Delta$ دا۔ دوجی صورت وچ $\pi_2$ اک !!a{proof} اے $\Gamma \Sequent \Delta', !A, !A$ دا، تے \RightR{\Contraction} دی قبولیت نال اک !!a{proof} ملدا اے $\Gamma \Sequent
+\Delta$ تے $\Delta = \Delta', !A$۔ پہلی صورت وچ $\pi_2$ اک !!a{proof} اے $!A, !A, \Gamma' \Sequent \Delta$ دا، تے \LeftR{\Contraction} دی قبولیت نال (\olref[seq][inv]{prop:G3c-cont-adm}) اک !!a{proof} ملدا اے $\Gamma \Sequent \Delta$ دا۔ دوجی صورت وچ $\pi_1$ اک !!a{proof} اے $\Gamma \Sequent \Delta', !A, !A$ دا، تے \RightR{\Contraction} دی قبولیت نال اک !!a{proof} ملدا اے $\Gamma \Sequent
 \Delta$ دا۔
 
 \paragraph{صورت B۔} مقدمیّاں وچوں اک ایس شکل دا مسلّمہ اے:~$\lfalse, \Gamma' \Sequent \Delta'$۔ جے کھبّا مقدمہ ایہو جیہا مسلّمہ اے، تاں $\lfalse \in \Gamma$ تے $\Gamma \Sequent \Delta$ وی مسلّمہ اے۔ جے سجّا مقدمہ ایہو جیہا مسلّمہ اے، تاں یا $\lfalse \in \Gamma$ (فیر $\Gamma \Sequent \Delta$ مسلّمہ اے)، یا $!A \ident \lfalse$۔ پچھلی صورت وچ $\pi_1$ اک !!a{proof} اے $\Gamma \Sequent \Delta, \lfalse$ دا۔ اسیں ایہنوں !!a{proof} بنا سکدے آں~$\Gamma \Sequent \Delta$ دا،~$\lfalse$ دی اک نقل ہر سیکوئنٹ دے تالی وچوں مٹا کے،~$\pi_1$ وچ۔ (مشق۔ ایہ~$\pheight{\pi_1}$ اُتے استقرا نال پرکھو۔)
@@ -99,7 +103,7 @@
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
 اسیں !!{height} قائم رکھن والا کمزور کرن دا قاعدہ ورت کے $\pi_1'$ تے $\pi_3'$، بالترتیب $\pi_1$ تے $\pi_3$ توں لیندے آں۔
@@ -164,7 +168,7 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، اک مقدمے وال
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 استقرا دا مفروضہ فیر ایس اُتے لاؤ:
@@ -220,7 +224,7 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -240,7 +244,7 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
 \DisplayProof
 \]
 !!a{proof} لین لئی $\Gamma \Sequent \Delta$ دا، یعنی $\Gamma \fCenter
@@ -249,7 +253,9 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \paragraph{صورت E۔ قطع گھٹاؤنے۔}
 آخری صورت اوہ اے جتھے $\pi_1$ تے $\pi_2$ دوویں ایہو جیہے استنباطاں اُتے مُکدے نیں جیہناں وچ $!A$ مُکھ اے۔ چھے صورتاں نیں،~$!A$ دے ہر ممکن !!{main operator} لئی اک۔
 
-ہر صورت وچ اسیں قطع !!{formula}~$!A$ والے اک \CutCS{} نوں~$!A$ دے ذیلی !!{formula}s اُتے اک یا ودھ قطعاں وچ بدلنے آں، یعنی اوہناں استنباطاں دے سرگردہ !!{formula}s اُتے جیہناں دا مُکھ !!{formula}~$!A$ اے۔ ایس لئی ایہناں صورتاں نوں اکثر قطع استنباط دی «تقلیل» یا «روپ بدلنا» آکھدے نیں۔
+ہر صورت وچ اسیں قطع !!{formula}~$!A$ والے اک \CutCS{} نوں~$!A$ دے مناسب ذیلی !!{formula}s یا مسوّر دے اندرلے
+فارمولے دیاں بدلی نال بنیاں مثالاں اُتے اک یا ودھ قطعاں
+وچ بدلنے آں؛ ایہناں ساریاں دی گہرائی گھٹ اے، یعنی اوہناں استنباطاں دے سرگردہ !!{formula}s اُتے جیہناں دا مُکھ !!{formula}~$!A$ اے۔ ایس لئی ایہناں صورتاں نوں اکثر قطع استنباط دی «تقلیل» یا «روپ بدلنا» آکھدے نیں۔
 
 \begin{enumerate}
 \item جے $!A \ident \lnot !B$، تاں $\pi$ ایویں مُکدا اے:
@@ -361,8 +367,8 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -415,7 +421,10 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 جتھے $\pi_1''$، $\pi_1$ توں ملدا اے (~$\pi_1'$ توں نہیں!) !!{height} قائم رکھن والے کمزور کرن دے قاعدے نال۔ (!!{proof} دا قطع درجہ اوہی اے پر قطع !!{height} گھٹ اے۔) ایس نال !!a{proof}~$\pi_2''$ ملدا اے $!B(t), \Gamma \fCenter \Delta$ دا۔
 
 !!{proof}~$\pi_1'$ دا آخری سیکوئنٹ $\Gamma \Sequent \Delta,
-!B(c)$ اے، جتھے $c$ اک~$\RightR{\lforall}$ استنباط دا خاص متغیر اے۔ سو $c$،~$!B(x)$، $\Gamma$ یا~$\Delta$ وچ نہیں آؤندا۔ اسیں منّنے آں کہ !!{proof}~$\pi$ باقاعدہ اے، سو $c$ بس اگلے~$\RightR{\lforall}$ استنباط دا خاص متغیر اے تے بس اوہدے اُتّے آؤندا اے، یعنی بس~$\pi_1'$ وچ آؤندا اے، تے~$\pi_1'$ وچ کسے استنباط دا خاص متغیر نہیں۔ چونکہ $c$،~$\pi_2$ وچ نہیں آؤندا، ایہ~$t$ وچ وی نہیں آ سکدا۔ \olref[seq][qua]{lem:subst-regular} مطابق !!{proof}~$\Subst{\pi_1'}{t}{c}$ اک !!a{proof} اے $\Gamma \Sequent \Delta,
+!B(c)$ اے، جتھے $c$ اک~$\RightR{\lforall}$ استنباط دا خاص متغیر اے۔ سو $c$،~$!B(x)$، $\Gamma$ یا~$\Delta$ وچ نہیں آؤندا۔ اسیں منّنے آں کہ !!{proof}~$\pi$ باقاعدہ اے، سو $c$ بس اگلے~$\RightR{\lforall}$ استنباط دا خاص متغیر اے تے بس اوہدے اُتّے آؤندا اے، یعنی بس~$\pi_1'$ وچ آؤندا اے، تے~$\pi_1'$ وچ کسے استنباط دا خاص متغیر نہیں۔ جے $x$،~$!B(x)$ وچ آزاد نہیں، تاں $t$ نوں نواں مستقل
+چُنو؛ ایہدے نال~$!B(t)$ نہیں بدلدا۔ ~ $\pi_1'$ دے جیہڑے
+خاص متغیر~$t$ وچ آؤندے نیں، اوہناں دے ناں نویں مستقلاں
+نال بدلو، آخری سیکوئنٹ یا اُچائی نوں بدلے بغیر۔ \olref[seq][qua]{lem:subst-regular} مطابق !!{proof}~$\Subst{\pi_1'}{t}{c}$ اک !!a{proof} اے $\Gamma \Sequent \Delta,
 !B(t)$ دا۔ ہُن استقرا دا مفروضہ ایس !!{proof} اُتے لاؤ:
 \[
 \AxiomC{}
@@ -438,7 +447,7 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \end{prob}
 
 \begin{prob}
-\olref{lem:cut-adm-G3c} دے ثبوت وچ صورت~D دی اوہ ذیلی صورت پرکھو جتھے $!A$،~$\pi_1$ دے آخری استنباط وچ مُکھ نہیں، تے اوہ~$\LeftR{\lforall}$ اُتے مُکدا اے۔
+\olref{lem:cut-adm-G3c} دے ثبوت وچ صورت~C دی اوہ ذیلی صورت پرکھو جتھے $!A$،~$\pi_1$ دے آخری استنباط وچ مُکھ نہیں، تے اوہ~$\LeftR{\lforall}$ اُتے مُکدا اے۔
 \end{prob}
 
 \begin{prob}
@@ -459,16 +468,18 @@ $\pi_1$ تے $\pi_2$ وچوں گھٹ توں گھٹ اک، دو مقدمیّاں 
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$!B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-اُتلے \CutCS{} دا، $\pi_1'$ تے $\pi_2''$ دے وچکار، قطع درجہ تے قطع !!{height} دوویں~$\pi$ توں گھٹ نیں۔ پر !!{proof}~$\pi_1''$، جیہڑا استقرا دا مفروضہ لاؤن نال ملیا، دی قطع !!{height} ہُن~$\pi$ توں گھٹ نہیں۔ کیوں جے تھلّے والے \CutCS{} دا قطع !!{formula} $!B$ اے، اوہدا قطع \emph{درجہ}، فیر وی،~$\pi$ دے قطع درجے توں گھٹ اے۔
+اُتلے \CutCS{} دا، $\pi_1'$ تے $\pi_2''$ دے وچکار، قطع درجہ تے قطع !!{height} دوویں~$\pi$ توں گھٹ نیں۔ پر اُتلا قطع ہٹاؤن نال ملیا ثبوت ودھ !!{height} رکھ سکدا
+اے، سو اوہنوں ورتن والے ہِٹھلے قطع دی قطع !!{height} ضروری
+نہیں کہ~$\pi$ توں گھٹ ہووے۔ کیوں جے تھلّے والے \CutCS{} دا قطع !!{formula} $!B$ اے، اوہدا قطع \emph{درجہ}، فیر وی،~$\pi$ دے قطع درجے توں گھٹ اے۔
 
 \olref{lem:cut-adm-G3c} قائم کردا اے کہ اسیں اکّو سبھ توں اُتلا \CutCS{} استنباط !!a{proof} وچوں ہٹا سکدے آں۔ اسیں ایہ وی وکھا سکدے آں کہ کِنّے وی \CutCS{} استنباط !!a{proof} وچوں ہٹا سکدے آں، ایس معاون قضیے نوں وار واری سبھ توں اُتلے ذیلی !!{proof}s اُتے لا کے جیہڑے~\CutCS اُتے مُکدے نیں۔
 

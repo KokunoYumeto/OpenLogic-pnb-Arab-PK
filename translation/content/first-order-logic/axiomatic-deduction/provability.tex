@@ -15,6 +15,23 @@
 
 \olsection{\usetoken{S}{derivability} دیاں خاصیتاں}
 
+\begin{editorial}
+ایہ حصہ کلاسیکی مسلّماں دی اک وکھری پیشکش ورتدا اے۔ Ax0 وچ ساریاں
+قضیاتی ہمیشہ صادق فارمولیاں دیاں مثالاں نیں۔ Ax1 وچ
+$\lforall[x][!A] \lif \Subst{!A}{t}{x}$ نیں، جتھے $t$، $x$ لئی
+!!{free for} اے؛ Ax2،
+$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$
+اے؛ تے Ax3، $!A \lif \lforall[x][!A]$ اے جدوں $x$، $!A$ وچ آزاد
+نہیں۔ ایہناں مسلّماں دے محدود گنتی وچ ہمہ گیر مسوّراں نال بند کیتے
+سارے روپ وی مسلّمے نیں۔ جے وجودی مسوّر بنیادی اے، تاں
+$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$ دے وی محدود گنتی
+وچ ہمہ گیر مسوّراں نال بند کیتے سارے روپ شامل کرو۔ استنباط دا اکّو
+قاعدہ اثباتِ مقدم اے۔ ایتھے $\mathsf{Thm}_\Gamma$ اوہ سیٹ اے جیہڑا
+مسلّماں تے $\Gamma$ توں ایس قاعدے نال بندا اے، سو ہر !!{derivation}
+صرف محدود گنتی وچ مقدمے ورتدا اے۔ Ax0--Ax3 ناں تے اگلے ثبوت ایس
+پیشکش لئی نیں، \olref[qua]{sec} دے مسوّری قاعدیاں لئی نہیں۔
+\end{editorial}
+
 \begin{prop}[وڈے سیٹ ول برقرار رہنا] جے $\Gamma \subseteq \Delta$ تے $\Gamma \Proves !A$، تاں $\Delta \Proves !A$ وی اے۔ \end{prop}
 
 \begin{proof} ہر محدود $\Gamma_0 \subseteq \Gamma$،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ ایس لئی $\Gamma_0 \Proves !A$ دا !!a{derivation} ایہ وی وکھاؤندا اے کہ
@@ -22,7 +39,7 @@ $\Delta \Proves !A$۔ \end{proof}
 
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ اُدوں تے صرف اُدوں جدوں $\Gamma\cup \{\lnot!A \}$ متضاد اے۔ \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} جے $\Gamma \Proves !A$ تے $\Gamma
 \cup \{ !A\} \Proves \lfalse$، تاں $\Gamma$ متضاد اے۔
 
@@ -70,16 +87,16 @@ $\Gamma \Proves !B$۔}{}
 چونکہ $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_1 \subseteq \Gamma$،
 ایس لئی $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$، سو $\Gamma \Proves \lfalse$۔
 
-\item اسیں منّنے آں کہ $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$۔
+\item اسیں منّنے آں کہ $\Gamma_0 \cup\{!A\} \Proves \lfalse$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض \\ 
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & اخذ دا قضیہ\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
-4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ 
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض \\ 
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & اخذ دا قضیہ\\
+3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
+4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\ 
 \end{derivation}
 
-\item اسیں منّنے آں کہ $\Gamma \cup \{ !A \} \Proves \lfalse$ تے
+\item اسیں منّنے آں کہ $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ تے
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 
 \begin{derivation} 
@@ -118,7 +135,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & فرض \\ 
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
 
 سو $\Gamma \Proves !A$۔ ایہو جیہا !!{derivation} شروع کر کے وکھا سکدے آں کہ
@@ -129,7 +146,8 @@ $\Gamma \Proves !B$۔}}
 
 % prop:provability-mp 
 \tagitem{defIf}{}{ \iftag{probIf}{مشق۔}{
-اسیں دوویں منّنے آں، $\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
+سانجھا محدود $\Gamma_0 \subseteq \Gamma$ چُنو جیہدے لئی
+$\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & فرض \\ 
@@ -137,7 +155,7 @@ $\Gamma \Proves !B$۔}}
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-چونکہ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$، ایس دا مطلب اے کہ $\Gamma
+چونکہ $\Gamma_0 \subseteq \Gamma$، ایس دا مطلب اے کہ $\Gamma
 \Proves !B$۔}}
 
 % prop:provability-lif 
@@ -161,7 +179,7 @@ $\Gamma \Proves !B$ والا ثبوت وی ایہو جیہا اے:
 \end{enumerate} 
 \end{proof}
 
-\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability} دا ثبوت پورا کرو۔
+\begin{probtag}{probOr,probAnd,probIf} \olref[fol][axd][prv]{prop:provability-properties} دا ثبوت پورا کرو۔
 \end{probtag}
 
 \begin{thm}[عام کرن دا قضیہ] \ollabel{thm:Generalization} جے $\Gamma \Proves
@@ -182,7 +200,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 \end{thm}
 
 \begin{proof} منّ لو $!A_1,\ldots,!A_n$، $!A$ دا $\Gamma$ توں ثبوت اے، سو $!A=!A_n$۔ کوئی متغیر $x$ چُنو جیہڑا $!A_1,\ldots,!A_n$ وچ نہیں آؤندا، تے نویں لڑی ویکھو: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ایہو جیہی لڑی $\Subst{!A}{x}{c}$ دا $\Gamma$ توں ثبوت اے۔ اصل وچ، ہر $i=1,\ldots,n$ لئی:
-\begin{itemize} \item جے $!A$ مسلّمہ اے، تاں $\Subst{!A_i}{x}{c}$ وی مسلّمہ اے۔
+\begin{itemize} \item جے $!A_i$ مسلّمہ اے، تاں $\Subst{!A_i}{x}{c}$ وی مسلّمہ اے۔
 \item جے $!A_i \in \Gamma$، تاں چونکہ $c$، $\Gamma$ وچ نہیں، ایس لئی $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$۔
 \item جے $!A_i$، $!A_j$ تے $!A_j \lif !A_i$ توں ملدا اے، تاں $\Subst{!A_i}{x}{c}$، $\Subst{!A_j}{x}{c}$ تے $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ توں MP نال نکلدا اے۔
@@ -201,7 +219,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 جے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ آزاد اے تے $y$، $!A$ وچ آزاد نہیں، تاں $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{c}$ وچ !!{free for} اے۔
 \end{lem}
 
-\begin{proof} جے $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{x}$ وچ !!{free for} نہیں، تاں $y$ دی کوئی آزاد موجودگی $\Subst{!A}{y}{c}$ وچ مسوّر $\lforall[x]$ دی حد وچ آؤندی اے۔ پر فرض مطابق $y$، $!A$ وچ آزاد نہیں، سو ایہ ساری موجودگیاں بدل $\Subst{}{y}{c}$ توں آؤندیاں نیں۔ ایس لئی $c$ دی کوئی موجودگی $\lforall[x]$ دی حد وچ آؤندی اے تے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} نہیں۔
+\begin{proof} جے $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{c}$ وچ !!{free for} نہیں، تاں $y$ دی کوئی آزاد موجودگی $\Subst{!A}{y}{c}$ وچ مسوّر $\lforall[x]$ دی حد وچ آؤندی اے۔ پر فرض مطابق $y$، $!A$ وچ آزاد نہیں، سو ایہ ساری موجودگیاں بدل $\Subst{}{y}{c}$ توں آؤندیاں نیں۔ ایس لئی $c$ دی کوئی موجودگی $\lforall[x]$ دی حد وچ آؤندی اے تے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} نہیں۔
 \end{proof}
 
 \begin{lem}[بندھا متغیر بدلنا]
@@ -212,7 +230,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 
 \begin{proof}
 شرطاں توں $y$، $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} اے تے $x$، $!A$ وچ آزاد نہیں۔ سو پچھلے \olref{lem:free-for} نال $y$، $x$ دی تھاں پاؤن لئی $\Subst{!A}{x}{c}$ وچ !!{free for} اے۔ ایس توں نکلدا اے کہ
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 اک مسلّمہ اے (\textbf{Ax1})۔ چونکہ $x$، $!A$ وچ آزاد نہیں، سانوں
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$ ملدا اے، ایس لئی
 \[

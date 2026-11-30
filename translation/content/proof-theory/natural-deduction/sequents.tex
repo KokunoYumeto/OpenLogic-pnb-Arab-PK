@@ -10,7 +10,7 @@
 
 \olsection{سیکوئنٹاں نال قدرتی اخذ۔ \Log{N2c} تے~\Log{N2i}}
 
-!!^a{proof}~$\delta$، \Log{G1c} یا \Log{G1i} وچ، وکھاؤندا اے کہ اوہدا آخری !!{formula}~$!A$ اوہدے کھُلّے مفروضیاں توں نکلدا اے۔ جے $\Gamma$ اوہناں !!{formula}s~$!B$ دا سیٹ اے جیہناں لئی $!B^x$،~$\delta$ وچ کھُلّا مفروضہ اے، تاں ایہ $\delta \Proves \Gamma
+!!^a{proof}~$\delta$، \Log{N1c} یا \Log{N1i} وچ، وکھاؤندا اے کہ اوہدا آخری !!{formula}~$!A$ اوہدے کھُلّے مفروضیاں توں نکلدا اے۔ جے $\Gamma$ اوہناں !!{formula}s~$!B$ دا سیٹ اے جیہناں لئی $!B^x$،~$\delta$ وچ کھُلّا مفروضہ اے، تاں ایہ $\delta \Proves \Gamma
 \Sequent !A$ لکھ سکدے آں۔ ایس توں لگدا اے کہ سیکوئنٹاں لئی وی قدرتی اخذ دا نظام لکھ سکدے آں۔ ایہو جیہے نظام وچ ہر سیکوئنٹ ایہ دسدا اے کہ سجّے والا !!{formula} کیہڑے کھُلّے مفروضیاں اُتے ٹِکدا اے، یعنی سیکوئنٹ اُتے مُکّن والے ذیلی !!{proof} وچ کیہڑے مفروضے کھُلّے نیں۔ ایہ سیکوئنٹاں نال قدرتی اخذ اے، یا «سیکوئنٹ طرز وچ» قدرتی اخذ۔ حاصل نظاماں نوں \Log{N2c} تے~\Log{N2i} آکھدے آں۔
 
 \Log{N1} تے \Log{N2} دا میل ہور نیڑا کرن لئی، کھبّے پاسے دے سیٹ~$\Gamma$ نشان لگے !!{formula}s~$x:!B$ دے منّ لئیے۔ چونکہ \Log{N1} دے قاعدے بس مقدمیّاں وچلے !!{formula}s اُتے، یعنی آخری !!{formula}s سدھے ذیلی !!{proof}s دے اُتے کم کردے نیں، ایس لئی \Log{N2} دے قاعدے بس سیکوئنٹ دی تالی اُتے کم کردے نیں۔ سو سیکوئنٹاں دے کھبّے نشان لگے فارمولیاں نوں بس سیاق آکھ سکدے آں۔
@@ -21,7 +21,9 @@
 
 \subfile{rules-N2}
 
-جیویں \Log{N1c} تے \Log{N1i} وچ، سانوں ایہ کھُل دینی پئے گی کہ \Intro{\lif}، \Intro{\lnot}، \Elim{\lor} تے \Elim{\lexists} قاعدے مفروضے خارج کر سکدے نیں پر ضروری نہیں کہ کرن۔ ایس لئی \Log{N2c} تے~\Log{N2i} وچ وی میل کھاندے قاعدیاں دی درست ورتوں اوہدوں منّنے آں جدوں سیاق دے متعلقہ !!{formula}s $!A$، $!B$ تے $!A(a)$ متعلقہ مقدمے دے سیاق وچ موجود نہیں۔
+جیویں \Log{N1c} تے \Log{N1i} وچ، سانوں ایہ کھُل دینی پئے گی کہ \Intro{\lif}، \Intro{\lnot}، \Elim{\lor} تے \Elim{\lexists} قاعدے مفروضے خارج کر سکدے نیں پر ضروری نہیں کہ کرن۔ ایس لئی \Log{N2c} تے~\Log{N2i} وچ وی میل کھاندے قاعدیاں دی درست ورتوں اوہدوں منّنے آں جدوں سیاق دے متعلقہ !!{formula}s $!A$، $!B$ تے $!A(a)$ متعلقہ مقدمے دے سیاق وچ موجود نہیں۔ ایہی رواج~\Log{N2c} وچ
+\FalseCl لئی وی اے: اوہدا دَسیا نفی والا مفروضہ مقدمے دے سیاق
+وچ غیرموجود ہو سکدا اے۔
 
 \begin{prop}
 جے $\delta$ اک !!a{proof} اے~\Log{N1c} یا \Log{N1i} وچ،~$!A$ دا، تاں اک !!a{proof}~$\delta'$ اے $\Gamma \Sequent !A$ دا،~\Log{N2c} (\Log{N2i}) وچ، جتھے $\Gamma$ سارے~$x:!B$ دا سیٹ اے جیہناں لئی $!B^x$،~$\delta$ دا کھُلّا مفروضہ اے۔
@@ -47,7 +49,7 @@ $n=\pheight{\delta}$ اُتے استقرا نال۔ جے $n=0$، تاں $\delta$
 \[
   \AxiomC{}
   \RightLabel{$\delta_1'$}
-  \Deduce$x:B, \Gamma \fCenter !C$
+  \Deduce$x:!B, \Gamma \fCenter !C$
   \RightLabel{\Intro{\lif}}
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
@@ -91,11 +93,11 @@ $n=\pheight{\delta}$ اُتے استقرا نال۔ جے $n=0$، تاں $\delta$
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-استقرا دے مفروضے نال !!a{proof} اے~\Log{N1c} (\Log{N1i}) وچ،~$!C$ دا۔ پہلی صورت وچ $!B^x$،~$\delta'$ دا کھُلّا مفروضہ اے۔ دوجی صورت وچ نہیں۔ اسیں !!{proof}~$\delta'$ بالترتیب ایہ لے سکدے آں:
+استقرا دے مفروضے نال !!a{proof}~$\delta_1'$ اے~\Log{N1c} (\Log{N1i}) وچ،~$!C$ دا۔ پہلی صورت وچ $!B^x$،~$\delta_1'$ دا کھُلّا مفروضہ اے۔ دوجی صورت وچ نہیں۔ اسیں !!{proof}~$\delta'$ بالترتیب ایہ لے سکدے آں:
 \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -103,7 +105,7 @@ $n=\pheight{\delta}$ اُتے استقرا نال۔ جے $n=0$، تاں $\delta$
   \quad\text{ or }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

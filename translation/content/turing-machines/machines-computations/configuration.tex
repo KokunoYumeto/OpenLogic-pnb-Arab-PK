@@ -1,4 +1,4 @@
-% Part: computability
+% Part: turing-machines
 % Chapter: machines-computations
 % Section: configuration
 
@@ -97,7 +97,7 @@ $M$ دی انپٹ $I \in \Sigma^*$
 لئی \emph{ابتدائی مکمل
 حالت} ایہ اے:
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
@@ -109,7 +109,8 @@ $M$ دی انپٹ $I \in \Sigma^*$
 انپٹ دی لڑی پٹی دے
 کھبے سِرے دے نشان
 توں فوراً سجے پاسے
-شروع ہوندی اے۔
+شروع ہوندی اے۔ آخری~$\TMblank$ ایس گل نوں یقینی بناندا اے
+کہ خانہ~$1$ خالی انپٹ دی صورت وچ وی موجود ہووے۔
 \end{explain}
 
 \begin{defn}

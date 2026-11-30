@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -60,7 +60,7 @@
 
 ایہ وی ویکھو کہ ساڈیاں معنیات وچ اعلان دا عامل $\Box$~والا عامل
 اے۔ سو جے کسے جہان اُتے !!a{formula}~$!A$ دا سچا اعلان نہیں ہو سکدا،
-تاں $[!A]B$ اوتھے خالی شرط کر کے لاگو اے، جیویں سارے $\Box$
+تاں $[!A]!B$ اوتھے خالی شرط کر کے لاگو اے، جیویں سارے $\Box$
 !!{formula}s آخری نقطیاں اُتے لاگو ہوندے نیں۔
 
 \begin{figure}
@@ -110,11 +110,16 @@ p}[w_1]$ نکلدا اے۔ اعلان دے نتیجے بارے اسیں ہور �
 کے اچرج ہووے کہ جواب ناں اے۔ اصل وچ ایسے !!{formula}s دا سچا اعلان
 ہو سکدا اے جیہڑے اعلان ہو جان پچھوں سچ نہیں رہندے۔ مثلاً
 $p \land \lnot \Knows_b p$ دا اعلان~$w_1$ اُتے کرن دا اثر ویکھو،
-\olref{fig:announcement-example} وچ۔ اصل وچ $\mModel M \mid p$ تے
-$\mModel M \mid (p \land \lnot \Knows_b p)$ اکّو نمونہ نیں۔
-پر اسیں ویکھ چکے آں کہ $\mSat{M \mid p}{\Knows_b
-p}[w'_1]$۔ سو $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$۔ ایس لئی ایہ اجیہا !!a{formula}
+\olref{fig:announcement-example} وچ۔ چونکہ $\mSat{M}{\Knows_b p}[w_3]$،
+$\mModel M \mid (p \land \lnot \Knows_b p)$، $\mModel M \mid p$
+وچوں~$w'_3$ کڈھن نال ملدا اے۔ دونوں نمونیاں وچ~$w'_1$ توں
+$b$ دی رسائی والا اکّو جہان~$w'_1$ اے۔ سو جیویں
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$، ایویں
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ وی۔ سو \[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1].
+\]
+ایس لئی ایہ اجیہا !!a{formula}
 اے جیہڑا اعلان ہوون پچھوں جھوٹ ہو جاندا اے۔
 
 \end{document}

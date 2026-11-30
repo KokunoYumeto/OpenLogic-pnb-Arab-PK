@@ -67,12 +67,15 @@ $\ordeq{\tuple{A, < }}{\alpha}$۔
 تے منّ لو $f \colon \beta \to \tuple {B, \lessdot}$ ساڈا ہم ساخت
 نقشہ اے۔ فیر:
 \begin{align*}
-	\alpha \in \beta&\text{ اُدوں تے صرف اُدوں جدوں }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ اک ہم ساخت نقشہ اے}\\
-	&\text{ اُدوں تے صرف اُدوں جدوں }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ اُدوں تے صرف اُدوں جدوں }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{ کسے $b \in B$ لئی}
+\alpha \in \beta&\text{ اُدوں تے صرف اُدوں جدوں }\ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\text{ کسے $b\in B$ لئی}\\
+&\text{ اُدوں تے صرف اُدوں جدوں }\ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}\text{ کسے $b\in B$ لئی}
 \end{align*}
 \olref[iso]{ordisounique}، \olref[iso]{wellordinitialsegment} تے
-\olref[basic]{ordissetofsmallerord} نال۔
+\olref[basic]{ordissetofsmallerord} نال۔ پہلے اگلے پاسے دے استلزام لئی،
+$f$ نوں $\alpha$ تک محدود کرو تے $b=f(\alpha)$ لو۔ اُلٹے پاسے، دتے
+$b\in B$ لئی $\gamma=f^{-1}(b)\in\beta$ لو۔ $f$ نوں $\gamma$ تک
+محدود کرن نال پتا لگدا اے کہ $\gamma$ دی ترتیب دی قسم $B_b$ والی اے؛
+سو یکتائی نال $\alpha=\gamma\in\beta$ ملدا اے۔
 \end{proof}
 
 \end{document}

@@ -46,21 +46,21 @@
 \begin{explain}
 مثلاً مکمل شاخ وچ $\sFmla{\True}{!B}[\sigma]$ تے
 $\sFmla{\True}{!C}[\sigma]$ دونیں ہوندے نیں جدوں اوہدے وچ
-$\sFmla{\True}{!B \land !C}$ ہووے۔ جے اوہدے وچ
+$\sFmla{\True}{!B \land !C}[\sigma]$ ہووے۔ جے اوہدے وچ
 $\sFmla{\True}{!B \lor !C}[\sigma]$ اے، تاں
-$\sFmla{\False}{!B}[\sigma]$ تے $\sFmla{\True}{!C}[\sigma]$ وچوں
+$\sFmla{\True}{!B}[\sigma]$ تے $\sFmla{\True}{!C}[\sigma]$ وچوں
 گھٹ توں گھٹ اک ہوندا اے۔ جے اوہدے وچ \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$}
-ہووے، تاں اوہدے وچ \iftag{prvBox} {$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} گھٹ توں گھٹ اک~$n$ لئی وی ہوندا اے۔ تے جدوں وی اوہدے وچ \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$} ہووے، اوہدے وچ \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} ہر ایسے~$n$ لئی ہوندا اے
+{$\sFmla{\False}{\Box !B}[\sigma]$} {$\sFmla{\True}{\Diamond !B}[\sigma]$}
+ہووے، تاں اوہدے وچ \iftag{prvBox} {$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} گھٹ توں گھٹ اک~$n$ لئی وی ہوندا اے۔ تے جدوں وی اوہدے وچ \iftag{prvBox} {$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$} ہووے، اوہدے وچ \iftag{prvBox}
+{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} ہر ایسے~$n$ لئی ہوندا اے
 جیہدے لئی $\sigma.n$ شاخ اُتے ورتیا ہویا اے۔
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  ہر محدود $\Gamma$ دا !!a{tableau} ہوندا اے جیہدے وچ ہر شاخ مکمل اے۔
+  ہر محدود $\Gamma$ دا !!a{tableau} ہوندا اے جیہدے وچ ہر شاخ بند یا مکمل اے۔
 \end{prop}
 
 \begin{proof}
@@ -74,8 +74,13 @@ $\sFmla{\False}{!B}[\sigma]$ تے $\sFmla{\True}{!C}[\sigma]$ وچوں
   !!{formula}s دی گنتی محدود اے، تے شاخ اُتے ورتے ہوئے اگیتیاں دی گنتی
   وی محدود اے۔ ایس لئی ایہ طریقہ آخرکار اصل شاخ نوں ودھاؤن والیاں
   (ہو سکدا اے کئی) شاخاں دیندا اے۔ ایہ طریقہ ہر اک اُتے لاؤ تے
-  دہراؤ۔ پر بناوٹ مطابق، ہر شاخ بند اے۔
+  دہراؤ۔ بناوٹ مطابق، ہر اوہ شاخ جیہڑی کھلی رہندی اے، مکمل اے۔
 \end{proof}
+
+\olref[rul]{sec} وانگ، سارے مُڈھلے مفروضیاں دا اگیتا $1$ اے۔
+اجیہے مفروضیاں دے کسے وی سیٹ $\Gamma$ لئی بند تابلو دا مطلب
+$\Gamma$ دے کسے محدود ذیلی سیٹ توں بنیا بند محدود تابلو اے؛ اگیتے
+دے نویں ہون دی شرط اصل ورتی جاندی محدود شاخ اُتے پرکھی جاندی اے۔
 
 \begin{thm}[تمامیت]
   \ollabel{thm:tableau-completeness}
@@ -83,9 +88,11 @@ $\sFmla{\False}{!B}[\sigma]$ تے $\sFmla{\True}{!C}[\sigma]$ وچوں
 \end{thm}
 
 \begin{proof}
-قضیے مطابق، $\Gamma$ دا اک !!a{tableau} اے جیہدے وچ ہر شاخ مکمل اے۔
-اوہدا کوئی بند !!{tableau} نہیں، ایس لئی اوہدا اک !!a{tableau} اے
-جیہدے وچ گھٹ توں گھٹ اک شاخ کھلی تے مکمل اے۔ منّ لو $\Delta$ اوس
+پہلاں منّ لو $\Gamma$ محدود اے۔ جے ایہ خالی اے، تاں اک جہان والا
+کوئی وی نمونہ، اگیتیاں دی خالی تعبیر نال، اینوں پورا کردا اے۔ ہور
+صورت وچ قضیے مطابق، $\Gamma$ دا اک !!a{tableau} اے جیہدے وچ ہر شاخ
+بند یا مکمل اے۔ کوئی بند !!{tableau} نہیں، ایس لئی گھٹ توں گھٹ اک
+شاخ کھلی تے مکمل اے۔ منّ لو $\Delta$ اوس
 شاخ اُتے اگیتے والے !!{formula}s دا سیٹ اے، تے $P(\Delta)$ اوہدے وچ
 آئے اگیتیاں دا سیٹ اے۔
 
@@ -135,7 +142,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$۔
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ یا
       $\sFmla{\False}{!C}[\sigma] \in \Delta$، کیوں جے شاخ مکمل اے۔
       استقرائی مفروضے مطابق، $\mSat/{M(\Delta)}{!B}[\sigma]$ یا
-      $\mSat/{M(\Delta)}{!B}[\sigma]$۔ سو
+      $\mSat/{M(\Delta)}{!C}[\sigma]$۔ سو
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$۔}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{مشق۔}{جے
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، تاں
@@ -149,7 +156,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$۔
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ تے
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ دونیں، کیوں جے شاخ مکمل اے۔
       استقرائی مفروضے مطابق، $\mSat/{M(\Delta)}{!B}[\sigma]$ تے
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ دونیں۔ سو
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ دونیں۔ سو
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$۔}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{مشق۔}{جے
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، تاں
@@ -163,7 +170,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$۔
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ تے
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ دونیں، کیوں جے شاخ مکمل اے۔
       استقرائی مفروضے مطابق، $\mSat{M(\Delta)}{!B}[\sigma]$ تے
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ دونیں۔ سو
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ دونیں۔ سو
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$۔}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{مشق۔}{جے
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، تاں شاخ مکمل
@@ -199,6 +206,13 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$۔
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$۔}}
 \end{enumerate}
 $\Gamma \subseteq \Delta$ ہون کر کے $\mSat{M(\Delta)}{\Gamma}$۔
+کسے وی $\Gamma$ دا ہر محدود ذیلی سیٹ محدود صورت مطابق پورا ہون جوگ
+اے۔ سچ دے نشان والے ہر مُڈھلے فارمولے دی تھاں اوہ فارمولا، تے جھوٹھ
+دے نشان والے دی تھاں اوہدی نفی رکھو۔ ملن والا عام نظریہ صحت مندی تے
+محدود مقدمیاں والی اخذ ہون دی تعریف مطابق $\Log{K}$-بے تضاد اے۔
+\olref[com][lin]{thm:lindenbaum} تے \olref[com][tru]{prop:truthlemma}
+مطابق، ایہ اک کینونیکل جہان اُتے پورا ہوندا اے؛ سانجھے مُڈھلے اگیتے
+$1$ دی تعبیر اوس جہان نال کرن اُتے سارا $\Gamma$ پورا ہو جاندا اے۔
 \end{proof}
 
 \begin{prob}

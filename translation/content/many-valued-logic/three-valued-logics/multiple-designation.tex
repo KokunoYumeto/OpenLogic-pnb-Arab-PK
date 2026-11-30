@@ -20,7 +20,7 @@
 \begin{defn}
 \emph{تناقض دی منطق}~$\LogLP$ ایس میٹرکس نال متعین اے۔
 \begin{enumerate}
-  \item معیاری قضیاتی زبان $\Lang L_0$ جیہدے وچ
+  \item زبان $\Lang L_0$ دا اوہ حصہ جیہدے وچ صرف
   $\lnot$، $\land$، $\lor$، $\lif$ نیں۔
   \item صداقتی قدراں دا سیٹ $V = \{\True, \Undef, \False\}$۔
   \item $\True$ تے $\Undef$ مقرر نیں، یعنی $V^+ = \{\True, \Undef\}$۔
@@ -31,8 +31,8 @@
 \begin{defn}
 ہالدین دی \emph{بے معنائی دی منطق}~$\LogHal$ ایس میٹرکس نال متعین اے۔
 \begin{enumerate}
-  \item معیاری قضیاتی زبان $\Lang L_0$ جیہدے وچ
-  $\lnot$، $\land$، $\lor$، $\lif$ تے $1$-مقامی رابطہ~$+$ نیں۔
+  \item زبان $\Lang L_0$ دا اوہ حصہ جیہدے وچ صرف
+  $\lnot$، $\land$، $\lor$، $\lif$ نیں، تے جیہنوں $1$-مقامی رابطہ~$+$ نال ودھایا گیا اے۔
   \item صداقتی قدراں دا سیٹ $V = \{\True, \Undef, \False\}$۔
   \item $\True$ تے $\Undef$ مقرر نیں، یعنی $V^+ = \{\True, \Undef\}$۔
   \item کلینی دی کمزور منطق والے صداقتی فنکشن، نال «بے معنی اے» والا عامل۔
@@ -87,7 +87,9 @@
   \begin{enumerate}
     \item استقرا دی مُڈھلی صورت $!A \ident p$ اے۔
     \olref[syn][val]{defn:pValue} مطابق $\pValue v(!A)[\LogKs]
-    = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$، جیہدے توں
+    = \pAssign v(p)$ تے $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$،
+    تے جے $\pAssign v(p) \in \{\True, \False\}$، تاں
+    $\pAssign {v'}(p) = \pAssign v(p)$، جیہدے توں
     (الف) تے (ب) دوویں ملدے نیں۔
 
     استقرائی قدم لئی ایہ صورتاں ویکھو۔
@@ -107,13 +109,13 @@
     \begin{enumerate}
       \item منّ لو $\pValue v(!B \land !C)[\LogKs] = \False$۔
       $\tf{\land}[\LogKs]$ دی تعریف مطابق $\pValue v(!B)[\LogKs]  =
-      \False$ یا $\pValue v(!B)[\LogKs]  = \False$۔ استقرائی
+      \False$ یا $\pValue v(!C)[\LogKs]  = \False$۔ استقرائی
       مفروضے دی صورت (الف) توں $\pValue {v'}(!B)[\LogCL]  = \False$
       یا $\pValue {v'}(!C)[\LogCL]  = \False$ ملدا اے، سو $\pValue {v'}(!B \land
       !C)[\LogCL] = \False$۔
       \item منّ لو $\pValue v(!B \land !C)[\LogKs] = \True$۔
       $\tf{\land}[\LogKs]$ دی تعریف مطابق $\pValue v(!B)[\LogKs]  =
-      \True$ تے $\pValue v(!B)[\LogKs]  = \True$۔ استقرائی
+      \True$ تے $\pValue v(!C)[\LogKs]  = \True$۔ استقرائی
       مفروضے دی صورت (ب) توں $\pValue {v'}(!B)[\LogCL]  = \True$
       تے $\pValue {v'}(!C)[\LogCL]  = \True$ ملدا اے، سو $\pValue {v'}(!B \land
       !C)[\LogCL] = \True$۔
@@ -161,7 +163,8 @@ $!B$ ہمیشہ صادق ہووے۔)
   \end{enumerate}
 \end{prob}
 
-جے $\Undef$ نوں $\LogLuk[3]$ وچ مقرر قدر بنا دیو، تاں کیہ ہووے گا؟
+جے $\Undef$ نوں $\LogLuk[3]$ وچ مقرر قدر بنا دیو تے $\lif$ دا
+صداقتی فنکشن وی بدل دیو، تاں کیہ ہووے گا؟
 
 \begin{defn}
   منطق \emph{تِن قدراں والی آر-مِنگل}~$\LogRM[3]$ ایس میٹرکس نال متعین اے۔
@@ -170,7 +173,18 @@ $!B$ ہمیشہ صادق ہووے۔)
     $\lfalse$، $\lnot$، $\land$، $\lor$، $\lif$ نیں۔
     \item صداقتی قدراں دا سیٹ $V = \{\True, \Undef, \False\}$۔
     \item $\True$ تے $\Undef$ مقرر نیں، یعنی $V^+ = \{\True, \Undef\}$۔
-    \item صداقتی فنکشن لوکاشیویچ دی منطق~$\LogLuk[3]$ والے ای نیں۔
+    \item رابطے~$\lif$ دا صداقتی فنکشن ایہ اے:
+    \[
+      \begin{array}{c|ccc}
+        \tf{\lif} & \True & \Undef & \False\\
+        \hline
+        \True & \True & \False & \False\\
+        \Undef & \True & \Undef & \False\\
+        \False & \True & \True & \True
+      \end{array}
+    \]
+    تے ہور صداقتی فنکشن لوکاشیویچ دی منطق~$\LogLuk[3]$ والے ای نیں
+    (جتھے $\tf{\lfalse} = \False$)۔
   \end{enumerate}
 \end{defn}
 

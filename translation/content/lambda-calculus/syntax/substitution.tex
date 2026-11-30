@@ -76,9 +76,9 @@ $\Subst{\lambd[y][x]}{y}{x}$ نہیں کر سکدے، کیوں جے ایس
     $\Subst{\lambd[y][P]}{N}{x}$ معین اے، ایس لئی ایہ
     $\lambd[y][\Subst{P}{N}{x}]$ ہونا چاہیدا اے۔ فیر
     $\Subst{P}{N}{x}$ وی معین ہونا چاہیدا اے۔ نالے $x \neq y$
-    تے $x \notin \FV{Q}$۔ فیر۔
+    تے $x \notin \FV{P}$۔ فیر۔
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} مطابق}\\
@@ -96,7 +96,7 @@ $\Subst{\lambd[y][x]}{y}{x}$ نہیں کر سکدے، کیوں جے ایس
 \end{prob}
 
 \begin{thm} \ollabel{thm:infv}
-  جے $x \in \FV{M})$، تاں $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
+  جے $x \in \FV{M}$، تاں $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
   \{x\}) \cup \FV{N}$، بشرطیکہ مساوات دا کھبا پاسا معین ہووے۔
 \end{thm}
 
@@ -104,7 +104,7 @@ $\Subst{\lambd[y][x]}{y}{x}$ نہیں کر سکدے، کیوں جے ایس
   $M$ دی بناوٹ اُتے استقرا نال۔
   \begin{enumerate}
   \item $M$ اک متغیر اے۔ مشق۔
-  \item $M$ دی شکل $PQ$ اے۔ کیوں جے $\Subst{(PQ)}{N}{y}$ معین
+  \item $M$ دی شکل $PQ$ اے۔ کیوں جے $\Subst{(PQ)}{N}{x}$ معین
     اے، ایس لئی ایہ $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$
     ہونا چاہیدا اے، تے دوویں بدل معین نیں۔ نالے کیوں جے
     $x \in \FV{PQ}$، ایس لئی $x \in \FV{P}$ یا $x \in \FV{Q}$
@@ -113,17 +113,17 @@ $\Subst{\lambd[y][x]}{y}{x}$ نہیں کر سکدے، کیوں جے ایس
     $\Subst{\lambd[y][P]}{N}{x}$ معین اے، ایس لئی ایہ
     $\lambd[y][\Subst{P}{N}{x}]$ ہونا چاہیدا اے، جتھے
     $\Subst{P}{N}{x}$ معین اے، $x \neq y$ تے $y \notin \FV{N}$۔
-    نالے کیوں جے $y \in
-    \FV{\lambd[x][P]}$، ایس لئی $y \in \FV{P}$ وی اے۔ ہُن۔
+    نالے کیوں جے $x \in
+    \FV{\lambd[y][P]}$، ایس لئی $x \in \FV{P}$ وی اے۔ ہُن۔
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
+      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
        && \text{استقرائی مفروضے مطابق} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && x \notin \FV{N} \\
+       && y \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}

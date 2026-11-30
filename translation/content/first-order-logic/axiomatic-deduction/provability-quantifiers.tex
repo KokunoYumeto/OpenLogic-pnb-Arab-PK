@@ -29,13 +29,14 @@
 % PNBAXD-015: ہمیشہ صادق والی مسلّمی سطر تے اثباتِ مقدم دا آخری جواز واضح کیتا۔
 استنباط دے قضیے نال $\Gamma \Proves \ltrue \lif !A(c)$۔ چونکہ
 $c$ نہ $\Gamma$ وچ آؤندا اے تے نہ~$\top$ وچ، ساڈے کول $\Gamma \Proves
-\ltrue \lif \lforall[x][!A(x)]$ ملدا اے۔ استنباط دا قضیہ فیر لا کے،
-تے ہمیشہ صادق والی مسلّمی سطر نوں قاعدۂ اثباتِ مقدم نال ورت کے،
+\ltrue \lif \lforall[x][!A(x)]$ ملدا اے۔ چونکہ \olref[prp]{ax:ltrue} مطابق
+$\Proves \ltrue$، \olref[ded]{prop:mp} نال
 $\Gamma \Proves \lforall[x][!A(x)]$۔
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+ہر بند ٹرم~$t$ لئی:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 

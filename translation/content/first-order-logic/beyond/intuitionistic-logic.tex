@@ -465,6 +465,8 @@ $\lexists[x][!A(x)]$
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -723,6 +725,10 @@ u$،~$u$
 اک حالت وچ سچا اے، اوہ اوس دی ہر ممکنہ اگلی
 حالت وچ وی سچا رہندا اے؛ صرف متغیراں نوں
 حالَتاں نال من چاہے طریقے نال جوڑنا کافی نہیں۔ فیر
+ہیٹھلیاں تحمیلی صدق دیاں شقاں لئی $\lnot !A$ نوں
+$!A\lif\lfalse$، $!A\liff !B$ نوں
+$(!A\lif !B)\land(!B\lif !A)$، تے $\ltrue$ نوں
+$\lfalse\lif\lfalse$ پڑھو۔
 تحمیلی صدق
 (forcing)
 دا تعلق

@@ -20,7 +20,7 @@
 \TrinaryInfC{$S$}
 \DisplayProof
 \]
-کسے نظام وچ \emph{الٹا ورتن جوگا} اے جے جدوں وی $\Proves S$، تاں $\Proves[h_i] S_i$، $i = 1$، \dots،~$n$ لئی۔ ایہ اوس نظام وچ \emph{!!{height} قائم رکھ کے الٹا ورتن جوگا} (یا \emph{!!{hp}-الٹ جوگا}) اے جے جدوں وی $\Proves_n S$، تاں $\Proves[n] S_i$، $i =
+کسے نظام وچ \emph{الٹا ورتن جوگا} اے جے جدوں وی $\Proves S$، تاں $\Proves S_i$، $i = 1$، \dots،~$n$ لئی۔ ایہ اوس نظام وچ \emph{!!{height} قائم رکھ کے الٹا ورتن جوگا} (یا \emph{!!{hp}-الٹ جوگا}) اے جے ہر $h$ لئی جدوں وی $\Proves[h] S$، تاں $\Proves[h] S_i$، $i =
 1$، \dots،~$n$ لئی۔
 \end{defn}
 
@@ -63,7 +63,9 @@
 \pheight{\pi}$۔ اسیں ایہ $n = \pheight{\pi}$ اُتے استقرا نال کردے آں۔
 
 جے $n = 0$، تاں $\pi$ بس اک مسلّمہ اے، $!A \land !B, \Gamma
-\Sequent \Delta$۔ \Log{G3c} وچ مسلّمے $!C, \Gamma
+\Sequent \Delta$۔ جے $\lfalse$،~$\Gamma$ وچ آؤندا اے،
+تاں سیکوئنٹ $!A, !B, \Gamma \Sequent \Delta$ وی کذب-کھبّا
+مسلّمہ اے۔ نئیں تاں مسلّمے $!C, \Gamma
 \Sequent \Delta, !C$ دی شکل دے نیں، جتھے $!C$ جوہری اے۔ دوجے لفظاں وچ $!C$، $!A \land !B$ نہیں ہو سکدا۔ جے $!A \land !B, \Gamma \Sequent \Delta$ مسلّمہ اے، تاں کوئی جوہری $!C$، !!a{element} ضرور اے $ \Gamma$ تے~$\Delta$ دوناں دا۔ پر فیر $!A, !B, \Gamma \Sequent \Delta$ وی مسلّمہ اے تے سانوں ساڈا !!{proof}~$\pi'$ مل گیا اے (جیہدی !!{height} وی~$0$ اے)۔
 
 جے $n>0$، تاں ایہ کسے استنباط اُتے مُکدا اے۔ سانوں دعویٰ~$n$ لئی ثابت کرنا پینا اے، پر اسیں منّ سکدے آں کہ ایہ ہر !!{proof} لئی ٹھیک اے جیہدی اُچائی~$<n$ اے، بھاویں سیاق وکھرا ہووے۔ دوجے لفظاں وچ، ہر $k<n$ تے ہر $ \Pi$ تے $ \Lambda$ لئی، جے $!A \land !B, \Pi \Sequent \Lambda$ دا !!a{proof} اے !!{height}~$k$ والا، تاں !!a{proof} اے !!{height}~$\le k$ والا، $!A, !B, \Pi \Sequent \Lambda$ دا۔
@@ -84,7 +86,7 @@
 \BinaryInf$!A \land !B, \Gamma', !C \lif !D \fCenter \Delta$
 \DisplayProof
 \]
-ایتھے کھبّے پاسے $!C \lif !D$ مُکھ اے، تے کھبّا سیاق $!A \land !B, \Gamma'$ اے (یعنی $\Gamma = \Gamma', !C \lif !D$)۔ استقرا دے مفروضے نال !!{proof}s $ \pi_1'$ تے $ \pi_2'$، بالترتیب $!A \land !B, \Gamma' \Sequent \Delta, !C$ تے $!A \land !B, \Gamma',
+ایتھے کھبّے پاسے $!C \lif !D$ مُکھ اے، تے کھبّا سیاق $!A \land !B, \Gamma'$ اے (یعنی $\Gamma = \Gamma', !C \lif !D$)۔ استقرا دے مفروضے نال !!{proof}s $ \pi_1'$ تے $ \pi_2'$، بالترتیب $!A, !B, \Gamma' \Sequent \Delta, !C$ تے $!A, !B, \Gamma',
 !D \Sequent \Delta$ دے، ملدے نیں۔ ایہ دوویں سیکوئنٹ فیر \LeftR{\lif} قاعدے دے مقدمے بن سکدے نیں،~$\pi'$ لین لئی:
 \[
 \AxiomC{}
@@ -127,7 +129,7 @@
 
 \begin{proof}
   اسیں (1) وکھاؤنے آں تے (2) مشق لئی چھڈّ دیندے آں۔ دلیل \olref{lem:G3c-invert} دے ثبوت ورگی اے۔ استقرائی قدم وچ فیر دو صورتاں نیں۔ جیہڑی صورت وچ $\lforall[x][!A(x)]$ مُکھ اے، اوہ فیر چھیتی ہو جاندی اے۔ آخری $ \RightR{\lforall}$ استنباط دا مقدمہ مطلوبہ شکل $ \Gamma
-  \Sequent \Delta, !A(a)$ دا اے، تے ایس اُتے مُکّن والے سدھے ذیلی !!{proof}~$\pi_1$ لئی $\pheight{\pi_1} < \pheight{\pi}$ اے۔ نالے خاص متغیر دی شرط توں سانوں پتا لگدا اے کہ $a$، $ \Gamma$، $ \Delta$ یا $ \lforall[x][!A(x)]$ وچ نہیں آؤندا۔ کیونکہ اسیں منّ سکدے آں کہ $\pi_1$ باقاعدہ اے، ایس لئی $ \Subst{\pi_1}{c}{a}$ اوہو !!a{proof} اے، اوہو !!{height} والا، $ \Gamma \Sequent \Delta, !A(c)$ دا، \olref[qua]{lem:subst-regular} نال۔
+  \Sequent \Delta, !A(a)$ دا اے، تے ایس اُتے مُکّن والے سدھے ذیلی !!{proof}~$\pi_1$ لئی $\pheight{\pi_1} < \pheight{\pi}$ اے۔ نالے خاص متغیر دی شرط توں سانوں پتا لگدا اے کہ $a$، $ \Gamma$، $ \Delta$ یا $ \lforall[x][!A(x)]$ وچ نہیں آؤندا۔ کیونکہ اسیں منّ سکدے آں کہ $\pi_1$ باقاعدہ اے تے اوہدے خاص متغیر $a$ تے~$c$ توں وکھرے نیں، ایس لئی $ \Subst{\pi_1}{c}{a}$ اوہو !!a{proof} اے، اوہو !!{height} والا، $ \Gamma \Sequent \Delta, !A(c)$ دا، \olref[qua]{lem:subst-regular} نال۔
 
   دوجی صورت وچ $\lforall[x][!A(x)]$ آخری استنباط وچ مُکھ نہیں، کوئی ہور فارمولا مُکھ اے۔ اسیں فیر اک صورت مثال دے طور اُتے ویکھدے آں۔ منّ لو آخری استنباط~\RightR{\land} اے۔ کوئی !!{formula} $\Delta$ وچ~$!B \land !C$ دی شکل دا اے تے مُکھ اے۔ !!{proof}~$\pi$ ایویں مُکدا اے:
   \[
@@ -171,8 +173,9 @@
 \pheight{\pi}$۔ اسیں ایہ $n = \pheight{\pi}$ اُتے استقرا نال کردے آں۔
 
 جے $n=0$، تاں $\pi$ بس مسلّمہ اے۔ پر جے $\Gamma \Sequent \Delta, !A,
-!A$،~\Log{G3c} دا مسلّمہ اے، تاں $\Gamma \Sequent \Delta, !A$ وی اے۔ یا کوئی جوہری~$!C$، !!a{element} اے $ \Gamma$ تے~$\Delta$ دوناں دا، یا $!A$ جوہری اے تے !!a{element} اے~$\Gamma$ دا۔ اوہی دلیل لگدی اے جے آخری سیکوئنٹ $!A, !A, \Gamma \Sequent
-\Delta$ اے۔
+!A$،~\Log{G3c} دا مسلّمہ اے، تاں $\Gamma \Sequent \Delta, !A$ وی اے۔ یا $\lfalse$،~$\Gamma$ وچ آؤندا اے، یا کوئی جوہری~$!C$، !!a{element} اے $ \Gamma$ تے~$\Delta$ دوناں دا، یا $!A$ جوہری اے تے !!a{element} اے~$\Gamma$ دا۔ اوہی دلیل لگدی اے جے آخری سیکوئنٹ $!A, !A, \Gamma \Sequent
+\Delta$ اے: کھبّے پاسے $\lfalse$ دیاں دو آمدیں سکیڑن نال وی
+کذب-کھبّا مسلّمہ رہندا اے۔
 
 جے $n>0$، تاں $\pi$ کسے قاعدے~$R$ اُتے مُکدا اے۔ جے $!A$ ایس آخری استنباط وچ مُکھ نہیں، تاں اسیں !!a{proof}~$\pi'$ اوہو جیہا لے سکدے آں جیویں \olref{lem:G3c-invert} دے ثبوت وچ۔ استقرا دا مفروضہ~$\pi$ دے سدھے ذیلی !!{proof}s اُتے لاؤ تے اوہی قاعدہ~$R$ حاصل ہوئے !!{proof} یا ثبوتاں اُتے لاؤ۔ استقرا دا مفروضہ ایہ اے کہ جے !!a{proof} اے !!{height}~$k<n$ والا، $ \Pi \Sequent \Lambda, !D,
 !D$ دا یا $!D, !D, \Pi \Sequent \Lambda$ دا، تاں !!a{proof} اے !!{height}~$\le k$ والا، بالترتیب $ \Pi \Sequent \Lambda, !D$ دا یا $!D, \Pi \Sequent
@@ -240,13 +243,14 @@
 \AxiomC{}
 \RightLabel{$\pi_1$}
 \Deduce$\Gamma \fCenter \Delta, \lforall[x][!B(x)], !B(a)$
-\RightLabel{\RightR{\lexists}}
+\RightLabel{\RightR{\lforall}}
 \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)], \lforall[x][!B(x)]$
 \DisplayProof
 \]
 \olref{lem:invert-quant} نال !!a{proof}~$\pi_1'$ اے، !!{height} $ \le \pheight{\pi_1}$ والا، $ \Gamma \fCenter \Delta, !B(c),
 !B(a)$ دا، ہر~$c$ لئی جیہڑا $ \Gamma \fCenter \Delta,
-\lforall[x][!B(x)], !B(a)$ وچ نہیں آؤندا۔ اسیں منّ سکدے آں کہ $\pi_1'$ باقاعدہ اے، سو \olref[qua]{lem:subst-regular} نال !!{proof} $ \Subst{\pi_1'}{a}{c}$، !!a{proof} اے $ \Gamma \fCenter \Delta, !B(a),
+\lforall[x][!B(x)], !B(a)$ وچ نہیں آؤندا۔ اسیں منّ سکدے آں کہ $\pi_1'$ باقاعدہ اے تے اوہدا کوئی خاص متغیر $a$ یا~$c$ دے برابر
+نہیں، سو \olref[qua]{lem:subst-regular} نال !!{proof} $ \Subst{\pi_1'}{a}{c}$، !!a{proof} اے $ \Gamma \fCenter \Delta, !B(a),
 !B(a)$ دا، اوہ وی !!{height} $ \le \pheight{\pi_1}$ والا۔ ہُن استقرا دا مفروضہ لگدا اے تے سانوں !!a{proof}~$\pi_1''$ دیندا اے $ \Gamma
 \fCenter \Delta, !B(a)$ دا۔\RightR{\lforall} قاعدہ لا کے~$\pi'$ لو:
 \[
@@ -268,12 +272,12 @@
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]
-استقرا دا مفروضہ~$\pi_1$ اُتے لگدا اے تے !!a{proof}s~$\pi_1'$ اے $ \Gamma \Sequent \Delta, \lexists[x][!B(x)],
-!B$ دا۔ (ویکھو کہ ایتھے اُلٹ لاؤن دے لیمے دی لوڑ نہیں!) فیر !!{proof}~$\pi'$ ایہ اے:
+استقرا دا مفروضہ~$\pi_1$ اُتے لگدا اے تے !!a{proof}~$\pi_1'$ اے $ \Gamma \Sequent \Delta, \lexists[x][!B(x)],
+!B(t)$ دا۔ (ویکھو کہ ایتھے اُلٹ لاؤن دے لیمے دی لوڑ نہیں!) فیر !!{proof}~$\pi'$ ایہ اے:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$\Gamma \fCenter \Delta,  \lexists[x][!B(x)], !B$
+\Deduce$\Gamma \fCenter \Delta,  \lexists[x][!B(x)], !B(t)$
 \RightLabel{\RightR{\lexists}}
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)]$
 \DisplayProof

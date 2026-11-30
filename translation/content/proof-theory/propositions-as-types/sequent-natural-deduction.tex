@@ -15,7 +15,7 @@ $ \Gamma \Sequent !A$ لکھو جے قدرتی اخذ دا !!{derivation} اے �
 $ \Gamma, !A_1, \dots, !A_n$ اسیں $ \Gamma \cup \{!A_1, \dots,
 !A_n\}$ لئی لکھدے آں، تے $ \Gamma, \Delta$ نوں $ \Gamma \cup \Delta$ لئی۔
 
-ویکھو کہ جدوں ساڈے کول $ \Gamma \Sequent !A \land !A$ اے، یعنی ساڈے کول !!a{derivation} اے جیہدے وچ $ \Gamma$، !!{undischarged} مفروضے نیں تے $!A \land !A$ آخری !!{formula} اے، تاں تھلّے $ \Elim{\land}$ لا کے اسیں !!a{derivation} لے سکدے آں اوہناں ای !!{undischarged} مفروضیاں تے نتیجے $!A$ والا۔ دوجے لفظاں وچ، جے $ \Gamma
+ویکھو کہ جدوں ساڈے کول $ \Gamma \Sequent !A \land !B$ اے، یعنی ساڈے کول !!a{derivation} اے جیہدے وچ $ \Gamma$، !!{undischarged} مفروضے نیں تے $!A \land !B$ آخری !!{formula} اے، تاں تھلّے $ \Elim{\land}$ لا کے اسیں !!a{derivation} لے سکدے آں اوہناں ای !!{undischarged} مفروضیاں تے نتیجے $!A$ والا۔ دوجے لفظاں وچ، جے $ \Gamma
 \Sequent !A \land !B$، تاں $ \Gamma \Sequent !A$۔
 \begin{prooftree}
   \Axiom$\Gamma \fCenter !A \land !B$
@@ -96,14 +96,14 @@ $ \Gamma, !A_1, \dots, !A_n$ اسیں $ \Gamma \cup \{!A_1, \dots,
 ایہ سارے قاعدے رلا کے قدرتی اخذ دے !!{derivation}s وچوں کِہڑے موجود نیں، ایہدے بارے اک حساب منّے جا سکدے نیں۔ ایہ قدرتی اخذ دی نشانیاں والی وکھری صورت وی منّے جا سکدے نیں، جیہدے وچ ہر قدم اُتے !!{formula} جیہڑا !!{derive} ہویا، اوہ وی درج ہوندا اے تے !!{undischarged} مفروضے جیہناں توں اوہ !!{derive} ہویا، اوہ وی۔
 
 \begin{prooftree}
+  \Axiom$!B \fCenter !B$
+  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
   \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom $!B \fCenter !B$
-  \BinaryInf$!A, !B\lif \fCenter \lfalse$
-  \UnaryInf$(!B \fCenter !A \lif \lfalse$
-  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$(!B \fCenter !B$
-  \BinaryInf$(!B \fCenter \lfalse$
+  \BinaryInf$!A, !B \fCenter \lfalse$
+  \UnaryInf$!B \fCenter !A \lif \lfalse$
+  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
+  \BinaryInf$!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 جتھے $!B$، $(!A \lor (!A \lif \lfalse))\lif \lfalse$ دا چھوٹا روپ اے۔

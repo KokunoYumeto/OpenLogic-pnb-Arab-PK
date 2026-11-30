@@ -22,8 +22,12 @@
 \end{explain}
 
 \begin{defn}
-  جے $\delta$ فطری استنباط وچ !!a{derivation} اے،
-  تاں $\Gn{\delta}$ دی استقرائی تعریف ایویں کردے آں:
+  فطری استنباط دے !!a{derivation} نوں کوڈ کرن توں پہلاں مثبت عددی
+  لیبل مُڑ نام دیو، تاکہ مفروضے خارج کرن والے وکھرے استنباطاں دے
+  لیبل وکھرے ہون۔ مفروضے اُتے لیبل اوس استنباط ول اشارہ کردا اے،
+  تے صرف اوہناں مقدمیاں وچ آؤندا اے جنہاں توں قاعدہ مفروضے خارج کرن
+  دی اجازت دیندا اے۔ ایہ ناں بدلی کوئی فارمولا یا خارج کرن دا تعلق
+  نہیں بدل دی۔ فیر $\Gn{\delta}$ دی استقرائی تعریف ایویں کردے آں:
   \begin{enumerate}
   \item
     جے $\delta$ صرف مفروضے~$!A$ اُتے مشتمل اے،
@@ -111,6 +115,16 @@ $\delta$ تے~$!A$ دے گوڈل نمبراں
 دا بنیادی بازگشتی تعلق اے۔
 \end{explain}
 
+$\fn{Node}(d)$ ایہ بنیادی بازگشتی محمول ہووے:
+\[
+\fn{Seq}(d)\land
+[((d)_0=0\land\len{d}=3)\lor
+ ((d)_0\leq3\land\len{d}=(d)_0+4)].
+\]
+ایہ مفروضے یا استنباط دا عین ٹپل روپ پرکھدا اے۔ ہِٹھاں ہر قاعدے
+دی پرکھ وچ $\fn{Node}(d)$ تے ہر براہِ راست ذیلی اخذ لئی
+$\fn{Node}((d)_i)$ وی لازم اے، جتھے $1\leq i\leq(d)_0$۔
+
 \begin{prop}
   ہِٹھلے تعلق بنیادی بازگشتی نیں:
   \begin{enumerate}
@@ -144,12 +158,13 @@ $\delta$ تے~$!A$ دے گوڈل نمبراں
     ایس لئی بنیادی بازگشتی فنکشن
     $\fn{SubtreeSeq}(d)$، $d$ دے سارے
     ذیلی !!{derivation}s دے گوڈل نمبراں
-    دا سلسلہ دیندا اے (جیہدی لمبائی ودھ توں ودھ $d$ اے)۔
+    دا سلسلہ دیندا اے۔ ایس فہرست وچ تکرار ہو سکدی اے۔
     سو اسیں ایہ تعریف کر سکدے آں:
-    \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
+    \begin{multline*}
+    \fn{Assum}(x, d, n) \defiff {}\\
+    \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
-    \]
+    \end{multline*}
   \item اسیں دکھانا چاہندے آں کہ
     $\fn{Discharge}(x, d, n)$ بنیادی
     بازگشتی اے۔ ایہ اوس ویلے سچ ہوندا
@@ -220,7 +235,7 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
   جتھے~$t$ بند ٹرم اے۔
   ایتھے اک بنیادی بازگشتی تعریف ایہ اے:
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}.
@@ -239,8 +254,11 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
   طریقے نال ایویں بیان کر
   سکدے آں:
   \begin{multline*}
-    (d)_0 = 1 \land {}\\
-    \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
+    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
+    \bexists{a<d}{((\fn{DischargeLabel}(d)=0 \lor
+      \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}}\\
+      (\fn{DischargeLabel}(d)=0 \lor
+      \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
@@ -260,7 +278,7 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
   سو $\fn{FollowsBy}_{\Intro{\lexists}}(d)$
   عین اوس ویلے سچ ہوندا اے جدوں
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
           (\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
@@ -269,11 +287,11 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
 
   فیر اسیں $\fn{Correct}(d)$ دی تعریف ایویں کردے آں:
   \begin{multline*}
-    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
-    (\fn{LastRule}(d) = 1 \land
+    \fn{Node}(d)\land\fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    [(\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
-    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}.
+    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}].
   \end{multline*}
   پہلی سطر یقینی بناندی اے کہ~$d$
   دا آخرلا !!{formula} واقعی
@@ -315,7 +333,7 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
 \begin{prop}
   \ollabel{prop:deriv}
   تعلق $\fn{Deriv}(d)$،
-  جیہڑا اوس ویلے سچ
+  جیہڑا اوہدوں تے صرف اوہدوں سچ
   ہوندا اے جدوں $d$
   کسے درست
   !!{derivation}~$\delta$
@@ -336,13 +354,25 @@ $\Intro{\land}$ استنباط اُتے ختم ہووے، تاں اوہ ایوی
   عین اوس ویلے سچ
   اے جدوں
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \fn{Labels}(d)\land\bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
   \]
+ایتھے $\fn{Labels}(d)$ کوڈکاری دی تعریف والا لیبل رواج پرکھدا اے۔
+مثبت استنباطی لیبل صرف مفروضے خارج کرن والے قاعدیاں اُتے آ سکدے نیں،
+تے ہر ایسا لیبل استنباط دی صرف اک آمد نال متعلق اے۔ اوس لیبل والا ہر
+مفروضہ اوس استنباط دے اُتے، ایسے مقدمے وچ ہووے جتھوں قاعدہ خارج کرن
+دی اجازت دیندا اے: $\Elim{\lor}$ لئی دوسرے تے تیسرے مقدمے، تے
+$\Elim{\lexists}$ لئی دوسرا مقدمہ۔ جے مثبت لیبل والے مفروضے دا
+متناظر استنباط درخت وچ نہیں، تاں اوہ ایس ذیلی اخذ وچ ہن وی کھلا اے۔
+ایہ بنیادی بازگشتی پرکھ اے: بچے دے اشارییاں والے، ودھ توں ودھ $d$
+لمبائی دے رستیاں نال گرہواں دیاں آمدواں گنو، تے اوہناں دے لیبل تے
+پُرکھاں دے رستے ملاؤ۔ اصل بچے دے کوڈ والد دے کوڈ توں چھوٹے نیں، سو
+ایہ حد ہر آمد نوں شامل کردی اے۔ جمع ہوندی ذیلی درختاں دی فہرست دے
+مقابلے وچ، آمد دے رستے اک ذیلی درخت دیاں الگ نقلاں نوں وکھرا پہچاندے نیں۔
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:openassum}
-  تعلق $\fn{OpenAssum}(z, d)$ بنیادی بازگشتی اے۔ ایہ قائم اے جے
+  تعلق $\fn{OpenAssum}(z, d)$ بنیادی بازگشتی اے۔ ایہ اوہدوں تے صرف اوہدوں قائم اے جدوں
 $z$ کسے !!a{undischarged} مفروضے~$!A$ دا گوڈل نمبر ہووے جیہڑا
 !!{derivation}~$\delta$ وچ اے، تے اوس اخذ دا گوڈل نمبر~$d$ ہووے۔
 \end{prop}
@@ -352,7 +382,7 @@ $z$ کسے !!a{undischarged} مفروضے~$!A$ دا گوڈل نمبر ہووے �
   آمد اوس ویلے
   !!{discharged} ہوندی
   اے جدوں اوہ
-  لیبل~$n$ نال
+  مثبت لیبل~$n$ نال
   $\delta$ دے کسے
   ذیلی !!{derivation}
   وچ آوے تے اوہ
@@ -391,7 +421,7 @@ $z$ کسے !!a{undischarged} مفروضے~$!A$ دا گوڈل نمبر ہووے �
   !!{derivation}
   ہووے۔ جے ایسا سلسلہ ملے جیہدے وچ کوئی
   وی~$\delta_i$
-  لیبل~$n$ نال
+  مثبت لیبل~$n$ نال
   مفروضہ خارج
   کرن والے
   استنباط اُتے
@@ -408,15 +438,9 @@ $z$ کسے !!a{undischarged} مفروضے~$!A$ دا گوڈل نمبر ہووے �
   !!{derivation}s دے
   گوڈل نمبراں دا
   سلسلہ دیندا اے۔
-  $\delta$ دے ذیلی
-  !!{derivation}s دے
-  گوڈل نمبراں دا
-  ہر سلسلہ اوس دا
-  ذیلی سلسلہ اے۔
-  ذیلی سلسلہ ہون
-  دا تعلق بنیادی
-  بازگشتی اے:
-  $\fn{Subseq}(s, s')$
+  اسیں بنیادی بازگشتی طور اُتے پرکھ سکدے آں کہ کسے سلسلے دا
+  ہر اندراج ایس فہرست وچ آؤندا اے یا نہیں:
+  $\fn{AllIn}(s, s')$
   عین اوس ویلے
   سچ اے جدوں
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$۔
@@ -427,15 +451,19 @@ $z$ کسے !!a{undischarged} مفروضے~$!A$ دا گوڈل نمبر ہووے �
   $\fn{Subderiv}(d, d')$
   عین اوس ویلے
   سچ اے جدوں
-  $\bexists{j<(d')_0}{d = (d')_j}$
+  $\bexists{j<(d')_0}{d = (d')_{j+1}}$
   ہووے۔ سو $\fn{OpenAssum}(z, d)$ دی تعریف ایویں کر سکدے آں:
   \begin{multline*}
-    \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
-      \land (s)_0 = d \land {}} \\
+    \bexists{s\leq\fn{SubtreeSeq}(d)}{(\fn{Seq}(s)\land\len{s}>0\land {}} \\
+      \fn{AllIn}(s, \fn{SubtreeSeq}(d)) \land (s)_0 = d \land {} \\
     \bexists{n<d}{((s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}}\\
       \bforall{i<(\len{s} \tsub 1)}{(\fn{Subderiv}((s)_{i+1}, (s)_i) \land {}}\\
-      \fn{DischargeLabel}((s)_i) \neq n))).
+      (n=0\lor\fn{DischargeLabel}((s)_i) \neq n)))).
   \end{multline*}
+الگ $\fn{Subderiv}$ پرکھاں رستے دی ترتیب لازم کردیاں نیں۔ حد کافی
+اے کیوں جے جڑ توں پتے تک ہر رستہ جمع ہوندی ذیلی درختاں دی فہرست
+وچ ترتیب قائم رکھدی آمد رکھدا اے؛ سو اوہدا اولی قوتاں والا کوڈ
+اوس فہرست دے کوڈ توں ودھ نہیں۔
 \end{proof}
 
 \begin{prop}

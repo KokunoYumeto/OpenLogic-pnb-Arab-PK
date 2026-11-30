@@ -82,11 +82,11 @@ $\Gamma$ متضاد اے، سو تضاد نکلدا اے۔ ایس لئی کوئ�
 $(!A \land !B) \in \Gamma$ اُدوں تے صرف اُدوں جدوں دوویں $!A \in \Gamma$ تے $!B \in \Gamma$۔
 
 سدھے پاسے لئی منّ لو $(!A \land !B) \in \Gamma$۔ فیر
-$\Gamma \Proves !A \land !B$۔ \tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}} مطابق
+$\Gamma \Proves !A \land !B$۔ \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}} مطابق
 $\Gamma \Proves !A$ تے $\Gamma \Proves !B$۔ \olref{prop:mcs-prov-in} مطابق $!A \in \Gamma$ تے $!B \in \Gamma$، جیویں چاہیدا سی۔
 
 اُلٹے پاسے لئی منّ لو $!A \in \Gamma$ تے $!B \in
-\Gamma$۔ فیر $\Gamma \Proves !A$ تے $\Gamma \Proves !B$۔ \tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}} مطابق
+\Gamma$۔ فیر $\Gamma \Proves !A$ تے $\Gamma \Proves !B$۔ \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}} مطابق
 $\Gamma \Proves !A \land !B$۔ \olref{prop:mcs-prov-in} مطابق $(!A \land
 !B) \in \Gamma$۔}}
 
@@ -98,12 +98,14 @@ $(!A \lor !B) \in \Gamma$ اُدوں تے صرف اُدوں جدوں یا $!A \i
 \notin \Gamma$ تے $!B \notin \Gamma$۔ اسیں وکھاؤنا اے کہ $(!A \lor
 !B) \notin \Gamma$۔ چونکہ $\Gamma$ زیادہ توں زیادہ بے تضاد اے، $\Gamma
 \cup \{!A\} \Proves \lfalse$ تے $\Gamma \cup \{!B\} \Proves \lfalse$۔
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}} مطابق
+نالے، \olref{prop:mcs-either-or} مطابق
+$\lnot !A,\lnot !B \in \Gamma$۔ تعدیت تے
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}} مطابق
 $\Gamma \cup \{(!A \lor !B)\}$ متضاد اے۔ سو $(!A \lor !B)
 \notin \Gamma$، جیویں چاہیدا سی۔
 
 اُلٹے پاسے لئی منّ لو $!A \in \Gamma$ یا $!B \in
-\Gamma$۔ فیر $\Gamma \Proves !A$ یا $\Gamma \Proves !B$۔ \tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}} مطابق
+\Gamma$۔ فیر $\Gamma \Proves !A$ یا $\Gamma \Proves !B$۔ \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}} مطابق
 $\Gamma \Proves !A \lor !B$۔ \olref{prop:mcs-prov-in} مطابق $(!A \lor
 !B) \in \Gamma$، جیویں چاہیدا سی۔}}
 
@@ -111,15 +113,15 @@ $\Gamma \Proves !A \lor !B$۔ \olref{prop:mcs-prov-in} مطابق $(!A \lor
 \iftag{probIf}{مشق۔}{%
 $(!A \lif !B) \in \Gamma$ اُدوں تے صرف اُدوں جدوں یا $!A \notin \Gamma$ یا $!B \in \Gamma$۔
 
-سدھے پاسے لئی منّ لو $(!A \lif !B) \in \Gamma$، تے اُلٹا فرض کرو کہ $!A \in \Gamma$ تے $!B \notin \Gamma$۔ ایہناں فرضاں اُتے $\Gamma \Proves !A \lif !B$ تے $\Gamma \Proves !A$۔ \tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}} مطابق
+سدھے پاسے لئی منّ لو $(!A \lif !B) \in \Gamma$، تے اُلٹا فرض کرو کہ $!A \in \Gamma$ تے $!B \notin \Gamma$۔ ایہناں فرضاں اُتے $\Gamma \Proves !A \lif !B$ تے $\Gamma \Proves !A$۔ \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}} مطابق
 $\Gamma \Proves !B$۔ پر فیر \olref{prop:mcs-prov-in} مطابق $!B \in
 \Gamma$، جیہڑا اوس فرض دے اُلٹ اے کہ $!B \notin \Gamma$۔
 
 اُلٹے پاسے لئی پہلاں اوہ صورت ویکھو جتھے $!A \notin
-\Gamma$۔ \olref{prop:mcs-either-or} مطابق $\lnot !A \in \Gamma$ تے سو $\Gamma \Proves \lnot !A$۔ \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}} مطابق
+\Gamma$۔ \olref{prop:mcs-either-or} مطابق $\lnot !A \in \Gamma$ تے سو $\Gamma \Proves \lnot !A$۔ \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}} مطابق
 $\Gamma \Proves !A \lif !B$۔ \olref{prop:mcs-prov-in} فیر لا کے سانوں $(!A \lif !B) \in \Gamma$ ملدا اے، جیویں چاہیدا سی۔
 
-ہُن اوہ صورت ویکھو جتھے $!B \in \Gamma$۔ فیر $\Gamma \Proves !B$ تے \tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}} مطابق
+ہُن اوہ صورت ویکھو جتھے $!B \in \Gamma$۔ فیر $\Gamma \Proves !B$ تے \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}} مطابق
 $\Gamma \Proves !A \lif !B$۔ \olref{prop:mcs-prov-in} مطابق $(!A \lif
 !B) \in \Gamma$۔}}
 \end{enumerate}
