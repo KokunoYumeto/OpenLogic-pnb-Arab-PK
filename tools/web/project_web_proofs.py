@@ -468,6 +468,12 @@ def main():
         cursor = end.end()
     segments.append(text[cursor:])
     projected = regularize_tables("".join(segments))
+    # New maxwidth source can wrap DisplayProof in inline math. Once the tree
+    # is a semantic HTML slot, its empty TeX math wrapper must go with it.
+    projected, proof_math_wrappers = re.subn(
+        r"(?<!\\)\$\s*(\\hypertarget\{proof-tree-\d+\}\{\})\s*(?<!\\)\$",
+        lambda match: "\n\n" + match[1] + "\n\n", projected,
+    )
     projected = re.sub(r"\\(begin|end)\{sidewaysfigure\}", r"\\\1{figure}", projected)
     projected = project_nested_proof_tables(projected, root)
     projected = projected.encode("utf8")
@@ -477,6 +483,7 @@ def main():
         "sha256": sha256(projected).hexdigest(), "containers": len(records),
         "trees": sum(r["trees"] for r in records), "nodes": sum(r["nodes"] for r in records),
         "labels": sum(r["labels"] for r in records), "failures": failures,
+        "proof_math_wrappers_removed": proof_math_wrappers,
         "mixed_displays_deferred": deferred, "records": records,
     }
     (root / "WEB-PROOF-PROJECTION.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf8")

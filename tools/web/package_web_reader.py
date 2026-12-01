@@ -16,7 +16,10 @@ from web_modal_symbols import materialize_modal_symbols
 
 
 TITLE = "اوپن لاجک متن — پنجابی شاہ مکھی"
-ATTRIBUTION = "ایہ اوپن لاجک پروجیکٹ دے اوپن لاجک متن دا اے آئی نال کیتا گیا پنجابی شاہ مکھی ترجمہ اے۔ ریاضی دیاں کجھ اصطلاحاں ہجے عارضی نیں۔"
+ATTRIBUTION = "ایہ اوپن لاجک پروجیکٹ دے اوپن لاجک متن دا اے آئی دا تیار کیتا پنجابی شاہ مکھی ترجمہ اے۔ ریاضی دیاں کجھ اصطلاحاں ہجے عارضی نیں۔"
+UPDATE_NOTE = "30 نومبر 2026 دیاں انگریزی تبدیلیاں پنجابی متن وچ لیاؤنا — GPT-6.0 Astra (OpenAI), ChatGPT Pro؛ جوڑنا تے جانچ — Claude Opus 5.5 (Anthropic), effort max۔"
+UPDATE_SCOPE = "ایہ تازہ متن انگریزی ماخذ دیاں 2e19d095 تک دیاں تبدیلیاں تے اصل پروجیکٹ نوں پیش کیتیاں 154 اصلاحاں شامل کردا اے۔"
+REBUILD_NOTE = "ایہ EPUB تے HTML دوبارہ اے آئی نے تیار کیتے — GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode؛ کوشش دی سطح رن ٹائم وچ ظاہر نہیں کیتی گئی۔"
 LINKS = (
     ("اوپن لاجک پروجیکٹ", "https://openlogicproject.org/people/"),
     ("انگریزی ماخذ", "https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0"),
@@ -103,7 +106,7 @@ def main():
     description = " ".join(
         f"{credit['role']} — {credit['model']}۔" for credit in credits
     )
-    add(head, "meta", name="description", content=f"{ATTRIBUTION} {description}")
+    add(head, "meta", name="description", content=f"{ATTRIBUTION} {description} {UPDATE_NOTE} {UPDATE_SCOPE} {REBUILD_NOTE}")
     add(head, "link", rel="stylesheet", href="open-logic-pnb.css")
     for old in head.xpath("./style"):
         head.remove(old)
@@ -114,6 +117,8 @@ def main():
     for credit in credits:
         item = add(credit_list, "li", credit["role"] + " — ")
         add(item, "bdi", credit["model"], lang="en", dir="ltr").tail = "۔"
+    for note in (UPDATE_NOTE, UPDATE_SCOPE, REBUILD_NOTE):
+        add(header, "p", note)
     provenance = add(header, "ul")
     for label, url in LINKS:
         add(add(provenance, "li"), "a", label, href=url)
@@ -156,6 +161,10 @@ def main():
     fallbacks = doc.xpath("//span[@class='math inline' or @class='math display']")
     if fallbacks:
         raise ValueError(f"MathML rendering has {len(fallbacks)} fallbacks.")
+    visible = " ".join(doc.xpath("//text()[not(ancestor::annotation or ancestor::style or ancestor::script)]"))
+    raw_tex = sorted(set(re.findall(r"\\[A-Za-z@]+", visible)))
+    if raw_tex or doc.xpath("//merror"):
+        raise ValueError(f"Visible raw TeX or MathML error: {raw_tex}")
     out = etree.tostring(doc, encoding="utf-8", method="html", doctype="<!DOCTYPE html>")
     name = "open-logic-pnb.html" if args.diagram_assets else "open-logic-pnb-diagnostic.html"
     (root / name).write_bytes(out)
@@ -163,7 +172,7 @@ def main():
               "internal_links": len(links), "unique_anchors": len(all_ids), "mathml_elements": len(doc.xpath("//math")),
               "godel_delimiters": godel_delimiters,
               "modal_symbols": modal_symbols,
-              "math_fallbacks": len(fallbacks), "diagram_slots": len(diagrams),
+              "math_fallbacks": len(fallbacks), "visible_raw_tex": raw_tex, "diagram_slots": len(diagrams),
               "diagram_assets_embedded": len(diagrams) if args.diagram_assets else 0}
     (root / "WEB-READER-PACKAGE.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf8")
     print(record)

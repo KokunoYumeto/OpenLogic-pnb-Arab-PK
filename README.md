@@ -6,13 +6,15 @@
 
 **30 نومبر 2026 دا نواں ایڈیشن (v0.4.0):** انگریزی ماخذ دیاں ترجمے مگروں دیاں تبدیلیاں پنجابی متن وچ لیاندیاں گئیاں نیں: اوپن لاجک پروجیکٹ دیاں [2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) تک دیاں تبدیلیاں (24 نومبر 2026)، تے ایس مجموعے دے ترجمیاں ولوں لبھیاں غلطیاں توں بنیاں 154 انگریزی درستیاں جیہڑیاں 29 نومبر 2026 نوں پیش کیتیاں گئیاں (پُل ریکوئسٹ [451](https://github.com/OpenLogicProject/OpenLogic/pull/451)–[460](https://github.com/OpenLogicProject/OpenLogic/pull/460))؛ 435 اکائیاں بدلیاں۔ تبدیلیاں لیاؤن والا: GPT-6.0 Astra (OpenAI)، ChatGPT Pro موڈ؛ جوڑنا، بنانا تے جانچ: Claude Opus 5.5 (Anthropic)، effort max۔ پورا ریکارڈ: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md)۔ EPUB تے HTML حالے v0.3.1 دا متن رکھدے نیں۔ v0.4.1 انگریزی متن دیاں چھ پرانیاں غلطیاں، جیہڑیاں پنجابی متن وچ وی سن، پنجابی وچ وی درست کردا اے ([ویروا](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv))۔
 
+**v0.4.2 (1 دسمبر 2026):** EPUB تے HTML ہُن v0.4.1 دے متن اُتے نیں ([ریکارڈ](evidence/epub-20261201/README.md))؛ PDF تے LaTeX فائلاں نہیں بدلیاں۔
+
 - [نستعلیق PDF](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.1/01-open-logic-pnb-nastaliq.pdf)
 - [نستعلیق دی پوری LaTeX فائل](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.1/02-open-logic-pnb-nastaliq.tex)
 - [مکمل تدوین جوگ ماخذ تے بناؤن دا سامان](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.1/03-open-logic-pnb-reader-sources.zip)
 - [نسخ PDF](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.1/04-open-logic-pnb-naskh.pdf)
 - [نسخ دی پوری LaTeX فائل](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.1/05-open-logic-pnb-naskh.tex)
-- [EPUB](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.3.1/06-open-logic-pnb.epub) (v0.3.1 دا متن)
-- [HTML تے اوہدے نال دے وسائل](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.3.1/07-open-logic-pnb-html.zip) (v0.3.1 دا متن)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.2/06-open-logic-pnb.epub)
+- [HTML تے اوہدے نال دے وسائل](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/download/v0.4.2/07-open-logic-pnb-html.zip)
 
 ## ماخذ تے کریڈٹ
 

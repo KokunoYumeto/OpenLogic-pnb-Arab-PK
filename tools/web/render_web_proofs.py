@@ -11,6 +11,7 @@ import subprocess
 from lxml import etree, html
 
 from expand_web_math import Expander, parse_macros
+from project_web_tags import argument
 
 
 PROOF_ID = re.compile(r"\\hypertarget\{(proof-tree-\d+)\}\{\}")
@@ -42,6 +43,15 @@ class ProofMath:
         return slot
 
     def fill(self, elem, value):
+        # A text cell may itself contain inline math; preserve that mixed content
+        # rather than leaking the outer \text macro into visible prose.
+        if value.startswith(r"\text{"):
+            content, stop = argument(value, len(r"\text"))
+            if not value[stop:].strip() and SPLIT_MATH.search(content):
+                value = content
+                if re.search(r"[\u0600-\u06ff]", content):
+                    elem.set("lang", "pnb-Arab-PK")
+                    elem.set("dir", "rtl")
         pieces = SPLIT_MATH.split(value)
         if len(pieces) == 1:
             pieces = ["", value, ""] if "\\" in value else pieces

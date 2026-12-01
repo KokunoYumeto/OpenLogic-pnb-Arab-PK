@@ -104,6 +104,15 @@ def main():
 \tikzset{every initial by arrow/.append style={font=\pnbDiagramArabic}}
 """
     for i, diagram in enumerate(figures):
+        # The new equivalence-class label in diagram 45 meets the w4 loop at
+        # the old print spacing. Widen only its two horizontal placements.
+        # All text, nodes and edges remain the fixed translated source.
+        if rows[i]["id"] == "diagram-45":
+            expected = "06911b165c1801a36a8678ea26ab1662c323832dbbfe127fadde753d035e5c25"
+            if rows[i]["sha256"] != expected or diagram.count("right=of w1") != 2:
+                raise ValueError("Diagram 45 spacing adapter requires the pinned 30 November source")
+            diagram = diagram.replace("right=of w1", "right=3cm of w1").replace("yshift=1.5cm", "yshift=2.2cm").replace("yshift=-1.5cm", "yshift=-2.2cm")
+            rows[i]["render_layout_adapter"] = "two horizontal gaps: 3cm; symmetric vertical shifts: +/-2.2cm"
         diagram = re.sub(r"(?<=\[)initial(?=\s*[,\]])", r"initial,initial text={\\pnbDiagramStart}", diagram)
         # TikZ coordinates are left-to-right; retain Shahmukhi direction inside its label.
         if re.search(r"[\u0600-\u06ff]", diagram):
@@ -113,9 +122,11 @@ def main():
             diagram = diagram.replace(label, r"{\beginR\pnbDiagramArabic " + label + r"\endR}")
         if i:
             tex += "\n\\clearpage\n"
+        rows[i]["render_sha256"] = sha256(diagram.encode("utf8")).hexdigest()
         tex += "\n\\null\\vfill\\begin{center}\n" + diagram + "\n\\end{center}\\vfill\\null\n"
     tex += "\n\\end{document}\n"
     (root / "web-diagrams.tex").write_bytes(tex.encode("utf8"))
+    (root / "WEB-FIGURE-PROJECTION.json").write_text(json.dumps(data, indent=2) + "\n", encoding="utf8")
     print({k: v for k, v in data.items() if k != "figures_by_order"})
 
 

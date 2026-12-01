@@ -1,0 +1,32 @@
+edition	file	check	result	detail
+pnb	06-open-logic-pnb.epub;07-open-logic-pnb-html.zip	1 fixed text inputs	PASS	PNB-C001: All 724 translation/style/master input files byte-identical to attachment; no translated source changed.
+pnb	06-open-logic-pnb.epub;07-open-logic-pnb-html.zip	1 current bibliography	PASS	PNB-C002: Bibliography uses the changed attached source, SHA-256 7123e60c0c35c6aea9c42a16f9dc9bf0b6d10ee530dae77f47c36312341d3f30; edition citation validator resolves all 191 citations and 131 referenced entries.
+pnb	07-open-logic-pnb-html.zip	2 units and order	PASS	PNB-C003: 718 textual units exactly in attached master order; 4 alternative assembly drivers are indexed at their established topics (inventory 722).
+pnb	07-open-logic-pnb-html.zip	2 alternate driver OLP-0646	PASS	PNB-C004: Existing in-topic index names syntax-and-semantics.tex; no duplicated import bodies.
+pnb	07-open-logic-pnb-html.zip	2 alternate driver OLP-0719	PASS	PNB-C005: Existing in-topic index names relations.tex; no duplicated import bodies.
+pnb	07-open-logic-pnb-html.zip	2 alternate driver OLP-0720	PASS	PNB-C006: Existing in-topic index names sets-functions-relations.tex; no duplicated import bodies.
+pnb	07-open-logic-pnb-html.zip	2 alternate driver OLP-0722	PASS	PNB-C007: Existing in-topic index names size-of-sets.tex; no duplicated import bodies.
+pnb	07-open-logic-pnb-html.zip	1 semantic conservation	PASS	PNB-C008: All 718 unit intervals independently checked: 1149795 Punjabi characters in order and 38331 ordinary-body formula annotations retained; proof/tableau additions checked separately.
+pnb	07-open-logic-pnb-html.zip	1 footnote conservation	PASS	PNB-C009: All 64 footnotes checked against AST, including 68 mathematical formulas.
+pnb	07-open-logic-pnb-html.zip	3 no visible raw LaTeX	PASS	PNB-C010: Visible-command scan={}; no MathML errors or fallback spans.
+pnb	07-open-logic-pnb-html.zip	3 proof and tableau formulas	PASS	PNB-C011: Edition proof renderer verified 663 containers, 62 tableaux, 9 nested tables, 4531 formula occurrences, zero fallbacks and each placement exactly once.
+pnb	07-open-logic-pnb-html.zip	4 internal links	PASS	PNB-C012: 2144 internal links resolve; 4498 unique anchors, no duplicates.
+pnb	07-open-logic-pnb-html.zip	4 navigation	PASS	PNB-C013: Navigation lists all 99 part/chapter headings in order.
+pnb	07-open-logic-pnb-html.zip	5 title and credits	PASS	PNB-C014: Existing three translation model/effort credits, OLP authors link and CC BY 4.0 retained; exact 30 November master credit sentence, source revision, 154 corrections, and current AI-built credit included.
+pnb	07-open-logic-pnb-html.zip	4 packaged resource integrity	PASS	PNB-C015: HTML ZIP CRCs pass; 76 required HTML/CSS/font/SVG resources exist with bytes identical to the audited working reader.
+pnb	06-open-logic-pnb.epub	2 units and order	PASS	PNB-C016: All 718 body units in master order across 103 spine documents; alternate drivers remain topic indexes.
+pnb	06-open-logic-pnb.epub	3 MathML and SVG	PASS	PNB-C017: 42930 MathML formulas exactly equal HTML total; 70 original-edition SVG diagrams.
+pnb	06-open-logic-pnb.epub	4 links and navigation	PASS	PNB-C018: All href/src destinations and fragment IDs resolve; navigation includes 99 part/chapter headings plus front, notes, bibliography and font licenses.
+pnb	06-open-logic-pnb.epub	5 title and credits	PASS	PNB-C019: EPUB front contains all verified HTML title/credit content.
+pnb	06-open-logic-pnb.epub	8 fixed timestamp	PASS	PNB-C020: All ZIP timestamps and OPF modified time fixed to 2026-11-30T00:00:00Z.
+pnb	06-open-logic-pnb.epub	6 EPUBCheck 5.3.0	PASS	PNB-C021: EPUBCheck 5.3.0: fatal=0, error=0, warning=0.
+pnb	06-open-logic-pnb.epub	7 edition validators	PASS	PNB-C022: All ordered steps of build_cumulative_web.ps1 retained in Python port, including its structure, math, bibliography, proof-placement, diagram, link and archive validators; all returned zero.
+pnb	06-open-logic-pnb.epub	8 second complete rebuild	PASS	PNB-C023: Two complete fresh builds including independent TeX rendering: build1=2d10145be03d811a535775044c27647feeecd918bfec0b52738c654c21b16bd7; build2=2d10145be03d811a535775044c27647feeecd918bfec0b52738c654c21b16bd7.
+pnb	07-open-logic-pnb-html.zip	8 second complete rebuild	PASS	PNB-C024: Two complete fresh builds including independent TeX rendering: build1=4b3d226bc126cb849cb05743d4f6d91f6b3ac7f6a5e182587e37c51a5afdd8dc; build2=4b3d226bc126cb849cb05743d4f6d91f6b3ac7f6a5e182587e37c51a5afdd8dc.
+pnb	reader-diagrams/	3 verified SVG set	PASS	PNB-C025: All 70 source fingerprints and new SVG SHA-256 values verified; vector-only SVGs independently parsed by exporter.
+pnb	reader-diagrams/	8 regenerated SVG byte identity	PASS	PNB-C026: Second fresh XeLaTeX render/export produced identical diagram manifest and all 70 identical SVG files.
+pnb	06-open-logic-pnb.epub;07-open-logic-pnb-html.zip	1 changed source lineage	PASS	PNB-C027: 434 patched units; all after-hunks present in exact source bytes; added visible lines retained in master after documented inherited assembly normalization. Unmatched units=0.
+pnb	TOOL_CHANGES.patch	7 patch portability	PASS	PNB-T001: Delivered patch applies cleanly to exact attached tree; all six changed and two new scripts match the tools used byte-for-byte.
+pnb	reader-diagrams/diagram-assets/diagram-44.svg	3 visual diagram check	PASS	PNB-V-diagram-44: World nodes, valuation labels and reflexive arrows legible and uncropped.
+pnb	reader-diagrams/diagram-assets/diagram-45.svg	3 visual diagram check	PASS	PNB-V-diagram-45: New equivalence-class label retained; widened horizontal and vertical node spacing separates it, the satisfaction labels, and the lower reflexive loop. All four world nodes and original directed edges retained.
+pnb	reader-diagrams/diagram-assets/diagram-66.svg	3 visual diagram check	PASS	PNB-V-diagram-66: Absolute-value graph, tick values and axes retained, legible and uncropped.

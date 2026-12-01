@@ -192,7 +192,7 @@ def opf_package(documents, resources, book_id, modified, description):
 
 
 def zip_entry(archive, name, data, method=ZIP_DEFLATED):
-    entry = ZipInfo(name, (2026, 11, 13, 0, 0, 0))
+    entry = ZipInfo(name, (2026, 11, 30, 0, 0, 0))
     entry.create_system = 3
     entry.external_attr = 0o100644 << 16
     archive.writestr(entry, data, compress_type=method, compresslevel=9)
@@ -272,7 +272,7 @@ def main():
     source_hash = sha256(source_bytes).hexdigest()
     book_id = "urn:uuid:" + str(uuid5(NAMESPACE_URL, f"openlogic-pnb-Arab-PK:{SOURCE_REVISION}:{source_hash}"))
     description = tree.find("./head/meta[@name='description']").get("content")
-    package = opf_package(documents, resources, book_id, "2026-11-13T00:00:00Z", description)
+    package = opf_package(documents, resources, book_id, "2026-11-30T00:00:00Z", description)
     container = etree.Element(tag(OCF, "container"), nsmap={None: OCF}, version="1.0")
     add(add(container, OCF, "rootfiles"), OCF, "rootfile",
         **{"full-path": "EPUB/package.opf", "media-type": "application/oebps-package+xml"})

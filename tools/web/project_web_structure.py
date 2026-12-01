@@ -208,6 +208,9 @@ class Structure:
                 else:
                     self.units.append((m["unit"], self.file_id, self.current))
                 result.append(m[0])
+                # Keep explicit unit boundaries through Pandoc and EPUB splitting.
+                key = m["unit"] + ("-end" if m["close"] else "")
+                result.append("\n\\hypertarget{" + key + "}{}\n")
             elif m["protected"]:
                 end = rf"\end{{{m['protected']}}}"
                 cursor = text.index(end, cursor) + len(end)
@@ -251,6 +254,10 @@ class Structure:
         return targets + opening + rendered + closing
 
     def environment(self, text, cursor, boundary, env):
+        # maxwidth is print layout only; unwrap before proof/tableau/display stages.
+        if env == "maxwidth":
+            self.counts[f"layout_unwrapped:{boundary}:maxwidth"] += 1
+            return "\n", cursor
         if env not in STATEMENTS and env not in CONTEXTUAL_ENVS and env not in CAPTIONS:
             return rf"\{boundary}{{{env}}}", cursor
         if boundary == "end":

@@ -1,4 +1,5 @@
 {
+  "pdf_sha256": "f82ac82557540fdd6e90736b438f5c31ac436783dedd028ccf22d5540fae8e67",
   "vector_svgs": 70,
   "artifacts": [
     {
@@ -154,8 +155,8 @@
     {
       "id": "diagram-26",
       "source_sha256": "f154b16dc94f735dce95eeb70238ac52999714824ab0beb1c75bc8f89aab50d2",
-      "sha256": "58e470acdcee6920be1974fc719d12f5497e193dd4f3f30109d0872334eeae8f",
-      "bytes": 37454
+      "sha256": "9ec348016905cd0451ae24a5984dff07c15358f5a8e04447207507379654b279",
+      "bytes": 37467
     },
     {
       "id": "diagram-27",
@@ -261,15 +262,15 @@
     },
     {
       "id": "diagram-44",
-      "source_sha256": "2eadd5301014eec509c00787be8e79cacf6cb25538d255affedf00944fd1e5a2",
-      "sha256": "d5907eba0d479cc4588e0662eab10febda247b365e850a2e896e89bb1b91b065",
-      "bytes": 23021
+      "source_sha256": "2dd199dd82834c89fc566dc564169138a7f610c8b54c9a2b3a9a4a0b8460e0ec",
+      "sha256": "f6dbab0c3630a0f47894aaee1cc19ee9755126467ec3eb1e0d03dfb0e495f404",
+      "bytes": 23799
     },
     {
       "id": "diagram-45",
-      "source_sha256": "fd101c981887b9e85e092ca5047d52ef65b1c4e5c4d555b502490718412b50fc",
-      "sha256": "c20aac5762e55b13e5b25de8130987954e54b82dfcb829676db68bd9d57678e3",
-      "bytes": 24459
+      "source_sha256": "06911b165c1801a36a8678ea26ab1662c323832dbbfe127fadde753d035e5c25",
+      "sha256": "442254481f5b0c4297dc3f3790443a928da8d3c664144fcaa511998b18ba0d48",
+      "bytes": 25211
     },
     {
       "id": "diagram-46",
@@ -393,9 +394,9 @@
     },
     {
       "id": "diagram-66",
-      "source_sha256": "3eb2ee1a538a45fab79f66d81edc1284565f39ac0f1895527fe595c82915aa91",
-      "sha256": "706557b17c2ba5a5dda2de1ec35ebb9915ea82b5fcee3e5e9954408e7ef3ac9a",
-      "bytes": 7995
+      "source_sha256": "de5707495bfe0cd131aeb54b5c4e606981832388f938a89bd59076c9416e0595",
+      "sha256": "2d47f4e052e8d7d1428eb63e07f925add41ce76d8a491ffb4746929d64801987",
+      "bytes": 7687
     },
     {
       "id": "diagram-67",
