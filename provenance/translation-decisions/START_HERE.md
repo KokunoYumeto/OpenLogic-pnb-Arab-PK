@@ -10,6 +10,6 @@ The durable `TERMINOLOGY_REVIEW_LOG.jsonl` remains the reversible source record.
 
 Edition policy: Pakistan Punjabi in Shahmukhi is the present semantic edition; Naskh and Nastaliq are display profiles. A future Indian Punjabi Gurmukhi edition requires its own semantic review, canon and terminology decisions and must not be produced by blind script conversion. International mathematical notation is retained in explicit LTR islands inside RTL prose.
 
-The immutable v0.1.0 Sets release and its Zenodo record are not rewritten. The current-main source and decision surfaces may advance independently; a later binary release on the existing Zenodo lineage requires an explicitly accepted reader scope.
+The immutable v0.1.0 Sets release is not rewritten. The current-main source and decision surfaces may advance independently; a later binary release requires an explicitly accepted reader scope.
 
 Shared contract: OpenLogic translation-decision schema at commit `811091d54be4989918864732073279a588340e6f`, 10,787 bytes, SHA-256 `50e7fa407b62c711f92f8b93be591d3b4a6e1c4adb1386c398bb5f76844d9f90`.

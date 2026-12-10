@@ -7,7 +7,7 @@ This notice supersedes semantic-acceptance claims for the existing Punjabi Shahm
 ## What remains historical
 
 - Commit `6c4b2f319903b3ec36af7841b108bfc74ebadf58` contains 74 source-aligned translated units and remains a provenance-verifiable historical draft.
-- GitHub release v0.1.0 and Zenodo record `10.5281/zenodo.22308437` remain immutable and publicly available. Their bytes, layout history, source identity, and prior receipts are preserved.
+- GitHub release v0.1.0 remains immutable and publicly available. Its bytes, layout history, source identity, and prior receipts are preserved.
 - Prior structural, formula, identifier, reference, Unicode, reverse-paraphrase, and visual checks remain evidence for exactly what they tested. They do not establish specialist Shahmukhi terminology or current semantic acceptance.
 
 ## Why acceptance changed
