@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Linux port of tools/web/build_cumulative_web.ps1, with deterministic packages.
 
-GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode; effort not exposed by runtime.
+GPT-6 Astra (ChatGPT Pro mode).
 The assembly is the attached 30 November Punjabi tree, with TOOL_CHANGES.patch.
 """
 import argparse

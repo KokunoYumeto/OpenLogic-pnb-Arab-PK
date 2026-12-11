@@ -1,0 +1,456 @@
+{
+  "edition": "pnb",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "evidence/sync-20261130/TERMS_USED.tsv",
+      "sha256": "f2eaa0935373738011f37eff753aecd5eb4661fe948b58646246f21b4d9099d5",
+      "bytes": 102824,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 37,
+      "term_records": 37,
+      "new_rows": 37,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "output/release-v0.1.0/TERMINOLOGY_REVIEW_LOG-v0.1.0.jsonl",
+      "sha256": "902b8157f926ce3d448acc5778504c3e080d78183fa3bb6a84dfbd8054945568",
+      "bytes": 481248,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 30,
+      "term_records": 23,
+      "new_rows": 23,
+      "identifier_joins": 0,
+      "non_term_records": [
+        {
+          "record": 24,
+          "id": "REVIEW-SOURCE-ID-NAME",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "ed204a99a9e338b7281c289a59b9e673027ae3f9cb64ac7205f27817df795d9a",
+          "treatment_sha256": "4a223f46f59f99b7ae363e692857ccb0a52523604e23fc98a18e284113c9088b",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 25,
+          "id": "REVIEW-PREFIX-SMALL-ALPHABET",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "c7f73329a3821fc9dd44780735b20070c84a6e167d570c471440c637f15664de",
+          "treatment_sha256": "45e6b9bf03f3ec11711bdcc9bc1145a412c9144d1cadd488d4fd945ecd5aa0a6",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 26,
+          "id": "REVIEW-BRANCH-CARRIER-X",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "45b507a6fe4df5b68e59762f1d57f606e6277cb8ba6048b29d2454dabadf2f91",
+          "treatment_sha256": "975b272b86d48c896cbde6733e58beeed8ac58413411c5c0137d3f216bfea688",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 27,
+          "id": "REVIEW-EMPTY-SUBTREE",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "84c539f708cfc91f4f68109e7249bcd9a1cec6eaee726900720a5148da4b2337",
+          "treatment_sha256": "a9cf5503168adf3e644f176857bc0e8d0eb8b1d19e4183215df467ecedaa5a90",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 28,
+          "id": "REVIEW-LOCAL-R-PLUS",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "e5fb6d5aeffddd4d4f34bf2c1e98fedcd8c275adf53bf12b30bde8cb5e9fc14c",
+          "treatment_sha256": "2a3c3c1dd8a16f88e41186ede08073a21ea7c51a81996089ffdc42abebf7e591",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 29,
+          "id": "REVIEW-OLFUN-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "a626a4a9c4a0f03297ed028db1291e6446695d77b9102e25865cae84a81cf801",
+          "treatment_sha256": "638c1c08f01eb3493555c2a29eefe3a922462c972800b7c94619c73ccb92fcc2",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 30,
+          "id": "REVIEW-OLFUN-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "f944e3bacbc3fd3abca702af6bbef031a24c96eac768fd8d3834ef34276b748c",
+          "treatment_sha256": "4e9eca9da016c6ac3b5b3205c24c015cd3335f803594f2029e870a753d03a8cb",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        }
+      ],
+      "records_without_pair": []
+    },
+    {
+      "path": "provenance/TERMINOLOGY_REVIEW_LOG.jsonl",
+      "sha256": "807af49e8dde5cc6550ef0f4bf9b2fffdd031bf3ae6ef66db1efd6980fe3e2c1",
+      "bytes": 3622950,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 173,
+      "term_records": 130,
+      "new_rows": 119,
+      "identifier_joins": 0,
+      "non_term_records": [
+        {
+          "record": 131,
+          "id": "REVIEW-SOURCE-ID-NAME",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "ed204a99a9e338b7281c289a59b9e673027ae3f9cb64ac7205f27817df795d9a",
+          "treatment_sha256": "4a223f46f59f99b7ae363e692857ccb0a52523604e23fc98a18e284113c9088b",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 132,
+          "id": "REVIEW-PREFIX-SMALL-ALPHABET",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "c7f73329a3821fc9dd44780735b20070c84a6e167d570c471440c637f15664de",
+          "treatment_sha256": "45e6b9bf03f3ec11711bdcc9bc1145a412c9144d1cadd488d4fd945ecd5aa0a6",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 133,
+          "id": "REVIEW-BRANCH-CARRIER-X",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "45b507a6fe4df5b68e59762f1d57f606e6277cb8ba6048b29d2454dabadf2f91",
+          "treatment_sha256": "975b272b86d48c896cbde6733e58beeed8ac58413411c5c0137d3f216bfea688",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 134,
+          "id": "REVIEW-EMPTY-SUBTREE",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "84c539f708cfc91f4f68109e7249bcd9a1cec6eaee726900720a5148da4b2337",
+          "treatment_sha256": "a9cf5503168adf3e644f176857bc0e8d0eb8b1d19e4183215df467ecedaa5a90",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 135,
+          "id": "REVIEW-LOCAL-R-PLUS",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "e5fb6d5aeffddd4d4f34bf2c1e98fedcd8c275adf53bf12b30bde8cb5e9fc14c",
+          "treatment_sha256": "2a3c3c1dd8a16f88e41186ede08073a21ea7c51a81996089ffdc42abebf7e591",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 136,
+          "id": "REVIEW-OLFUN-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "d14b252cfa1bbd42d0e2143570c87da30ecc1c4c0aaf0b72e7e594ad14d3bedd",
+          "treatment_sha256": "a465dbf89515e6116cd177d3421d8da59c590c380a4d31dab049222bccfa5f82",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 137,
+          "id": "REVIEW-OLFUN-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "a626a4a9c4a0f03297ed028db1291e6446695d77b9102e25865cae84a81cf801",
+          "treatment_sha256": "638c1c08f01eb3493555c2a29eefe3a922462c972800b7c94619c73ccb92fcc2",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 138,
+          "id": "REVIEW-OLFUN-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "f944e3bacbc3fd3abca702af6bbef031a24c96eac768fd8d3834ef34276b748c",
+          "treatment_sha256": "4e9eca9da016c6ac3b5b3205c24c015cd3335f803594f2029e870a753d03a8cb",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 139,
+          "id": "REVIEW-OLFUN-004",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "b9e2f3827986ed4a90d2293df29fb2026c84c173eed54dcad3a7afa296bdb758",
+          "treatment_sha256": "d7f68c294f1b667fee99c12d7585786281044f791bcfd32fb55303ac6e4d7366",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 140,
+          "id": "REVIEW-OLFUN-005",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "780d1aabbf7caba24ef8ff257782b691adce918042cf514537f34532a30446ee",
+          "treatment_sha256": "a3ddb2c8729a86c0103f285b4e831dd1da419053e4e341ac0283864aad2460f5",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 141,
+          "id": "REVIEW-ENUM-FINITE-ENDPOINT",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "99b4020ee57e6addf9ee5b1edcdf8c5dbb17edecb15007bdbe5ccbbcd406ca03",
+          "treatment_sha256": "d18d2cf5c681fbc698bc049a6cb76a3cea2b6076a29ec0dde6b9c9de33a53fe4",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 142,
+          "id": "REVIEW-PNBSIZ-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "4b3967bf0b6b30630332d10365ada50b25aa9be6661403660be835636f557496",
+          "treatment_sha256": "5e2218d2cfa4121d7f33b187871a282db188d95d1ec1d35cfab6911e01fd308e",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 143,
+          "id": "REVIEW-OLSIZ-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "040baa5ef66c282b5c9fb6cbf47c09433b21677aef412101bb2f4c5b996172fe",
+          "treatment_sha256": "4615b2c46bfba8ea0a77c874dc620135a0db1a35a10d1c7a0a164f9f8c6b15ed",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 144,
+          "id": "REVIEW-OLSIZ-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "b8e1ebba0c109437cd661041dec1b722ace9fbd63fa4e3d185679db03657de11",
+          "treatment_sha256": "18b51b8b46a8efe72a2785d458a49dc6f057d35abcf67fbc1facf7c824c1d716",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 145,
+          "id": "REVIEW-PNBSIZ-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "82f005c8d425def4a73773d84c5e669b1d91a1a9332cf481c8aae2646f7fbb59",
+          "treatment_sha256": "730cc27c0b5376f155020df2560cb50f88dd4ec6e0d9a5ecc7bb2603e665788d",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 146,
+          "id": "REVIEW-OLSIZ-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "480779dd065c6b8334f830083a8dbc27ae5690bc8cc6464a849c5a505d00b3a2",
+          "treatment_sha256": "b6ffbf0e1c785f12b0d952225057b0df35f19bcc62e677844af5c32d5cd07bb3",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 147,
+          "id": "REVIEW-OLSIZ-004",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "c73f8a97b7a5d009f45adac59f9bd4886ea1f4b4dbf8f2164e475e0021bc19f1",
+          "treatment_sha256": "7af5f606354c8d831bb62d14fe6cd2433ebea4f7347889ec532bd24983be2094",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 148,
+          "id": "REVIEW-OLSIZ-005",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "3e22d0009d8ad1344a934ce4b569d2d05af52f79daa5c03528163c38c57e51c4",
+          "treatment_sha256": "000336c97830b9cb6476db260fcf40a9a52fbad23be249cac22e03ec285384b9",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 149,
+          "id": "REVIEW-OLSIZ-006",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "ffb85b98c6cd06eb8f90cc58c9496e4a3c91f5c84d34277ebf4eebd5fdc0f536",
+          "treatment_sha256": "94be61fd911a9873e9abfe5864d5c49121cea63b3c3698e600dfc3f37fb1545f",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 150,
+          "id": "REVIEW-OLSIZ-007",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "271f607e86d59972064a4c25dc8d27e55716526dd477ee0eea7843c5a08ffdd2",
+          "treatment_sha256": "635997ce2c38f97a5feb30d6dac4dc5fe8ebe45f16c819f033174494cc9fd62d",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 151,
+          "id": "REVIEW-PNBSIZ-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "5851c363bc77687d7567e3a79f2ba3210071ae034ce367b1ddf4796139e3d3a1",
+          "treatment_sha256": "619c3e2b15485124793dc9b69273a45bb50aa6879850f5c64bf7f80f85aea6f4",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 152,
+          "id": "REVIEW-OLSIZ-008",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "dcafd237297f64700346c6daf75859f0c8cce119e574c5b5864632234759d6a8",
+          "treatment_sha256": "6c97868cc3a44abc72e907c3de593ec371b30c97ef2f44c4ef77466bccfb1c1b",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 153,
+          "id": "REVIEW-OLSIZ-009",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "0ae31a621e18e0ab8b42b0c4608c59c4c25216c24d2ec333bbd4a6590e61af49",
+          "treatment_sha256": "bd285d23c13383dd18757f79b801298f6c726d69d3004f45ebad85746bdcff8f",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 154,
+          "id": "REVIEW-OLSIZ-010",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "6385579e83cdc77ea1662dc13ba6a56b41dec158b1d6d6d0e380c4000a8e33c6",
+          "treatment_sha256": "19c225088374672773be931c092135a7321c51e68121b2a69251773251cfed93",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 155,
+          "id": "REVIEW-PNBARI-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "059af26f425a6023931cae61fd5de4cbfa67c1665ab73e8105b24d7060005f34",
+          "treatment_sha256": "c2b984b0808afe52a7cef26176155b67fe2923435e93241109bbfcf51e191cc7",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 156,
+          "id": "REVIEW-PNBARI-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "bff3d134b62f02472dd1b98aba249091c8a2561cac68b0331d6d84ea494493c6",
+          "treatment_sha256": "78f0e367a40dd92ae6684f1e7612e94054d966f59536206672946d5a1700af67",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 157,
+          "id": "REVIEW-PNBARI-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "9285e90c5e62c105527ee103189ed49c03c34f2b86c89788d7fd542f2b97af63",
+          "treatment_sha256": "1d0660b7b0fdc30e043b7fca45c67599e0590b9e390cce3d0bea24193af347ed",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 158,
+          "id": "REVIEW-PNBARI-004",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "5018db1c004fe890b83c5a40e70a6a9c93daaeaedeb2550181d5fd1a9d475402",
+          "treatment_sha256": "d8996487e753427b3c9bd6858668a3e7a18c5ea905db107547dd259a7f38ae2c",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 159,
+          "id": "REVIEW-PNBARI-005",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "57bcb20b66c0dc279dc54f065c787418094a83ab03989efca4cfda92c9a84137",
+          "treatment_sha256": "3de8ded3a76490be88268f495257ffb5e776b5b51865d744234521ba62e2c7bc",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 160,
+          "id": "REVIEW-PNBARI-006",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "88c5578756c812a7af7e3c0a51be0285b9f67067596bf0175d796f566fbf7401",
+          "treatment_sha256": "093ebe534f900a395c80b06c9046065aa5e168ffd30e28d2720692310d1a3cba",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 161,
+          "id": "REVIEW-PNBARI-007",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "f678cdb8927ef1fdb8456a935691fcbefe1bec3327ec0bfe9dacd81debad3f85",
+          "treatment_sha256": "2685436795ae2c72b7106faa9e6fe0974989d28dba24daf1bcc68d5323a3e9c3",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 162,
+          "id": "REVIEW-PNBARI-008",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "48ccd34863f2a7a2869e72855f6d06970f9d0d49acbd9e512e32b231b280dbaf",
+          "treatment_sha256": "bd2db09dda28bba35222c9714ac73a2906d2303bc4b2647b303209b41c177743",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 163,
+          "id": "REVIEW-PNBARI-009",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "9cd526044f6343a7710fb269f5119b3eccc8cff54c6dc0ca9212aa146ce0ecdf",
+          "treatment_sha256": "fa1df58e6a6d87b04cf8d46a2cb6200dfa4355d81bd6a6b52859eb26f4bd7484",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 164,
+          "id": "REVIEW-PNBARI-010",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "c2406c0db879b9ac85b17e1af26412af3c5795cc386a65dae12d57fddc055a67",
+          "treatment_sha256": "d9d84bf2eaa170bf52e0a87bba94c54171adbc36be1b3bfbd61b452cf3aec3e7",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 165,
+          "id": "REVIEW-PNBARI-011",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "e6a92778523a081962dc79ca1182a5ec8b9d1d4664cd4c8a6d88fdde9998b3e4",
+          "treatment_sha256": "b651f49de954d03387f84e910ff64b2e1fdd56e26b032490fd50d531bf177244",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 166,
+          "id": "REVIEW-PNBARI-012",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "78794e00a562f0270b2eed961396ef59611d211de0a956d957f43b84944690ed",
+          "treatment_sha256": "4b6dfa00abf72425ed12c114ae25492e5c7a366bb4477e73fd0fc55cae8974e5",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 167,
+          "id": "REVIEW-PNBINF-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "c01b243e6c732490740bdd9b5eab5c0bc4a2c2dbb07ce9ee82e2a2dca5ec6f5f",
+          "treatment_sha256": "1aa4638d420f33c69cf5ea15e5afe14820f126c561fae6169ad36ef6e9048f3d",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 168,
+          "id": "REVIEW-PNBINF-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "5a06b73f860e190db4ffa123325586f08f1bb09babd38675a342fa735cb78940",
+          "treatment_sha256": "e6680641ce76bed8a1831d94496fc88e5cd2ab69abb2d0880e441d2b23ae5eb3",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 169,
+          "id": "REVIEW-PNBINF-003",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "6e6a1c4bb659ceae297665f49aa667276dac7eeb05c9c67029f6c047c5ddc0e7",
+          "treatment_sha256": "6a9ce74409aee1fbc1b2478393fb490aeaea297229dbddfd7e4a21d307c2aa98",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 170,
+          "id": "REVIEW-PNBINF-004",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "064e3f1638016df2928486705ee66c17adcc5545ccfda123b0197999c41468e1",
+          "treatment_sha256": "1c8d3da02d796b85ddd9d93cc8ac6c9dc5a16d3b887f01e021e1d9571af7ba20",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 171,
+          "id": "REVIEW-PNBPL-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "9ac01037c3be8849b857831e3256127dcca10e6836450fa37e1707c460180d0e",
+          "treatment_sha256": "18516981940fa2bfe124a5849909aaefdfb4cbc90bb4cac74c7f98204c2f2d83",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 172,
+          "id": "REVIEW-PNBPL-002",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "a6fa46b89a072567299c6154580586901f397852ad7cd0c2e98d5b4c3bfc89db",
+          "treatment_sha256": "ec865420ed32fafae83ae7789060e6404cefc2d9ee2f17d31ae9efaeef22bc3e",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        },
+        {
+          "record": 173,
+          "id": "REVIEW-PNBREL-001",
+          "kind": "difficult_source_fidelity_decision",
+          "source_issue_sha256": "143fefcd85bcf70ca820543e6d861ae6457f72eefda808ea2b039468bd081435",
+          "treatment_sha256": "5e395678bec89a6b999a7e87576fefed12d48c4cc7a9ee8f7403e32bd37a2af4",
+          "classification": "Explicit source-fidelity issue record: the source supplies an issue and editorial treatment rather than an English/translated term pair."
+        }
+      ],
+      "records_without_pair": []
+    },
+    {
+      "path": "provenance/TERM_DECISIONS.jsonl",
+      "sha256": "4c476c6cd6d5dcdfda9a10d15b2bc15d98deaf53c632e788786baa2210bccae5",
+      "bytes": 159822,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 130,
+      "term_records": 130,
+      "new_rows": 0,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

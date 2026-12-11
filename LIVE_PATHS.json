@@ -1,0 +1,62 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "pnb",
+  "inventory_rows": 10,
+  "audit_rows": 24,
+  "dispositions": {
+    "live-script": 7,
+    "not-supplied": 9,
+    "archived-driver": 4,
+    "live-manifest": 1,
+    "archived-original-documentation": 1,
+    "live-documentation": 2
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md",
+    "epub-build/verify_pnb.py",
+    "reader/source-manifest.jsonl",
+    "tools/audit_sets_epub.py",
+    "tools/build_cumulative_reader.py",
+    "tools/build_sets_epub.py",
+    "tools/build_sets_reader.py",
+    "tools/prepare_sets_v020_release.py",
+    "tools/verify_source_identity.py"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "reader/cumulative.tex",
+      "new_path": "edition/previous-drivers/reader/cumulative.tex",
+      "sha256": "0f3a9558c1f7eea30280779f85a5a9418127b0e72e94a7d9a7420298ab832eb0"
+    },
+    {
+      "old_path": "reader/sets-preamble.tex",
+      "new_path": "edition/previous-drivers/reader/sets-preamble.tex",
+      "sha256": "eb91617413b2f8ebc01288575ce3070082764ef12c662439be4cf2510cef1c54"
+    },
+    {
+      "old_path": "reader/reference/sets-nastaliq.tex",
+      "new_path": "edition/previous-drivers/reader/reference/sets-nastaliq.tex",
+      "sha256": "252a8be7633bf5ab1f2961c6eacc3f5f67122c395e92ce7bab122e4f4bed7ffc"
+    },
+    {
+      "old_path": "reader/reference/sets-naskh.tex",
+      "new_path": "edition/previous-drivers/reader/reference/sets-naskh.tex",
+      "sha256": "0df8ca91f7b1cc0c5ef0a8ef9e3462a11c57d91c430176f02179a8cfa7bf8fd9"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "a6e3fddd528d8e24c0d01582208fdb8ffc06146a1dc6c6b6cd0e9332e3abbfc2",
+      "bytes": 5548,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

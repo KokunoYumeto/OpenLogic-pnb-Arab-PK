@@ -6,6 +6,22 @@ structural gates without promoting isolated repairs to whole-unit acceptance.
 This does not certify new translations or replace semantic/visual review.
 Uses only Python's standard library. No writes, network or TeX launch.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import json
 from pathlib import Path
@@ -54,8 +70,8 @@ historical_exact=0
 repair_exact=0
 repair_kinds={}
 for row in audits['units']:
-    path=(REPO/'translation'/row['source_path']).resolve()
-    if not path.is_relative_to(REPO/'translation'): raise ValueError('Target path escapes translation')
+    path=(_olp_live_path(REPO, row['source_path'])).resolve()
+    if not path.is_relative_to(REPO): raise ValueError('Target path escapes translation')
     current=(sha(path),path.stat().st_size)
     historical=(row['translation_sha256'],row['translation_bytes'])
     if current == historical:
@@ -80,7 +96,7 @@ for row in inputs['generated_inputs']:
     if sha(REPO/row['file'])!=row['sha256']:
         raise ValueError('Exact accepted TeX input changed')
 candidate=json.loads((REPO/'provenance/PORTABLE_CANDIDATE_INPUTS.json').read_text('utf-8'))
-if sha(REPO/'reader/sets-preamble.tex')!=candidate['preamble_sha256']:
+if sha(REPO/'edition/previous-drivers/reader/sets-preamble.tex')!=candidate['preamble_sha256']:
     raise ValueError('Candidate preamble changed since recorded input generation')
 if sha(REPO/'tools/build_sets_reader.py')!=candidate['builder_sha256']:
     raise ValueError('Candidate builder changed since recorded input generation')

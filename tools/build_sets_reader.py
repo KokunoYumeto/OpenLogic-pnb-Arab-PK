@@ -4,6 +4,22 @@ This is an extensible reader-construction component, not a claim of full edition
 coverage. Every conditional omission and reference/asset mapping is inventoried.
 The tool generates TeX only. Use the separate guarded PowerShell launcher.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import argparse
 import hashlib
 import json
@@ -88,7 +104,7 @@ def main():
     if not (out.is_relative_to(REPO) or out.is_relative_to(STATE)): raise ValueError('Output boundary')
     out.mkdir(parents=True,exist_ok=True)
     manifest={row['source_path']:row for row in map(json.loads,args.manifest.read_text('utf-8-sig').splitlines())}
-    driver=(REPO/'translation'/CHAPTER/'sets.tex').read_text('utf-8')
+    driver=(_olp_live_path(REPO, CHAPTER, 'sets.tex')).read_text('utf-8')
     names=re.findall(r'\\olimport\{([^}]+)\}',driver)
     if len(names)!=6 or len(set(names))!=6: raise ValueError('Unexpected chapter graph')
     records=[]
@@ -97,7 +113,7 @@ def main():
     for name in ['sets']+names:
         rel=f'{CHAPTER}/{name}.tex'
         source=(REPO/'upstream'/rel).read_bytes()
-        target=(REPO/'translation'/rel).read_bytes()
+        target=(_olp_live_path(REPO, rel)).read_bytes()
         if digest(source)!=manifest[rel]['source_sha256']: raise ValueError('Source hash mismatch')
         records.append({'unit_id':manifest[rel]['unit_id'],'source_path':rel,'source_sha256':digest(source),'translation_sha256':digest(target)})
         if name=='sets': continue

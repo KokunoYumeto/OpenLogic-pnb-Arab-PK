@@ -1,0 +1,15 @@
+% Locale captions and cross-reference names.
+
+% Keep the repository URL directly expandable in footer hyperlinks.
+\usetikzlibrary{babel}
+\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+\expandafter\addto\csname extrasurdu\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+
+% Foreign prose direction & Latin font metadata (TeX Gyre Pagella in XeTeX).
+% \OLPLatinParen keeps parentheses inside the LTR run so wrapped glosses
+% never produce outward-facing mirrored parentheses across RTL line breaks.
+\DeclareRobustCommand\OLPLatinPhrase[1]{\foreignlanguage{english}{#1}}
+\DeclareRobustCommand\OLPLatinParen[1]{\foreignlanguage{english}{(#1)}}
+\AddToHook{begindocument/end}{%
+ \pdfstringdefDisableCommands{\def\OLPLatinPhrase#1{#1}\def\OLPLatinParen#1{(#1)}}%
+}

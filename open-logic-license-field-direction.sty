@@ -1,0 +1,11 @@
+% Pure Punjabi Shahmukhi RTL cover license text; original title, author, and CC BY 4.0 link arguments retained.
+% New adapter code MIT.
+\makeatletter
+\AddToHook{begindocument/end}[olp-license-field-direction]{%
+ \def\OLPExpectedLicenseText#1#2#3{\textit{#1} by #2 is licensed under a #3.}%
+ \ifx\ollicensetext\OLPExpectedLicenseText\else
+  \PackageError{olp-license-field-direction}{Native license template witness mismatch}{Retain the exact source and loaded macro.}%
+ \fi
+ \def\ollicensetext#1#2#3{#2 ولوں \emph{#1}، #3 دے تحت لائسنس یافتہ اے۔}%
+}
+\makeatother

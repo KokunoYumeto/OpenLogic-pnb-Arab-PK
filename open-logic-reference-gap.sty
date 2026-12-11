@@ -1,0 +1,13 @@
+% Native Punjabi reference-boundary spacing. New code MIT.
+\makeatletter
+\def\OLPPNBExpectedCrefHyperlink#1#2#3\@nil{\hyper@@link[link]{#1}{#2}{#3}}%
+\AddToHook{begindocument/end}[olp-pnb-reference-gap]{%
+ \ifx\cref@hyperlink\OLPPNBExpectedCrefHyperlink\else
+  \PackageError{olp-pnb-reference-gap}{Native reference constructor mismatch}{}%
+ \fi
+ \def\cref@hyperlink#1#2#3\@nil{%
+  \ifnum\bbl@thetextdir>\z@\kern3bp\relax\fi
+  \hyper@@link[link]{#1}{#2}{#3}%
+  \ifnum\bbl@thetextdir>\z@\kern3bp\relax\fi}%
+}
+\makeatother

@@ -1,6 +1,22 @@
 """Independent structural/content audit for the bounded Punjabi Sets EPUB."""
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 import copy
 import hashlib
@@ -116,7 +132,7 @@ def main() -> None:
     current_unit_checks = []
     for row in accepted_inputs["source_units"]:
         source = (REPO / "upstream" / row["source_path"]).read_bytes()
-        translation = (REPO / "translation" / row["source_path"]).read_bytes()
+        translation = (_olp_live_path(REPO, row["source_path"])).read_bytes()
         require(sha(source) == row["source_sha256"], f"source identity drift: {row['source_path']}")
         require(sha(translation) == row["translation_sha256"], f"translation identity drift: {row['source_path']}")
         current_unit_checks.append(

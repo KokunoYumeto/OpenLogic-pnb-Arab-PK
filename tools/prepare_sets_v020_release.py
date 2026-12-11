@@ -237,7 +237,7 @@ def main() -> None:
         ".gitattributes",
         ".gitignore",
         "RELEASE_NOTES_v0.2.0.md",
-        "reader/sets-preamble.tex",
+        "edition/previous-drivers/reader/sets-preamble.tex",
         "fonts/NOTICE.md",
         "fonts/OFL.txt",
         "fonts/NotoNaskhArabic-Regular.ttf",

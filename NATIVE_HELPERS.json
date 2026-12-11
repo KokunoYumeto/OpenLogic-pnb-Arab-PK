@@ -1,0 +1,246 @@
+{
+  "language": "pnb",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "مرحلے بنیاد نیں",
+      "macro_body": "\\emph{مرحلے بنیاد نیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6c6b4490ad0fa5d62451892fefdae431b4d74eef09bd629c8352b4daa29c5976",
+        "line": 12,
+        "excerpt": "\\item[] \\stageshier۔ ہر سیٹ کسے مرحلے اُتے بندا اے۔\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "01c705156bde14e544f65d9b3bee13b94a19d8ec498bc3b0116ca4e78272d3ef"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "مرحلے بنیاد نیں"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "مرحلے ترتیب وچ نیں",
+      "macro_body": "\\emph{مرحلے ترتیب وچ نیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6c6b4490ad0fa5d62451892fefdae431b4d74eef09bd629c8352b4daa29c5976",
+        "line": 13,
+        "excerpt": "\\item[] \\stagesord۔ مرحلے ترتیب وچ نیں، کجھ ہورناں توں \\emph{پہلاں}\nآؤندے نیں۔\\footnote{اسیں اصل وچ بناں آکھے ای منّاں گے کہ مرحلے\n\\emph{حُسنِ ترتیب} وچ نیں۔ ایہدا مطلب \\olref[ordinals][]{chap} وچ\nسمجھایا اے۔ ایہ اک وڈا مفروضہ اے۔ اصل وچ \\citet{Scott1974} دی اک\nبڑی سُجھ والی ترکیب نال ایہ مفروضہ پہلاں \\emph{چھڈیا} تے فیر\n\\emph{اخذ کیتا} جا سکدا اے۔ (ایس نال ایہ وی سمجھ آوے گی کہ سانوں\nپہلا مرحلہ موجود کیوں سمجھنا چاہیدا اے۔) ایہ گل ایتھے نہیں کھول سکدے۔\nہور لئی \\citet{ButtonLT1} ویکھو۔}\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "01c705156bde14e544f65d9b3bee13b94a19d8ec498bc3b0116ca4e78272d3ef"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "مرحلے ترتیب وچ نیں"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "مرحلیاں وچ سیٹ اکٹھے ہُندے نیں",
+      "macro_body": "\\emph{مرحلیاں وچ سیٹ اکٹھے ہُندے نیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6c6b4490ad0fa5d62451892fefdae431b4d74eef09bd629c8352b4daa29c5976",
+        "line": 21,
+        "excerpt": "\\item[] \\stagesacc۔ کسے وی مرحلے $S$ لئی، تے مرحلے~$S$ توں \\emph{پہلاں} بنے سیٹاں دی کسے وی چُناؤ لئی، مرحلے~$S$ اُتے اک\nسیٹ بندا اے جیہدے رکن عین اوہی سیٹ نیں۔ مرحلے~$S$ اُتے ہور کجھ نہیں بندا۔\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "01c705156bde14e544f65d9b3bee13b94a19d8ec498bc3b0116ca4e78272d3ef"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "مرحلیاں وچ سیٹ اکٹھے ہُندے نیں"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "مرحلے جاری رہندے نیں",
+      "macro_body": "\\emph{مرحلے جاری رہندے نیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "32de536e681f43d0b63ecaae05885ccfb40ab80bc6fddc15bd12718ab0962100",
+        "line": 28,
+        "excerpt": "\\item[] \\stagessucc۔ کوئی آخری مرحلہ نہیں۔\n",
+        "origin": "translation/content/set-theory/z/pairs.tex",
+        "origin_sha256": "97d2ce8a10cbb0ad13585e552efa2414a2a9eb6b630fff5e8533cc2c08f9fe32"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "مرحلے جاری رہندے نیں"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "مرحلے لامتناہیت تک پہنچدے نیں",
+      "macro_body": "\\emph{مرحلے لامتناہیت تک پہنچدے نیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "5cc7c269d662045809016dfc1949df8cdf96a9e1143a6905fd9bb0645fb0099d",
+        "line": 101,
+        "excerpt": "\\item[] \\stagesinf۔ اک لامتناہی مرحلہ اے۔ یعنی اک ایہو جیہا مرحلہ اے جیہڑا (ا) پہلا مرحلہ نہیں، (ب) جیہدے توں پہلاں کجھ مرحلے نیں، پر (ج) جیہدے توں عین پہلاں کوئی مرحلہ نہیں۔\n",
+        "origin": "translation/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "3a61c77e8885f658ab96db067abe695b3b817b3b6fd410f994b14e1cb8892434"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "مرحلے لامتناہیت تک پہنچدے نیں"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "وڈائی دی حد",
+      "macro_body": "\\emph{وڈائی دی حد}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "f19c04bf280dc16c003107d1fe7d2ff6a1c6c1742cdf01790cab15c3ba43ae6f",
+        "line": 6,
+        "excerpt": "\\olsection{وڈائی دی حد}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7fce477c92d76af841d4d2b192923ac4c3ee485d4c072a076d6c173e07ea48ef"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "f19c04bf280dc16c003107d1fe7d2ff6a1c6c1742cdf01790cab15c3ba43ae6f",
+        "line": 6,
+        "excerpt": "\\olsection{وڈائی دی حد}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7fce477c92d76af841d4d2b192923ac4c3ee485d4c072a076d6c173e07ea48ef"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "وڈائی دی حد"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "مرحلے مُکدے نہیں",
+      "macro_body": "\\emph{مرحلے مُکدے نہیں}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "0f3324a50b7f465083fef4feceef6b9c778bddf1e63b0a139d2638d96c602376",
+        "line": 14,
+        "excerpt": "\\item[] \\stagesinex. مرحلے مطلق طور اُتے لامتناہی نیں۔ درجہ وار سلسلہ جِنّا اُچا ہو سکدا اے، اِنّا اُچا اے۔\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "5e68053875953d85bf12f780369b645c662ea0f15fba58c103594eeb009d18d7"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "مرحلے مُکدے نہیں"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے",
+      "macro_body": "\\emph{ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "0f3324a50b7f465083fef4feceef6b9c778bddf1e63b0a139d2638d96c602376",
+        "line": 28,
+        "excerpt": "\\item[] \\stagescofin. جے $A$ اک سیٹ اے تے $\\tau(x)$ ہر $x \\in A$ لئی اک مرحلہ اے، تاں اک مرحلہ اے جیہڑا ہر $\\tau(x)$ توں پچھوں آؤندا اے، سارے $x \\in A$ لئی۔\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "5e68053875953d85bf12f780369b645c662ea0f15fba58c103594eeb009d18d7"
+      },
+      "components": {
+        "stage_noun": "مرحلہ",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ جوہری اے۔ ",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "140a8f9d9eff9f096e8660b128d247b7fffbb1a00d3612189b84952b82e0a3ea",
+        "line": 249,
+        "excerpt": "\\RenewDocumentCommand{\\indcase}{s t{!} m m +m}{%\n  \\DeclareDocumentMacro\\indfrm{#3}%\n  \\DeclareDocumentMacro\\indfrmp{#3}%\n  \\DeclareDocumentMacro\\indcomplex{#4}%\n  \\IfBooleanTF{#1}{$#3$ جوہری اے۔ }{$#3 \\ident #4$۔ }%\n  \\IfBooleanTF{#2}{مشق۔}{#5}%\n}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact supplied native branch body; #3 remains the formula argument."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "مشق۔",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "140a8f9d9eff9f096e8660b128d247b7fffbb1a00d3612189b84952b82e0a3ea",
+        "line": 249,
+        "excerpt": "\\RenewDocumentCommand{\\indcase}{s t{!} m m +m}{%\n  \\DeclareDocumentMacro\\indfrm{#3}%\n  \\DeclareDocumentMacro\\indfrmp{#3}%\n  \\DeclareDocumentMacro\\indcomplex{#4}%\n  \\IfBooleanTF{#1}{$#3$ جوہری اے۔ }{$#3 \\ident #4$۔ }%\n  \\IfBooleanTF{#2}{مشق۔}{#5}%\n}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact supplied native exercise branch, including punctuation."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "مساوات",
+      "forms": {
+        "singular": "مساوات",
+        "plural": "مساواتاں",
+        "capital_singular": "مساوات",
+        "capital_plural": "مساواتاں"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "3e8db47f0312b3ff29ff6e51a1eee5b7583c8ba3d21c31dd56938eb03369fbbf",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": "s t{!} m m +m",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "2eaa4beb0dd88140a2290bf5c1ebff6fea50dc22ffccfb978be86937e9fcd9e0",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

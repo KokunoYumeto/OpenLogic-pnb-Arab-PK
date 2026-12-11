@@ -1,0 +1,12 @@
+# Local output naming; the documented command selects the engine.
+$jobname = '%A-pnb';
+
+# BEGIN OLP CREDIT FIELD LOADER V1
+die "Unexpected original credit-field engine command.\n" unless $xelatex eq 'xelatex %O %S';
+$xelatex = 'xelatex %O "\AddToHook{begindocument/before}[olp-credit-field-loader]{\input{\olpath/locale/\ollangid/open-logic-credit-field-direction.sty}}\input{%S}"';
+# END OLP CREDIT FIELD LOADER V1
+
+# BEGIN OLP NATIVE LINK INK COVERAGE
+my $olp_links_python = $ENV{'PYTHON'} || 'python3';
+$xdvipdfmx = '"' . $olp_links_python . '" "../../../tools/olp_xdv_links.py" -E -o %D %O %S';
+# END OLP NATIVE LINK INK COVERAGE

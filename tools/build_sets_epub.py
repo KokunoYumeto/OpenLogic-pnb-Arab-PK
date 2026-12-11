@@ -8,6 +8,22 @@ No TeX engine is invoked.
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 import copy
 import hashlib
@@ -265,7 +281,7 @@ def current_inputs() -> tuple[dict, list[dict]]:
     for unit_id, path in EXPECTED_UNITS:
         require(path in by_path and path in manifest, f"missing accepted unit {path}")
         source = (REPO / "upstream" / path).read_bytes()
-        translation = (REPO / "translation" / path).read_bytes()
+        translation = (_olp_live_path(REPO, path)).read_bytes()
         require(manifest[path]["unit_id"] == unit_id, f"manifest unit drift for {path}")
         require(sha(source) == manifest[path]["source_sha256"] == by_path[path]["source_sha256"], f"source hash drift for {path}")
         require(sha(translation) == by_path[path]["translation_sha256"], f"accepted translation hash drift for {path}")

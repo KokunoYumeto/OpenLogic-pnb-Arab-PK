@@ -1,0 +1,207 @@
+% Part: propositional-logic
+% Chapter: syntax-and-semantics
+% Section: formulas
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pnb]{pl}{syn}{fml}
+
+\olsection{قضیاتی \usetoken{P}{formula} \OLPLatinParen{Propositional Formula}}
+
+قضیاتی منطق \OLPLatinParen{propositional logic} دے !!^{formula}s
+\emph{!!{propositional
+    variable}s}، یعنی قضیاتی متغیراں \OLPLatinParen{propositional variables}، توں
+\iftag{prvFalse}{\iftag{prvTrue}{،}{ تے} قضیاتی مستقل~$\lfalse$}{}
+\iftag{prvTrue}{\iftag{prvFalse}{ تے}{ تے} قضیاتی مستقل~$\ltrue$}{}
+\emph{منطقی رابطیاں \OLPLatinParen{logical connectives}} نال بنائے جاندے نیں۔
+
+\begin{enumerate}
+\item !!^a{denumerable} سیٹ \OLPLatinParen{denumerable set}~$\PVar$، جیہڑا
+  !!{propositional variable}s
+  \OLPLatinPhrase{$\Obj p_0$, $\Obj p_1$, \dots{}} دا اے۔
+\tagitem{prvFalse}{!!{falsity} دا قضیاتی مستقل \OLPLatinParen{propositional
+  constant}~$\lfalse$۔}{}
+\tagitem{prvTrue}{!!{truth} دا قضیاتی مستقل \OLPLatinParen{propositional
+  constant}~$\ltrue$۔}{}
+\item منطقی رابطے \OLPLatinParen{logical connectives}:
+  \startycommalist
+  \iftag{prvNot}{\ycomma $\lnot$ (نفی؛ \OLPLatinPhrase{negation})}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (عطف؛ \OLPLatinPhrase{conjunction})}{}%
+  \iftag{prvOr}{\ycomma $\lor$ (فصل؛ \OLPLatinPhrase{disjunction})}{}%
+  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional}؛ \OLPLatinPhrase{conditional})}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (دو شرطیہ؛ biconditional،
+    !!{biconditional})}{}%
+\item رموزِ اوقاف \OLPLatinParen{punctuation marks}: $($، $)$، تے کوما۔
+\end{enumerate}
+
+اسیں قضیاتی منطق دی ایس زبان \OLPLatinParen{language} نوں $\Lang L_0$ نال ظاہر کردے
+آں۔
+
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
+اُتے متعارف کرائے ابتدائی رابطیاں \OLPLatinParen{primitive connectives} دے نال نال،
+اسیں ایہ \emph{تعریف شدہ \OLPLatinParen{defined}} علامات وی ورتدے آں:
+\startycommalist
+  \iftag{defNot}{\ycomma $\lnot$ (نفی)}{}%
+  \iftag{defAnd}{\ycomma $\land$ (عطف)}{}%
+  \iftag{defOr}{\ycomma $\lor$ (فصل)}{}%
+  \iftag{defIf}{\ycomma $\lif$ (شرطیہ، !!{conditional})}{}%
+  \iftag{defIff}{\ycomma $\liff$ (دو شرطیہ، !!{biconditional})}{}%
+  \iftag{defFalse}{\ycomma $\lfalse$ (کذب، !!{falsity})}{}%
+% PNBPL-001 ماخذ دی درستی: اندرلے defTrue شرطی حکم دی خالی تیسری شاخ ماخذ وچ رہ گئی اے؛ ایتھے اوہ عین خالی شاخ شامل اے۔
+  \iftag{defTrue}{\ycomma $\ltrue$ (صدق، !!{truth})}{}۔}{}
+
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
+\begin{explain}
+تعریف شدہ علامت \OLPLatinParen{defined symbol} باقاعدہ طور تے زبان دا حصہ \OLPLatinParen{official
+part of the language} نہیں ہُندی، بلکہ اک غیر رسمی مخفف \OLPLatinParen{informal
+abbreviation} دے طور تے متعارف کرائی جاندی اے: ایہ سانوں اوہناں فارمولیاں نوں
+مختصر لکھن دی سہولت دیندی اے جیہڑے صرف ابتدائی علامات نال لکھے جان تاں
+خاصے لمّے ہو جان۔ ایہ صاف طور تے اک فائدہ اے۔ پر ایہ توں وڈا فائدہ ایہ
+اے کہ ثبوت چھوٹے ہو جاندے نیں۔ جے کوئی علامت ابتدائی \OLPLatinParen{primitive} ہووے،
+تاں ثبوتاں
+وچ اوہنوں وکھرے طور تے ورتنا پیندا اے۔ ایس لئی جِنّیاں زیادہ ابتدائی
+علامتاں ہون، ساڈے ثبوت اونّے ای لمّے ہون گے۔
+\end{explain}
+\end{tagblock}
+
+% Alternate symbols
+
+\begin{intro}
+ہو سکدا اے تُسی اُتّے ساڈی ورتی اصطلاح \OLPLatinParen{terminology} تے علامات
+(symbols) توں وکھری اصطلاح تے علامتاں نال واقف ہووو۔ منطق دیاں کتاباں
+(تے استاد) ``نفی \OLPLatinParen{negation}'' لئی عام طور تے $\sim$، $\neg$ تے~!\
+ورتدے نیں، تے ``عطف \OLPLatinParen{conjunction}'' لئی $\wedge$، $\cdot$ تے $\&$۔
+``شرطیہ \OLPLatinParen{conditional}'' یا ``لزوم \OLPLatinParen{implication}'' لئی عام ورتیاں جان والیاں
+علامتاں $\rightarrow$، $\Rightarrow$ تے $\supset$ نیں۔
+\iftag{prvIff,defIff}{``دو شرطیہ''، ``دو طرفہ لزوم'' یا ``(مادی) ہم
+  ارزی'' دیاں علامات $\leftrightarrow$، $\Leftrightarrow$ تے
+  $\equiv$ نیں۔}{}
+\iftag{prvFalse,defFalse}{$\lfalse$ دی علامت نوں وکھ وکھ تھاواں اُتے
+  ``کذب''، ``کاذب''، ``محال'' یا ``زیریں'' آکھیا جاندا اے۔}{}
+\iftag{prvTrue,defTrue}{$\ltrue$ دی علامت نوں وکھ وکھ تھاواں اُتے
+  ``صدق''، ``صادق'' یا ``بالائی'' آکھیا جاندا اے۔}{}
+\end{intro}
+
+\begin{defn}[فارمولا \OLPLatinParen{Formula}]
+\ollabel{defn:formulas}
+قضیاتی منطق دے \emph{!!{formula}s} دا سیٹ~$\Frm[L_0]$ استقرائی طور تے
+(inductively) اینج تعریف کیتا جاندا اے:
+\begin{enumerate}
+\tagitem{prvFalse}{$\lfalse$ اک ایٹمی \OLPLatinParen{atomic} !!{formula} اے۔}{}
+
+\tagitem{prvTrue}{$\ltrue$ اک ایٹمی \OLPLatinParen{atomic} !!{formula} اے۔}{}
+
+\item ہر !!{propositional variable}~$\Obj p_i$، یعنی ہر قضیاتی متغیر
+  \OLPLatinParen{propositional variable}، اک ایٹمی !!{formula} اے۔
+
+\tagitem{prvNot}{جے $!A$، !!a{formula} اے، تاں نفی والی تشکیل
+  \OLPLatinParen{negation formation} $\lnot !A$ وی
+  !!a{formula} اے۔}{}
+
+\tagitem{prvAnd}{جے $!A$ تے $!B$، !!{formula}s نیں، تاں عطف والی
+  تشکیل \OLPLatinParen{conjunction formation} $(!A \land
+  !B)$ وی !!a{formula} اے۔}{}
+
+\tagitem{prvOr}{جے $!A$ تے $!B$، !!{formula}s نیں، تاں فصل والی
+  تشکیل \OLPLatinParen{disjunction formation} $(!A \lor !B)$
+  وی !!a{formula} اے۔}{}
+
+\tagitem{prvIf}{جے $!A$ تے $!B$، !!{formula}s نیں، تاں شرطیہ والی
+  تشکیل \OLPLatinParen{conditional formation} $(!A \lif !B)$
+  وی !!a{formula} اے۔}{}
+
+\tagitem{prvIff}{جے $!A$ تے $!B$، !!{formula}s نیں، تاں دو شرطیہ والی
+  تشکیل \OLPLatinParen{biconditional formation} $(!A \liff !B)$
+  وی !!a{formula} اے۔}{}
+
+\tagitem{limitClause}{حد والی شق \OLPLatinParen{limiting clause}: ہور کوئی شے
+  !!a{formula} نہیں اے۔}{}
+\end{enumerate}
+\end{defn}
+
+\begin{explain}
+!!{formula}s دی تعریف اک \emph{استقرائی تعریف \OLPLatinParen{inductive definition}}
+اے۔ بنیادی طور تے اسیں !!{formula}s دا سیٹ لامتناہی مرحلیاں \OLPLatinParen{infinitely
+many stages} وچ بناؤندے آں۔ پہلے مرحلے \OLPLatinParen{initial stage} وچ اسیں سارے
+ایٹمی
+فارمولیاں نوں فارمولے قرار دیندے آں؛ ایہ تعریف دیاں پہلیاں کجھ صورتاں،
+یعنی
+\iftag{prvTrue}{$\ltrue$، }{}%
+\iftag{prvFalse}{$\lfalse$، }{}%
+$\Obj p_i$ والیاں صورتاں دے مطابق اے۔ ایس طرح ``ایٹمی \OLPLatinParen{atomic}
+!!{formula}''
+دا مطلب ایس روپ دا کوئی وی !!{formula} اے۔
+
+تعریف دیاں ہور صورتاں پہلے بنائے !!{formula}s توں نویں !!{formula}s
+بناؤن دے تشکیل قاعدے \OLPLatinParen{formation rules} دیندیاں نیں۔ دوجے مرحلے \OLPLatinParen{second
+stage} وچ اسیں ایہناں قاعدیاں نال ایٹمی
+!!{formula}s توں !!{formula}s بنا سکدے آں۔ تیجے مرحلے \OLPLatinParen{third stage}
+وچ اسیں ایٹمی
+فارمولیاں تے دوجے مرحلے وچ ملے فارمولیاں توں نویں فارمولے بناؤندے آں،
+تے ایویں ای اگے۔ !!{formula} اوہو شے اے جیہڑی آخرکار کسے ایہو جہے
+مرحلے اُتے بنائی جاوے، تے ہور کوئی شے نہیں۔
+\end{explain}
+
+فارمولا $(!B \ast !C)$، جیہڑا $!B$، $!C$ توں دو-تھاں رابطے
+\OLPLatinParen{two-place connective}~$\ast$ نال بنیا اے، لکھدے ہویاں، اسیں اکثر سب
+توں باہری قوسین دی جوڑی \OLPLatinParen{outermost pair of parentheses} چھڈ کے صرف
+$!B \ast !C$ لکھاں گے۔
+
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
+\begin{defn}
+تعریف شدہ عامل \OLPLatinParen{defined operators} ورت کے بنائے فارمولیاں نوں اینج
+سمجھیا جاوے:
+
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
+
+\tagitem{defTrue}{$\ltrue$،
+  \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$، کسے مقرر
+    ایٹمی !!{formula}~$!A$ لئی} دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+
+\tagitem{defFalse}{$\lfalse$،
+  \iftag{prvTrue}{$\lnot\ltrue$}{$(!A \land \lnot !A)$، کسے مقرر
+    ایٹمی !!{formula}~$!A$ لئی} دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+
+\tagitem{defNot}{$\lnot !A$، $!A \lif \lfalse$ دا مخفف
+  \OLPLatinParen{abbreviation} اے۔}{}
+
+\tagitem{defOr}{$!A \lor !B$،
+  \iftag{prvAnd}{$\lnot(\lnot !A \land \lnot !B)$}{$\lnot !A \lif
+    !B$} دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+
+\tagitem{defAnd}{$!A \land !B$،
+  \iftag{prvOr}{$\lnot(\lnot !A \lor \lnot !B)$}{$\lnot (!A \lif
+    \lnot !B)$} دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+
+% PNBPL-002 ماخذ دی درستی: پہلی متبادل عبارت دے آخری قوس دی شروع والی قوس ماخذ وچ رہ گئی اے؛ ایتھے پوری جوڑی شامل اے۔
+\tagitem{defIf}{$!A \lif !B$،
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}
+  دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+
+\tagitem{defIff}{$!A \liff !B$، $(!A \lif !B) \land (!B
+  \lif !A)$ دا مخفف \OLPLatinParen{abbreviation} اے۔}{}
+\end{tagenumerate}
+\end{defn}
+\end{tagblock}
+
+\begin{defn}[نحوی یکسانیت \OLPLatinParen{Syntactic identity}]
+علامت $\ident$، علامتاں دیاں لڑیاں \OLPLatinParen{strings of symbols} وچ نحوی
+یکسانیت ظاہر کردی اے، یعنی
+$!A \ident !B$ اُدوں تے صرف اُدوں جدوں $!A$ تے $!B$ علامتاں دیاں
+اکّو لمبائی دیاں لڑیاں ہون تے ہر مقام اُتے اکّو علامت رکھدیاں ہون۔
+\end{defn}
+
+علامت $\ident$ دے دونیں پاسے جوڑ \OLPLatinParen{concatenation} نال ملیاں لڑیاں آ
+سکدیاں نیں؛ مثلاً
+$!A \ident (!B \lor !C)$ دا مطلب اے: علامتاں دی لڑی~$!A$ اوہی لڑی
+اے جیہڑی، ایس ترتیب نال، اک کھلدی قوس، لڑی $!B$، علامت $\lor$،
+لڑی~$!C$ تے اک بند ہُندی قوس نوں ایس ترتیب نال \OLPLatinParen{in this order} جوڑ کے
+ملدی اے۔ جے ایہ گل اے، تاں
+سانوں پتا اے کہ $!A$ دی پہلی علامت اک کھلدی قوس اے، $!A$ وچ $!B$ اک
+ذیلی لڑی \OLPLatinParen{substring} دے طور تے شامل اے (دوجی علامت توں شروع ہوندی اے)،
+اوس ذیلی
+لڑی دے بعد $\lor$ آؤندا اے، وغیرہ۔
+
+\end{document}

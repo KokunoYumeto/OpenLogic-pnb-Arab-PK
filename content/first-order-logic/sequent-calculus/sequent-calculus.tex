@@ -1,0 +1,58 @@
+% Part: first-order-logic
+% Chapter: sequent-calculus
+
+\documentclass[../../../include/open-logic-chapter]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olchapter{fol}{seq}{سیکوئنٹ حساب \OLPLatinParen{The Sequent Calculus}}}
+      {\olchapter{pl}{seq}{سیکوئنٹ حساب \OLPLatinParen{The Sequent Calculus}}}
+
+\begin{editorial}
+  ایہ باب کلاسیکی \iftag{FOL}{پہلے درجے دی}{قضیاتی} منطق
+  \iftag{FOL}{\OLPLatinParen{classical first-order logic}}{\OLPLatinParen{classical propositional logic}} لئی
+  \OLPLatinPhrase{Gentzen} دا معیاری سیکوئنٹ حساب \OLPLatinParen{standard sequent calculus} \OLPLatinPhrase{LK} پیش
+  کردا اے۔ ایہنوں ہور مثالاں تے مشقاں دی لوڑ اے۔ سیکوئنٹ حساب نوں اک
+  ثبوتی نظام \OLPLatinParen{proof system} وجوں متعلقہ مواد شامل یا خارج کرن لئی
+  ``prfSC'' ٹیگ ورتو۔
+\end{editorial}
+
+\olimport{rules-and-proofs}
+
+\olimport{propositional-rules}
+
+\iftag{FOL}{%
+  \olimport{quantifier-rules}
+}{}
+
+\olimport{structural-rules}
+
+\olimport{derivations}
+
+\olimport{proving-things}
+
+\iftag{FOL}{%
+  \olimport{proving-things-quant}
+}{}
+
+\olimport{proof-theoretic-notions}
+
+\olimport{provability-consistency}
+
+\olimport{provability-propositional}
+
+\iftag{FOL}{%
+  \olimport{provability-quantifiers}
+}{}
+
+\olimport{soundness}
+
+\iftag{FOL}{%
+  \olimport{identity}
+  \olimport{soundness-identity}
+}{}
+
+\OLEndChapterHook
+
+\end{document}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent source-lineage, reader-conservation and package checks for Punjabi.
 
-GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode; effort not exposed by runtime.
+GPT-6 Astra (ChatGPT Pro mode).
 """
 import argparse
 from collections import Counter, defaultdict
@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 from lxml import etree, html
 
-WHO = "GPT-6 Astra Pro (OpenAI); ChatGPT Pro mode; effort not exposed; Punjabi run 20261130"
+WHO = "GPT-6 Astra (ChatGPT Pro mode); Punjabi run 20261130"
 NS = {"x":"http://www.w3.org/1999/xhtml", "m":"http://www.w3.org/1998/Math/MathML", "p":"http://www.idpf.org/2007/opf", "e":"http://www.idpf.org/2007/ops"}
 UNIT = re.compile(r"OLP-\d{4}")
 
@@ -66,7 +66,7 @@ def source_units(master):
             key, path = opening.groups()
             assert key not in result, key
             result[key] = ""
-            paths[key] = "translation/" + path
+            paths[key] = '' + path
             order.append(key)
             stack.append(key)
         elif closing:
@@ -263,7 +263,7 @@ def main():
     headings = [x.get("id") for x in document.xpath('/html/body/h1[@id]|/html/body/h2[@id]')]
     navigation = [unquote(x[1:]) for x in document.xpath('/html/body/header[1]/nav//a/@href')]
     check("07-open-logic-pnb-html.zip", "4 navigation", headings==navigation, f"Navigation lists all {len(headings)} part/chapter headings in order.")
-    credits = ["GPT-5.6 Sol (Ultra)","GPT-6 Sol (Ultra)","GPT-6.1 Sol (Ultra)","GPT-6.0 Astra (OpenAI), ChatGPT Pro","Claude Opus 5.5 (Anthropic), effort max","GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode","30 نومبر 2026","2e19d095","154"]
+    credits = ["GPT-5.6 Sol (Ultra)","GPT-6 Sol (Ultra)","GPT-6.1 Sol (Ultra)","GPT-6.0 Astra (OpenAI), ChatGPT Pro","Claude Opus 5.5 (Anthropic), effort max","GPT-6 Astra (ChatGPT Pro mode)","30 نومبر 2026","2e19d095","154"]
     front = " ".join(document.xpath('/html/body/header[1]//text()'))
     licenses = document.xpath('/html/body/header[1]//a/@href')
     check("07-open-logic-pnb-html.zip", "5 title and credits", all(x in front for x in credits) and 'https://creativecommons.org/licenses/by/4.0/' in licenses and 'https://openlogicproject.org/people/' in licenses, "Existing three translation model/effort credits, OLP authors link and CC BY 4.0 retained; exact 30 November master credit sentence, source revision, 154 corrections, and current AI-built credit included.")
@@ -363,7 +363,7 @@ def main():
     changed_rows = list(csv.DictReader((args.attachments/'CHANGED.tsv').open(),delimiter='\t'))
     for row in changed_rows:
         path = row['member']
-        if not path.startswith('translation/content/'):
+        if not path.startswith('content/'):
             continue
         key = inverse_paths[path]
         data = indexed.get(path)

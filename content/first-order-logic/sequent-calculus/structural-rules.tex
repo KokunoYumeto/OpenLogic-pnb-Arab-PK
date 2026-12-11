@@ -1,0 +1,82 @@
+% Part: first-order-logic
+% Chapter: sequent-calculus
+% Section: structural-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[pnb]{fol}{seq}{srl}}
+      {\olfileid[pnb]{pl}{seq}{srl}}
+
+\olsection{ساختی قاعدے \OLPLatinParen{Structural Rules}}
+
+سانوں کجھ ایہو جیہے ساختی قاعدیاں \OLPLatinParen{structural rules} دی وی لوڑ اے جیہڑے سیکوئنٹ دے کھبے تے
+سجے پاسے !!{sentence}s نوں مُڑ ترتیب دین \OLPLatinParen{rearrange} دی اجازت دیندے نیں۔ چونکہ
+منطقی قاعدیاں \OLPLatinParen{logical rules} دا تقاضا اے کہ مقدمے \OLPLatinParen{premise} وچ اوہ !!{sentence}s، جِنہاں اُتے
+قاعدہ لاگو ہُندا اے، یا تاں بالکل کھبے سرے یا بالکل سجے سرے \OLPLatinParen{far left or far right} اُتے ہون،
+ایس لئی سانوں اک ``تبادلے'' دے قاعدے \OLPLatinParen{Exchange rule} دی لوڑ اے جیہڑا !!{sentence}s
+نوں ٹھیک تھاں \OLPLatinParen{required position} اُتے لے جان دی اجازت دیندا اے۔ کدی کدی دو اکّو جیہے
+!!{sentence}s \OLPLatinParen{two identical sentences} نوں اک وچ ملا سکنا، تے کسے وی پاسے اک !!a{sentence}
+شامل کر سکنا \OLPLatinParen{add on either side} وی ضروری اے۔
+
+\subsection{کمزور کرنا \OLPLatinParen{Weakening}}
+
+\begin{defish}
+\Axiom$ \Gamma \fCenter \Delta $
+\RightLabel{\LeftR{\Weakening}}
+\UnaryInf$ !A, \Gamma \fCenter \Delta$
+\DisplayProof
+\hfill
+\Axiom$ \Gamma \fCenter \Delta$
+\RightLabel{\RightR{\Weakening}}
+\UnaryInf$ \Gamma \fCenter \Delta, !A$
+\DisplayProof
+\end{defish}
+
+\subsection{سکیڑنا \OLPLatinParen{Contraction}}
+
+\begin{defish}
+\Axiom$ !A, !A, \Gamma \fCenter \Delta $
+\RightLabel{\LeftR{\Contraction}}
+\UnaryInf$ !A, \Gamma \fCenter \Delta$
+\DisplayProof
+\hfill
+\Axiom$ \Gamma \fCenter \Delta, !A, !A$
+\RightLabel{\RightR{\Contraction}}
+\UnaryInf$ \Gamma \fCenter \Delta, !A$
+\DisplayProof
+\end{defish}
+
+\subsection{تبادلہ \OLPLatinParen{Exchange}}
+
+\begin{defish}
+\Axiom$ \Gamma, !A, !B, \Pi \fCenter \Delta $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$ \Gamma, !B, !A, \Pi \fCenter \Delta$
+\DisplayProof
+\hfill
+\Axiom$ \Gamma \fCenter \Delta, !A, !B, \Lambda$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \Gamma \fCenter \Delta, !B, !A, \Lambda$
+\DisplayProof
+\end{defish}
+
+کمزور کرن، سکیڑن تے تبادلے دے کئی لگاتار استنباط \OLPLatinParen{series of inferences} اکثر دُہریاں
+استنباطی لیکاں \OLPLatinParen{double inference lines} نال وکھائے جان گے۔
+
+ہِٹھلا قاعدہ، جہنوں ``کٹ'' \OLPLatinParen{Cut} آکھیا جاندا اے، سختی نال ویکھیا جاوے تاں
+ضروری نہیں \OLPLatinParen{not strictly necessary}، پر !!{derivation}s نوں مُڑ ورتن تے اکٹھیاں کرن \OLPLatinParen{reuse and combine} نوں بہت
+سَوکھا بنا دیندا اے۔
+\begin{defish}
+\[
+\Axiom$ \Gamma \fCenter \Delta, !A$
+\Axiom$ !A, \Pi \fCenter \Lambda $
+\RightLabel{\Cut}
+\BinaryInf$ \Gamma, \Pi \fCenter \Delta, \Lambda$
+\DisplayProof
+\]
+\end{defish}
+
+\end{document}

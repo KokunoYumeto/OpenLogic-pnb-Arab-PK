@@ -19,7 +19,7 @@ TITLE = "اوپن لاجک متن — پنجابی شاہ مکھی"
 ATTRIBUTION = "ایہ اوپن لاجک پروجیکٹ دے اوپن لاجک متن دا اے آئی دا تیار کیتا پنجابی شاہ مکھی ترجمہ اے۔ ریاضی دیاں کجھ اصطلاحاں ہجے عارضی نیں۔"
 UPDATE_NOTE = "30 نومبر 2026 دیاں انگریزی تبدیلیاں پنجابی متن وچ لیاؤنا — GPT-6.0 Astra (OpenAI), ChatGPT Pro؛ جوڑنا تے جانچ — Claude Opus 5.5 (Anthropic), effort max۔"
 UPDATE_SCOPE = "ایہ تازہ متن انگریزی ماخذ دیاں 2e19d095 تک دیاں تبدیلیاں تے اصل پروجیکٹ نوں پیش کیتیاں 154 اصلاحاں شامل کردا اے۔"
-REBUILD_NOTE = "ایہ EPUB تے HTML دوبارہ اے آئی نے تیار کیتے — GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode؛ کوشش دی سطح رن ٹائم وچ ظاہر نہیں کیتی گئی۔"
+REBUILD_NOTE = "ایہ EPUB تے HTML دوبارہ اے آئی نے تیار کیتے — GPT-6 Astra (ChatGPT Pro mode)۔"
 LINKS = (
     ("اوپن لاجک پروجیکٹ", "https://openlogicproject.org/people/"),
     ("انگریزی ماخذ", "https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0"),

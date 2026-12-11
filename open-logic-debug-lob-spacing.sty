@@ -1,0 +1,14 @@
+% Exact observed debug Lob display: reduce only its inter-row glue.
+% New adapter code MIT. All original formula and explanation tokens retained.
+\makeatletter
+\AtBeginEnvironment{align}{%
+ \ifboolexpr{test {\ifdefstring{\oljobname}{open-logic-debug}} and
+  test {\ifdefstring{\theolpart}{inc}} and
+  test {\ifdefstring{\theolchapter}{inp}} and
+  test {\ifdefstring{\theolsection}{lob}}}{%
+   \ifdim\jot=3pt\relax
+    \setlength{\jot}{2.6pt}%
+   \else\PackageError{olp-debug-lob-spacing}{Original 3pt jot witness mismatch}{Retain the exact source and current geometry.}\fi
+ }{}%
+}
+\makeatother

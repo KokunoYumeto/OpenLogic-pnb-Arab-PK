@@ -1,5 +1,26 @@
 # اوپن لاجک متن — پنجابی شاہ مکھی
 
+<!-- olp-26.12-build:begin -->
+## Open Logic 26.12 (`a699128f`) — بلڈ / Build
+
+ایہ ریپوزٹری اپ سٹریم OpenLogic دے اندر `locale/pnb` دے ناں نال رکھو تے ہیٹھ دتیاں کمانڈاں `locale/pnb` وچ چلاؤ۔ Place this repository inside upstream OpenLogic (commit `a699128f`) as `OpenLogic/locale/pnb` and run these commands in `locale/pnb`:
+
+```sh
+latexmk open-logic-complete          # open-logic-complete-pnb.pdf        (01-open-logic-pnb-nastaliq-a699128f.pdf)
+latexmk open-logic-complete-naskh    # open-logic-complete-naskh-pnb.pdf  (02-open-logic-pnb-naskh-a699128f.pdf)
+latexmk open-logic-debug             # open-logic-debug-pnb.pdf
+cd content/sets-functions-relations/sets
+latexmk -xelatex sets
+```
+
+Requirements: a full TeX Live installation (XeLaTeX, latexmk, BibTeX, babel); the Noto Nastaliq Urdu, Noto Naskh Arabic and Noto Serif fonts are included in `fonts/` (SIL Open Font License 1.1, see `fonts/NOTICE.md`); Python 3.11 or later with `python3 -m pip install -r requirements-native-links.txt` for the PDF link coverage (see `README.md`).
+
+ہیٹھلے حصے v0.4.2 تک دیاں ریلیزاں دا پرانا بلڈ دسدے نیں۔ The sections below describe the cumulative-master build of releases v0.1.0–v0.4.2 and are kept for those releases.
+
+## پرانا بلڈ / Earlier build (v0.1.0–v0.4.2)
+<!-- olp-26.12-build:end -->
+
+
 ایہ اوپن لاجک پروجیکٹ دے متن دا اے آئی نال کیتا گیا پنجابی شاہ مکھی ترجمہ اے۔ انگریزی ماخذ دی مقررہ Git نظرثانی 9620cc73f9c8e0ad003c514a5d3748f29611c4c0 اے۔ پنجابی ماخذ translation/ وچ، تے انگریزی ماخذ upstream/ وچ اے۔
 
 - [اوپن لاجک پروجیکٹ دے مصنف تے حصہ پاؤن والے](https://openlogicproject.org/people/)

@@ -1,0 +1,140 @@
+% Part: sets-functions-relations
+% Chapter: functions
+% Section: basics
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pnb]{sfr}{fun}{bas}
+\olsection{بنیادی گلاں \OLPLatinParen{Basics}}
+
+\begin{explain}
+اک \emph{فنکشن} \OLPLatinParen{function} ایہو جیہی نقشہ بندی \OLPLatinParen{mapping} اے جیہڑی دتے ہوئے سیٹ \OLPLatinParen{set} دے ہر
+!!{element} نوں کسے (ہور) دتے ہوئے سیٹ دے اک متعین !!{element} ول
+گھلّدی اے۔ مثال لئی، $1$ جمع کرن دا عمل اک فنکشن \OLPLatinParen{function} تعریف کردا اے: ہر
+عدد~$n$ نوں اک اکلوتے عدد~$n+1$ نال جوڑیا جاندا اے۔
+
+ہور عام طور تے، فنکشن \OLPLatinParen{function} جوڑے \OLPLatinParen{pairs}، تِکے \OLPLatinParen{triples} وغیرہ انپٹ \OLPLatinParen{inputs} دے طور تے لے سکدے نیں
+تے کسے قسم دا آؤٹ پٹ \OLPLatinParen{output} دیندے نیں۔ کئی فنکشن سانوں بنیادی حساب توں
+واقف نیں۔ مثال لئی، جمع تے ضرب فنکشن نیں۔ اوہ دو عدد لیندے نیں تے
+تیجا عدد دیندے نیں۔
+
+ایس ریاضیاتی، مجرد معنی \OLPLatinParen{abstract sense} وچ، فنکشن \OLPLatinParen{function} اک \emph{کالا ڈبّا} \OLPLatinParen{black box} اے: اہم صرف
+ایہ اے کہ کیہڑا آؤٹ پٹ \OLPLatinParen{output} کیہڑے انپٹ \OLPLatinParen{input} نال جوڑیا ہویا اے، نہ کہ آؤٹ پٹ
+کڈھن دا طریقہ۔
+\end{explain}
+
+\begin{defn}[فنکشن \OLPLatinParen{Function}]
+اک \emph{فنکشن} \OLPLatinParen{function} $f \colon A \to B$، سیٹ \OLPLatinParen{set}~$A$ دے ہر !!{element} دی
+سیٹ~$B$ دے اک !!{element} ول نقشہ بندی \OLPLatinParen{mapping} اے۔
+
+اسی $A$ نوں فنکشن~$f$ دا \emph{دائرۂ تعریف} \OLPLatinParen{domain} تے $B$ نوں فنکشن~$f$ دا
+\emph{ہدف سیٹ} \OLPLatinParen{codomain} آکھدے آں۔ سیٹ~$A$ دے !!{element}s، فنکشن~$f$ دے انپٹ
+(inputs) یا \emph{دلیلاں} \OLPLatinParen{arguments} آکھلاندے نیں؛ تے سیٹ~$B$ دا اوہ !!{element} جیہنوں
+دلیل~$x$ نال فنکشن~$f$ جوڑدا اے، \emph{فنکشن~$f$ دی قدر} \OLPLatinParen{value} آکھلاندا اے
+جدوں دلیل~$x$ ہووے، تے اوہنوں~$f(x)$ لکھدے آں۔
+
+\emph{حاصل قدراں دا سیٹ} \OLPLatinParen{range} $\ran{f}$، فنکشن~$f$ دے ہدف سیٹ دا اوہ ذیلی
+سیٹ \OLPLatinParen{subset} اے جیہدے وچ فنکشن~$f$ دیاں اوہ قدراں \OLPLatinParen{values} شامل نیں جیہڑیاں کسے دلیل
+لئی حاصل ہوندیاں نیں؛ $\ran{f} = \Setabs{f(x)}{x \in A}$۔
+\end{defn}
+
+\olref{fig:function} والا خاکہ فنکشناں بارے سوچن وچ مدد دے سکدا اے۔
+کھبے پاسے دا بیضہ نما دائرہ فنکشن دا \emph{دائرۂ تعریف} \OLPLatinParen{domain} ظاہر کردا اے؛
+سجے پاسے دا بیضہ نما دائرہ فنکشن دا \emph{ہدف سیٹ} \OLPLatinParen{codomain} ظاہر کردا اے؛ تے
+تیر دائرۂ تعریف دی اک \emph{دلیل} \OLPLatinParen{argument} توں ہدف سیٹ دی اوہدے نال جڑی
+\emph{قدر} \OLPLatinParen{value} ول اشارہ کردا اے۔
+
+\begin{figure}
+  \olasset{assets/diagrams/function.tikz}
+  \caption{فنکشن \OLPLatinParen{function} اک سیٹ \OLPLatinParen{set} دے ہر !!{element} دی ہور سیٹ دے !!a{element}
+    ول نقشہ بندی \OLPLatinParen{mapping} اے۔ تیر دائرۂ تعریف \OLPLatinParen{domain} دی اک دلیل \OLPLatinParen{argument} توں ہدف سیٹ \OLPLatinParen{codomain} دی
+    اوہدے نال جڑی قدر \OLPLatinParen{value} ول اشارہ کردا اے۔}
+  \ollabel{fig:function}
+\end{figure}
+
+\begin{ex}
+ضرب قدرتی عدداں \OLPLatinParen{natural numbers} دے جوڑے \OLPLatinParen{pairs} انپٹ \OLPLatinParen{inputs} دے طور تے لیندی اے تے اوہناں نوں
+قدرتی عدداں نال آؤٹ پٹ \OLPLatinParen{outputs} دے طور تے جوڑدی اے، سو ایہ $\Nat \times \Nat$
+(دائرۂ تعریف \OLPLatinParen{domain}) توں $\Nat$ (ہدف سیٹ \OLPLatinParen{codomain}) ول جاندی اے۔ حاصل قدراں دا سیٹ \OLPLatinParen{range} وی
+$\Nat$ ای نکلدا اے، کیوں جے ہر $n \in \Nat$، حاصل ضرب $n \times 1$ اے۔
+\end{ex}
+
+\begin{ex}
+ضرب اک فنکشن \OLPLatinParen{function} اے، کیوں جے ایہ ہر انپٹ \OLPLatinParen{input}---قدرتی عدداں دے ہر جوڑے---نوں
+اکو آؤٹ پٹ \OLPLatinParen{output} نال جوڑدی اے: $\times \colon \Nat^2 \to \Nat$۔ ایس دے
+اُلٹ، قدرتی عدد~$n$ نوں ایہو جہے حقیقی عدد \OLPLatinParen{real number}~$x$ نال جوڑنا کہ $x^2 = n$
+ہووے، فنکشن نہیں بناؤندا، کیوں جے ہر مثبت صحیح عدد \OLPLatinParen{positive integer}~$n$ دے دو مربع
+جذر نیں: $\sqrt{n}$ تے~$-\sqrt{n}$۔ صرف غیر منفی (اصل) مربع جذر \OLPLatinParen{nonnegative principal square root} واپس
+دے کے اسی ایہنوں فنکشن بنا سکدے آں: $\sqrt{\phantom{X}} \colon \Nat \to \Real$۔
+% Source correction OLFUN-002: English says "positive" although Nat includes 0.
+\end{ex}
+
+\begin{ex}
+اوہ تعلق \OLPLatinParen{relation} جیہڑا جماعت دے ہر طالب علم نوں اوہدے آخری گریڈ نال جوڑدا
+اے، فنکشن \OLPLatinParen{function} اے---اکو جماعت وچ کسے طالب علم نوں دو وکھ وکھ آخری گریڈ
+نہیں مل سکدے۔ اوہ تعلق جیہڑا جماعت دے ہر طالب علم نوں اوہدے ماں پیو
+نال جوڑدا اے، فنکشن نہیں: طالب علماں دے صفر، یا دو، یا دو توں ودھ
+ماں پیو ہو سکدے نیں۔
+\end{ex}
+
+\begin{explain}
+اسی ہر ممکن دلیل \OLPLatinParen{argument} لئی فنکشن دی قدر \OLPLatinParen{value} نوں کسے ٹھیک ٹھیک طریقے نال دس
+کے فنکشن \OLPLatinParen{function} تعریف کر سکدے آں۔ ایہ کرن دے وکھ وکھ طریقے نیں: فارمولا
+دینا، قدر کڈھن دا طریقہ بیان کرنا، یا ہر دلیل لئی قدر دی فہرست \OLPLatinParen{list} دینا۔
+فنکشن نوں جِویں وی تعریف کریے، سانوں ایہ یقینی بناؤنا چاہیدا اے کہ
+ہر دلیل لئی اک، تے صرف اک، قدر دسی گئی ہووے۔
+\end{explain}
+
+
+\begin{ex}
+من لو کہ $f \colon \Nat \to \Nat$ ایویں تعریف کیتا گیا اے کہ
+$f(x) = x+1$۔ ایہ تعریف $f$ نوں ایہو جہے فنکشن دے طور تے دسدی اے
+جیہڑا قدرتی عدد \OLPLatinParen{natural number} لیندا اے تے قدرتی عدد آؤٹ پٹ \OLPLatinParen{output} دے طور تے دیندا اے۔
+ایہ سانوں دسدی اے کہ قدرتی عدد~$x$ دتے جان اُتے، $f$ اوہدا
+جانشین \OLPLatinParen{successor}~$x+1$ دے گا۔ ایس صورت وچ، ہدف سیٹ \OLPLatinParen{codomain} $\Nat$، فنکشن~$f$ دا حاصل
+قدراں دا سیٹ \OLPLatinParen{range} نہیں، کیوں جے قدرتی عدد~$0$ کسے وی قدرتی عدد دا جانشین
+نہیں۔ فنکشن~$f$ دا حاصل قدراں دا سیٹ سارے مثبت صحیح عدداں \OLPLatinParen{positive integers} دا سیٹ،
+$\Int^{+}$، اے۔
+\end{ex}
+
+\begin{ex}\ollabel{examplefunext}
+من لو کہ $g \colon \Nat \to \Nat$ ایویں تعریف کیتا گیا اے کہ
+$g(x) = x+2-1$۔ ایہ سانوں دسدا اے کہ $g$ اک فنکشن اے جیہڑا قدرتی
+عدد \OLPLatinParen{natural number} لیندا اے تے قدرتی عدد دیندا اے۔ قدرتی عدد~$x$ دتے جان اُتے، $g$
+عدد~$x$ دے جانشین \OLPLatinParen{successor} دے جانشین دا پیشرو \OLPLatinParen{predecessor}، یعنی $x+1$، دے گا۔
+% Source correction OLFUN-003: English switches from input n to x; target consistently uses x.
+\end{ex}
+
+\begin{explain}
+اسی ہُنے دو فنکشناں \OLPLatinParen{functions}، $f$ تے $g$، اُتے غور کیتا اے جنہاں دیاں
+\emph{تعریفاں} وکھریاں نیں۔ پر ایہ \emph{اکو فنکشن} نیں۔ آخر، ہر
+قدرتی عدد~$n$ لئی ساڈے کول $f(n) = n+1 = n+2-1 = g(n)$ اے۔ ہور
+لفظاں وچ، $f$ تے~$g$ دیاں ساڈیاں تعریفاں وکھ وکھ مساواتاں راہیں
+اکو نقشہ بندی \OLPLatinParen{mapping} دسدیاں نیں۔ سو اسی ضمنی طور تے فنکشناں لئی عنصراں نال
+تعیّن دے اک اصول \OLPLatinParen{principle of extensionality} اُتے بھروسا کر رہے آں:
+\[
+  \text{جے $\forall x\, f(x) = g(x)$، تاں $f = g$}
+\]
+بشرطیکہ $f$ تے~$g$ دا دائرۂ تعریف تے ہدف سیٹ اکو ہون۔
+\end{explain}
+
+\begin{ex}
+اسی صورتاں دے حساب \OLPLatinParen{by cases} نال وی فنکشن \OLPLatinParen{function} تعریف کر سکدے آں۔ مثال لئی، اسی
+$h \colon \Nat \to \Nat$ نوں ایویں تعریف کر سکدے آں:
+\[
+h(x) =
+\begin{cases}
+  \frac{x}{2} & \text{جے $x$ جفت \OLPLatinParen{even} اے} \\
+  \frac{x+1}{2} & \text{جے $x$ طاق \OLPLatinParen{odd} اے۔}
+\end{cases}
+\]
+کیوں جے ہر قدرتی عدد \OLPLatinParen{natural number} یا جفت اے یا طاق، ایس فنکشن دا آؤٹ پٹ \OLPLatinParen{output} ہمیشہ
+قدرتی عدد ہووے گا۔ بس ایہ یاد رکھو کہ جے تسی صورتاں دے حساب نال
+فنکشن تعریف کرو، تاں ہر ممکن انپٹ \OLPLatinParen{input} عین اک صورت وچ آؤنا چاہیدا اے۔
+کجھ موقعیاں اُتے ایس لئی ثبوت دینا پئے گا کہ صورتاں سارے امکان
+گھیردیاں \OLPLatinParen{exhaustive} نیں تے آپس وچ اکٹھیاں لاگو نہیں ہوندیاں \OLPLatinParen{exclusive}۔
+\end{ex}
+
+\end{document}

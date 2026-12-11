@@ -1,0 +1,122 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pnb]{his}{set}{hilbertcurve}
+
+\olsection{ضمیمہ۔ ہلبرٹ دیاں ساری تھاں بھرن والیاں منحنیواں}
+
+\olref[pathology]{sec} وچ اسیں دسیا سی کہ کانتور دے ایس ثبوت توں پچھوں کہ اک لکیر تے اک مربع وچ نقطیاں دی گنتی عین اِکّو اے (\olref[his][set][cantorplane]{thm:cantorplane})، پیانو نے پُچھیا کہ کی کوئی ایہو جیہی \emph{منحنی} ہو سکدی اے جیہڑی ساری تھاں بھر دے۔ 1890 وچ اوہنوں ہاں وچ جواب ملیا۔ ایس حصے وچ اسیں سمجھاؤنے آں کہ ہلبرٹ دی ساری تھاں بھرن والی منحنی کِویں بنائی جاندی اے۔ بیان موٹا جیہا اے تے اُساری وچ اک ذرا جیہی تبدیلی اے۔\footnote{ہور دقیق بیان لئی \cite{Rose2010} ویکھو۔ تبدیلی بس تھلّے دتیاں منحنیواں دے لال حصے شامل کرنا اے۔ ایس نال ایہ پرکھنا ذرا سوکھا ہو جاندا اے کہ منحنی مسلسل اے۔}
+
+سانوں فنکشن $h$ نوں فنکشاں دی لڑی \OLPLatinPhrase{$h_1$, $h_2$, $h_3$, \dots}\@ دی حد وجوں تعریف کرنا اے۔ اسیں پہلاں اُساری دساں گے۔ فیر وکھاواں گے کہ ایہ ساری تھاں بھر دی اے۔ فیر وکھاواں گے کہ ایہ اک منحنی اے۔
+
+اسیں $h$ دا حاصل سیٹ اکائی مربع $\unitsquare$ منّاں گے۔ $h$ دا پہلا اندازہ، یعنی $h_1$، ایہ اے:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 40pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (20pt, 0)--(20pt, 20pt);
+	\draw[oldiagcolorC, thick] (60pt, 0)--(60pt, 20pt);		
+	\begin{scope}[xshift=20pt, yshift=20pt]
+	\draw [black, thick, l-system={Hilbert curve, step=40pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+ہر حصے دا پتا رکھن لئی اسیں مربع اُتے $2 \times 2$ دی جالی پائی اے۔ اسیں سوچ سکدے آں کہ منحنی تھلّے کھبّے والے چوتھائی حصے توں شروع ہوندی اے، فیر اُتّے کھبّے، فیر اُتّے سجّے تے آخر تھلّے سجّے جاندی اے۔ اُساری دا دوجا پڑا، یعنی $h_2$، ایہ اے:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 20pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (0pt, 10pt)--(10pt, 10pt);
+	\draw[oldiagcolorC, thick] (70pt, 10pt)--(80pt, 10pt);
+	\draw[thick, oldiagcolorE] (10pt, 30pt)--(10pt, 50pt); 
+	\draw[thick, oldiagcolorE] (30pt, 50pt)--(50pt, 50pt); 
+	\draw[thick, oldiagcolorE] (70pt, 50pt)--(70pt, 30pt); \begin{scope}[xshift=10pt, yshift=30pt]
+	\draw [thick, rotate=270,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=10pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=50pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=70pt, yshift=10pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+وکھ وکھ رنگاں توں ایہ سمجھن وچ مدد ملدی اے کہ $h_2$ کِویں بنیا۔ اسیں پہلاں $h_1$ دے اوہ حصے دیاں چھوٹیاں کیتیاں نکلاں، جیہڑا !!{colorC} رنگ دا نہیں، مربع دے تھلّے کھبّے، اُتّے کھبّے، اُتّے سجّے تے تھلّے سجّے رکھدے آں (ایہ کالے رنگ وچ نیں)۔ فیر ایہناں چار شکلاں نوں جوڑدے آں (!!{colorE} لکیراں نال)۔ آخر اپنی شکل نوں مربع دی باہری حد نال جوڑدے آں (!!{colorC} لکیراں نال)۔
+
+ہُن $h_3$ ول آؤ۔ جیویں $h_2$، $h_1$ دے لال توں چھُٹ باقی حصے دیاں چار چھوٹیاں کیتیاں تے جوڑیاں نکلاں توں بنیا، اویویں $h_3$، $h_2$ دے لال توں چھُٹ باقی حصے دیاں چار چھوٹیاں کیتیاں نکلاں توں بندا اے (کالے رنگ وچ)۔ اوہناں نوں اک دوجے نال جوڑدے آں (!!{colorE} لکیراں نال) تے آخر مربع دی باہری حد نال جوڑدے آں (!!{colorC} لکیراں نال)۔
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 10pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[thick, oldiagcolorC](5pt, 0pt)--(5pt, 5pt); 
+	\draw[thick, oldiagcolorC] (75pt, 0pt)--(75pt, 5pt); 
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt);
+	\draw[thick, oldiagcolorE] (5pt, 35pt)--(5pt, 45pt); 
+	\draw[thick, oldiagcolorE] (35pt, 45pt)--(45pt, 45pt); 
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt); \begin{scope}[xshift=5pt, yshift=35pt]
+	\draw [rotate=270, thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=5pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=45pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=75pt, yshift=5pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+اسیں پیرامیٹر بندی نوں عین واضح کردے آں۔ جالی دے $4^n$ بند خانیاں نوں تصویر وچ لنگھن دی ترتیب مطابق $C_{n,0},\ldots,C_{n,4^n-1}$ نمبر دیو۔ ایہ ترتیب بازگشتی طرح تعریف کیتی جا سکدی اے: سطح $0$ اُتے اکائی مربع توں شروع کرو، تے ہر سطح اُتے پچھلی ترتیب وار فہرست دے چار عکس، اوسے ترتیب نال، ایہناں نقشیاں تحت جوڑو:
+\begin{align*}
+ S_0(u,v)&=(v/2,u/2), & S_1(u,v)&=(u/2,(v+1)/2),\\
+ S_2(u,v)&=((u+1)/2,(v+1)/2), & S_3(u,v)&=(1-v/2,(1-u)/2).
+\end{align*}
+ایویں ہر خانے دے چار اگلے ذیلی خانے اک دوجے دے پچھے آؤندے نیں، تے پے در پے خانیاں دی اک بھجّا سانجھی ہُندی اے۔
+
+خانے $C_{n,j}$ نوں بند پیرامیٹر وقفہ $I_{n,j}=[j/4^n,(j+1)/4^n]$ دیو، تے $h_n((j+1/2)/4^n)$ نوں اوس دے مرکز دے برابر رکھو۔ پیرامیٹر $0$ اُتے طاق $n$ لئی $(2^{-(n+1)},0)$ تے جفت $n$ لئی $(0,2^{-(n+1)})$ ورتو؛ $1$ اُتے مربع دی عمودی درمیانی لکیر وچ اوہدا آئینے والا عکس ورتو۔ ایہ تصویر دے دو !!{colorC} ٹکڑیاں دے باہرلے سِرے نیں۔ ایہناں پے در پے دتیاں قدراں دے وچکار خطی طریقے نال قدراں مقرر کرو۔ ایہ چُون مسلسل ٹکڑہ وار خطی نقشہ بندیاں $h_n$ تعریف کردی اے، جیہناں دے نقش عین تصویر والے نیں۔
+
+ہر $m\geq n$ لئی، $h_m(I_{n,j})\subseteq C_{n,j}$۔ واقعی، ایس وقفے نال تعلق رکھن والے سارے باریک خانیاں دے مرکز $C_{n,j}$ وچ نیں۔ اگلے وقفے نال سانجھے سِرے اُتے، پے در پے باریک خانیاں دے مرکزاں نوں جوڑن والی سدھی لکیر اوہناں دی سانجھی بھجّا نوں اوہدے درمیانی نقطے اُتے ملدی اے، جیہڑا $C_{n,j}$ دی حد اُتے اے۔ $0$ تے $1$ اُتے !!{colorC} سِرے پہلے تے آخری خانیاں وچ نیں۔ بند خانے محدب نیں، یعنی اوہناں دے دو نقطیاں نوں جوڑن والا پورا خطی ٹکڑا وی اوہناں وچ اے؛ ایس لئی منگیا گیا شامل ہونا ملدا اے۔ ایہ خانیاں دیاں حداں اُتے پیرامیٹراں دا معاملہ وی سنبھال لیندا اے۔
+
+ایس لئی ہر $x\in\unitline$ تے $m\geq n$ واسطے،
+\[
+ \|h_m(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}.
+\]
+ایہ لڑی یکساں طور اُتے کوشی اے، سو $\Real^2$ دی مکملتا توں حد $h(x)=\lim_n h_n(x)$ ملدی اے، نال ای
+$\sup_x\|h(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}$۔
+سو حد موجود اے تے حد ول جانا یکساں اے۔
+
+ہُن اسیں وکھاؤنے آں کہ ایہ منحنی ساری تھاں بھر دی اے۔ جدوں اسیں منحنی $h_n$ کھچدے آں، اسیں $2^n \times 2^n$ دی جالی $\unitsquare$ اُتے پاؤنے آں۔ فیثاغورث دے قضیے مطابق جالی دے ہر خانے دے قطر دی لمبائی ایہ اے:
+\[
+\sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+\left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
+\]
+تے $h_n$ جالی دے ہر خانے دے مرکز وچوں لنگھدا اے۔ کسے مطلوبہ نقطے $p\in\unitsquare$ لئی، اوہنوں شامل کرن والا خانہ چُنو تے $x_n$ اوس خانے دے مرکز دا پیرامیٹر ہووے۔ تاں $\|h_n(x_n)-p\|\leq\sqrt{2}\,2^{-n}$۔ تھلّے دتی تسلسل دی دلیل وکھاندی اے کہ $h$ مسلسل اے۔ $\unitline$ دے کمپیکٹ ہون کرکے، کوئی ذیلی لڑی $x_{n_k}$، $x\in\unitline$ ول جاندی اے۔ سو
+\[
+ \|h(x)-p\|\leq
+ \|h(x)-h(x_{n_k})\|+
+ \|h(x_{n_k})-h_{n_k}(x_{n_k})\|+
+ \|h_{n_k}(x_{n_k})-p\|\longrightarrow0.
+\]
+پہلا جز تسلسل کرکے صفر ول جاندا اے، تے باقی دو جز یکساں تے جالی والیاں حدّاں کرکے۔ ایس لئی $h(x)=p$، سو مربع دے ہر نقطے لئی کوئی مدخل موجود اے: $h$ ساری تھاں بھر دی اے۔
+
+ہُن ایہ وکھاؤنا باقی اے کہ $h$ سچ مُچ اک \emph{منحنی} اے۔ ایس لئی سانوں منحنی دی تعریف دینی پئے گی۔ اج دی تعریف اوس تعریف اُتے ٹِکی اے جیہڑی ژوردان نے 1887 وچ دِتّی سی (یعنی پہلی ساری تھاں بھرن والی منحنی توں بس کجھ سال پہلاں)۔
+
+\begin{defn}
+منحنی $\unitline$ توں $\Real^2$ ول اک مسلسل نقشہ بندی اے۔
+\end{defn}
+
+ایہ گل عام سہج سمجھ نال کافی صاف اے: منحنی اکائی وقفے توں مستوی $\Real^2$ ول مسلسل نقشہ بندی اے۔ ساڈا فنکشن $h$ سچ مُچ $\unitline$ توں $\Real^2$ ول نقشہ بندی اے۔ سو سانوں بس وکھاؤنا اے کہ $h$ مسلسل اے۔ اسیں \olref[limits]{sec} وچ $\epsilon$/$\delta$ والی لکھت نال تسلسل دی تعریف دتی سی۔ کوئی وی $x_0\in\unitline$ مقرر کرو تے $p=h(x_0)$ رکھو۔ ہر $\epsilon>0$ لئی سانوں $\delta>0$ لبھنا اے، ایویں کہ ہر $x\in\unitline$ جیہڑا $|x-x_0|<\delta$ اُتے پورا اترے، اوہدے لئی $\|h(x)-p\|<\epsilon$ ہووے۔
+
+$n$ اینا وڈا چُنو کہ $\sqrt{2}\,2^{-n}<\epsilon/3$ ہووے۔ چونکہ ٹکڑہ وار خطی نقشہ بندی $h_n$ مسلسل اے، $\delta>0$ ایویں چُنو کہ $|x-x_0|<\delta$ توں $\|h_n(x)-h_n(x_0)\|<\epsilon/3$ نکلے۔ ہُن یکساں حد توں ملدا اے کہ
+\[
+ \|h(x)-h(x_0)\|
+ \leq\|h(x)-h_n(x)\|+\|h_n(x)-h_n(x_0)\|
+       +\|h_n(x_0)-h(x_0)\|<\epsilon.
+\]
+ایہ گوانڈھ $\unitline$ دے اندر اے، سو ایہو ثبوت $x_0=0$ تے $x_0=1$ نوں وی شامل کردا اے۔ ہندسی طور اُتے دو یکساں غلطیاں جالی دے چھوٹے خانیاں توں آؤندیاں نیں، تے اک ٹکڑہ وار خطی اندازے دا تسلسل وچکارلی غلطی نوں قابو وچ رکھدا اے۔ سو $h$ اک مسلسل منحنی اے۔
+
+\end{document}

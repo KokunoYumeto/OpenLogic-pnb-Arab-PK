@@ -1,0 +1,49 @@
+% SPDX-License-Identifier: MIT
+% Exact credit item field scopes; original photo/caption/reference tokens retained.
+\RequirePackage{xpatch}
+\makeatletter
+\long\def\OLPCreditHrefWords#1 #2\OLPCreditHrefStop{%
+ \mbox{\OLPCreditHrefWord{#1}}%
+ \def\OLPCreditHrefRemainder{#2}%
+ \ifx\OLPCreditHrefRemainder\@empty\else\space\OLPCreditHrefWords#2\OLPCreditHrefStop\fi}
+\NewDocumentCommand\OLPCreditWordHref{o m +m}{%
+ \begingroup
+ \long\def\OLPCreditHrefWord##1{\IfNoValueTF{#1}{\OLPCreditNativeHref{#2}{##1}}{\OLPCreditNativeHref[#1]{#2}{##1}}}%
+ \OLPCreditHrefWords#3 \OLPCreditHrefStop
+ \endgroup}
+\AddToHook{begindocument/end}[olp-credit-word-links]{\NewCommandCopy\OLPCreditNativeHref\href}
+\DeclareRobustCommand{\OLPCreditLatinField}[1]{%
+ \begingroup\let\href\OLPCreditWordHref #1\endgroup}
+\makeatother
+\makeatletter
+\long\def\OLPCreditWriteItem#1{\OLPCreditSplitItem#1\OLPCreditItemEnd}
+\long\def\OLPCreditSplitItem#1, \cpageref#2: \photocredit\par\OLPCreditItemEnd{%
+  \typeout{OLP-CREDIT-SPLIT-#1=\detokenize{#1};PAGE=\detokenize{#2}}%
+  \addtocontents{pcr}{\protect\Needspace{4\baselineskip}\textbf{#1}، \cpageref{#2}:\par\nopagebreak\begin{otherlanguage}{english}\noindent\protect\OLPCreditLatinField{\photocredit}\par\end{otherlanguage}\medskip\par}%
+}
+\newcommand{\OLPCreditPatchConstructor}[1]{%
+  \typeout{OLP-CREDIT-MEANING-BEFORE-BEGIN}%
+  \typeout{\expandafter\meaning\csname\string#1\endcsname}%
+  \typeout{OLP-CREDIT-MEANING-BEFORE-END}%
+  \xpatchcmd{#1}%
+    {\addtocontents{pcr}}%
+    {\OLPCreditWriteItem}%
+    {\typeout{OLP-CREDIT-PATCH-LOCAL=PASS}}%
+    {\PackageError{olp-credit-direction}{Localized credit constructor witness mismatch}{Review the exact native photo macro.}}%
+  \xpatchcmd{#1}%
+    {\addtocontents{pcr}}%
+    {\OLPCreditWriteItem}%
+    {\typeout{OLP-CREDIT-PATCH-UPSTREAM=PASS}}%
+    {\PackageError{olp-credit-direction}{Upstream credit constructor witness mismatch}{Review the exact native photo macro.}}%
+  \typeout{OLP-CREDIT-MEANING-AFTER-BEGIN}%
+  \typeout{\expandafter\meaning\csname\string#1\endcsname}%
+  \typeout{OLP-CREDIT-MEANING-AFTER-END}%
+}
+\AddToHook{begindocument/end}[olp-credit-field-direction]{%
+  \ifdefined\OLBuildOriginalPhoto
+    \OLPCreditPatchConstructor\OLBuildOriginalPhoto
+  \else
+    \OLPCreditPatchConstructor\olphoto
+  \fi
+}
+\makeatother

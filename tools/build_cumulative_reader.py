@@ -1,5 +1,21 @@
 """Assemble the Punjabi Shahmukhi Open Logic reader from editable TeX units."""
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 from collections import Counter, defaultdict
 from hashlib import sha256
@@ -224,7 +240,7 @@ def source_archive(output, inventory, source_names, build_inputs, source_hashes,
     }
     for relpath in (
         "LICENSE.md",
-        "reader/cumulative.tex",
+        "edition/previous-drivers/reader/cumulative.tex",
         "reader/cumulative-build.md",
         "tools/build_cumulative_reader.py",
         "tools/build_cumulative_pdf.ps1",
@@ -279,7 +295,7 @@ class Reader:
         self.order = []
         self.changes = defaultdict(list)
         for n, u in self.units.items():
-            raw = (REPO / "translation" / u["source_path"]).read_bytes()
+            raw = (_olp_live_path(REPO, u["source_path"])).read_bytes()
             if digest(raw) != u["target_sha256"]:
                 raise ValueError(f"OLP-{n:04d}: translation hash differs from the input inventory")
             body = raw.decode("utf-8").replace("\r\n", "\n")
@@ -552,7 +568,7 @@ def main():
     expected = set(reader.units) - set(reader.alternate_drivers)
     if set(reader.visits) != expected or any(count != 1 for count in reader.visits.values()):
         raise ValueError(f"Reader coverage mismatch. Missing {expected - set(reader.visits)}")
-    template = (REPO / "reader/cumulative.tex").read_text("utf-8")
+    template = (REPO / "edition/previous-drivers/reader/cumulative.tex").read_text("utf-8")
     credits = json.loads((REPO / "reader/ai-attribution.json").read_bytes())
     attribution = "\\par\n".join(
         rf"{{\small {credit['role']} — \pnbLatin{{{credit['model']}}}۔}}"

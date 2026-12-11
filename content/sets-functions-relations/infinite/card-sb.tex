@@ -1,0 +1,108 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pnb]{sfr}{infinite}{card-sb}
+
+\olsection{ضمیمہ: شروڈر-برنسٹین (Schröder--Bernstein) دا ثبوت}
+
+سادی \OLPLatinParen{naive} سیٹ تھیوری توں وداع ہون توں پہلاں اک آخری سادہ، پر خاصا
+نفیس، ثبوت ویکھنا باقی اے۔ ایہ شروڈر-برنسٹین
+(\olref[sfr][siz][sb]{thm:schroder-bernstein}) دا ثبوت اے: جے
+$\cardle{A}{B}$ تے $\cardle{B}{A}$، تاں $\cardeq{A}{B}$۔ یعنی
+!!{injection}s \OLPLatinParen{injective maps} $f \colon A \to B$ تے
+$g \colon B \to A$ دِتے ہوون، تاں !!a{bijection} \OLPLatinParen{bijective map}
+$h \colon A \to B$ موجود اے۔
+
+ایس باب وچ اسی ڈیڈیکائنڈ دیاں \emph{بندشاں \OLPLatinParen{closures}} دا تصور ورتیا
+اے۔ ڈیڈیکائنڈ نے ایسے تصور نال شروڈر-برنسٹین دا اک سوہنا ثبوت دِتا،
+تے اسی اوہ ایتھے پیش کراں گے۔ ذرا وکھرے پر بنیادی طور تے رلدے ملدے
+بیان لئی ایہ ثبوت \citet[pp.~157--8]{Potter2004} دے بہت نیڑے چلدا اے۔
+تھوڑی آن لائن تلاش وی وکھا دیندی اے کہ $\sqrt{2}$ دی غیر ناطقیت وانگ
+ایس قضیے دے \emph{کئی} دلچسپ تے وکھرے ثبوت موجود نیں۔
+
+\olref[sfr][infinite][dedekind]{Closure} ورگی علامت بندی ورتو۔ حامل
+سیٹ \OLPLatinParen{carrier set} C اُتے خود نقشے \OLPLatinParen{self-map/endofunction} f تے اوس
+حامل دے ذیلی سیٹ B لئی رکھو
+\[
+\Closureofunder{f}{B} = \bigcap \Setabs{X \subseteq C}{\text{$B \subseteq X$ تے $X$، $f$-بند اے}}
+\]
+ہر ایسے سیٹ $B$ تے فنکشن~$f$ لئی۔ ایس طرح
+$\Closureofunder{f}{B}$، B نال پیدا کیتی سب توں چھوٹی بندش \OLPLatinParen{least
+generated closure}، یعنی سب توں چھوٹا $f$-بند سیٹ اے جیہدے وچ~$B$
+شامل اے، ایس معنٰی وچ کہ:
+% PNBINF-004 ماخذ دی درستی: f نوں حامل C دا خود نقشہ، B نوں C دا ذیلی سیٹ تے X نوں حامل دے ذیلی سیٹاں وچ چلدا مقرر کیتا اے؛ ماخذ دی بے قید ”ہر فنکشن“ والی عبارت بندش دے وجود تے اگلے اطلاق لئی لازم حامل دائرہ نہیں دیندی۔
+
+\begin{lem}\ollabel{Closureprops}
+	ہر ایسے حامل خود نقشے $f$ تے ہر حامل ذیلی سیٹ $B$ لئی:
+	\begin{enumerate}
+		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$، یعنی بندش وچ اوہ ذیلی سیٹ شامل اے؛ تے
+		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$، $f$-بند اے؛ تے
+		\item\ollabel{Closuresmallest} جے $X$، $f$-بند اے تے $B
+		\subseteq X$، تاں لازماً $\Closureofunder{f}{B} \subseteq X$۔
+	\end{enumerate}
+\end{lem}
+
+\begin{proof}
+ثبوت عین \olref[sfr][infinite][dedekind]{closureproperties} والے ثبوت
+ورگا اے۔
+\end{proof}
+
+شروڈر-برنسٹین ثابت کرن لئی ہُن صرف اک آخری معاون حقیقت چاہیدی اے:
+
+\begin{prop}\ollabel{sbhelper}
+درمیانے سیٹ والے معاون نتیجے \OLPLatinParen{sandwich helper} مطابق، جے
+$A \subseteq B \subseteq C$ تے $\cardeq{A}{C}$، تاں $\cardeq{A}{B}$ تے~$\cardeq{B}{C}$۔
+\end{prop}
+
+\begin{proof}
+!!a{bijection} \OLPLatinParen{bijective map} $f \colon C \to A$ دِتا ہووے، تاں
+$F = \Closureofunder{f}{C \setminus B}$ لو۔ ہُن فنکشن $g$، جیہدا
+دائرۂ تعریف $C$ اے، دو صورتاں \OLPLatinParen{piecewise} وچ ایویں تعریف کرو:
+\[
+	g(x) =
+	\begin{cases}
+			f(x) &\text{جے $x \in F$}\\
+			x & \text{نہیں تاں}
+	\end{cases}
+\]
+اسی ثابت کراں گے کہ $g$، نقشہ بندی $C \to B$ دے طور تے
+!!a{bijection} اے (یعنی $\cardeq{B}{C}$)۔ ایس توں $\comp{f^{-1}}{g} \colon A \to B$ دا
+!!a{bijection} ہونا نکلے گا تے ثبوت مکمل ہو جاوے گا ($\cardeq{A}{B}$)۔
+
+پہلا دعویٰ ایہ اے کہ جے $x \in F$ پر $y\notin F$، تاں $g(x) \neq
+g(y)$۔ برہانِ خلف (reductio) لئی الٹ منو، سو $y = g(y) = g(x) =
+f(x)$۔ چونکہ $x \in F$ تے \olref{Closureprops} مطابق $F$، $f$-بند
+اے، ایس لئی $y = f(x) \in F$؛ ایہ تضاد اے۔
+
+ہُن $g(x) = g(y)$ فرض کرو۔ اُتلے دعوے نال $x \in F$ اُدوں تے صرف
+اُدوں اے جدوں $y \in F$۔ جے $x, y \in F$، تاں $f(x) = g (x) =
+g(y) = f(y)$، سو $x = y$، کیوں جو $f$ اک !!a{bijection} اے۔ جے
+$x, y \notin F$، تاں $x = g(x) = g(y) = y$۔ لہٰذا $g$ اک
+!!a{injection} \OLPLatinParen{injective map} اے۔
+
+ہُن رینج \OLPLatinParen{range} دی برابری $\ran{g} = B$ ثابت کرنی باقی اے۔ کوئی
+$x \in B \subseteq C$ پکا کرو۔ جے $x \notin F$، تاں $g(x) = x$۔
+جے $x \in F$، تاں $x = f(y)$، کسے $y \in F$ لئی؛ نہیں تاں $F
+\setminus \{x\}$، $f$-بند رہندا تے $C\setminus B$ نوں شامل رکھدا،
+جیہڑا \olref{Closureprops} مطابق ناممکن اے۔ ہُن $g(y) = f(y) = x$۔
+\end{proof}
+
+آخر وچ مرکزی نتیجہ ثابت کردے آں۔ فنکشن دے عکس سیٹ \OLPLatinParen{image set} دی
+تعریف یاد کرو: فنکشن $h$ تے سیٹ $D$ دِتے ہوون، تاں اسی
+$\funimage{h}{D} = \Setabs{h(x)}{x \in D}$ تعریف کردے آں۔
+
+\begin{proof}[شروڈر-برنسٹین دا ثبوت] $f \colon A \to B$ تے
+$g \colon B \to A$ نوں !!{injection}s منو۔ چونکہ $\funimage{f}{A}
+\subseteq B$، ایس لئی عکس سیٹاں دی زنجیر
+$\funimage{g}{\funimage{f}{A}} \subseteq g[B] \subseteq A$ اے۔ نال
+ای $\comp{f}{g} \colon A \to \funimage{g}{\funimage{f}{A}}$ اک
+!!{injection} اے، کیوں جو $g$ تے $f$ دونیں انجیکشن نیں؛ بلکہ ہدف سیٹ
+دی تعریف دے باعث $\comp{f}{g}$ اک !!a{bijection} اے۔ سو
+$\cardeq{\funimage{g}{\funimage{f}{A}}}{A}$، تے \olref{sbhelper}
+مطابق !!a{bijection} $h \colon A \to \funimage{g}{B}$ موجود اے۔ ہور
+$g^{-1}$ اک !!a{bijection} $\funimage{g}{B} \to B$ اے۔ آخر
+$\comp{h}{g^{-1}} \colon A \to B$ اک !!a{bijection} اے۔
+\end{proof}
+
+\end{document}

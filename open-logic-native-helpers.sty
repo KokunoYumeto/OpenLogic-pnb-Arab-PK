@@ -1,0 +1,14 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{مرحلے بنیاد نیں}}%
+\renewcommand*\stagesord{\emph{مرحلے ترتیب وچ نیں}}%
+\renewcommand*\stagesacc{\emph{مرحلیاں وچ سیٹ اکٹھے ہُندے نیں}}%
+\renewcommand*\stagessucc{\emph{مرحلے جاری رہندے نیں}}%
+\renewcommand*\stagesinf{\emph{مرحلے لامتناہیت تک پہنچدے نیں}}%
+\renewcommand*\limofsize{\emph{وڈائی دی حد}}%
+\renewcommand*\stagesinex{\emph{مرحلے مُکدے نہیں}}%
+\renewcommand*\stagescofin{\emph{ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے}}%
+}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrasurdu\endcsname{\OLPNativeHelperNames}

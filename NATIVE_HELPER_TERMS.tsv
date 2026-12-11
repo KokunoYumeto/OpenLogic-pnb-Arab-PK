@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	مرحلے بنیاد نیں	"{""macro_body"": ""\\emph{مرحلے بنیاد نیں}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	مرحلے ترتیب وچ نیں	"{""macro_body"": ""\\emph{مرحلے ترتیب وچ نیں}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	مرحلیاں وچ سیٹ اکٹھے ہُندے نیں	"{""macro_body"": ""\\emph{مرحلیاں وچ سیٹ اکٹھے ہُندے نیں}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	مرحلے جاری رہندے نیں	"{""macro_body"": ""\\emph{مرحلے جاری رہندے نیں}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	مرحلے لامتناہیت تک پہنچدے نیں	"{""macro_body"": ""\\emph{مرحلے لامتناہیت تک پہنچدے نیں}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	وڈائی دی حد	"{""macro_body"": ""\\emph{وڈائی دی حد}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	مرحلے مُکدے نہیں	"{""macro_body"": ""\\emph{مرحلے مُکدے نہیں}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے	"{""macro_body"": ""\\emph{ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ جوہری اے۔ 	"{""macro_body"": ""$#3$ جوہری اے۔ ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	مشق۔	"{""macro_body"": ""مشق۔""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	مساوات	"{""singular"": ""مساوات"", ""plural"": ""مساواتاں"", ""capital_singular"": ""مساوات"", ""capital_plural"": ""مساواتاں""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

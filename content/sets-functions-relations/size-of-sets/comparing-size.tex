@@ -1,0 +1,166 @@
+% Part:sets-functions-relations
+% Chapter: size-of-sets
+% Section: comparing-sizes
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[pnb]{sfr}{siz}{car}
+
+\olsection{وکھ وکھ سائزاں دے سیٹ، تے کانتور دا قضیہ \OLPLatinParen{Cantor's Theorem}}
+
+\begin{explain}
+اسی پہلے ایہ خیال ٹھیک ٹھیک بیان کیتا اے کہ دو سیٹاں دا سائز اکّو
+اے۔ اسی ایہ خیال وی ٹھیک ٹھیک بیان کر سکدے آں کہ اک سیٹ دوجے نالوں
+چھوٹا اے۔ ”سائز وچ چھوٹا یا ہم تعداد \OLPLatinParen{smaller than or equinumerous}“
+ہون دی ساڈی تعریف وچ، سیٹاں دے وچکار !!a{bijection} دی تھاں پہلے
+سیٹ توں دوجے سیٹ ول !!a{injection} چاہیدی ہووے گی۔ جے ایہو جہا
+فنکشن موجود ہووے، تاں پہلے سیٹ دا سائز دوجے سیٹ دے سائز توں گھٹ یا
+اوہدے برابر اے۔ بدیہی طور اُتے، اک سیٹ توں دوجے سیٹ ول
+!!a{injection} ایہ ضمانت دیندا اے کہ فنکشن دے حاصل قدراں دے سیٹ
+(range) وچ گھٹ توں گھٹ اوہنے !!{element}s ہوندے نیں جِنّے دائرۂ
+تعریف \OLPLatinParen{domain} وچ، کیوں جے دائرۂ تعریف دے کوئی دو !!{element}s
+حاصل قدراں دے اکو !!{element} ول نہیں بھیجے جاندے۔
+\end{explain}
+
+\begin{defn}
+$A$،~$B$ نالوں \emph{سائز وچ وڈا نہیں \OLPLatinParen{no larger than}} اے، جیہنوں
+$\cardle{A}{B}$ لکھدے آں، عین اوس ویلے جدوں کوئی !!a{injection}
+$f \colon A \to B$ موجود ہووے۔
+\end{defn}
+
+ایہ تعلق صاف طور اُتے انعکاسی \OLPLatinParen{reflexive} تے متعدی \OLPLatinParen{transitive} اے،
+پر متناظر \OLPLatinParen{symmetric} نہیں؛ ایہ گل مشق لئی چھڈی گئی اے۔ اسی اک ہور
+تصور وی متعارف کرا سکدے آں، جیہڑا دسدا اے کہ اک سیٹ دوجے نالوں سخت
+معنی وچ چھوٹا اے۔
+
+\begin{defn}
+$A$،~$B$ نالوں \emph{سائز وچ چھوٹا \OLPLatinParen{smaller than}} اے، جیہنوں
+$\cardless{A}{B}$ لکھدے آں، عین اوس ویلے جدوں کوئی
+!!a{injection}~$f\colon A \to B$ موجود ہووے، پر کوئی
+!!{bijection}~$g\colon A \to B$ موجود نہ ہووے؛ یعنی
+$\cardle{A}{B}$ تے $\cardneq{A}{B}$۔
+\end{defn}
+
+ایہ تعلق صاف طور اُتے غیر انعکاسی \OLPLatinParen{irreflexive} تے متعدی
+(transitive) اے؛ ایہ گل مشق لئی چھڈی گئی اے۔ ایس علامت نال اسی آکھ
+سکدے آں کہ سیٹ~$A$، !!{enumerable} عین اوس
+ویلے اے جدوں $\cardle{A}{\Nat}$، تے چُناؤ دا مسلّم ورت کے،~$A$، !!{nonenumerable} (گنتی
+وار فہرست نہ بنن جوگ) عین اوس ویلے اے جدوں
+$\cardless{\Nat}{A}$۔ ایس نال اسی
+\oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{%
+\olref[sfr][siz][nen-alt]{thm:nonenum-pownat}
+نوں ایہ مشاہدہ آکھ کے فیر بیان کر سکدے آں کہ
+$\cardless{\Nat}{\Pow{\Nat}}$}{%
+\olref[sfr][siz][nen]{thm:nonenum-pownat}
+نوں ایہ مشاہدہ آکھ کے فیر بیان کر سکدے آں کہ
+$\cardless{\PosInt}{\Pow{\PosInt}}$}۔ اصل وچ، \citet{Cantor1892} نے
+ثابت کیتا سی کہ ایہ آخری گل \emph{پوری طرح عام} اے:
+
+\begin{thm}[کانتور \OLPLatinParen{Cantor}]\ollabel{thm:cantor}
+$\cardless{A}{\Pow{A}}$، کسے وی سیٹ~$A$ لئی۔
+\end{thm}
+
+\begin{proof}
+نقشہ $f(x) = \{x\}$ اک !!a{injection} $f \colon A \to \Pow{A}$
+اے، کیوں جے جے $x \neq y$، تاں عنصراں نال تعیّن دے اصول
+(extensionality) موجب $\{x\} \neq \{y\}$ وی اے، تے ایس لئی
+$f(x) \neq f(y)$۔ سو $\cardle{A}{\Pow{A}}$۔
+
+\begin{editorial}
+جے \olref[nen]{sec} موجود ہووے تاں اسی تفصیل نال چلن والا ثبوت پیش
+کردے آں؛ نہیں تاں \olref[nen-alt]{sec} نال میل کھان والا ودھ تیز،
+مختصر ثبوت۔
+\end{editorial}
+
+\oliflabeldef{sfr:siz:nen:sec}{%
+  ہُن اسی ثابت کراں گے کہ کوئی !!a{surjective} فنکشن، یعنی ہر ہدف قدر
+  لین والا فنکشن،~$g\colon A \to \Pow{A}$ موجود نہیں ہو سکدا؛
+  !!a{bijective} ہونا تاں دور دی گل اے۔ ایس لئی
+  $\cardneq{A}{\Pow{A}}$۔ فرض کرو $g\colon A \to \Pow{A}$ اک فنکشن
+  اے۔ کیوں جے $g$ کُل \OLPLatinParen{total} اے، ہر $x \in A$ نوں اک ذیلی سیٹ
+  $g(x) \subseteq A$ ول بھیجیا جاندا اے۔ اسی ثابت کر سکدے آں کہ $g$
+  ہر ہدف قدر لین والا نہیں ہو سکدا۔ ایس لئی اسی اک ذیلی سیٹ
+  ~$\overline{A} \subseteq A$ تعریف کردے آں، جیہڑا اپنی تعریف موجب
+  ~$g$ دے حاصل قدراں دے سیٹ \OLPLatinParen{range} وچ نہیں ہو سکدا۔ رکھو
+  \[
+  \overline{A} = \Setabs{x \in A}{x \notin g(x)}.
+  \]
+  کیوں جے $g(x)$ ہر $x \in A$ لئی تعریف شدہ اے، $\overline{A}$ صاف
+  طور اُتے~$A$ دا اک درست تعریف شدہ ذیلی سیٹ اے۔ پر ایہ~$g$ دے حاصل
+  قدراں وچ نہیں ہو سکدا۔ کوئی من مانا $x \in A$ لو؛ اسی ثابت کراں
+  گے کہ $\overline{A} \neq g(x)$۔ جے $x \in g(x)$، تاں اوہ
+  $x \notin g(x)$ شرط پوری نہیں کردا، تے~$\overline{A}$ دی تعریف
+  موجب $x \notin \overline{A}$۔ جے $x \notin g(x)$، تاں اوہ
+  ~$\overline{A}$ دی تعریفی خاصیت، یعنی $x \in A$ تے
+  $x \notin g(x)$، پوری کردا اے، سو $x \in \overline{A}$۔ کیوں جے $x$ من مانا سی، ایہ ثابت
+  کردا اے کہ ہر $x \in A$ لئی $x \in g(x)$ عین اوس ویلے اے جدوں
+  $x \notin \overline{A}$، تے ایس لئی $g(x) \neq \overline{A}$۔
+  ہور لفظاں وچ، $\overline{A}$،~$g$ دے حاصل قدراں وچ نہیں ہو سکدا؛
+  ایہ~$g$ دے ہر ہدف قدر لین والے ہون دے مفروضے نال تضاد اے۔
+  % OLSIZ-007 ماخذ دی درستی: من مانا x، سیٹ A وچوں چُنیا گیا اے؛ نتیجہ A دے ہر x لئی اے، نہ کہ صرف خط والے A دے رکناں لئی۔
+}{ایہ ثابت کرنا باقی اے کہ $\cardneq{A}{\Pow{A}}$۔ برہانِ خلف
+  \OLPLatinParen{reductio} لئی فرض کرو $\cardeq{A}{\Pow{A}}$، یعنی کوئی
+  !!{bijection} $g \colon A \to \Pow{A}$ موجود اے۔ ہُن غور کرو:
+  \[
+    D = \Setabs{x \in A}{x \notin g(x)}
+  \]
+  دھیان دیو کہ $D \subseteq A$، ایس لئی $D \in \Pow{A}$۔ کیوں جے
+  $g$ اک !!a{bijection} اے، کوئی $y \in A$ موجود اے جیہدے لئی
+  $g(y) = D$۔ پر فیر:
+  \[
+    y \in g(y) \text{ عین اوس ویلے جدوں } y \in D
+    \text{ عین اوس ویلے جدوں } y \notin g(y).
+  \]
+  ایہ تضاد اے؛ ایس لئی $\cardneq{A}{\Pow{A}}$۔}{}
+\end{proof}
+
+\begin{explain}
+\oliflabeldef{sfr:siz:nen:thm:nonenum-pownat}{\olref{thm:cantor} دے
+  ثبوت نوں \olref[nen]{thm:nonenum-pownat} دے ثبوت نال ملا کے ویکھنا
+  سبق آموز اے۔ اوتھے اسی ثابت کیتا سی کہ ہر فہرست $Z_1$، $Z_2$،
+  \dots{}، جیہڑی~$\PosInt$ دے ذیلی سیٹاں دی اے، اوہدے توں عدداں دا
+  اک سیٹ~$\overline{Z}$ بنایا جا سکدا اے جیہڑا لازماً اوس فہرست وچ
+  نہیں۔
+  ایس دی ضمانت ایہ گل دیندی سی کہ ہر $n \in \PosInt$ لئی،
+  $n \in Z_n$ عین اوس ویلے اے جدوں $n \notin \overline{Z}$۔ ایس
+  طرح ہمیشہ کوئی عدد ہوندا اے جیہڑا $Z_n$ تے~$\overline{Z}$ وچوں
+  اک دا !!a{element} اے، پر دوجے دا نہیں۔ ایتھے اسی اوسے خیال اُتے
+  چلدے آں، پر ہُن اشاریے \OLPLatinParen{indices}~$n$،~$A$ دے !!{element}s نیں،
+  ~$\PosInt$ دی تھاں۔ سیٹ~$\overline{A}$ نوں ایویں تعریف کیتا گیا
+  اے کہ اوہ~$g(x)$ توں وکھرا اے، ہر $x \in A$ لئی، کیوں جے
+  $x \in g(x)$ عین اوس ویلے اے جدوں $x \notin \overline{A}$۔ فیر
+  ہمیشہ~$A$ دا کوئی !!a{element} ہوندا اے جیہڑا $g(x)$ تے
+  ~$\overline{A}$ وچوں اک دا !!a{element} اے، پر دوجے دا نہیں۔
+  جیویں~$\overline{Z}$ فہرست \OLPLatinPhrase{$Z_1$, $Z_2$, \dots{}} وچ نہیں ہو سکدا،
+  اویویں~$\overline{A}$،~$g$ دے حاصل قدراں وچ نہیں ہو سکدا۔}{}
+
+\oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{\olref{thm:cantor}
+  دے ثبوت نوں \olref[nen-alt]{thm:nonenum-pownat} دے ثبوت نال ملا کے
+  ویکھنا سبق آموز اے۔ اوتھے اسی ثابت کیتا سی کہ ہر فہرست \OLPLatinPhrase{$N_0$, $N_1$, $N_2$, \dots{}}، جیہڑی~$\Nat$ دے ذیلی سیٹاں دی اے، اوہدے
+  توں عدداں دا اک سیٹ~$D$ بنایا جا سکدا اے جیہڑا لازماً اوس فہرست وچ
+  نہیں۔ ایس دی ضمانت ایہ گل دیندی سی کہ $n \in N_n$ عین اوس ویلے اے
+  جدوں $n \notin D$، ہر $n \in \Nat$ لئی۔ ایتھے اسی اوسے خیال اُتے
+  چلدے آں، پر ہُن اشاریے \OLPLatinParen{indices}~$n$،~$A$ دے !!{element}s نیں،
+  ~$\Nat$ دی تھاں۔ سیٹ~$D$ نوں ایویں تعریف کیتا گیا اے کہ اوہ
+  ~$g(x)$ توں وکھرا اے، ہر $x \in A$ لئی، کیوں جے $x \in g(x)$ عین
+  اوس ویلے اے جدوں
+  $x \notin D$۔}{}
+
+ایس ثبوت نوں رسل دے پیراڈوکس \OLPLatinParen{Russell's Paradox} دے ثبوت،
+\olref[sfr][set][rus]{thm:russells-paradox}، نال ملا کے ویکھنا وی فائدہ
+مند اے۔ اصل وچ کانتور دے قضیے نے رسل نوں اپنا پیراڈوکس پیش کرن دی
+سُوجھ دتی سی۔
+\end{explain}
+
+\begin{prob}
+  ثابت کرو کہ کوئی !!a{injection} $g\colon \Pow{A} \to A$ موجود نہیں
+  ہو سکدا، کسے وی سیٹ~$A$ لئی۔ اشارہ: فرض کرو کہ
+  $g\colon \Pow{A} \to A$، !!{injective}، یعنی اک بہ اک، اے۔
+  $D = \Setabs{g(B)}{B \subseteq A \text{ تے } g(B) \notin B}$
+  اُتے غور کرو تے $x = g(D)$ رکھو۔ ایس حقیقت نوں ورتو کہ~$g$،
+  !!{injective} اے، تے تضاد حاصل کرو۔
+\end{prob}
+
+\end{document}

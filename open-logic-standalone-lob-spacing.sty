@@ -1,0 +1,18 @@
+% F4-036: the exact two observed standalone Lob contexts. Additions MIT.
+% Original translated source, formula tokens and existing reader helpers are retained.
+\makeatletter
+\AtBeginEnvironment{align}{%
+ \ifboolexpr{(test {\ifdefstring{\oljobname}{incompleteness}} or
+   test {\ifdefstring{\oljobname}{incompleteness-provability}}) and
+   test {\ifdefstring{\theolpart}{inc}} and
+   test {\ifdefstring{\theolchapter}{inp}} and
+   test {\ifdefstring{\theolsection}{lob}}}{%
+   \ifnum\inputlineno=107\relax
+    \ifdim\jot=3pt\relax
+     \typeout{F4036-HIT:J=\the\jot;N=\the\inputlineno;JOB=\oljobname}%
+     \setlength{\jot}{2.6pt}%
+    \else\PackageError{olp-standalone-lob-spacing}{Original 3pt jot witness mismatch}{Retain the exact source and native geometry.}\fi
+   \else\PackageError{olp-standalone-lob-spacing}{Original source line 107 witness mismatch}{Retain the exact source and native geometry.}\fi
+ }{}%
+}
+\makeatother

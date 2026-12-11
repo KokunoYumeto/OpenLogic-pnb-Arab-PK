@@ -1,0 +1,23 @@
+% SPDX-License-Identifier: MIT
+% One source-bound complete-reader align adjustment; original tokens retained.
+\ProvidesFile{pnb-lob-jot-v1.sty}[2026/12/03 OLP Punjabi Lob align spacing V1]
+\makeatletter
+\AddToHook{begindocument/end}[olp-pnb-lob-align-jot]{%
+ \@ifpackageloaded{marginnote}{}{%
+  \AddToHook{env/align/begin}[olp-pnb-lob-align-jot]{%
+   \ifboolexpr{test {\ifdefstring{\theolpart}{inc}} and
+    test {\ifdefstring{\theolchapter}{inp}} and
+    test {\ifdefstring{\theolsection}{lob}}}{%
+    \ifnum\inputlineno=107\relax
+     \ifcsname OLPPnbLobJotDone\endcsname\else
+      \gdef\OLPPnbLobJotDone{1}%
+      \edef\OLPPnbLobJotBefore{\the\jot}%
+      \advance\jot by -.5pt\relax
+      \typeout{OLP-PNB-LOB-JOT inc:inp:lob line=\the\inputlineno\space before=\OLPPnbLobJotBefore\space after=\the\jot}%
+     \fi
+    \fi
+   }{}%
+  }%
+ }%
+}
+\makeatother
