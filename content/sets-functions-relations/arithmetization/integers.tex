@@ -12,11 +12,11 @@
 
 ایتھے دو بنیادی مشاہدے نیں:
 	\begin{enumerate}
-		\item ہر صحیح عدد \OLPLatinParen{integer} نوں $n - m$ دی صورت وچ لکھیا جا سکدا اے، جتھے $n, m \in\Nat$۔
-		\item اظہار $n - m$ وچ کوڈ کیتی معلومات نوں ترتیب وار جوڑے \OLPLatinParen{ordered pair} $\tuple{n, m}$ نال وی اوہنی ای طرح کوڈ کیتا جا سکدا اے۔
+		\item ہر صحیح عدد (integer) نوں $n - m$ دی صورت وچ لکھیا جا سکدا اے، جتھے $n, m \in\Nat$۔
+		\item اظہار $n - m$ وچ کوڈ کیتی معلومات نوں ترتیب وار جوڑے (ordered pair) $\tuple{n, m}$ نال وی اوہنی ای طرح کوڈ کیتا جا سکدا اے۔
 	\end{enumerate}
 اسی پہلے ای جان دے آں کہ قدرتی عدداں دیاں ترتیب وار جوڑیاں $\Nat^2$
-دے !!{element}s \OLPLatinParen{elements} نیں، تے اسی فرض کردے آں کہ $\Nat$ نوں
+دے !!{element}s (elements) نیں، تے اسی فرض کردے آں کہ $\Nat$ نوں
 سمجھدے آں۔ ایس لئی ایہناں دوہاں مشاہدیاں توں اک ابتدائی، سادی تجویز
 ملدی اے: \emph{صحیح عدداں نوں قدرتی عدداں دیاں ترتیب وار جوڑیاں سمجھ لئیے}۔
 
@@ -29,46 +29,46 @@ $\tuple{0, 2 }\neq \tuple{4, 6}$ اے۔ ایس لئی $\Nat^2$ نوں سیدھا
 	$$a - b = c - d \text{ اُدوں تے صرف اُدوں جدوں }a + d = c + b$$
 (صحیح عدداں نے \emph{ایویں ای ورتاؤ کرنا} اے: مساوات دے دونیں پاسیاں
 وچ $b$ تے $d$ جمع کر دیو۔) ایس ورتاؤ نوں یقینی بناؤن لئی ترتیب وار
-جوڑیاں اُتے ہم ارزیت دا تعلق \OLPLatinParen{equivalence relation} $\Intequiv$ ایویں
+جوڑیاں اُتے ہم ارزیت دا تعلق (equivalence relation) $\Intequiv$ ایویں
 تعریف کردے آں:
 $$\tuple{ a, b } \Intequiv \tuple{c, d}\text{ اُدوں تے صرف اُدوں جدوں }a + d = c + b$$
 ہُن ثابت کرنا اے کہ ایہ واقعی ہم ارزیت دا تعلق اے۔
-\begin{prop} $\Intequiv$ ہم ارزیت دا تعلق \OLPLatinParen{equivalence relation} اے۔
+\begin{prop} $\Intequiv$ ہم ارزیت دا تعلق (equivalence relation) اے۔
 \end{prop}
 	\begin{proof}
-	ساڈے نوں وکھاؤنا اے کہ $\Intequiv$ انعکاسی \OLPLatinParen{reflexive}، متناظر
-	\OLPLatinParen{symmetric} تے متعدی \OLPLatinParen{transitive} اے۔
+	ساڈے نوں وکھاؤنا اے کہ $\Intequiv$ انعکاسی (reflexive)، متناظر
+	(symmetric) تے متعدی (transitive) اے۔
 
-	\emph{انعکاسیت \OLPLatinParen{Reflexivity}:} $\tuple{a, b} \Intequiv \tuple{a, b}$،
+	\emph{انعکاسیت (Reflexivity):} $\tuple{a, b} \Intequiv \tuple{a, b}$،
 کیوں جے $a + b = b + a$۔
 
-	\emph{تناظر \OLPLatinParen{Symmetry}:} فرض کرو $\tuple{a, b} \Intequiv \tuple{c, d}$،
+	\emph{تناظر (Symmetry):} فرض کرو $\tuple{a, b} \Intequiv \tuple{c, d}$،
 یعنی $a + d = c + b$۔ فیر $c + b = a + d$، ایس لئی
 $\tuple{c, d} \Intequiv \tuple{a, b}$۔
 
-	\emph{تعدیت \OLPLatinParen{Transitivity}:} فرض کرو $\tuple{a, b} \Intequiv \tuple{c, d}\Intequiv
+	\emph{تعدیت (Transitivity):} فرض کرو $\tuple{a, b} \Intequiv \tuple{c, d}\Intequiv
 \tuple{m, n}$۔ فیر $a + d = c + b$ تے $c + n = m + d$۔ لہٰذا
 $a + d + c + n = c + b + m + d$، جِتھوں $a + n = m + b$۔
 سو $\tuple{a, b } \Intequiv \tuple{m, n}$۔
 \end{proof}
 
-ہُن ایس ہم ارزیت دے تعلق نال ہم ارزیت دے طبقے \OLPLatinParen{equivalence classes}
+ہُن ایس ہم ارزیت دے تعلق نال ہم ارزیت دے طبقے (equivalence classes)
 بنا سکدے آں:
 
 \begin{defn}
-		صحیح اعداد \OLPLatinParen{integers}، قدرتی عدداں دیاں ترتیب وار جوڑیاں دے
+		صحیح اعداد (integers)، قدرتی عدداں دیاں ترتیب وار جوڑیاں دے
 		$\Intequiv$ تحت ہم ارزیت دے طبقے نیں؛ یعنی
 		$\Int = \equivclass{\Nat^2}{\Intequiv}$۔
 \end{defn}
 
-ایس مقرر کیتی تعریف \OLPLatinParen{stipulative definition} اُتے کئی طرح دے
+ایس مقرر کیتی تعریف (stipulative definition) اُتے کئی طرح دے
 \emph{فلسفیانہ} ردعمل ہو سکدے نیں۔ اوہناں ول مڑن توں پہلاں کجھ فنی
 باریکیاں مکمل کر لینا فائدے مند اے۔
 
-صحیح اعداد دی تعریف توں بعد اوہناں اُتے بنیادی فنکشن \OLPLatinParen{functions} تے
-تعلق \OLPLatinParen{relations} وی تعریف کرنے نیں۔ $\equivrep{m, n}{\Intequiv}$ نال
+صحیح اعداد دی تعریف توں بعد اوہناں اُتے بنیادی فنکشن (functions) تے
+تعلق (relations) وی تعریف کرنے نیں۔ $\equivrep{m, n}{\Intequiv}$ نال
 اوہ $\Intequiv$-ہم ارزیت طبقہ مراد لاواں گے جیہدے وچ $\tuple{m, n}$
-!!a{element} \OLPLatinParen{element} اے۔\footnote{نوٹ: \olref[sfr][rel][eqv]{def:equivalenceclass}
+!!a{element} (element) اے۔\footnote{نوٹ: \olref[sfr][rel][eqv]{def:equivalenceclass}
 وچ متعارف علامت مطابق ایسے طبقے نوں
 $\equivrep{\tuple{m,n}}{\Intequiv}$ لکھیا جانا سی، پر اوہ ذرا اوکھا
 پڑھدا اے۔} یعنی:
@@ -91,7 +91,7 @@ $\equivrep{\tuple{m,n}}{\Intequiv}$ لکھیا جانا سی، پر اوہ ذر�
 ایس لئی تعمیر کیتے طبقیاں دے اندر قدرتی عدد \emph{خود صحیح عدد نہیں}۔
 ایس دی فلسفیانہ اہمیت ول \olref[ref]{sec} وچ مڑاں گے۔ فنی طور اُتے
 قدرتی عدداں نوں صحیح اعداد \emph{دے روپ وچ} ورتن دا طریقہ چاہیدا اے
-\OLPLatinParen{treat natural numbers as integers}۔ ہر $n \in \Nat$ لئی مقرر کرو:
+(treat natural numbers as integers)۔ ہر $n \in \Nat$ لئی مقرر کرو:
 $n_\Int = \equivrep{n, 0}{\Intequiv}$۔ ہُن تصدیق کرنی اے کہ ایہ
 نمائندگی جمع، ضرب تے ترتیب محفوظ رکھدی اے؛ یعنی ہر $m, n \in \Nat$ لئی
 \begin{align*}

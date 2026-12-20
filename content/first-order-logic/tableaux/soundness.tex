@@ -10,10 +10,10 @@
       {\olfileid[pnb]{fol}{tab}{sou}}
       {\olfileid[pnb]{pl}{tab}{sou}}
       
-\olsection{صحت مندی \OLPLatinParen{Soundness}}
+\olsection{صحت مندی (Soundness)}
 
 \begin{explain}
-!!^a{derivation} نظام، جیویں تابلو، \emph{صحت مند \OLPLatinParen{sound}} اے جے اوہ
+!!^a{derivation} نظام، جیویں تابلو، \emph{صحت مند (sound)} اے جے اوہ
 اوہ گلاں !!{derive} نہیں کر سکدا جیہڑیاں اصل وچ قائم نہیں۔ ایس لئی
 صحت مندی !!{derivation} نظاماں دی ضمانت شدہ حفاظتی خاصیت دی اک قسم اے۔
 جیہڑی ثبوتی-نظریاتی خاصیت دی گل ہو رہی ہووے، اوہدے مطابق اسیں، مثال
@@ -40,19 +40,19 @@
 
 \begin{defn}
 \iftag{FOL}{!!^a{structure}}{!!^a{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-!!a{signed formula} $\sFmla{\True}{!A}$ نوں \emph{پورا کردی اے \OLPLatinParen{satisfies}}
+!!a{signed formula} $\sFmla{\True}{!A}$ نوں \emph{پورا کردی اے (satisfies)}
 اُدوں تے صرف اُدوں جدوں
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$؛ تے اوہ
 $\sFmla{\False}{!A}$ نوں اُدوں تے صرف اُدوں پورا کردی اے جدوں
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$۔ $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
 !!{signed formula}s دے سیٹ~$\Gamma$ نوں اُدوں تے صرف اُدوں پورا
 کردی اے جدوں ہر $\sFmla{S}{!A} \in \Gamma$ نوں پورا کردی اے۔
-$\Gamma$، \emph{پورا ہون جوگ \OLPLatinParen{satisfiable}} اے جے کوئی
+$\Gamma$، \emph{پورا ہون جوگ (satisfiable)} اے جے کوئی
 \iftag{FOL}{!!a{structure}}{!!a{valuation}} اوہنوں پورا کردی ہووے،
-ورنہ اوہ \emph{پورا ہون جوگ نہیں \OLPLatinParen{unsatisfiable}}۔
+ورنہ اوہ \emph{پورا ہون جوگ نہیں (unsatisfiable)}۔
 \end{defn}
 
-\begin{thm}[صحت مندی \OLPLatinParen{Soundness}]
+\begin{thm}[صحت مندی (Soundness)]
   \ollabel{thm:tableau-soundness}
   جے $\Gamma$ لئی اک بند !!{tableau} اے، تاں $\Gamma$ پورا ہون جوگ نہیں۔
 \end{thm}
@@ -227,7 +227,7 @@ $\sFmla{S}{!A} \in \Gamma$ اوہ !!{signed formula} اے جیہدے اُتے
 \end{cor}
 
 \begin{proof}
-  جے $\Gamma \Proves !A$، تاں کجھ \OLPLatinPhrase{$!B_1$, \dots, $!B_n \in \Gamma$} ایہو جہے نیں کہ
+  جے $\Gamma \Proves !A$، تاں کجھ $!B_1$, \dots, $!B_n \in \Gamma$ ایہو جہے نیں کہ
   $\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots,
   \sFmla{\True}{!B_n}\}$ لئی اک بند !!{tableau} اے۔
   \olref{thm:tableau-soundness} مطابق ہر
@@ -244,12 +244,12 @@ $\sFmla{S}{!A} \in \Gamma$ اوہ !!{signed formula} اے جیہدے اُتے
 
 \begin{proof}
 اسیں متقابلِ عکس ثابت کردے آں۔ فرض کرو $\Gamma$ بے تضاد نہیں۔
-فیر کجھ \OLPLatinPhrase{$!B_1$, \dots, $!B_n \in \Gamma$} نیں تے
+فیر کجھ $!B_1$, \dots, $!B_n \in \Gamma$ نیں تے
 $\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$ لئی
 اک بند !!{tableau} اے۔ \olref{thm:tableau-soundness} مطابق کوئی
 $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ ایہو جہی نہیں کہ
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$ ہر
-\OLPLatinPhrase{$i=1$, \dots,~$n$} لئی قائم ہووے۔ پر ایس دا
+$i=1$, \dots,~$n$ لئی قائم ہووے۔ پر ایس دا
 مطلب اے کہ $\Gamma$ پورا ہون جوگ نہیں۔
 \end{proof}
 

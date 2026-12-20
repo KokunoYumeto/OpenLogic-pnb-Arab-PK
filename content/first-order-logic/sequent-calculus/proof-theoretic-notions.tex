@@ -8,29 +8,29 @@
 
 \begin{editorial}
 % PNBSEQ-003: frozen source says natural deduction; the complete LK context requires sequent calculus.
-  ایہ حصہ سیکوئنٹ حساب \OLPLatinParen{sequent calculus} لئی ثابت پذیری دے تعلق
-  \OLPLatinParen{provability relation} تے بے تضادی دیاں تعریفاں اکٹھیاں کردا اے۔
+  ایہ حصہ سیکوئنٹ حساب (sequent calculus) لئی ثابت پذیری دے تعلق
+  (provability relation) تے بے تضادی دیاں تعریفاں اکٹھیاں کردا اے۔
 \end{editorial}
 
 \iftag{FOL}
       {\olfileid[pnb]{fol}{seq}{ptn}}
       {\olfileid[pnb]{pl}{seq}{ptn}}
 
-\olsection{ثبوتی-نظریاتی تصورات \OLPLatinParen{Proof-Theoretic Notions}}
+\olsection{ثبوتی-نظریاتی تصورات (Proof-Theoretic Notions)}
 
 \begin{explain}
 جیویں اسیں کئی اہم معنوی تصورات (منطقی اعتبار، منطقی نتیجہ تے پورا ہون
 جوگتا) دی تعریف دِتّی اے، ہُن اسیں اوہناں دے مطابق
-\emph{ثبوتی-نظریاتی تصورات \OLPLatinParen{proof-theoretic notions}} دی تعریف دیندے آں۔
+\emph{ثبوتی-نظریاتی تصورات (proof-theoretic notions)} دی تعریف دیندے آں۔
 ایہناں دی تعریف !!{sentence}s دے !!{structure}s وچ پورا اترن ول رجوع کر کے
 نہیں، بلکہ کجھ سیکوئنٹاں دے !!{derivability} یا !!{nonderivability} ول رجوع
 کر کے دِتّی جاندی اے۔ ایہ اک اہم دریافت سی کہ ایہ تصور آپو وچ میل کھاندے
-نیں۔ اوہناں دے میل کھان دی گل \emph{صحت مندی \OLPLatinParen{soundness}} تے
-\emph{تمامیت دے قضیے \OLPLatinParen{completeness theorem}} دا مضمون اے۔
+نیں۔ اوہناں دے میل کھان دی گل \emph{صحت مندی (soundness)} تے
+\emph{تمامیت دے قضیے (completeness theorem)} دا مضمون اے۔
 \end{explain}
 
-\begin{defn}[قضیے \OLPLatinParen{Theorems}]
-!!^a{sentence}~$!A$ اک \emph{قضیہ \OLPLatinParen{theorem}} اے جے~$\Log{LK}$ وچ
+\begin{defn}[قضیے (Theorems)]
+!!^a{sentence}~$!A$ اک \emph{قضیہ (theorem)} اے جے~$\Log{LK}$ وچ
 سیکوئنٹ $\quad \Sequent !A$ دی !!a{derivation} ہووے۔ اسیں $\Proves !A$
 لکھدے آں جے $!A$ قضیہ اے، تے جے ایہ قضیہ نہیں تاں
 $\Proves/ !A$ لکھدے آں۔
@@ -69,16 +69,16 @@ $\Gamma_0'' = \tuple{!C, !C, !B}$ دونیں ایہو جہے سلسلے نیں �
 دے !!{sentence}s دا سلسلہ ہووے؛ تے جے لوڑ پئے تاں سکیڑن، تبادلے تے کمزور
 کرن دے قدم بنا دَسے شامل سمجھاں گے۔
 
-\begin{defn}[بے تضادی \OLPLatinParen{Consistency}]
-جملیاں دا سیٹ~$\Gamma$ \emph{متضاد \OLPLatinParen{inconsistent}} اے اُدوں تے صرف
+\begin{defn}[بے تضادی (Consistency)]
+جملیاں دا سیٹ~$\Gamma$ \emph{متضاد (inconsistent)} اے اُدوں تے صرف
 اُدوں جدوں کوئی محدود ذیلی سیٹ~$\Gamma_0 \subseteq \Gamma$ ایہو جہا ہووے
 کہ $\Log{LK}$، $\Gamma_0 \Sequent \quad$ نوں !!{derive}s کرے۔ جے~$\Gamma$
 متضاد نہیں، یعنی جے ہر محدود~$\Gamma_0 \subseteq \Gamma$ لئی $\Log{LK}$،
 $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں اوہنوں
-\emph{بے تضاد \OLPLatinParen{consistent}} آکھدے آں۔
+\emph{بے تضاد (consistent)} آکھدے آں۔
 \end{defn}
 
-\begin{prop}[انعکاسیت \OLPLatinParen{Reflexivity}]
+\begin{prop}[انعکاسیت (Reflexivity)]
 \ollabel{prop:reflexivity}
 جے $!A \in \Gamma$ اے، تاں $\Gamma \Proves !A$۔
 \end{prop}
@@ -88,7 +88,7 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 \subseteq \Gamma$۔
 \end{proof}
   
-\begin{prop}[یک رُخیت \OLPLatinParen{Monotonicity}]
+\begin{prop}[یک رُخیت (Monotonicity)]
 \ollabel{prop:monotonicity}
 جے $\Gamma \subseteq \Delta$ تے $\Gamma \Proves !A$، تاں $\Delta
 \Proves !A$۔
@@ -102,7 +102,7 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 !!{derivation} ایہ وی وکھاؤندی اے کہ $\Delta \Proves !A$۔
 \end{proof}
 
-\begin{prop}[تعدیت \OLPLatinParen{Transitivity}]
+\begin{prop}[تعدیت (Transitivity)]
 \ollabel{prop:transitivity}
 جے $\Gamma \Proves !A$ تے $\{!A\} \cup \Delta \Proves
 !B$، تاں $\Gamma \cup \Delta \Proves !B$۔
@@ -147,7 +147,7 @@ $\Gamma$ اُدوں تے صرف اُدوں متضاد اے جدوں $\Gamma \Pro
 \olref{prop:incons} ثابت کرو۔
 \end{prob}
 
-\begin{prop}[محدود گواہی \OLPLatinParen{Compactness}]
+\begin{prop}[محدود گواہی (Compactness)]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
   \item جے $\Gamma \Proves !A$ اے، تاں کوئی محدود ذیلی سیٹ $\Gamma_0

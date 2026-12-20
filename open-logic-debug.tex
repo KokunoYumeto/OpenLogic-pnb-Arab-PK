@@ -16,14 +16,16 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{pnb}
 \newcommand*{\ollanguage}{urdu}
+% cleveref has no names for Urdu. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
+
+\input{\olpath/locale/\ollangid/open-logic-rtl.tex}
+
+\newcommand*{\oljobname}{open-logic-debug}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-debug}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 % all sections have filename & link to GitHub printed
@@ -40,12 +42,6 @@
 
 \pagestyle{openlogic}
 
-% Finite recovered title-license field scopes.
-\input{\olpath/locale/\ollangid/open-logic-license-field-direction.sty}
-
-% Exact current debug inc/inp/lob display spacing.
-\input{\olpath/locale/\ollangid/open-logic-debug-lob-spacing.sty}
-
 \begin{document}
 
 \begin{titlingpage}
@@ -55,15 +51,17 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-پنجابی — ڈیبگ نسخہ
+ڈیبگ نسخہ
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (پنجابی~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+مصنوعی ذہانت دا ترجمہ (KokunoYumeto مجموعہ)\\
+نظرثانی\gitRel: \babelsublr{\gitAbbrevHash{} (\gitBranch)}\\
+\gitAuthorDate
 
 \end{raggedleft}
 
@@ -76,7 +74,7 @@
 % make links red green
 \hypersetup{urlcolor=[rgb]{0.5,0,0}}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
 \tableofcontents*
 

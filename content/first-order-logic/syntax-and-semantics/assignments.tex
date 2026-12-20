@@ -27,21 +27,21 @@
 \end{explain}
 
 \begin{prop}\ollabel{prop:valindep}
-جے ٹرم~$t$ دے !!{variable}s، \OLPLatinPhrase{$x_1$, \dots,~$x_n$} وچوں ہون، تے
-\OLPLatinPhrase{$s_1(x_i) = s_2(x_i)$, $i = 1$, \dots,~$n$} لئی، تاں
+جے ٹرم~$t$ دے !!{variable}s، $x_1$, \dots,~$x_n$ وچوں ہون، تے
+$s_1(x_i) = s_2(x_i)$, $i = 1$, \dots,~$n$ لئی، تاں
 $\Value{t}{M}[s_1] = \Value{t}{M}[s_2]$۔
 \end{prop}
 
 \begin{proof}
 ~$t$ دی پیچیدگی اُتے استقرا کردے آں۔ بنیادی صورت وچ $t$ یا
-!!a{constant} ہو سکدا اے یا~\OLPLatinPhrase{$x_1$, \dots,~$x_n$} وچوں کوئی
+!!a{constant} ہو سکدا اے یا~$x_1$, \dots,~$x_n$ وچوں کوئی
 متغیر۔ جے $t = c$، تاں $\Value{t}{M}[s_1] = \Assign{c}{M} =
 \Value{t}{M}[s_2]$۔ جے $t = x_i$، تاں قضیے دی مفروضہ شرط
 مطابق $s_1(x_i) = s_2(x_i)$، ایس لئی
 $\Value{t}{M}[s_1] = s_1(x_i) = s_2(x_i) = \Value{t}{M}[s_2]$۔
 
 استقرائی قدم لئی فرض کرو $t = \Atom{f}{t_1, \dots, t_k}$، تے
-دعویٰ \OLPLatinPhrase{$t_1$, \dots, $t_k$} لئی درست اے۔ فیر
+دعویٰ $t_1$, \dots, $t_k$ لئی درست اے۔ فیر
 \begin{align*}
   \Value{t}{M}[s_1] & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_1] \\
   & = \Assign{f}{M}(\Value{t_1}{M}[s_1], \dots, \Value{t_k}{M}[s_1]).
@@ -56,8 +56,8 @@ $\Value{t}{M}[s_1] = s_1(x_i) = s_2(x_i) = \Value{t}{M}[s_2]$۔
 \end{proof}
 
 \begin{prop}\ollabel{prop:satindep}
-جے $!A$ دے آزاد !!{variable}s، \OLPLatinPhrase{$x_1$, \dots,~$x_n$} وچوں ہون، تے
-\OLPLatinPhrase{$s_1(x_i) = s_2(x_i)$, $i = 1$, \dots,~$n$} لئی، تاں
+جے $!A$ دے آزاد !!{variable}s، $x_1$, \dots,~$x_n$ وچوں ہون، تے
+$s_1(x_i) = s_2(x_i)$, $i = 1$, \dots,~$n$ لئی، تاں
 $\Sat{M}{!A}[s_1]$ اُدوں تے صرف اُدوں جدوں $\Sat{M}{!A}[s_2]$۔
 \end{prop}
 
@@ -67,7 +67,7 @@ $!A$ ایٹمی ہووے، $!A$ ایہناں وچوں ہو سکدا اے:
 \iftag{prvTrue}{$\ltrue$،}{}
 \iftag{prvFalse}{$\lfalse$،}{}
 $\Atom{R}{t_1, \dots, t_k}$، جیہڑا $k$-مقامی محمول $R$ تے
-ٹرماں \OLPLatinPhrase{$t_1$, \dots,~$t_k$} نال بندا اے؛ یا $\eq[t_1][t_2]$،
+ٹرماں $t_1$, \dots,~$t_k$ نال بندا اے؛ یا $\eq[t_1][t_2]$،
 جیہڑا ٹرماں $t_1$ تے~$t_2$ نال بندا اے۔ پچھلی دو صورتاں وچ اسیں !!{biconditional}
 دی صرف اگلی سمت دکھاندے آں، کیوں جے اُلٹی سمت دا ثبوت
 متناظر اے۔
@@ -88,9 +88,8 @@ $\Atom{R}{t_1, \dots, t_k}$، جیہڑا $k$-مقامی محمول $R$ تے
     \langle \Value{t_1}{M}[s_1], \ldots, \Value{t_k}{M}[s_1] \rangle
     \in \Assign{R}{M}.
     \]
-    \OLPLatinPhrase{$i = 1$, \dots,~$k$} لئی \olref{prop:valindep} مطابق
+    $i = 1$, \dots,~$k$ لئی \olref{prop:valindep} مطابق
     $\Value{t_i}{M}[s_1] = \Value{t_i}{M}[s_2]$۔ ایس لئی
-    % PNB-SEM-011: ٹپل دی پہلی جگہ پہلا ٹرم ای رہندا اے، چلدا اشاریہ نہیں۔
     $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$، تے نتیجتاً $\Sat{M}{\indfrm}[s_2]$۔}
 \item
@@ -171,7 +170,6 @@ $\Atom{R}{t_1, \dots, t_k}$، جیہڑا $k$-مقامی محمول $R$ تے
       \dots، $x_n$ تے $x$ وچوں نیں۔ $s_1'(x_i) = s_2'(x_i)$، کیوں جے
       $s_1'$ تے $s_2'$، $x$-بدل قدر بندیاں نیں، بالترتیب $s_1$ تے~$s_2$ دیاں،
       تے مفروضے مطابق $s_1(x_i) = s_2(x_i)$۔
-      % PNB-SEM-018: درج متغیر مسوّر دے متغیر دے برابر وی ہو سکدا اے؛ دونوں صورتاں دی برابری صریح اے۔
       ایہ سبب مسوّر دے متغیر توں ہور درج متغیراں لئی اے؛ جے کوئی
       درج متغیر مسوّر دے متغیر دے برابر ہووے، تاں دوہاں وچ رکھی
       اکّو قدر نال برابری ملدی اے۔ انہاں دی تعریف توں
@@ -191,10 +189,9 @@ $\Atom{R}{t_1, \dots, t_k}$، جیہڑا $k$-مقامی محمول $R$ تے
       دکھانا چاہندے آں کہ ہر $m \in \Domain{M}$ لئی
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ وی اے۔ سو کوئی وی
       $m \in \Domain{M}$ چنو، تے
-      % PNB-SEM-012: ماخذ وچ اک غیر متعین قدر بندی دو وار بدل دی اے؛ دونوں بدل صورتاں اپنی اپنی اصل قدر بندی توں بندیاں نیں۔
       $s_1' = \Subst{s_1}{m}{x}$ تے $s_2' =
       \Subst{s_2}{m}{x}$ ویکھو۔ ساڈے کول $\Sat{M}{!B}[s_1']$ اے۔
-      ~ $!B$ دے آزاد متغیر \OLPLatinPhrase{$x_1$, \dots, $x_n$} تے $x$ وچوں نیں۔
+      ~ $!B$ دے آزاد متغیر $x_1$, \dots, $x_n$ تے $x$ وچوں نیں۔
       $s_1'(x_i) = s_2'(x_i)$، کیوں جے $s_1'$ تے $s_2'$
       $x$-بدل قدر بندیاں نیں، بالترتیب $s_1$ تے~$s_2$ دیاں، تے مفروضے مطابق
       $s_1(x_i) = s_2(x_i)$۔ ایہ سبب مسوّر دے متغیر توں ہور
@@ -210,7 +207,7 @@ $\Atom{R}{t_1, \dots, t_k}$، جیہڑا $k$-مقامی محمول $R$ تے
 استقرا نال نتیجہ ملدا اے کہ $\Sat{M}{!A}[s_1]$ اُدوں تے صرف اُدوں
 جدوں $\Sat{M}{!A}[s_2]$، جے $!A$ دے آزاد !!{variable}s، $x_1$،
 \dots، $x_n$ وچوں ہون تے $s_1(x_i)=s_2(x_i)$،
-\OLPLatinPhrase{$i = 1$, \dots,~$n$} لئی۔
+$i = 1$, \dots,~$n$ لئی۔
 \end{proof}
 
 \begin{probtag}{probNot,probOr,probAnd,probIf,probIff,probEx,probAll}
@@ -301,7 +298,6 @@ $\Sat{M}{!A}[s]$ ہر متغیر قدر بندی~$s$ لئی۔
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
 فرض کرو $\Lang L$ ایسی زبان اے جیہدے وچ !!{function}s نہیں۔
-% PNB-SEM-021: لوڑ پین اُتے زبان نوں تازہ ثابتہ نشاناں نال ودھایا جاندا اے۔
 جے لوڑ ہووے تاں زبان نوں تازہ ثابتہ نشاناں نال ودھاؤ۔
 !!{structure}~$\Struct M$، !!a{constant}~$c$ تے
 $a \in \Domain M$ دتے ہون، تاں $\Struct M[a/c]$ اوہ
@@ -355,10 +351,10 @@ $a \in \Domain M$ دتے ہون، تاں $\Struct M[a/c]$ اوہ
   جیہدے لئی $\Struct{M[a/c]} \VDash \Subst{!B}{c}{x}$، جے
   $c$،~$!B$ وچ نہ آوے۔}}{}
 \end{enumerate}
-\OLPLatinPhrase{$x_1$, \dots, $x_n$}،~$!A$ دے سارے آزاد !!{variable}s ہون؛
-\OLPLatinPhrase{$c_1$, \dots, $c_n$}،~$!A$ وچ نہ آون والے ثابتہ نشان ہون؛
+$x_1$, \dots, $x_n$،~$!A$ دے سارے آزاد !!{variable}s ہون؛
+$c_1$, \dots, $c_n$،~$!A$ وچ نہ آون والے ثابتہ نشان ہون؛
 انہاں تازہ ثابتہ نشاناں نوں آپس وچ وکھرا چنو؛
-\OLPLatinPhrase{$a_1$, \dots, $a_n \in \Domain M$} ہون؛ تے $s(x_i) = a_i$۔
+$a_1$, \dots, $a_n \in \Domain M$ ہون؛ تے $s(x_i) = a_i$۔
 
 ثابت کرو کہ $\Sat{M}{!A}[s]$ اُدوں تے صرف اُدوں جدوں
 $\Struct M[a_1/c_1,\dots,a_n/c_n]
@@ -370,7 +366,6 @@ $\Struct M[a_1/c_1,\dots,a_n/c_n]
 
 \begin{prob}
 فرض کرو $f$ اک یک-مقامی فنکشن نشان اے جیہڑا~$!A(x,y)$ وچ نہیں آندا۔
-% PNB-SEM-022: قدر بندی توں بغیر صدق تے سکولم بدل لئی جملہ ہون تے جائز بدل دیاں پچھلی شرطاں صریح نیں۔
 ایتھے فارمولے دے آزاد متغیر صرف دتے دوناں متغیراں وچوں نیں،
 تے دتے فنکشن ٹرم دا بدل پچھلی تعریف مطابق بدل لئی آزاد اے۔
 ثابت کرو کہ کوئی !!a{structure}~$\Struct{M}$ ایسی موجود اے جیہدے لئی

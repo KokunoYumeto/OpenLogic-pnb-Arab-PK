@@ -1,5 +1,3 @@
-\synctex=1
-\input{olp-pnb-lob-jot-v1.sty}
 % open-logic-complete.tex
 % master file to produce a complete release version
 % without references, markup, etc.
@@ -18,19 +16,20 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{pnb}
 \newcommand*{\ollanguage}{urdu}
+% cleveref has no names for Urdu. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
 
 \usepackage{mathpazo}
-
-
+\input{\olpath/locale/\ollangid/open-logic-rtl.tex}
 \linespread{1.05} % Palatino looks better with this
+
+% Load open-logic-complete-config.sty also when latexmk adds the language to
+% the name of the PDF
+\newcommand*{\oljobname}{open-logic-complete}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-complete}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 
 \input{\olpath/sty/open-logic-defer.sty}
 
@@ -42,13 +41,6 @@
 
 \pagestyle{plain}
 
-\input{open-logic-coverage.sty}
-
-\AtBeginDocument{\iftag{defIff}{\typeout{OLP-COMPLETE-TAG-defIff=TRUE}}{\typeout{OLP-COMPLETE-TAG-defIff=FALSE}}}
-
-% Finite recovered title-license field scopes.
-\input{\olpath/locale/\ollangid/open-logic-license-field-direction.sty}
-
 \begin{document}
 
 \begin{titlingpage}
@@ -58,15 +50,17 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-پنجابی
+پورا متن
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (پنجابی~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+مصنوعی ذہانت دا ترجمہ (KokunoYumeto مجموعہ)\\
+نظرثانی\gitRel: \babelsublr{\gitAbbrevHash{} (\gitBranch)}\\
+\gitAuthorDate
 
 \end{raggedleft}
 
@@ -76,15 +70,13 @@
 
 \end{titlingpage}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
-\OLCoverageAbout{OLP-0001}
+\include{content/open-logic-about}
 
 \tableofcontents*
 
 \olimport[content]{content}
-
-\OLCoverageRemaining
 
 \photocredits
 

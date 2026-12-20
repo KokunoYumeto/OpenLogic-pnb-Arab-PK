@@ -10,13 +10,13 @@
       {\olfileid[pnb]{fol}{seq}{sou}}
       {\olfileid[pnb]{pl}{seq}{sou}}
 
-\olsection{صحت مندی \OLPLatinParen{Soundness}}
+\olsection{صحت مندی (Soundness)}
 
 \begin{explain}
-!!^a{derivation} نظام، جیویں سیکوئنٹ حساب \OLPLatinParen{sequent calculus}، 
-\emph{صحت مند \OLPLatinParen{sound}} اے جے اوہ اوہ گلاں !!{derive} نہیں کر سکدا جیہڑیاں
+!!^a{derivation} نظام، جیویں سیکوئنٹ حساب (sequent calculus)، 
+\emph{صحت مند (sound)} اے جے اوہ اوہ گلاں !!{derive} نہیں کر سکدا جیہڑیاں
 اصل وچ قائم نہیں۔ ایس لئی صحت مندی، !!{derivation} نظاماں دی اک طرح دی
-ضمانت شدہ حفاظتی خاصیت \OLPLatinParen{guaranteed safety property} اے۔ جیہڑی
+ضمانت شدہ حفاظتی خاصیت (guaranteed safety property) اے۔ جیہڑی
 ثبوتی-نظریاتی خاصیت دی گل ہو رہی ہووے، اوہدے مطابق اسیں مثال لئی ایہ جاننا
 چاہندے آں کہ
 \begin{enumerate}
@@ -34,7 +34,7 @@
 !!{derivability} راہیں تعریف کیتیاں گئیاں نیں، ایس لئی اُپرلے (1)--(3)
 ثابت کرن لئی !!{derivable} سیکوئنٹاں دیاں معنوی خاصیتاں بارے کجھ ثابت
 کرنا پیندا اے۔ اسیں پہلاں ایہ تعریف کراں گے کہ کسے سیکوئنٹ دے
-\emph{معتبر \OLPLatinParen{valid}} ہون دا کی مطلب اے، تے فیر وکھاواں گے کہ ہر
+\emph{معتبر (valid)} ہون دا کی مطلب اے، تے فیر وکھاواں گے کہ ہر
 !!{derivable} سیکوئنٹ معتبر اے۔ فیر (1)--(3) ایس نتیجے توں ذیلی قضیاں
 دے طور تے نکل آون گے۔
 \end{explain}
@@ -42,16 +42,16 @@
 \begin{defn}
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} سیکوئنٹ
-$\Gamma \Sequent \Delta$ نوں \emph{پورا کردا اے \OLPLatinParen{satisfies}} اُدوں تے صرف اُدوں جدوں یا تاں
+$\Gamma \Sequent \Delta$ نوں \emph{پورا کردا اے (satisfies)} اُدوں تے صرف اُدوں جدوں یا تاں
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ کسے $!A \in \Gamma$ لئی ہووے یا
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ کسے $!A \in \Delta$ لئی ہووے۔
 
-کوئی سیکوئنٹ \emph{معتبر \OLPLatinParen{valid}} اے اُدوں تے صرف اُدوں جدوں ہر
+کوئی سیکوئنٹ \emph{معتبر (valid)} اے اُدوں تے صرف اُدوں جدوں ہر
 \iftag{FOL}{!!{structure}~$\Struct M$}{!!{valuation}~$\pAssign{v}$}
 اوہنوں پورا کردا ہووے۔
 \end{defn}
 
-\begin{thm}[صحت مندی \OLPLatinParen{Soundness}]
+\begin{thm}[صحت مندی (Soundness)]
 \ollabel{thm:sequent-soundness} جے $\Log{LK}$، $\Theta
 \Sequent \Xi$ نوں !!{derive}s کردا اے، تاں $\Theta \Sequent \Xi$ معتبر اے۔
 \end{thm}
@@ -73,7 +73,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 
 پہلاں اسیں صرف اک مقدمے والے ممکن استنباطاں اُتے غور کردے آں۔
 \begin{enumerate}
-\item آخرلا استنباط کمزور کرنا \OLPLatinParen{weakening} اے۔ فیر $\Theta \Sequent \Xi$
+\item آخرلا استنباط کمزور کرنا (weakening) اے۔ فیر $\Theta \Sequent \Xi$
   یا تاں $!A, \Gamma \Sequent \Delta$ اے (جے آخرلا استنباط
   \LeftR{\Weakening} اے) یا $\Gamma \Sequent \Delta, !A$ اے (جے اوہ
   \RightR{\Weakening} اے)، تے !!{derivation} ایہناں وچوں کسے اک اُتے
@@ -240,7 +240,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
     \RightLabel{\RightR{\lforall}}
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
   \end{prooftree}
-  جتھے ایگن متغیر دی شرط \OLPLatinParen{eigenvariable condition} پوری ہُندی اے، یعنی
+  جتھے ایگن متغیر دی شرط (eigenvariable condition) پوری ہُندی اے، یعنی
   $a$، $!A(x)$، $\Gamma$ یا $\Delta$ وچ نہیں آؤندا۔ استقرائی مفروضے
   مطابق آخرلے استنباط دا مقدمہ معتبر اے۔ سانوں وکھانا اے کہ نتیجہ وی معتبر
   اے، یعنی ہر !!{structure}~$\Struct M$ لئی یا (a)
@@ -273,7 +273,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 \end{enumerate}
 ہُن دو مقدمیاں والے ممکن استنباطاں اُتے غور کریے۔
 \begin{enumerate}
-\item آخرلا استنباط کٹ \OLPLatinParen{cut} اے؛ فیر~$\pi$ دا آخر ایہ اے:
+\item آخرلا استنباط کٹ (cut) اے؛ فیر~$\pi$ دا آخر ایہ اے:
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$

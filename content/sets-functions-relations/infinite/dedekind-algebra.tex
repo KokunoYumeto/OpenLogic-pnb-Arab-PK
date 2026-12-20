@@ -7,13 +7,13 @@
 \begin{document}
 
 \olfileid[pnb]{sfr}{infinite}{dedekind}
-\olsection{ڈیڈیکائنڈ الجبرے \OLPLatinParen{Dedekind Algebras}}
+\olsection{ڈیڈیکائنڈ الجبرے (Dedekind Algebras)}
 
 ساڈا مقصد صرف ایہ نہیں کہ قدرتی عدد لامتناہی ہون؛ اوہناں وچ کجھ
 (الجبری) خاصیتاں وی ہونیاں چاہیدیاں نیں، تاں جو جمع، ضرب تے ہور
 عمل اوہناں اُتے ٹھیک ڈھنگ نال ورتن۔
 
-ڈیڈیکائنڈ دا خیال سی کہ \emph{جانشین فنکشن \OLPLatinParen{successor function}} نوں
+ڈیڈیکائنڈ دا خیال سی کہ \emph{جانشین فنکشن (successor function)} نوں
 بنیادی من کے عدداں دی پہچان ہِیٹھ دِتیاں شرطاں نال کیتی جاوے:
 \begin{enumerate}
 	\item اک عدد $0$ اے جیہڑا کسے وی عدد دا جانشین نہیں
@@ -23,24 +23,24 @@
 	\\یعنی $s$ اک !!a{injection} اے
 	\\یعنی $\forall x \forall y (s(x) = s(y) \lif x = y)$
 	\item\ollabel{repeatedapplication} ہر عدد، جانشین فنکشن دے وار وار
-	اطلاق \OLPLatinParen{repeated application} نال $0$ توں حاصل ہوندا اے۔
+	اطلاق (repeated application) نال $0$ توں حاصل ہوندا اے۔
 \end{enumerate}
-پہلیاں دو شرطاں نوں پہلے درجے دی منطق \OLPLatinParen{first-order logic} وچ بیان
+پہلیاں دو شرطاں نوں پہلے درجے دی منطق (first-order logic) وچ بیان
 کرنا سوکھا اے (اُتّے ویکھو)، پر صرف ایس منطق نال
 \olref{repeatedapplication} نوں نہیں پھڑیا جا سکدا۔ ڈیڈیکائنڈ دی وڈی
 پیش رفت ایہ سی کہ شرط \olref{repeatedapplication} نوں سیٹ تھیوری دے
 لفظاں وچ ایس طرح نواں بیان کیتا جاوے:
 \begin{enumerate}
 	\item[3$'$.] قدرتی عدد اوہ سب توں چھوٹا سیٹ نیں جیہڑا $0$ نوں شامل کردا تے
-	جانشین فنکشن \emph{تحت بند \OLPLatinParen{closed under}} اے: یعنی سیٹ دے کسے
+	جانشین فنکشن \emph{تحت بند (closed under)} اے: یعنی سیٹ دے کسے
 	وی !!{element} اُتے $s$ لاگو کریے، تاں نتیجے وچ ایس سیٹ دا اک
 	ہور !!{element} ملدا اے۔
 \end{enumerate}
 ہُن ایس گل نوں قدم بہ قدم کھولنا ضروری اے۔
 
 \begin{defn}\ollabel{Closure}
-	ہر ایسے فنکشن $f$ لئی جیہڑا اپنے حامل سیٹ \OLPLatinParen{carrier set} $A$ دا خود نقشہ
-	\OLPLatinParen{self-map/endofunction} اے، حامل دا ذیلی سیٹ $X$، $f$-\emph{بند}
+	ہر ایسے فنکشن $f$ لئی جیہڑا اپنے حامل سیٹ (carrier set) $A$ دا خود نقشہ
+	(self-map/endofunction) اے، حامل دا ذیلی سیٹ $X$، $f$-\emph{بند}
 	{اُدوں تے صرف اُدوں} اے جدوں $(\forall x \in X)f(x) \in X$۔ ہُن
 	اوسے حامل دے ہر $o$ لئی تعریف کرو:
 	$$\closureofunder{f}{o} = \bigcap\Setabs{X \subseteq A}{\text{$o \in X$ تے $X$، $f$-بند اے}}$$
@@ -50,7 +50,7 @@
 ایس لئی $\closureofunder{f}{o}$ اوہناں سارے $f$-بند سیٹاں دا اشتراک
 (intersection) اے جیہناں وچ $o$، !!a{element} اے۔ بدیہی طور تے
 $\closureofunder{f}{o}$، \emph{سب توں چھوٹا} $f$-بند سیٹ، یعنی سب توں
-چھوٹی پیدا کیتی بندش \OLPLatinParen{least generated closure} اے جیہدے وچ $o$،
+چھوٹی پیدا کیتی بندش (least generated closure) اے جیہدے وچ $o$،
 !!a{element} اے۔ اگلا نتیجہ ایس بدیہی خیال نوں باقاعدہ درست ثابت کردا اے:
 \begin{lem}\ollabel{closureproperties}
 	ہر ایسے فنکشن $f$ تے ہر $o \in A$ لئی، جتھے A اوس خود نقشے دا حامل سیٹ اے:
@@ -64,7 +64,7 @@ $\closureofunder{f}{o}$، \emph{سب توں چھوٹا} $f$-بند سیٹ، یع
 
 \begin{proof}
 پہلاں ویکھو کہ گھٹ توں گھٹ اک $f$-بند سیٹ ایسا اے جیہدے وچ $o$،
-!!a{element} اے: ایہ رینج \OLPLatinParen{range} نال خاص رکن ملا کے بنیا سیٹ
+!!a{element} اے: ایہ رینج (range) نال خاص رکن ملا کے بنیا سیٹ
 $\ran{f}\cup \{o\}$ اے۔ ایس لئی ایسے \emph{سارے} سیٹاں دا اشتراک
 $\closureofunder{f}{o}$ موجود اے۔ ہُن \olref{closurehaselem}--\olref{closuresmallest}
 دیاں تین خاصیتاں جانچدے آں۔
@@ -84,12 +84,12 @@ $f(x) \in \closureofunder{f}{o}$۔
 ایس نتیجے دی مدد نال ہُن ایہ تعریف دِتی جا سکدی اے:
 
 \begin{defn}
-اک \emph{ڈیڈیکائنڈ الجبرا \OLPLatinParen{Dedekind algebra}} اک سیٹ $A$، اوس اُتے
-خود نقشہ \OLPLatinParen{self-map/endofunction} $f \colon A \to A$، تے اک خاص رکن
+اک \emph{ڈیڈیکائنڈ الجبرا (Dedekind algebra)} اک سیٹ $A$، اوس اُتے
+خود نقشہ (self-map/endofunction) $f \colon A \to A$، تے اک خاص رکن
 $o \in A$ توں بندا اے، جیہڑے ایہ شرطاں پوری کردے نیں:
 	\begin{enumerate}
 		\item \ollabel{ded:proper} $o \notin \ran{f}$
-		\item \ollabel{ded:injection} $f$ اک !!a{injection} \OLPLatinParen{injective map} اے
+		\item \ollabel{ded:injection} $f$ اک !!a{injection} (injective map) اے
 		\item \ollabel{ded:closure} $A = \closureofunder{f}{o}$
 	\end{enumerate}
 \end{defn}
@@ -97,28 +97,28 @@ $o \in A$ توں بندا اے، جیہڑے ایہ شرطاں پوری کردے 
 چونکہ $A = \closureofunder{f}{o}$ اے، پچھلا نتیجہ دَسدا اے کہ $A$
 اوہ سب توں چھوٹا $f$-بند سیٹ اے جیہدے وچ $o$، !!a{element} اے۔
 تعریف دیاں شرطاں \olref{ded:proper} تے \olref{ded:injection} توں فوراً
-صاف اے کہ ہر ڈیڈیکائنڈ الجبرا، ڈیڈیکائنڈ لامتناہی \OLPLatinParen{Dedekind
-infinite} اے۔ ہور دلچسپ گل ایہ اے کہ الٹ پاسے ہر ڈیڈیکائنڈ
+صاف اے کہ ہر ڈیڈیکائنڈ الجبرا، ڈیڈیکائنڈ لامتناہی (Dedekind
+infinite) اے۔ ہور دلچسپ گل ایہ اے کہ الٹ پاسے ہر ڈیڈیکائنڈ
 لامتناہی سیٹ توں اک ڈیڈیکائنڈ الجبرا بنایا جا سکدا اے۔
 
 \begin{thm}\ollabel{thm:DedekindInfiniteAlgebra}
-جے ڈیڈیکائنڈ لامتناہی \OLPLatinParen{Dedekind infinite} سیٹ موجود اے، تاں اک
-ڈیڈیکائنڈ الجبرا \OLPLatinParen{Dedekind algebra} وی موجود اے۔
+جے ڈیڈیکائنڈ لامتناہی (Dedekind infinite) سیٹ موجود اے، تاں اک
+ڈیڈیکائنڈ الجبرا (Dedekind algebra) وی موجود اے۔
 \end{thm}
 
 \begin{proof}
-$D$ نوں ڈیڈیکائنڈ لامتناہی منو۔ فیر اک انجیکٹو نقشہ \OLPLatinParen{injective map}
+$D$ نوں ڈیڈیکائنڈ لامتناہی منو۔ فیر اک انجیکٹو نقشہ (injective map)
 $g \colon D \to D$ تے اک ایسا رکن $o  \in D \setminus \ran{g}$ اے
 جیہڑا رینج وچ نہیں۔ ہُن $A = \closureofunder{g}{o}$ لو؛
 \olref{closureproperties} مطابق $A$ موجود اے تے $o \in A$۔ اگے فنکشن
-دی تحدید \OLPLatinParen{function restriction} $f = \funrestrictionto{g}{A}$ لو۔
+دی تحدید (function restriction) $f = \funrestrictionto{g}{A}$ لو۔
 اسی ثابت کراں گے کہ $A, f, o$ رل کے اک ڈیڈیکائنڈ الجبرا بناؤندے نیں۔
 
 \olref{ded:proper} لئی: $o \notin \ran{g}$ تے $\ran{f}
 \subseteq \ran{g}$؛ ایس رینج شمولیت توں $o\notin \ran{f}$۔
 
 \olref{ded:injection} لئی: $g$، $D$ اُتے انجیکٹو نقشہ اے؛ ایس لئی
-$f \subseteq g$ وی لازماً اک انجیکشن \OLPLatinParen{injection} اے۔
+$f \subseteq g$ وی لازماً اک انجیکشن (injection) اے۔
 
 \olref{ded:closure} لئی: \olref{closureproperties} مطابق $A$،
 $g$-بند اے، تے ایس کرکے $A$، $f$-بند وی اے۔ لہٰذا

@@ -1,0 +1,73 @@
+% پنجابی متن دے فونٹ تے لکھن دا رخ (LuaLaTeX)۔ متن سجے توں کھبے اے؛ فارمولے،
+% ثبوت دے رکھ، جدول تے تصویراں کھبے توں سجے نیں۔
+
+% babel: text in both directions, and right-to-left lists, tables, contents
+\PassOptionsToPackage{provide=*,bidi=basic,
+  layout=sectioning lists contents footnotes captions tabular graphics extras}{babel}
+
+\usepackage[no-math]{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+% The whole path, because luaotfload keeps the path of a font in its cache and
+% chapters are compiled in other folders
+\edef\olfontpath{\directlua{tex.sprint((lfs.currentdir():gsub("\string\\","/")))}/\olpath/locale/\ollangid/fonts/}
+\AddToHook{package/babel/after}{%
+  \babelprovide[import,onchar=ids fonts]{english}
+  \babelfont[english]{rm}{TeX Gyre Pagella}
+  \babelfont[english]{sf}{TeX Gyre Heros}
+  \babelfont[english]{tt}{TeX Gyre Cursor}
+  \babelprovide[import=ur,main,onchar=ids fonts]{urdu}
+  \babelfont[urdu]{rm}[Path=\olfontpath,
+  BoldFont=NotoNastaliqUrdu-Regular.ttf,BoldFeatures={FakeBold=1.5},
+  ItalicFont=NotoNastaliqUrdu-Regular.ttf,
+  BoldItalicFont=NotoNastaliqUrdu-Regular.ttf,BoldItalicFeatures={FakeBold=1.5},
+  Renderer=HarfBuzz]{NotoNastaliqUrdu-Regular.ttf}
+  \babelfont[urdu]{sf}[Path=\olfontpath,
+  BoldFont=NotoNastaliqUrdu-Regular.ttf,BoldFeatures={FakeBold=1.5},
+  ItalicFont=NotoNastaliqUrdu-Regular.ttf,
+  BoldItalicFont=NotoNastaliqUrdu-Regular.ttf,BoldItalicFeatures={FakeBold=1.5},
+  Renderer=HarfBuzz]{NotoNastaliqUrdu-Regular.ttf}
+  \babelfont[urdu]{tt}[Path=\olfontpath,
+  BoldFont=NotoNastaliqUrdu-Regular.ttf,BoldFeatures={FakeBold=1.5},
+  ItalicFont=NotoNastaliqUrdu-Regular.ttf,
+  BoldItalicFont=NotoNastaliqUrdu-Regular.ttf,BoldItalicFeatures={FakeBold=1.5},
+  Renderer=HarfBuzz]{NotoNastaliqUrdu-Regular.ttf}
+}
+
+\makeatletter
+\AddToHook{begindocument/end}{%
+  % The entries of the bibliography are in English, from left to right
+  \def\bibpreamble{\selectlanguage{english}}%
+  % The line of the revision in the footer is English too
+  \ifdefined\@gitFootRev
+    \renewcommand{\@gitFootRev}{\babelsublr{Release\gitRels: \gitAbbrevHash{} (\gitAuthorDate)}}%
+  \fi
+  % Proof trees: the premises stand from left to right
+  \let\ol@prepAxiom\prepAxiom
+  \let\ol@DisplayProof\DisplayProof
+  \def\prepAxiom{%
+    \ifnum\theLevel=0
+      \ifmmode\else\ifnum\bbl@thetextdir>\z@
+        \leavevmode
+        \begingroup\bbl@setdirs\z@
+        \def\DisplayProof{\ol@DisplayProof\endgroup\ignorespaces}%
+      \fi\fi
+    \fi
+    \ol@prepAxiom}%
+}
+
+% Debug builds: the labels in the margin are set from left to right, and
+% labels inside a long table are not shown (marginnote does not end there)
+\newcommand\ol@marginltr{%
+  \ifnum\bbl@thetextdir>\z@
+    \def\llap##1{\hb@xt@\z@{\babelsublr{\hss##1}}}%
+    \def\rlap##1{\hb@xt@\z@{\babelsublr{##1\hss}}}%
+  \fi
+  \bbl@setdirs\z@
+  \let\@mn@if@RTL\@secondoftwo}
+\AddToHook{package/marginnote/after}{%
+  \xpatchcmd\@mn@@@marginnote{\vbox to\z@}{\ol@marginltr\vbox to\z@}{}{}}
+\AddToHook{env/longtable/begin}{%
+  \ifdefined\oldebugnote\RenewDocumentCommand\oldebugnote{s o m}{}\fi}
+\makeatother

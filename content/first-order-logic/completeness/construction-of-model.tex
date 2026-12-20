@@ -41,7 +41,7 @@
 \end{explain}
 
 \iftag{FOL}{%
-\begin{defn}[ٹرماں توں بنا نمونہ \OLPLatinParen{term model}]
+\begin{defn}[ٹرماں توں بنا نمونہ (term model)]
 \ollabel{defn:termmodel}
 فرض کرو $\Gamma^*$، زبان~$\Lang L$ دے
 !!{sentence}s دا !!a{complete}، بے تضاد تے سیر
@@ -54,7 +54,7 @@
 \item !!a{constant} $c$ دی تعبیر $c$ آپ اے:
   $\Assign{c}{M(\Gamma^*)} = c$۔
 \item !!{function}~$f$ دی تعبیر اوہ فنکشن اے
-  جیہڑا بند ٹرماں \OLPLatinPhrase{$t_1$, \dots, $t_n$} نوں
+  جیہڑا بند ٹرماں $t_1$, \dots, $t_n$ نوں
   اندراجاں دے طور اُتے لے کے بند ٹرم
   $f(t_1, \dots, t_n)$ قدر دیندا اے:
 \[
@@ -88,7 +88,6 @@
 \begin{lem}
 \ollabel{lem:val-in-termmodel} فرض کرو $\Struct M(\Gamma^*)$،
 \olref{defn:termmodel} دا ٹرماں توں بنا نمونہ اے؛
-% PNB-COM-014: بغیر variable assignment دے value تے ایس induction دا دائرہ بند ٹرم اے۔
 تاں ہر بند ٹرم لئی $\Value{t}{M(\Gamma^*)} = t$۔
 \end{lem}
 \begin{proof}
@@ -319,7 +318,6 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
-    % PNB-COM-003: بند ٹرم دی قید ماڈل دی تعریف تے prop:quant-termmodel مطابق۔
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
       اُدوں تے صرف اُدوں جدوں
       $\Sat{M(\Gamma^*)}{!B(t)}$ ہر بند ٹرم~$t$ لئی
@@ -328,13 +326,11 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
       $!B(t) \in \Gamma^*$ ہر بند ٹرم~$t$ لئی؛
       \olref[hen]{prop:saturated-instances} مطابق
       ایہ اگوں اُدوں تے صرف اُدوں جدوں
-      % PNB-COM-004: موجودہ صورت B(x) اے؛ منجمد A(x) نال تصادم۔
       $\lforall[x][!B(x)] \in \Gamma^*$۔}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
-    % PNB-COM-003: وجودی صورت وچ وی بند ٹرم دی قید۔
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
       اُدوں تے صرف اُدوں جدوں
       $\Sat{M(\Gamma^*)}{!B(t)}$ گھٹ توں

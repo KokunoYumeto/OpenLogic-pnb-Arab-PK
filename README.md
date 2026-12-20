@@ -1,96 +1,42 @@
-# Open Logic — پنجابی
+# اوپن لاجک متن پنجابی وچ
 
-<!-- olp-release:begin -->
-## موجودہ ریلیز / Current release: [`v0.5.0-olp-a699128f`](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.5.0-olp-a699128f)
+ایہ ریپوزٹری [Open Logic Text](https://openlogicproject.org/) دا پنجابی (شاہ مکھی) ترجمہ اے۔ Open Logic Text منطق دی اک کھلی درسی کتاب اے جیہڑی وکھرے وکھرے حصیاں توں بنی اے۔ ایہدے موضوع: سیٹ، تعلق، فنکشن؛ قضیاتی منطق تے پہلے درجے دی منطق؛ نمونیاں دا نظریہ؛ قابلِ حسابیت؛ ٹیورنگ مشیناں؛ نامکملیت؛ دوجے درجے دی منطق؛ لامبڈا کیلکولس؛ کئی قدراں والی منطق، نارمل امکانی منطقاں، وجدانیت پسند منطق تے خلافِ واقعہ شرطیے؛ ثبوت دا نظریہ؛ سیٹ نظریہ؛ طریقے؛ تاریخ۔
 
-- `01-open-logic-pnb-nastaliq-a699128f.pdf` — پورا متن، نستعلیق / complete text, Nastaliq (`latexmk open-logic-complete` → `open-logic-complete-pnb.pdf`)
-- `02-open-logic-pnb-naskh-a699128f.pdf` — پورا متن، نسخ / complete text, Naskh (`latexmk open-logic-complete-naskh` → `open-logic-complete-naskh-pnb.pdf`)
-- `03-open-logic-pnb-source-a699128f.zip` — ایس ریلیز دی پوری ریپوزٹری / this release's complete repository
-- `SHA256SUMS.txt` — SHA-256
+**[پورا متن (PDF)](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/latest/download/open-logic-complete-pnb.pdf)**
 
-پچھلی ریلیز [`v0.4.2`](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.4.2) دیاں فائلاں، EPUB تے آف لائن HTML سمیت، اوسے ریلیز وچ ملدیاں نیں۔ The files of the earlier release [`v0.4.2`](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases/tag/v0.4.2), including its EPUB and offline HTML, remain available in that release.
-<!-- olp-release:end -->
+## تیاری
 
-
-## تیاری تے درستگی
-
-ایہ پنجابی (شاہ مکھی) نسخہ اپ سٹریم Open Logic Project دے انگریزی متن (`a699128f`) توں مصنوعی ذہانت (AI) راہیں ترجمہ کیتا گیا اے؛ کسے آزاد انسانی یا مادری زبان دے ماہر دی نظرثانی دا دعویٰ نہیں کیتا جاندا۔ ایس نسخے وچ انگریزی متن دیاں 1011 تجویز کیتیاں درستگیاں شامل نیں جیہڑیاں ہالے اپ سٹریم نظرثانی دے انتظار وچ نیں تے `PROPOSED_CORRECTIONS_CARRIED.tsv` وچ درج نیں۔
-
-ایس ریپوزٹری نوں OpenLogic دے اندر locale/pnb دے ناں نال کلون کرو۔ ہیٹھ دتیاں کمانڈاں پورا متن، ڈیبگ نسخہ تے اک باب تیار کردیاں نیں۔ content/ دیاں فائلاں دی درستگی لئی پل ریکویسٹ بھیجو۔ اصطلاحاں لئی TERMS.tsv ویکھو تے “اصطلاح X دا ترجمہ Y ہونا چاہیدا اے” دے ناں نال مسئلہ درج کرو۔
+ایہ ریپوزٹری OpenLogic دے ترجمیاں دی بنتر اُتے چلدی اے ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): ایس ریپوزٹری نوں OpenLogic دے اندر `locale/pnb` دے ناں نال کلون کرو۔ LuaLaTeX تے latexmk لوڑیندے نیں۔ `latexmkrc` LuaLaTeX ورتدی اے تے PDF دے ناں وچ `-pnb` جوڑدی اے۔ نستعلیق فونٹ (Noto Nastaliq Urdu) `fonts/` وچ اے، تے فونٹاں تے سجے توں کھبے لکھن دیاں ترتیباں `open-logic-rtl.tex` وچ نیں۔
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK pnb
+cd pnb
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
+آخری دو سطراں اک باب تیار کردیاں نیں۔ ہر حصہ ایسے طرح تیار ہو سکدا اے۔
 
-# Open Logic — Punjabi Shahmukhi
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/pnb` of an OpenLogic checkout and run `latexmk` (LuaLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out; [list](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv).
 
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/pnb`. Start the following commands in `locale/pnb`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+## درستگیاں
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+`content/` دیاں فائلاں دی درستگی لئی پل ریکویسٹ (*pull request*) بھیجو۔ اصطلاحاں لئی [TERMS.tsv](TERMS.tsv) ویکھو تے اک *issue* درج کرو: «اصطلاح X دا ترجمہ Y ہونا چاہیدا اے»۔
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+ایس ترجمے وچ ہالے وی بہت ساریاں اوہ درستگیاں شامل نیں جیہڑیاں اسیں انگریزی متن لئی تجویز کیتیاں سن تے جیہڑیاں ہالے اوہدے وچ نہیں آئیاں۔ ایہ درستگیاں متن وچوں کڈھیاں جا رہیاں نیں؛ [ایہناں دی لسٹ](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv) آرکائیو برانچ وچ اے۔
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This release is synchronized to the accepted upstream English baseline `a699128f` (`722/722` units). This edition carries 1011 proposed corrections to the English text that are still pending upstream review, listed in `PROPOSED_CORRECTIONS_CARRIED.tsv`.
+## شکریہ تے لائسنس
 
-The original credits and licenses remain in this repository. This Punjabi Shahmukhi edition is AI-translated by GPT-5.6 Sol, GPT-6 Sol, and GPT-6.1 Sol (OpenAI Codex), at reasoning effort ultra, from the upstream Open Logic Project English text, synchronized to commit `a699128f`; the 30 November 2026 English update, layout migration and documentation by GPT-6 Astra (ChatGPT Pro mode); `a699128f` synchronization, typography fixes, and visual verification by Gemini 4 Neon (Google) at extra high effort; Pass 3b typesetting fixes, visual audit, and release packaging by Claude Opus 5.5 (Anthropic) at effort high; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
+انگریزی متن [Open Logic Project](https://openlogicproject.org/) تے اوہدے حصے داراں دا لکھیا ہویا اے۔ ہر حصے دا ماخذ `content/` دیاں فائلاں وچ دتا گیا اے۔
 
-## Provenance and earlier instructions
+ترجمہ، نظرثانی تے ٹائپ سیٹنگ مصنوعی ذہانت دا کم اے (KokunoYumeto مجموعہ)؛ کسے انسان نے ایہدی نظرثانی نہیں کیتی۔ ترجمہ GPT-5.6 Sol، GPT-6 Sol تے GPT-6.1 Sol نے OpenAI Codex وچ (reasoning effort ultra) کیتا۔ نومبر 2026 دیاں انگریزی تبدیلیاں GPT-6 Astra (ChatGPT Pro mode) نے شامل کیتیاں۔ انگریزی متن دے `a699128f` نسخے نال ہم آہنگی تے ٹائپ سیٹنگ دیاں درستگیاں Gemini 4 Neon (Google, effort extra high) نے کیتیاں۔ ٹائپ سیٹنگ دیاں ہور درستگیاں تے پچھلی ریلیز Claude Opus 5.5 (Anthropic, effort high) نے تیار کیتی، تے رابطہ تے نظرثانی Claude Opus 5.5 (Anthropic, effort max) نے کیتی۔ OpenLogic دے ترجمیاں دی بنتر وچ موجودہ شکل: Claude Opus 5.5 (Anthropic, effort max)۔ پچھلے نسخے، اپنے نوٹاں تے فائلاں سمیت، [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/archive/edition-2026-12) برانچ تے [ریلیزاں](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/releases) وچ نیں۔
 
-The supplied release instructions and credits are preserved byte for byte:
+ایہ متن [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدا اے۔ [تصویراں](https://github.com/OpenLogicProject/photos) دیاں اپنیاں شرطاں نیں، جیہڑیاں کتاب دے اخیر وچ تصویراں دے حوالیاں وچ دتیاں گئیاں نیں۔ Noto Nastaliq Urdu فونٹ SIL Open Font License ہیٹھ اے (`fonts/OFL.txt`)۔
 
-- [README.md](edition/README.original.md)
-
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
-
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
-
-[Published editions](EDITIONS.tsv)
-
-[LICENSE.md](LICENSE.md)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-New documentation: CC BY 4.0.
-
-
-## آؤٹ پٹ فائلاں / Output filenames (26.12)
-
-- `open-logic-complete-pnb.pdf`
-- `open-logic-debug-pnb.pdf`
-- `open-logic-complete-naskh-pnb.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-pnb.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
-
-## PDF دے لنک بناؤنا
-
-ہیتھلے `latexmk` کمانڈاں لئی Python 3.11 یا نویں ورژن چاہیدا اے۔ ایس ریپوزٹری دی مڈھلی ڈائریکٹری وچ `python3 -m pip install -r requirements-native-links.txt` چلاؤ۔ جے Python دا ہور اجرائی ناں یا تھاں اے تے `PYTHON` نوں اوہ اجرائی فائل مقرر کرو۔
-
-## Native PDF link coverage
-
-The documented `latexmk` commands use Python 3.11 or later to keep each PDF
-link aligned with its linked text or graphic. From this repository's root,
-install the pinned Python dependencies into the interpreter used for building:
-
-```sh
-python3 -m pip install -r requirements-native-links.txt
-```
-
-Set `PYTHON` to that interpreter's executable when it is not `python3`.
-The build writes `<source>-<language>.olp-links.json.gz` beside each PDF.
-It records the converter and helper hashes, the exact source XDV, link scopes,
-glyph and graphic coverage, and the complete page-preservation checks.
-The converter stops with an explicit finding when a coverage proof remains open.
-The existing `latexmk` commands also apply when started in a content subdirectory.
-
-This addition: CC BY 4.0 (GPT-6 Astra (ChatGPT Pro mode)).
+[ہور ترجمے](https://kokunoyumeto.github.io/OpenLogic-translations/)

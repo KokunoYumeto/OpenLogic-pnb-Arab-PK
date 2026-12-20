@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "ایس ترجمے دا حوالہ دین لئی Open Logic Project نوں لکھاری دے طور تے، تے ورتیا گیا نسخہ لکھو۔"
+title: "اوپن لاجک متن پنجابی وچ"
+type: software
+authors:
+  - name: "Open Logic Project"
+repository-code: "https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK"
+license: CC-BY-4.0
+abstract: >-
+  Open Logic Text دا پنجابی (شاہ مکھی) ترجمہ، OpenLogic دے ترجمیاں دی بنتر وچ۔ ترجمہ، نظرثانی تے ٹائپ سیٹنگ مصنوعی ذہانت دا کم اے؛ کسے انسان نے ایہدی نظرثانی نہیں کیتی۔
+preferred-citation:
+  type: book
+  title: "اوپن لاجک متن پنجابی وچ"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol (Ultra)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

@@ -22,7 +22,7 @@
   پہلے درجے دی منطق وچ !!{sentence}s درست نیں یا
   نہیں، ایہ فیصلہ نہیں ہو سکدا۔ ایہ وی فیصلہ نہیں
   ہو سکدا کہ اوہ پورے ہو سکدے نیں یا نہیں
-  (\cref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat})۔
+  (\zcref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat})۔
 
   پر جملیاں دی درستی تے پورا ہو سکّن دیاں تعریفاں
   ہر قسم دیاں !!{structure}s لئی دتیاں
@@ -48,7 +48,6 @@
   $M$ انپٹ~$w$ اُتے شروع ہو کے~$k$ قدم
   بعد رُکدی اے۔ دائرہ~$\Domain{M'}$ لئی
   سیٹ~$\{0, \dots, n\}$ لو، جتھے
-% PNB-CMP-038: leave a point strictly beyond the last executed time and needed tape position.
   $n$، $k$ تے~$w$ دی لمبائی وچوں وڈے
   عدد توں اک ودھ اے؛ تے ایہ تعبیر رکھو:
   \[
@@ -99,7 +98,6 @@
   \begin{prob}
     ٹیورنگ مشین~$M$ لو جیہدی
     اکّو حالت~$q_0$ تے اکّو
-% PNB-CMP-039: the sole state and both successor interpretations are M-double-prime.
     حکم~$\delta(q_0,\TMblank) =
     \tuple{q_0,\TMblank,\TMstay}$ اے۔
     $\Domain{M''} = \{0, 1, 2\}$،
@@ -158,7 +156,6 @@ $\delta(q_i, \sigma) =
 $\delta(q_i, \sigma) =
   \tuple{q_j, \sigma', \TMleft}$
 لئی ایہ !!{sentence}:
-% PNB-CMP-040: non-edge left writes x-prime and must also force B at the next time.
 \begin{align*}
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
@@ -187,7 +184,7 @@ $!T(M,w)$ دے متعلقہ !!{sentence}
 $!B(y')$ جوڑیا اے۔ $!B(y')$ ایہ
 یقینی بناندا اے کہ «اگلی» مکمل حالت
 دا نمبر~$y'$، پچھلے سارے نمبراں
-\OLPLatinPhrase{$\Obj 0$, $\Obj 0'$, \dots{}} توں وکھرا اے۔
+$\Obj 0$, $\Obj 0'$, \dots{} توں وکھرا اے۔
 % \item Sentences that express consistency conditions:
 % \begin{enumerate}
 %   \item\ollabel{rep-con-symb}%
@@ -235,21 +232,18 @@ $!T'(M, w)$ آکھو، ٹیورنگ
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\quad\text{عین اوہدوں جدوں $x < y$ یا $x = y = n$}
   \end{align*}
-% PNB-CMP-038: cap strictly beyond the last transition and input extent.
   جتھے~$n = \max(k,\len{w})+1$،
   تے~$k$ اوہ سب توں گھٹ عدد اے جیہدے لئی
   مشین~$M$ انپٹ~$w$ اُتے شروع ہو
   کے~$k$ قدم چُکّن توں بعد رُک
   چکی ہووے۔
   اسی ایہ جانچ مشق لئی چھڈدے آں کہ
-% PNB-CMP-041: E is a named formula, and the modified theory is T-prime.
   $\Sat{M'}{!T'(M,w) \land !E(M,w)}$۔
 \end{proof}
 
 \begin{prob}
   \olref[tur][und][tra]{lem:halts-sat}
   دا ثبوت مکمل کرو: ایہ ثابت کرو کہ
-% PNB-CMP-041: exercise must establish the new T-prime conjunction with !E.
   $\Sat{M'}{!T'(M,w) \land !E(M,w)}$۔
 \end{prob}
 
@@ -265,7 +259,6 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   کے نہیں رُکدی۔ جے~$!T'(M,w) \land
   !E(M,w)$ دا سرے توں کوئی نمونہ
   نہ ہووے تاں کم پورا اے۔ ایس لئی
-% PNB-CMP-042: the assumed model belongs to the lemma's T-prime theory.
   فرض کرو~$\Struct{M}$،
   $!T'(M,w) \land !E(M, w)$ دا نمونہ
   اے۔ سانوں دکھانا اے کہ ایہ محدود
@@ -276,7 +269,6 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   انپٹ~$w$ اُتے شروع ہو کے
   $n$ قدم بعد ہن تک نہ رُکی ہووے
   تے ایہ قدم-گنتی مثبت ہووے،
-% PNB-CMP-043: B is forced at positive successor times, not the zero base.
   تاں~$!T'(M,w)
   \Entails !C(M, w, n) \land
   !B(\num{n})$؛ صفر اُتے ابتدائی
@@ -307,7 +299,6 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   دا ثبوت مکمل کرو: ایہ ثابت کرو کہ
   جے~$M$ انپٹ~$w$ اُتے شروع ہو کے
   $n$ قدم بعد نہ رُکی ہووے، تاں
-% PNB-CMP-043: the exercise needs the positive-time qualification.
   $!T'(M,w) \Entails !B(\num{n})$
   ہر مثبت عدد لئی۔ صفر دی
   مکمل حالت ابتدائی مسلّماں توں لو۔
@@ -331,7 +322,7 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   جملہ حساب کرکے~$F$ نال فیصلہ
   کر سکدے آں کہ ایہدا محدود
   نمونہ اے یا نہیں۔
-  \cref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}
+  \zcref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}
   مطابق ایہدا محدود نمونہ اُدوں تے
   صرف اُدوں اے جدوں~$M$ انپٹ~$w$
   اُتے شروع ہو کے رُکدی اے۔
@@ -341,7 +332,6 @@ $!T'(M, w)$ آکھو، ٹیورنگ
 \end{proof}
 
 \begin{cor}\ollabel{cor:fproof-incomp}%
-% PNB-CMP-044: the contradiction uses effective enumeration of derivations.
   ہر \emph{محدود} ساخت وچ درستی لئی
   کوئی صحت مند تے کامل !!{derivation} دا نظام،
   جیہدے اخذ مؤثر طور اُتے گنتی وار
@@ -369,7 +359,6 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   والے معنی وچ نیم فیصلہ
   کرن جوگ کیوں اے۔ ایس
   توں دلیل دیو کہ جے محدود
-% PNB-CMP-044: effective enumeration is needed for the corollary's decision procedure.
   درستی لئی کوئی مؤثر
   !!a{derivation} دا نظام
   ہووے، تاں محدود نمونہ ہون دا

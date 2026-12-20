@@ -64,7 +64,6 @@ w)$ سچ اے جتھے~$!T(M, w)$ سچ اے۔ ایس
 دیاں تعبیراں~$M$ دے انپٹ~$w$ اُتے چلن دیاں
 مکمل حالتاں توں ملن گیاں۔ مثال لئی،
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ اُدوں تے صرف اُدوں
-% PNB-CMP-031: source names T here; the running machine is M.
 جدوں~$M$ انپٹ~$w$ اُتے~$n$ قدم چلن توں بعد
 حالت~$q$ وچ اے تے خانہ~$m$ پڑھ رہی اے۔
 ہن چونکہ مفروضے مطابق~$!T(M, w) \Entails !E(M, w)$،
@@ -116,7 +115,6 @@ w)$ لازم کردے نیں:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-% PNB-CMP-032: use the stated halting pair and the S predicate symbol.
 کیوں جے~$\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
 \num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
 \num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$،
@@ -133,7 +131,6 @@ w, n) \Entails !E(M,w)$۔ ہن اسی دکھاواں گے
 
 \begin{lem}
 \ollabel{lem:config}
-% PNB-CMP-033: include the configuration at the first halting step.
 ہر~$n$ لئی، جے~$M$، $n$ قدم چُکن توں پہلاں
 نہ رُکی ہووے، تاں~$!T(M, w)
 \Entails !C(M, w, n)$۔
@@ -154,7 +151,6 @@ $\num{1}$ توں اگلے خالی حصے والا جزو وی دیندا اے۔
 مکمل حالت بیان نہ کردا ہووے) تاں~$!T(M, w) \Entails
 !C(M, w, n+1)$۔
 
-% PNB-CMP-034: induction step also needs n=0.
 فرض کرو~$n \ge 0$، تے~$n$ قدم چُکن توں بعد
 $M$، انپٹ~$w$ اُتے شروع ہو کے، حالت~$q$ وچ
 خانہ~$m$ پڑھ رہی اے۔ چونکہ~$M$، $n$ قدم چُکن
@@ -176,7 +172,6 @@ $M$، انپٹ~$w$ اُتے شروع ہو کے، حالت~$q$ وچ
 \item فرض کرو~\olref{right} والے روپ دا حکم موجود اے۔
   \olref[rep]{defn:tm-descr}\olref[rep]{rep-right} مطابق ایہدے
   معنی ایہ نیں کہ
-% PNB-CMP-035: omit the old scanned square m from retained-symbol conjuncts.
 \begin{align*} 
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x,
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
@@ -251,8 +246,6 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 
 \item فرض کرو~\olref{left} والے روپ دا حکم موجود اے۔
   فیر~\olref[rep]{defn:tm-descr}\olref[rep]{rep-left} مطابق:
-% PNB-CMP-035: omit the written square from the left-case retained-symbol conjunction.
-% PNB-CMP-036: left-frame exemption is the written x-prime; edge states match q and q-prime.
 \begin{align*} 
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
@@ -375,7 +368,6 @@ $\prime$ دی تعبیر جانشین فنکشن تے~$<$ دی تعبیر “ت�
 ہور لفظاں وچ، اسی !!{structure}~$\Struct{M}$
 ایویں بناندے آں کہ اوہ~$M$ دا انپٹ~$w$
 اُتے حقیقی چلن قدم بہ قدم بیان کرے۔
-% PNB-CMP-037: extend a finite run by retaining its final halting configuration.
 جے مشین رُک جائے تاں بعدلے ویلّیاں لئی آخری
 رُکّن والی مکمل حالت اوہو جیہی رکھو؛ ایویں
 تعبیراں سارے قدرتی عددی ویلّیاں اُتے مقرر ہو جاندیاں نیں۔

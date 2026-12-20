@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[pnb]{sfr}{set}{pai}
-\olsection{جوڑے، ٹپل تے کارتیسی حاصلِ ضرب \OLPLatinParen{Pairs, Tuples, Cartesian Products}}
+\olsection{جوڑے، ٹپل تے کارتیسی حاصلِ ضرب (Pairs, Tuples, Cartesian Products)}
 
 \begin{explain}
 عنصراں نال تعیّن دے اصول توں نکلدا اے کہ سیٹ دے عنصراں دی کوئی ترتیب نہیں
 ہوندی۔ سو، جے اسی ترتیب نوں ظاہر کرنا چاہنے آں، تاں \emph{ترتیب وار جوڑے
-\OLPLatinParen{ordered pairs}} $\tuple{x, y}$ ورتدے آں۔ بے ترتیب جوڑے \OLPLatinParen{unordered pair}
+(ordered pairs)} $\tuple{x, y}$ ورتدے آں۔ بے ترتیب جوڑے (unordered pair)
 $\{x, y\}$ وچ ترتیب دا کوئی فرق نہیں پیندا: $\{x, y\} = \{y, x\}$۔ ترتیب
 وار جوڑے وچ فرق پیندا اے: جے
 $x \neq y$ ہووے، تاں $\tuple{x, y} \neq \tuple{y, x}$ اے۔
@@ -28,7 +28,7 @@ $x \neq y$ ہووے، تاں $\tuple{x, y} \neq \tuple{y, x}$ اے۔
 تعریف کر سکدے آں۔
 \end{explain}
 
-\begin{defn}[ترتیب وار جوڑا \OLPLatinParen{Ordered pair}]\ollabel{wienerkuratowski}
+\begin{defn}[ترتیب وار جوڑا (Ordered pair)]\ollabel{wienerkuratowski}
 	$\tuple{a, b} = \{\{a\}, \{a, b\}\}$۔
 \end{defn}
 
@@ -41,20 +41,20 @@ $x \neq y$ ہووے، تاں $\tuple{x, y} \neq \tuple{y, x}$ اے۔
 \begin{explain}
 ترتیب وار جوڑے دی تعریف طے کر کے اسی اوہنوں ہور سیٹاں دی تعریف لئی ورت
 سکدے آں۔ مثال لئی، کدی کدی سانوں دو توں ودھ چیزاں دے ترتیب وار سلسلے
-\OLPLatinParen{ordered sequences} وی چاہیدے ہوندے نیں، جیویں \emph{تِن-ٹپل \OLPLatinParen{triples}}
-$\tuple{x, y, z}$، \emph{چار-ٹپل \OLPLatinParen{quadruples}} $\tuple{x, y, z, u}$، تے
+(ordered sequences) وی چاہیدے ہوندے نیں، جیویں \emph{تِن-ٹپل (triples)}
+$\tuple{x, y, z}$، \emph{چار-ٹپل (quadruples)} $\tuple{x, y, z, u}$، تے
 ایس طرح اگے۔ تِن-ٹپلاں نوں اسی خاص ترتیب وار جوڑے
 سمجھ سکدے آں، جنہاں دا پہلا عنصر آپ اک ترتیب وار جوڑا اے:
 $\tuple{x, y, z}$، $\tuple{\tuple{x, y},z}$ اے۔ چار-ٹپلاں لئی وی ایہو گل اے:
 $\tuple{x,y,z,u}$، $\tuple{\tuple{\tuple{x,y},z},u}$ اے، تے ایس طرح اگے۔
-عام طور تے اسی \emph{ترتیب وار $n$-ٹپل \OLPLatinParen{ordered n-tuples}}
+عام طور تے اسی \emph{ترتیب وار $n$-ٹپل (ordered n-tuples)}
 $\tuple{x_1, \dots, x_n}$ دی گل کردے آں۔
 
 ترتیب وار جوڑیاں، یا ہور ترتیب وار $n$-ٹپلاں دے کجھ سیٹ ساڈے کم آؤن گے۔
 \end{explain}
 
-\begin{defn}[کارتیسی حاصلِ ضرب \OLPLatinParen{Cartesian product}]
-دتے ہوئے سیٹاں $A$ تے $B$ دا \emph{کارتیسی حاصلِ ضرب \OLPLatinParen{Cartesian product}}
+\begin{defn}[کارتیسی حاصلِ ضرب (Cartesian product)]
+دتے ہوئے سیٹاں $A$ تے $B$ دا \emph{کارتیسی حاصلِ ضرب (Cartesian product)}
 $A \times B$ ایویں متعین ہوندا اے:
 \[
   A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ تے } y \in B}.
@@ -73,7 +73,7 @@ A \times B = \{ \tuple{0, 1}, \tuple{0, a}, \tuple{0, b},
 جے $A$ اک سیٹ اے، تاں $A$ دا اپنے آپ نال حاصلِ ضرب، $A \times A$،
 $A^2$ وی لکھیا جاندا اے۔ ایہ اوہناں \emph{سارے} جوڑیاں $\tuple{x, y}$ دا
 سیٹ اے جنہاں لئی $x, y \in A$ اے۔ سارے تِن-ٹپلاں $\tuple{x, y, z}$ دا
-سیٹ $A^3$ اے، تے ایس طرح اگے۔ اسی اک بازگشتی تعریف \OLPLatinParen{recursive definition}
+سیٹ $A^3$ اے، تے ایس طرح اگے۔ اسی اک بازگشتی تعریف (recursive definition)
 دے سکدے آں:
 \begin{align*}
   A^1 & = A\\
@@ -100,7 +100,7 @@ $B_{x_1} \cap B_{x_2} = \emptyset$۔ پر جے $A = \{x_1, \dots, x_n\}$
 اوہدے $n\cdot m$ !!{element}s نیں۔
 
 ایس گل نوں شکل وچ ویکھن لئی، \pnboblique{!!{element}s} نوں جو $A \times B$
-وچ نیں، قطاراں تے کالماں والے جال \OLPLatinParen{grid} وچ ترتیب نال رکھو:
+وچ نیں، قطاراں تے کالماں والے جال (grid) وچ ترتیب نال رکھو:
 \[
 \begin{array}{rcccc}
   B_{x_1} = & \{\tuple{x_1, y_1} & \tuple{x_1, y_2} & \dots & \tuple{x_1, y_m}\}\\
@@ -114,14 +114,14 @@ $B_{x_1} \cap B_{x_2} = \emptyset$۔ پر جے $A = \{x_1, \dots, x_n\}$
 \end{proof}
 
 \begin{prob}
-$k$ اُتے ریاضیاتی استقرا \OLPLatinParen{mathematical induction} نال وکھاؤ کہ سارے
+$k$ اُتے ریاضیاتی استقرا (mathematical induction) نال وکھاؤ کہ سارے
 $k \ge 1$ لئی، جے $A$ دے
 $n$ !!{element}s ہون، تاں $A^k$ دے $n^k$ !!{element}s ہون گے۔
 \end{prob}
 
 \begin{ex}
-جے $A$ اک سیٹ اے، تاں $A$ اُتے \emph{لفظ \OLPLatinParen{word}}، $A$ دے
-\pnboblique{!!{element}s} دا کوئی وی سلسلہ \OLPLatinParen{sequence} اے۔ ہر سلسلے نوں
+جے $A$ اک سیٹ اے، تاں $A$ اُتے \emph{لفظ (word)}، $A$ دے
+\pnboblique{!!{element}s} دا کوئی وی سلسلہ (sequence) اے۔ ہر سلسلے نوں
 اک $n$-ٹپل سمجھیا جا سکدا اے، جہدے !!{element}s $A$ دے ہون۔ مثال لئی، جے
 $A = \{a, b, c\}$ ہووے، تاں سلسلے ``$bac$'' نوں تِن-ٹپل~$\tuple{b, a, c}$
 دے طور تے سمجھیا
