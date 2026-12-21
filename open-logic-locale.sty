@@ -45,7 +45,7 @@
 \zcDeclareLanguage[gender={m,f},variants={direct,oblique,vocative,ablative,locative,instrumental}]{urdu}
 \zcDeclareLanguageAlias{punjabi}{urdu}
 \zcsetup{cap=false,lang=urdu}
-% Two consecutive references are written as a range, as three or more are (Pedro Lima's settings, 20 Dec 2026).
+% A range in the text (\zcref[range]) stays a range when it has only two members (Pedro Lima's settings, 20 Dec 2026).
 \zcsetup{rangetopair=false}
 \zcLanguageSetup{urdu}{
   namesep={\nobreakspace},
@@ -303,7 +303,7 @@
   \href{https://creativecommons.org/licenses/by-nc/4.0/}{کریئیٹو کامنز
   انتساب -- غیر تجارتی ۴٫۰ بین الاقوامی لائسنس} تحت ورتیاں گئیاں نیں۔}
 \renewcommand*{\olcolophon}
-  {ایہ کتاب Noto Nastaliq Urdu تے TeX Gyre Pagella فونٹاں وچ \LaTeX{} دی مدد
+  {ایہ کتاب \ifdefined\OLPunjabiNaskh Noto Naskh Arabic\else Noto Nastaliq Urdu\fi{} تے TeX Gyre Pagella فونٹاں وچ \LaTeX{} دی مدد
   نال ترتیب دتی گئی اے۔}
 \renewcommand*{\olbookrevision}
   {\emph{\OLPbooktitle} دا ایہ نسخہ نظرثانی \gitAbbrevHash{} (\gitAuthorDate)

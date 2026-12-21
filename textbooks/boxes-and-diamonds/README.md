@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc bd-screen.tex
 
 `bd-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`bd-screen-pnb.pdf`) تے `bd-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`bd-print-pnb.pdf`) تیار کردی اے۔ دونیں `bd.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `bd-screen-naskh.tex`، `bd-print-naskh.tex` تے `bd-print-cover-naskh.tex` توں بندے نیں (`bd-screen-naskh-pnb.pdf`، `bd-print-naskh-pnb.pdf`، `bd-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [رچرڈ زاک](https://richardzach.org/) دی _[Boxes and Diamonds](https://bd.openlogicproject.org/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

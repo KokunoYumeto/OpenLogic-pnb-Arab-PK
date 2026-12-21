@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc wi-screen.tex
 
 `wi-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`wi-screen-pnb.pdf`) تے `wi-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`wi-print-pnb.pdf`) تیار کردی اے۔ دونیں `wi.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `wi-screen-naskh.tex`، `wi-print-naskh.tex` تے `wi-print-cover-naskh.tex` توں بندے نیں (`wi-screen-naskh-pnb.pdf`، `wi-print-naskh-pnb.pdf`، `wi-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [آڈری یاپ](https://audreysh.wordpress.com/) تے [رچرڈ زاک](https://richardzach.org/) دی _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

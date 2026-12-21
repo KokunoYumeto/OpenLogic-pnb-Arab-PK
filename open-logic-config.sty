@@ -108,8 +108,8 @@
 % منطقاں دے ناں صفحے دے سرے اُتے نہیں بدلدے (G2i، G2I نہیں)
 \AddToNoCaseChangeList{\Log}
 
-% نستعلیق لئی سطراں وچ ودھ تھاں، تے سطراں وچ تھوڑی لچک
-\linespread{1.65}
+% نستعلیق لئی سطراں وچ ودھ تھاں، تے سطراں وچ تھوڑی لچک؛ نسخ والے نسخے (\OLPunjabiNaskh) وچ گھٹ
+\ifdefined\OLPunjabiNaskh\linespread{1.25}\else\linespread{1.65}\fi
 % Nastaliq letters stand taller than the space for the running head
 % (up to 44.5pt against 12pt): that space grows upwards, so the head and
 % the text keep their places
@@ -119,6 +119,9 @@
 % \coloneq (:=), which Richard's math font newtxmath provides and set theory's \defis uses; this
 % localization typesets mathematics in Palatino (mathpazo), which has no \coloneq
 \providecommand*{\coloneq}{\mathrel{\mathop:}=}
+
+% مشین دیاں تصویراں وچ شروع والی حالت دے تیر اُتے لکھیا لفظ
+\AtBeginDocument{\tikzset{initial text/.try=شروع}}
 
 % Fitting, as in the SLC driver of this localization (21 Dec 2026): no line of a translated textbook may stick out
 % beyond the margin. The textbooks keep Richard's drivers, so the fitting is here, where LOCALIZATION.md puts redefinitions;

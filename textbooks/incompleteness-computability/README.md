@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc ic-screen.tex
 
 `ic-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`ic-screen-pnb.pdf`) تے `ic-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`ic-print-pnb.pdf`) تیار کردی اے۔ دونیں `ic.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `ic-screen-naskh.tex`، `ic-print-naskh.tex` تے `ic-print-cover-naskh.tex` توں بندے نیں (`ic-screen-naskh-pnb.pdf`، `ic-print-naskh-pnb.pdf`، `ic-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [رچرڈ زاک](https://richardzach.org/) دی _[Incompleteness and Computability](https://ic.openlogicproject.org/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

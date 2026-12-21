@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc spt-screen.tex
 
 `spt-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`spt-screen-pnb.pdf`) تے `spt-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`spt-print-pnb.pdf`) تیار کردی اے۔ دونیں `spt.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `spt-screen-naskh.tex`، `spt-print-naskh.tex` تے `spt-print-cover-naskh.tex` توں بندے نیں (`spt-screen-naskh-pnb.pdf`، `spt-print-naskh-pnb.pdf`، `spt-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [رچرڈ زاک](http://richardzach.org/) دی _[Sequents, Proofs, Types](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

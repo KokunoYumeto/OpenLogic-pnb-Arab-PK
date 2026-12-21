@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc settheory-screen.tex
 
 `settheory-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`settheory-screen-pnb.pdf`) تیار کردی اے۔ ایہ `settheory.tex` نوں لوڈ کردی اے جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `settheory-screen-naskh.tex`، `settheory-print-naskh.tex` تے `settheory-print-cover-naskh.tex` توں بندے نیں (`settheory-screen-naskh-pnb.pdf`، `settheory-print-naskh-pnb.pdf`، `settheory-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [ٹم بٹن](http://nottub.com/) دی _[Set Theory](https://st.openlogicproject.org/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

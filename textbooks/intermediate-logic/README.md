@@ -26,6 +26,8 @@ latexmk -r ../../latexmkrc il-screen.tex
 
 `il-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`il-screen-pnb.pdf`) تے `il-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`il-print-pnb.pdf`) تیار کردی اے۔ دونیں `il.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔
 
+نسخ رسم الخط والے نسخے `il-screen-naskh.tex`، `il-print-naskh.tex` تے `il-print-cover-naskh.tex` توں بندے نیں (`il-screen-naskh-pnb.pdf`، `il-print-naskh-pnb.pdf`، `il-print-cover-naskh-pnb.pdf`)۔
+
 [![کریئیٹو کامنز لائسنس](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/)
 
 [مائیکل ہیلٹ](https://www.mcgill.ca/philosophy/michael-frank-hallett) تے [رچرڈ زاک](https://richardzach.org/) دی _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate-logic/)_ [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) لائسنس ہیٹھ چھپدی اے؛ ایہ ترجمہ وی ایسے لائسنس ہیٹھ اے۔

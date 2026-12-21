@@ -9,6 +9,7 @@ Open Logic Text [کئی زباناں](https://builds.openlogicproject.org/locale
 پورے متن وچ سارا مواد اک مناسب ترتیب نال، لکھاریاں دے نوٹاں سمیت، موجود اے۔ ایہ آپ درسی کتاب نہیں، پر ایہ وکھاندا اے کہ پراجیکٹ وچ کیہ کجھ اے۔
 
 - [Open Logic Text، پورا متن](open-logic-complete-pnb.pdf): سارے مواد والی اک وڈی PDF فائل، بغیر ودھو نشاناں دے۔
+- [Open Logic Text، پورا متن، نسخ رسم الخط وچ](open-logic-complete-naskh-pnb.pdf): اوہی PDF فائل، نستعلیق دی تھاں نسخ رسم الخط وچ۔
 - [Open Logic Text، ڈیبگ نسخہ](open-logic-debug-pnb.pdf): اک وڈی PDF فائل، اوہناں نشاناں سمیت جیہڑے ماخذ فائلاں تے Open Logic Text دیاں خاص کمانڈاں وکھاندے نیں۔
 
 ## درسی کتاب
@@ -26,6 +27,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/sets-logic-computation/slc-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/sets-logic-computation/slc-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/sets-logic-computation/slc-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/sets-logic-computation/slc-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/sets-logic-computation): `textbooks/sets-logic-computation`
 
 ### [*نامکملیت تے قابلِ حسابیت (Incompleteness and Computability)*](textbooks/incompleteness-computability/)
@@ -34,6 +37,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/incompleteness-computability/ic-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/incompleteness-computability/ic-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/incompleteness-computability/ic-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/incompleteness-computability/ic-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/incompleteness-computability): `textbooks/incompleteness-computability`
 
 ### [*ڈبے تے ہیرے (Boxes and Diamonds)*](textbooks/boxes-and-diamonds/)
@@ -42,6 +47,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/boxes-and-diamonds/bd-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/boxes-and-diamonds/bd-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/boxes-and-diamonds/bd-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/boxes-and-diamonds/bd-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/boxes-and-diamonds): `textbooks/boxes-and-diamonds`
 
 ### [*سیٹ نظریہ: اک کھلا تعارف (Set Theory: An Open Introduction)*](textbooks/set-theory/)
@@ -50,6 +57,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/set-theory/settheory-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/set-theory/settheory-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/set-theory/settheory-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/set-theory/settheory-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/set-theory): `textbooks/set-theory`
 
 ### [*درمیانی منطق (Intermediate Logic)*](textbooks/intermediate-logic/)
@@ -58,6 +67,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/intermediate-logic/il-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/intermediate-logic/il-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/intermediate-logic/il-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/intermediate-logic/il-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/intermediate-logic): `textbooks/intermediate-logic`
 
 ### [*جے ایویں ہووے تاں؟ (What If?)*](textbooks/what-if/)
@@ -66,6 +77,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/what-if/wi-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/what-if/wi-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/what-if/wi-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/what-if/wi-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/what-if): `textbooks/what-if`
 
 ### [*سیکوئنٹ، ثبوت، نوعاں (Sequents, Proofs, Types)*](textbooks/sequents-proofs-types/)
@@ -74,6 +87,8 @@ _[forall x](https://forallx.openlogicproject.org)_ مہیا کردی اے۔
 
 - [سکرین نسخہ (PDF)](textbooks/sequents-proofs-types/spt-screen-pnb.pdf)
 - [چھپائی نسخہ (PDF)](textbooks/sequents-proofs-types/spt-print-pnb.pdf)
+- [سکرین نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/sequents-proofs-types/spt-screen-naskh-pnb.pdf)
+- [چھپائی نسخہ، نسخ رسم الخط وچ (PDF)](textbooks/sequents-proofs-types/spt-print-naskh-pnb.pdf)
 - [GitHub](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/tree/main/textbooks/sequents-proofs-types): `textbooks/sequents-proofs-types`
 
 ترجمہ مصنوعی ذہانت دا کم اے (KokunoYumeto مجموعہ)۔

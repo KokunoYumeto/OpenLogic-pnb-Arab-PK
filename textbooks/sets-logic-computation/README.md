@@ -50,6 +50,8 @@ latexmk -r ../../latexmkrc slc-screen.tex
 ```
 
 `slc-screen.tex` سکرین اُتے پڑھن لئی رنگین نسخہ (`slc-screen-pnb.pdf`) تے
+
+نسخ رسم الخط والے نسخے `slc-screen-naskh.tex`، `slc-print-naskh.tex` تے `slc-print-cover-naskh.tex` توں بندے نیں (`slc-screen-naskh-pnb.pdf`، `slc-print-naskh-pnb.pdf`، `slc-print-cover-naskh-pnb.pdf`)۔
 `slc-print.tex` چھپائی لئی کالا تے چٹا نسخہ (`slc-print-pnb.pdf`) تیار کردی
 اے۔ دونیں `slc.tex` نوں لوڈ کردیاں نیں جیہدے وچ اصل کتاب اے؛ ایہ اگوں
 `locale/pnb/content/` توں ترجمہ شدہ متن شامل کردی اے۔

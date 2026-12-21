@@ -18,6 +18,23 @@
   \babelfont[english]{sf}{TeX Gyre Heros}
   \babelfont[english]{tt}{TeX Gyre Cursor}
   \babelprovide[import=ur,main,onchar=ids fonts]{urdu}
+  \ifdefined\OLPunjabiNaskh
+  \babelfont[urdu]{rm}[Path=\olfontpath,
+  BoldFont=NotoNaskhArabic-Bold.ttf,
+  ItalicFont=NotoNaskhArabic-Regular.ttf,
+  BoldItalicFont=NotoNaskhArabic-Bold.ttf,
+  Renderer=HarfBuzz]{NotoNaskhArabic-Regular.ttf}
+  \babelfont[urdu]{sf}[Path=\olfontpath,
+  BoldFont=NotoNaskhArabic-Bold.ttf,
+  ItalicFont=NotoNaskhArabic-Regular.ttf,
+  BoldItalicFont=NotoNaskhArabic-Bold.ttf,
+  Renderer=HarfBuzz]{NotoNaskhArabic-Regular.ttf}
+  \babelfont[urdu]{tt}[Path=\olfontpath,
+  BoldFont=NotoNaskhArabic-Bold.ttf,
+  ItalicFont=NotoNaskhArabic-Regular.ttf,
+  BoldItalicFont=NotoNaskhArabic-Bold.ttf,
+  Renderer=HarfBuzz]{NotoNaskhArabic-Regular.ttf}
+  \else
   \babelfont[urdu]{rm}[Path=\olfontpath,
   BoldFont=NotoNastaliqUrdu-Regular.ttf,BoldFeatures={FakeBold=1.5},
   ItalicFont=NotoNastaliqUrdu-Regular.ttf,
@@ -33,6 +50,7 @@
   ItalicFont=NotoNastaliqUrdu-Regular.ttf,
   BoldItalicFont=NotoNastaliqUrdu-Regular.ttf,BoldItalicFeatures={FakeBold=1.5},
   Renderer=HarfBuzz]{NotoNastaliqUrdu-Regular.ttf}
+  \fi
 }
 
 \makeatletter
