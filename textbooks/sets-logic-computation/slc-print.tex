@@ -243,7 +243,19 @@
   % the same way: those entries are not broken across pages (the photo credits: a setting at the head of their list)
   \AddToHook{env/thebibliography/begin}{\interlinepenalty=10000\relax}
   \AtBeginDocument{\addtocontents{pcr}{\protect\interlinepenalty=10000\protect\relax}}
+  % the commit of the translation (gitinfo2) is not hyphenated on the copyright page ("aa-cd531c9", 21 Dec 2026)
+  \AtBeginDocument{\ifdefined\gitAbbrevHash\edef\gitAbbrevHash{\noexpand\mbox{\gitAbbrevHash}}\fi}
 \fi
+% a portrait of the biographies (wrapfig) whose text ends before the portrait does: the further reading, and the next
+% portrait, start below it instead of across it (Codex found eight such pages, 21 Dec 2026)
+\newcommand*{\OLP@wfclear}{\par
+  \ifnum\c@WF@wrappedlines>\@ne
+    \vspace{\dimexpr\numexpr\c@WF@wrappedlines-\@ne\relax\baselineskip\relax}%
+  \fi
+  \WFclear}
+\AddToHook{env/reading/begin}{\OLP@wfclear}
+\expandafter\pretocmd\csname\string\olphoto\endcsname{\OLP@wfclear}{}%
+  {\PackageWarning{OpenLogic}{photos: the space below a portrait is left as it is}}
 \makeatother
 
 \begin{document}
