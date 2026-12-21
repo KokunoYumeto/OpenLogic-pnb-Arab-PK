@@ -1,0 +1,88 @@
+% Configuration file for Logic II textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
+
+\ollatinformulas
+
+% ... and use bold italic instead of Fraktur for structures
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
+% use the complex formula in induction cases rather
+
+\DeclareDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}
+     {$#3$ جوہری اے۔ }{$#3 \ident #4$۔ }
+  \IfBooleanTF{#2}
+     {مشق۔}
+     {#5}}
+
+% no Fraktur
+
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \mModel { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \pAssign { m }{\applytofirst{\mathbi}{#1}}
+
+% Rule names
+
+\DeclareDocumentMacro \FalseInt {\ensuremath{\mathrm{X}}}
+\DeclareDocumentMacro \FalseCl {\ensuremath{\mathrm{IP}}}
+
+\DeclareDocumentCommand \Intro { m o } {\ensuremath{{#1}\mathrm{I}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentCommand \Elim { m o } {\ensuremath{{#1}\mathrm{E}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentMacro \TAss {AS}
+
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{گنتی وار فہرست بنن جوگ}{گنتی وار فہرست بنن جوگ}[گنتی وار فہرست بنن جوگ][گنتی وار فہرست بنن جوگ]
+
+\settexttoken{nonenumerable}{گنتی وار فہرست نہ بنن جوگ}{گنتی وار فہرست نہ بنن جوگ}[گنتی وار فہرست نہ بنن جوگ][گنتی وار فہرست نہ بنن جوگ]
+
+\settexttoken{denumerable}{گنتی وار لامتناہی}{گنتی وار لامتناہی}[گنتی وار لامتناہی][گنتی وار لامتناہی]
+
+% proof theory - so say "proof", "provable", etc.
+
+% - `derivation`: derivation in a calculus, proof
+
+\settexttoken{derivation}{ثبوت}{ثبوت}[ثبوت][ثبوت]
+
+% - `derive`: derive in a calculus, prove
+
+\settexttoken{derive}{ثابت}{ثابت}[ثابت][ثابت]
+
+% - `derivable`: derivable in a calculus, provable
+
+\settexttoken{derivable}{ثابت ہو سکّن جوگ}{ثابت ہو سکّن جوگ}[ثابت ہو سکّن جوگ][ثابت ہو سکّن جوگ]
+
+% - `derivability`: derivability in a calculus, provability
+
+\settexttoken{derivability}{ثبوت پذیری}{ثبوت پذیری}[ثبوت پذیری][ثبوت پذیری]
+
+% - `nonderivability`: derivability in a calculus, unprovability
+
+\settexttoken{nonderivability}{ثابت نہ ہو سکّن}{ثابت نہ ہو سکّن}[ثابت نہ ہو سکّن][ثابت نہ ہو سکّن]
+
+
+% Biconditional, verum are defined symbols
+
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
+
+\tagtrue{probAnd,probIf,probAll}
+
+% Proof theory, so "proof" instead of "derivation"
+
+\settexttoken{proof}{ثبوت}{ثبوت}[ثبوت][ثبوت]
+\settexttoken{prove}{ثابت}{ثابت}[ثابت][ثابت]
+\settexttoken{proving}{ثابت کرن}{ثابت کرن}[ثابت کرن][ثابت کرن]
+\settexttoken{provable}{ثابت ہو سکّن جوگ}{ثابت ہو سکّن جوگ}[ثابت ہو سکّن جوگ][ثابت ہو سکّن جوگ]
+\settexttoken{provability}{ثبوت پذیری}{ثبوت پذیری}[ثبوت پذیری][ثبوت پذیری]
+\settexttoken{nonprovability}{ثابت نہ ہو سکّن}{ثابت نہ ہو سکّن}[ثابت نہ ہو سکّن][ثابت نہ ہو سکّن]
+

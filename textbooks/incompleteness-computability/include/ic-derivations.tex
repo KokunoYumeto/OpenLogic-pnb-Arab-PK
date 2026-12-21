@@ -1,0 +1,418 @@
+
+\chapter{حساب دے نظریاں وچ اخذ}\label{deriv:chap}
+
+
+جدوں اسیں وکھایا سی کہ سارے عمومی بازگشتی فنکشن
+$\Th{Q}$ وچ قابلِ نمائندگی نیں، تے نامکملیت دے قضیاں دے ثبوتاں وچ، اسیں
+دعویٰ کیتا سی کہ کئی گلاں $\Th{Q}$ تے~$\Th{PA}$ وچ ثابت ہو سکدیاں نیں۔ پر
+ایہناں دعویاں دے ثبوتاں نے صرف غیر رسمی طور تے دلیلاں دتیاں،
+فطری استنباط وچ اصل !!{derivation}s وکھائے بغیر۔ اسیں
+ایس باب وچ ایہناں وچوں کجھ !!{derivation}s پیش کردے آں۔
+
+مثال لئی، \olref[inc][req][bre]{lem:q-proves-add} وچ اسیں ثابت کیتا سی
+کہ سارے $n$ تے $m \in \Nat$ لئی، $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$۔ ایہ اسیں $m$ اُتے استقرا نال کیتا سی۔
+
+\begin{proof}[{\olref[inc][req][bre]{lem:q-proves-add}} دا ثبوت]
+بنیادی صورت: $m = 0$۔ تاں ثابت ایہ کرنا اے کہ، سارے $n$ لئی،
+$\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$۔ چونکہ $\num{0}$
+بس $\Obj 0$ اے تے $\num{n+0}$،~$\num{n}$ اے، ایس لئی ایہ ایہ وکھاؤن دے برابر اے
+کہ $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$۔ ایہ !!{derivation}
+\begin{prooftree}
+  \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n} + \Obj 0) = \num{n}$}
+\end{prooftree}
+$(\num{n} + \Obj 0) = \num{n}$ دا اک فطری استنباط والا !!{derivation} اے
+جیہدا اک غیر خارج مفروضہ اے، تے اوہ غیر خارج مفروضہ
+$\Th{Q}$ دا اک مسلّمہ اے۔
+
+استقرائی قدم: فرض کرو کہ، کسے وی $n$ لئی، $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$ (مثلاً، !!a{derivation} $\delta_{n,m}$ راہیں)۔ سانوں
+ایہ وکھانا اے کہ $\Th{Q} \Proves (\num{n} + \num{m+1}) =
+\num{n+m+1}$ وی۔ غور کرو کہ $\num{m+1} \ident \num{m}'$، تے ایہ کہ
+$\num{n+m+1} \ident \num{n+m}'$۔ سو سانوں
+$(\num{n} + \num{m}') = \num{n+m}'$ دے !!a{derivation} دی بھال اے، جیہڑا~$\Th{Q}$ دے مسلّمیاں توں ہووے۔ ساڈا
+!!{derivation} اوہ !!{derivation}~$\delta_{n,m}$ ورت سکدا اے جیہڑا استقرائی
+مفروضے دے مطابق موجود اے۔
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\delta_{n,m}$}
+  \DeduceC{$(\num{n} + \num{m}) = \num{n+m}$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(\num{n}+y') = (\num{n}+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n}+\num{m}') = (\num{n}+\num{m})'$}
+    \RightLabel{\Elim=}
+    \BinaryInfC{$(\num{n}+\num{m}') = \num{n+m}'$}
+\end{prooftree}
+آخری $\Elim=$ استنباط وچ، اسیں ذیلی ٹرم $\num{n} +
+\num{m}$ نوں، جیہڑا سجے مقدمے دے سجے پاسے $(\num{n} + \num{m})'$ دا اے،
+ٹرم $\num{n+m}$ نال بدل دیندے آں۔
+\end{proof}
+
+\olref[inc][req][min]{lem:less-zero} وچ، اسیں وکھایا سی کہ $\Th{Q} \Proves
+\lforall[x][\lnot x < \Obj 0]$۔ اک اصل !!{derivation} کیہو جیہا لگدا اے؟
+
+\begin{proof}[{\olref[inc][req][min]{lem:less-zero}} دا ثبوت]
+ایہو جیہے ہمہ گیر دعوے نوں ثابت کرن لئی اسیں $\Intro\lforall$ ورتدے آں، جیہدے لئی
+$\lnot a < \Obj 0$ دا !!a{derivation} لوڑیندا اے۔ مسلّمہ $!Q_8$ ول ویکھیے،
+تاں ایہدا مطلب اے $\lnot \exists z (z' + a) = \Obj 0$ ثابت کرنا۔ خاص طور تے،
+جے ساڈے کول پچھلے دا ثبوت ہووے، تاں $!Q_8$ سانوں پہلے نوں
+ثابت کرن دیوے گا (یاد کرو کہ $A \liff B$، $(A \lif B) \land (B \lif
+A)$ دا مختصر روپ اے۔
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\lforall[x][\lforall[y][(x < y \liff \lexists[z][(z' + x) = y])]]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(a < y \liff \lexists[z][(z' + a) = y])]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$a < \Obj 0 \liff \lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\land}
+  \UnaryInfC{$a < \Obj 0 \lif \lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\Discharge{a < \Obj 0}{1}$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\lnot}
+  \insertBetweenHyps{\hskip -3em}
+  \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{1}
+  \UnaryInfC{$\lnot a<\Obj 0$}
+\end{prooftree}
+ایہ $\lnot a<\Obj 0$ دا !!a{derivation} اے، $\lnot\lexists[z][(z' +
+a) = \Obj 0]$ (تے~$!Q_8$) توں؛ آؤ ایہنوں~$\delta_1$ آکھیے۔
+
+ہُن اسیں $\lnot\lexists[z][(z' + a) = \Obj 0]$ نوں
+$\Th{Q}$ دے مسلّمیاں توں کیویں ثابت کریے؟ ایہو جیہے نفی والے دعوے نوں ثابت کرن لئی سانوں
+ایس روپ دا !!a{derivation} چاہیدا ہووے گا
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+کسے وجودی دعوے توں تضاد حاصل کرن لئی، اسیں
+اک ثابتہ~$b$ لیاؤندے آں، وجودی مسوّر نال بنھے متغیر~$z$ دی تھاں، تے
+\Elim\lexists ورتدے آں:
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
+  \RightLabel{$\delta_2$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+ہُن کم ایہ اے کہ $\delta_2$ نوں پُر کیتا جاوے، یعنی $\lfalse$ ثابت کیتا جاوے،
+$(b'+a) = \Obj 0$ تے~$\Th{Q}$ دے مسلّمیاں توں۔ $Q_2$ آکھدا اے کہ $\Obj 0$
+کسے عدد دا جانشین نہیں ہو سکدا، ایس لئی ایہ کرن دا اک طریقہ ایہ ہووے گا
+کہ ایہ وکھایا جاوے کہ $(b' + a)$ کسے عدد دے جانشین دے برابر اے۔
+چونکہ ایہ عبارت خود اک جمع اے، ایس لئی جمع دے مسلّمیاں نوں
+کم وچ آؤنا پئے گا۔ جے $\eq[a][\Obj 0]$، تاں $Q_5$ سانوں دسے گا کہ $\eq[(b'
++ a)][b']$، یعنی $b' + a$ کسے عدد دا جانشین اے، یعنی
+$b$ دا۔ دوجے پاسے، جے $\eq[a][c']$، کسے $c$ لئی، تاں
+$\eq[(b'+a)][(b'+c')]$، \Elim\eq راہیں، تے $\eq[(b'+c')][(b'+c)']$
+$Q_6$ راہیں۔ سو فیر، $b'+a$ کسے عدد دا جانشین اے---ایس
+صورت وچ، $b'+c$ دا۔ سو حکمت عملی ایہ اے کہ کم نوں ایہناں دو
+صورتاں وچ ونڈیا جاوے۔ سانوں ایہ وی جانچنا اے کہ $\Th{Q}$ ایہ ثابت کردا اے کہ ایہناں
+صورتاں وچوں اک قائم اے، یعنی $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$،
+پر ایہ \Elim\lforall راہیں سدھا $Q_3$ توں نکلدا اے۔ ایہ رہیاں
+دوویں صورتاں:
+
+صورت 1: $\lfalse$ ثابت کرو، $\eq[a][\Obj 0]$ تے $\eq[(b'+a)][\Obj
+  0]$ توں (تے مسلّمیاں $Q_2$، $Q_5$ توں):
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = b'$}
+  \AxiomC{$\lforall[x][(x+\Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + \Obj 0) = b'$}
+  \AxiomC{$a = \Obj 0$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$(b' + \Obj 0) = \Obj 0$}
+  \doubleLine
+  \UnaryInfC{$\Obj 0 = (b' + \Obj 0)$}
+      \insertBetweenHyps{\hskip -.5em}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\Obj 0 = b'$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+ایس !!{derivation} نوں~$\delta_3$ آکھو۔ (اسیں
+$\Obj 0 = (b' + \Obj 0)$ دے، $(b' + \Obj 0) = \Obj 0$ توں، !!{derivation} نوں دوہری
+استنباطی لکیر نال مختصر کیتا اے۔)
+
+صورت 2: $\lfalse$ ثابت کرو، $\lexists[y][a = y']$ تے
+$\eq[(b'+a)][\Obj 0]$ توں (تے مسلّمیاں $Q_2$، $Q_6$ توں)۔ پہلاں اسیں وکھاؤندے آں کہ
+$\lfalse$ نوں $\eq[a][c']$ تے $\eq[(b'+a)][\Obj 0]$ توں کیویں اخذ کریے۔
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
+  \AxiomC{$a = c'$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+          \insertBetweenHyps{\hskip -.3em}
+  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + c') = (b'+c)'$}
+  \RightLabel{\Elim=}
+        \insertBetweenHyps{\hskip .5em}
+  \BinaryInfC{$\Obj 0 = (b' + c)'$}
+  \RightLabel{\Elim\lnot}
+          \insertBetweenHyps{\hskip -.5em}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+ایہنوں $\delta_4$ آکھو۔ لوڑیندا !!{derivation}~$\delta_5$ سانوں
+$\Elim\lexists$ لاگو کر کے تے مفروضے $\eq[a][c']$ نوں خارج کر کے ملدا اے:
+\begin{prooftree}
+  \AxiomC{$\lexists[y][a=y']$}
+  \AxiomC{$\Discharge{a = c'}{6} \quad \eq[(b'+a)][\Obj 0]$}
+  \RightLabel{$\delta_4$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Elim\exists}{6}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+  
+سب کجھ اکٹھا کر کے، پورا ثبوت ایہو جیہا لگدا اے:
+\begin{prooftree}\footnotesize
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\begin{gathered}
+  \lforall[x][(x = 0 \lor {}]\\
+  \lexists[y][(a = y')])
+  \end{gathered}$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
+  \lexists[y][(a = y')]
+  \end{gathered}$}
+  \AxiomC{$\begin{gathered}[b]
+      \Discharge{a = \Obj 0}{7} \\
+      \Discharge{(b'+a) = \Obj 0}{3}
+      \end{gathered}$}
+    \RightLabel{$\delta_3$}
+    \DeduceC{$\lfalse$}
+    \AxiomC{$\begin{gathered}[b]
+        \Discharge{\lexists[y][a=y']}{7} \\
+        \Discharge{(b'+a) = \Obj 0}{3}
+        \end{gathered}$\quad}
+    \RightLabel{$\delta_5$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\lor}{7}
+    \insertBetweenHyps{\hskip -.5em}
+    \TrinaryInfC{$\lfalse$}
+    \RightSubproofLabel{$\delta_2$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lnot a<\Obj 0$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
+\end{prooftree}
+\end{proof}
+
+\olref[inc][inp][ros]{thm:rosser} دے ثبوت وچ، اسیں
+$\ORProv(y)$ دی تعریف ایویں کیتی سی: \[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
+    \lif \lnot \ORefut(z, y))])].\] $\OPrf(x,y)$ اوہ فارمولا اے
+جیہڑا~$\Th{T}$ دے ثبوت دے تعلق دی (جیہڑا اک بے تضاد،
+مسلّماتی طور متعین ہون جوگ توسیع اے~$\Th{Q}$ دی) $\Th{Q}$ وچ نمائندگی کردا اے، تے $\ORefut(z, y)$
+اوہ فارمولا اے جیہڑا تردید دے تعلق دی نمائندگی کردا اے۔ ایہدا مطلب اے کہ
+جے $n$،~$!A$ دے کسے ثبوت دا گوڈل نمبر اے، تاں $\Th{Q} \Proves
+\OPrf(\num{n}, \gn{!A})$، تے نہیں تاں $\Th{Q} \Proves
+\lnot\OPrf(\num{n}, \gn{!A})$۔ ایسے طرح، جے $n$
+$\lnot !A$ دے کسے ثبوت دا گوڈل نمبر اے، تاں $\Th{Q} \Proves \ORefut(\num{n},
+\gn{!A})$، تے نہیں تاں $\Th{Q} \Proves \lnot\ORefut(\num{n},
+\gn{!A})$۔ اسیں قطری معاون قضیہ ورت کے اک ایسا جملہ $!R$ لبھدے آں کہ
+$\Th{Q} \Proves !R \liff \lnot \ORProv(\gn{!R})$۔ روسر دا قضیہ
+آکھدا اے کہ $\Th{T} \Proves/ !R$ تے $\Th{T} \Proves/ \lnot !R$۔ دوویں
+دعوے بالواسطہ ثابت کیتے گئے سن: اسیں وکھاؤندے آں کہ جے $\Th{T} \Proves !R$،
+تاں $\Th{T}$ متضاد اے، یعنی $\Th{T} \Proves \lfalse$، تے ایہو گل
+جے $\Th{T} \Proves \lnot !R$ ہووے۔
+
+\begin{proof}[{\olref[inc][inp][ros]{thm:rosser}} دا ثبوت]
+پہلاں اسیں~$<$ بارے کجھ گلاں ثابت کردے آں۔
+\olref[inc][req][min]{lem:less-nsucc} توں، اسیں جاندے آں کہ $\Th{Q} \Proves
+\lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
+  \eq[x][\num n]))]$، ہر~$n$ لئی۔ سو ظاہر اے کہ (جے $n>1$ ہووے) ایہ وی،
+$\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor
+  \dots \lor \eq[x][\num{n-1}]))]$۔ اسیں ایہنوں ورت کے
+$\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ نوں $a < \num{n}$ توں اخذ کر سکدے آں:
+\begin{prooftree}
+  \AxiomC{$a < \num{n}$}
+  \AxiomC{}
+  \DeduceC{$\lforall[x][(x < \num{n} \lif (x = \num{0} \lor 
+      \dots \lor x = \num{n-1}))]$}
+  \RightLabel{\Elim\forall}
+  \UnaryInfC{$a < \num{n} \lif (a = \num{0} \lor 
+      \dots \lor a = \num{n-1})$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
+\end{prooftree}
+آؤ ایس !!{derivation} نوں $\lambda_1$ آکھیے۔
+
+ہُن، ایہ وکھاؤن لئی کہ $\Th{T} \Proves/ !R$، اسیں فرض کردے آں کہ $\Th{T}
+\Proves !R$ (!!a{derivation}~$\delta$ نال) تے وکھاؤندے آں کہ تاں $\Th{T}$
+متضاد ہووے گا۔ فرض کرو $n$
+$\delta$ دا گوڈل نمبر اے۔ چونکہ $\OPrf$،~$\Th{Q}$ وچ ثبوت دے تعلق دی نمائندگی کردا اے،
+ایس لئی اک !!a{derivation}~$\delta_1$ موجود اے، $\OPrf(\num{n},
+\gn{!R})$ دا۔ ہور ایہ کہ، کوئی $k < n$،
+$!R$ دی کسے تردید دا گوڈل نمبر نہیں، کیوں جے $\Th{T}$ نوں بے تضاد فرض کیتا گیا اے، ایس لئی
+ہر $k < n$ لئی، $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$؛ فرض کرو
+$\rho_k$ متعلقہ !!{derivation} اے۔ سانوں
+$\ORProv(\gn{!R})$ دا !!a{derivation} ملدا اے:
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
+
+  \AxiomC{$\Discharge{a < \num{n}}{1}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]
+      a= \num{0} \lor \dots {} \\
+      {} \lor a = \num{n-1}
+      \end{gathered}$}
+  \AxiomC{$\dots$}
+
+  \AxiomC{$\Discharge{a=\num{k}}{2}$}
+  \AxiomC{}
+  \RightLabel{$\rho_k$}
+  \DeduceC{$\lnot \ORefut(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \AxiomC{$\dots$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \doubleLine
+  \insertBetweenHyps{\hskip -1pt}
+  \QuaternaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$a < \num{n} \lif \lnot \ORefut(a, \gn{!R})$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+
+    \insertBetweenHyps{\hskip -5pt}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(\num{z}, \gn{!R}))]$}
+  \RightLabel{\Intro\lexists}
+  \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
+\end{prooftree}
+(اسیں $\Elim\lor$ دیاں کئی ورتوناں نوں $\Elim\lor^*$ نال مختصر کردے آں
+اُتے۔) اسیں وکھا دتا اے کہ جے $\Th{T} \Proves !R$، تاں
+$\ORProv(\gn{!R})$ دا !!a{derivation} ہووے گا۔ فیر، چونکہ $\Th{T} \Proves R \liff
+\lnot \ORProv(\gn{!R})$، تے نال ای $\Th{T} \Proves \ORProv(\gn{!R}) \lif
+\lnot R$، ایس لئی سانوں $\Th{T} \Proves \lnot !R$ ملے گا تے $\Th{T}$
+متضاد ہووے گا۔
+
+ہُن آؤ وکھایئے کہ $\Th{T} \Proves/ \lnot !R$۔ فیر، فرض کرو کہ
+ایہ ہوندا اے۔ تاں اک !!a{derivation}~$\rho$ موجود اے، $\lnot !R$ دا، جیہدا گوڈل
+نمبر $m$ اے---~$!R$ دی اک تردید---تے ایس لئی $\Th{Q} \Proves
+\ORefut(\num{m}, \gn{!R})$، !!a{derivation}~$\rho_1$ راہیں۔ چونکہ اسیں فرض کردے آں کہ
+$\Th{T}$ بے تضاد اے، ایس لئی $\Th{T} \Proves/ !R$۔ سو سارے $k$ لئی، $k$
+$!R$ دے !!a{derivation} دا گوڈل نمبر نہیں، تے ایس لئی $\Th{Q} \Proves \lnot
+\OPrf(\num{k}, \gn{!R})$، !!a{derivation}~$\pi_k$ راہیں۔ سو سانوں ایہ ملدا اے:
+  
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_2$}
+  \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
+      a = \num{m} \lor \num{m} < a\end{gathered}$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\begin{gathered}\Discharge{\OPrf(a, \gn{!R})}{1}\\
+    \Discharge{a = \num{k}}{2}\end{gathered}$}
+  \RightLabel{$\pi_k'$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{$\lfalse_I$}
+  \UnaryInfC{$\num{m}<a$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\Discharge{\num{m} < a}{2}$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \insertBetweenHyps{\hspace{-.1em}}
+  \doubleLine
+  \QuinaryInfC{$\num{m} < a$}
+  \AxiomC{}
+  \RightLabel{$\rho_1$}
+  \DeduceC{$\ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\land}
+    \insertBetweenHyps{\hspace{-.1em}}
+  \BinaryInfC{$\num{m}
+    < a \land \ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\exists}
+  \UnaryInfC{$\exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$\OPrf(a, \gn{!R}) \lif \exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \RightLabel{\Intro\forall}
+  \UnaryInfC{$\forall x(\OPrf(x, \gn{!R}) \lif \exists z(z
+    < x \land \ORefut(z, \gn{!R})))$}
+  \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
+    < x \lif \lnot \ORefut(z, \gn{!R})))$}
+\end{prooftree}
+جتھے $\pi_k'$ ایہ !!{derivation} اے
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\pi_k$}
+  \DeduceC{$\lnot \OPrf(\num{k}, \gn{!R})$}
+  \AxiomC{$a = \num{k}$}
+  \AxiomC{$\OPrf(a, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\OPrf(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+تے $\lambda_2$ ایہ اے
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_3$}
+  \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
+
+  \AxiomC{$\Discharge{a < \num{m}}{3}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]a = \num{0} \lor \dots \lor {}\\
+  a = \num{m-1}\end{gathered}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{a = \num{m}}{3}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+  
+  \AxiomC{$\Discharge{\num{m} < a}{3}$}
+  \doubleLine
+  \RightLabel{$\Intro\lor^*$}
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  %\insertBetweenHyps{\hskip 5pt}
+  \doubleLine
+  \DischargeRule{$\Elim\lor^2$}{3}
+  \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
+\end{prooftree}
+(!!{derivation}~$\lambda_3$
+\olref[inc][req][min]{lem:trichotomy} دے مطابق موجود اے۔ اسیں
+$\Intro\lor$ دی بار بار ورتوں نوں $\Intro\lor^*$ نال مختصر کردے آں، تے $\Elim\lor$ دی دوہری ورتوں نوں، جیہڑی
+$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ نوں
+$(a < \num{m} \lor a = \num{m}) \lor \num{m} < a$ توں اخذ کرن لئی ہوندی اے، $\Elim\lor^2$ نال۔)
+\end{proof}
+
+\OLEndChapterHook
+
+

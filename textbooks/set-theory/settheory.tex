@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{خلاصہ}\addcontentsline{toc}{section}{خلاصہ}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{تمہید}
+
+\olchapter{his}{set}{تاریخ تے دیومالا}
+
+سیٹ نظریے دی فلسفیانہ اہمیت سمجھن لئی، ایہ کجھ
+اندازہ ہونا مددگار ہووے گا کہ سیٹ نظریہ پیدا ای کیوں ہویا۔ ایہ سمجھن لئی،
+ریاضی دی تاریخ تے دیومالا بارے تھوڑا جیہا سوچنا
+مددگار ہووے گا۔ سو، سیٹ نظریے اُتے بحث شروع کرن توں وی
+پہلاں، اسیں اک بہت مختصر «تاریخ» نال شروع کراں گے۔ پر اسیں ایہنوں
+طنزیہ واوین وچ رکھدے آں، کیوں جے ایہ بہت مختصر، بے حد چُنی ہوئی،
+تے کسے حد تک متنازع اے۔
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{راہ دا نقشہ}
+
+پچھلے حصے دے سبق دا اک حصہ ایہ اے کہ ریاضی دی
+تاریخ زیادہ تر جیتن والیاں نے لکھی۔ اوہناں دے اپنے
+مفاد سن؛ فلسفیانہ تے ریاضیاتی مفاد۔ ریاضی دی تاریخ دا سنجیدہ مطالعہ
+سنجیدگی نال اوکھا (تے فائدے مند) اے، تے
+منروا دا اُلو صرف شام ویلے اُڈاری بھردا اے۔
+
+ایس سب دے باوجود، ایہ ناقابلِ تردید اے کہ «اجیب» نتیجیاں وچ
+دلچسپ نویں ریاضیاتی اوزاراں دی تیاری، تے
+ریاضیاتی سختی دے معیاراں اُتے نویں سرے توں سوچ شامل سی۔ مثال لئی، اوہناں لئی
+استمرار («حقیقی لکیر») بارے اک خاص طریقے نال
+سوچنا، تے فنکشناں نوں نقطہ بہ نقطہ نقشیاں وجوں سوچنا ضروری سی۔ تے،
+آخر وچ، ایہناں سارے اوزاراں دی پوری تیاری لئی سیٹ نظریے دی سخت
+تیاری ضروری سی۔ ایس کتاب دا باقی حصہ ایس تیاری دے کجھ حصے دی
+وضاحت کرے گا۔
+
+\Olref[sfr][][]{part} \emph{سادہ} سیٹ
+نظریے دا اک روپ پیش کرے گا، جیہڑا ہُنے بیان کیتی گئی ساری ریاضی نوں
+تیار کرن لئی سوکھیاں ای کافی اے۔ ایہدے وچ کجھ ویلا لگے گا۔ پر،
+\olref[sfr][][]{part} دے انت تک اسیں ایہ سمجھن دے قابل ہو جاواں گے کہ
+حقیقی عدداں نوں کجھ خاص سیٹاں وجوں کیویں ورتیا جاوے، تے اوہناں اُتے فنکشناں نوں
+---ساری تھاں بھرن والیاں منحنیاں سمیت---\emph{ہور} سیٹاں وجوں کیویں۔
+
+پر ایس سیٹ نظریے دی \emph{سادگی}
+\olref[sth][][]{part} وچ ساہمنے آوے گی، جدوں اسیں سیٹ نظریاتی پیراڈوکساں نال ٹکراواں گے، تے
+گلاں نوں کِتے ودھ ٹھیک ٹھیک بیان کرن دی محسوس ہون والی لوڑ نال وی۔ ایس موڑ اُتے،
+سانوں سیٹاں دا اک مسلّماتی ورتارا تیار کرنا پئے گا، جیہنوں اسیں
+اپنے سارے سادہ نتیجے دوبارہ حاصل کرن لئی ورت سکاں، تے نال ای (امید اے)
+پیراڈوکساں توں بچ سکاں۔ (ریاضیاتی سختی دا اُلو وی صرف
+شام ویلے اُڈاری بھردا اے۔)
+
+\OLEndChapterHook
+
+\olpart{sfr}{سادہ سیٹ تھیوری}
+
+\section*{\Olref[sfr][][]{part} دا تعارف}
+
+\olref[sfr][][]{part} وچ، اسیں سیٹاں اُتے سادہ، غیر رسمی
+طریقے نال غور کراں گے۔ \Olref[sfr][set][]{chap} بنیادی خیال متعارف کرائے گا، کہ سیٹ
+اوہ اکٹھ نیں جنہاں نوں عنصراں دے لحاظ نال ویکھیا جاندا اے، تے کجھ بہت
+بنیادی عمل متعارف کرائے گا۔ فیر \zcref[range]{sfr:rel::chap,sfr:fun::chap}
+ایہ واضح کرن گے کہ سیٹ نظریہ سانوں تعلقاں تے
+(ایس لئی) فنکشناں بارے گل کرن دی اجازت کیویں دیندا اے۔
+
+فیر \zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} سادہ سیٹ نظریے دیاں کجھ
+شروع دیاں کامیابیاں اُتے غور کرن گے۔
+\olref[sfr][siz][]{chap} وچ، اسیں ویکھدے آں کہ سیٹاں دا اوہناں دے سائز دے لحاظ نال
+موازنہ کیویں کیتا جاوے۔ \olref[sfr][arith][]{chap} وچ، اسیں ویکھدے آں کہ
+صحیح، ناطق تے حقیقی عدداں نوں سیٹ نظریے تے بنیادی حساب تک کیویں
+گھٹایا جا سکدا اے۔ \olref[sfr][infinite][]{chap} وچ، اسیں غور کردے آں کہ
+بنیادی حساب نوں سیٹ نظریے دے اندر کیویں لاگو کیتا جا سکدا اے۔
+
+دہرا دیئے، ایہ سب کجھ \emph{سادہ طور تے} کیتا جاوے گا۔ پر جو کجھ
+اسیں \olref[sfr][][]{part} وچ کردے آں اوہ پوری سختی نال، اوس
+رسمی سیٹ نظریے وچ کیتا جا سکدا اے جیہڑا اسیں \olref[sth][][]{part} وچ متعارف کراؤندے آں۔
+
+\olchapter{sfr}{set}{آغاز}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{تعلق}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{فنکشن}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{سیٹاں دا سائز}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{عددی نظاماں دی تشکیل}
+
+\olref[his][set][]{chap} وچ، اسیں کجھ تاریخی
+پچھوکڑ اُتے غور کیتا، کہ ساڈے کول سیٹ نظریہ \emph{کیوں} اے۔
+فیر \zcref[range]{sfr:set::chap,sfr:siz::chap} وچ
+سادہ سیٹ نظریے دے کجھ اصولاں اُتے کم کیتا گیا۔ سو ہُن اسیں
+سادہ طور تے سمجھدے آں کہ تعلق تے فنکشن کیویں بنائے جان تے
+سیٹاں دے سائز دا موازنہ کیویں کیتا جاوے، تے \emph{ایہو جیہیاں گلاں}۔
+
+ایہ سب کجھ سکھ لین توں بعد، اسیں سیٹ نظریے دیاں کجھ شروع دیاں
+کامیابیاں ول آ سکدے آں، یعنی ریاضی دے وڈے حصیاں نوں (کسے معنی وچ)
+سیٹ نظریے تے حساب تک گھٹاؤنا۔ ایہی ایس
+باب دا مقصد اے۔
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{لامتناہی سیٹ}
+
+پچھلے باب وچ، اسیں وکھایا کہ کجھ سادہ سیٹ نظریہ تے قدرتی عدد
+فرض کر کے بہت ساریاں شیواں---صحیح، ناطق، تے حقیقی عدد---کیویں
+بنائیاں جان۔ ایس باب لئی سوال ایہ اے: کیہ
+اسیں سیٹ نظریہ ورت کے قدرتی عدداں دا سیٹ \emph{آپ}
+بنا سکدے آں؟
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{مرحلہ وار تصور}
+
+\section*{\Olref[sth][][]{part} دا تعارف}
+
+\Olref[sfr][][]{part} وچ سیٹاں اُتے سادہ، غیر رسمی طریقے نال گل ہوئی۔ ہُن
+ویلا اے کہ ایہنوں کسیا جاوے، تے سیٹاں دا اک رسمی نظریہ دتا جاوے۔
+ایہی \olref[sth][][]{part} دا مقصد اے۔
+
+ساڈا رسمی نظریہ پہلے درجے دا اک نظریہ اے جیہدے وچ صرف اک دو-مقامی
+محمول اے، $\in$۔ اسیں کئی مسلّمے رکھاں گے جیہڑے
+رکنیت دے تعلق دے ورتاؤ نوں قابو کردے نیں۔ پر، اسیں ایہ
+مسلّمے صرف اُدوں متعارف کراواں گے جدوں سانوں اوہناں دی لوڑ ہووے گی، تے جیویں جیویں اوہ ساہمنے آؤن گے
+اسیں غور کراں گے کہ اوہناں دا جواز کیویں دیئیے۔ نتیجے وجوں، اسیں اپنے مسلّمے
+اگلیاں ساریاں باباں وچ \emph{تھاں تھاں} متعارف کراواں گے۔
+
+فیر وی، پڑھن والے لئی ساریاں
+مسلّمیاں دی اک تھاں فہرست ہونا مددگار ہو سکدا اے۔ سو، ایہ رہے اوہ \emph{سارے} مسلّمے جنہاں اُتے اسیں
+\olref[sth][][]{part} وچ غور کراں گے۔ \olref[sfr][][]{part} وانگ،
+چھوٹے تے وڈے حرفاں دی چون صرف
+پڑھن وچ سوکھ نوں ویکھ کے کیتی گئی اے:
+
+\begin{defish}
+\emph{عنصراں نال تعیّن۔}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{اتحاد۔}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+یعنی، $\bigcup A$ موجود اے، ہر سیٹ~$A$ لئی۔
+\end{defish}
+
+\begin{defish}
+\emph{جوڑیاں۔}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+یعنی، $\{a, b\}$ موجود اے، کسے وی $a$ تے~$b$ لئی۔
+\end{defish}
+
+\begin{defish}
+\emph{ذیلی سیٹاں دے سیٹ۔}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+یعنی، $\Pow{A}$ موجود اے، ہر سیٹ~$A$ لئی۔
+\end{defish}
+
+\begin{defish}
+\emph{لامتناہیت۔}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+یعنی، اک ایسا سیٹ موجود اے جیہدا اک !!a{element} $\emptyset$ اے تے جیہڑا
+$x \mapsto x \cup \{x\}$ تحت بند اے۔
+\end{defish}
+
+\begin{defish}
+\emph{بنیاد۔}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+یعنی، $A = \emptyset$ یا $(\exists b \in A)A\cap b = \emptyset$۔
+\end{defish}
+
+\begin{defish}
+\emph{حُسنِ ترتیب۔}
+ہر سیٹ $A$ لئی، اک ایسا تعلق موجود اے جیہڑا $A$ نوں حُسنِ ترتیب دیندا اے۔
+(ایہنوں پہلے درجے دی منطق وچ لکھنا ایناں تکلیف دہ اے کہ ایس دی کھیچل نہیں کیتی جاندی۔)
+\end{defish}
+
+\begin{defish}
+\emph{وکھ کرن دا خاکہ۔}
+کسے وی فارمولے $\phi(x)$ لئی جیہدے وچ~«$S$» نہ ہووے:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+یعنی، $\Setabs{x \in A}{\phi(x)}$ موجود اے، ہر سیٹ~$A$ لئی۔
+\end{defish}
+
+\begin{defish}
+\emph{بدل رکھن دا خاکہ۔} کسے وی فارمولے $\phi(x, y)$ لئی جیہدے وچ~«$B$» نہ ہووے:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+یعنی، $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ موجود اے، کسے وی $A$ لئی، جے $\phi$ «فنکشنی» ہووے۔
+\end{defish}
+
+دوہاں خاکیاں وچ، فارمولیاں وچ پیرامیٹر ہو سکدے نیں۔ اصل وچ،
+سارے \olref[sth][][]{part} وچ، اسیں ایس رواج دی پیروی کردے آں کہ کسے وی
+فارمولے وچ پیرامیٹر ہو سکدے نیں۔ (ایہ یاد کرن لئی کہ
+ایہ آکھن دا کیہ مطلب اے کہ کسے فارمولے وچ پیرامیٹر ہو سکدے نیں، \olref[sfr][infinite][induction]{sec}
+ویکھو۔)
+
+\begin{description}
+\item[$\Zminus$] عنصراں نال تعیّن، اتحاد، جوڑیاں، ذیلی سیٹاں دے سیٹ، لامتناہیت، وکھ کرن اے۔
+\item[$\Z$] $\Zminus$ تے نال بنیاد اے۔
+\item[$\ZFminus$] $\Z$ تے نال بدل رکھن اے۔
+\item[$\ZF$] $\ZFminus$ تے نال بنیاد اے۔
+\item[$\ZFC$] $\ZF$ تے نال حُسنِ ترتیب اے۔
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$ ول قدم}
+
+پچھلے باب وچ، اسیں سیٹ دے مرحلہ وار تصور اُتے
+غور کیتا۔ ایس باب وچ، اسیں زرمیلو دے سیٹ نظریے دے بہتے مسلّمے
+کڈھن دی کوشش کراں گے، یعنی~$\Z$ دے۔ ایہ طریقہ \emph{پوری طرح}
+\citet{Boolos1971}، \citet{Scott1974}، تے
+\citet{Shoenfield:AST} توں متاثر اے۔
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{کارڈینل عدداں دا حساب}
+
+\olref[sth][cardinals][]{chap} وچ، اسیں کارڈینل عدداں دا اک نظریہ تیار کیتا۔
+ساڈا اگلا قدم کارڈینل عدداں دے حساب دے اک نظریے دا خاکہ پیش کرنا اے۔ ایہ
+باب مختصر طور تے کجھ مڈھلیاں حقیقتاں دا خلاصہ کردا اے، تے فیر
+کجھ مشکلاں ول اشارہ کردا اے، جیہڑیاں دلچسپ
+تے فلسفیانہ طور تے بھرپور نکلدیاں نیں۔
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{ضمیمہ}\addcontentsline{toc}{part}{ضمیمہ}
+\def\figurename{شکل}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{سوانح عمریاں}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

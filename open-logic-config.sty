@@ -70,8 +70,9 @@
 \settexttoken{hp}{hp}{hp}[hp][hp]
 
 % اصطلاحاں دی جمع دی ہور شکل: \pnboblique{!!{element}s}
+\newcommand*{\pnbobliqueelement}{عنصراں}% set theory (ST) sets it to the form of member
 \newcommand{\pnboblique}[1]{\begingroup
-  \definetoken{p}{element}{عنصراں}%
+  \definetoken{p}{element}{\pnbobliqueelement}%
   #1\endgroup}
 
 % پنجابی وچ a/an ورگا حرف تے وڈے حرف نہیں: !!a{element}، !!A{element} تے
@@ -114,3 +115,7 @@
 % the text keep their places
 \AtBeginDocument{\addtolength{\topmargin}{-33pt}\addtolength{\headheight}{33pt}}
 \setlength{\emergencystretch}{3em}
+
+% \coloneq (:=), which Richard's math font newtxmath provides and set theory's \defis uses; this
+% localization typesets mathematics in Palatino (mathpazo), which has no \coloneq
+\providecommand*{\coloneq}{\mathrel{\mathop:}=}
