@@ -27,6 +27,9 @@
 
 \usepackage[all]{nowidow}
 
+% the title of the translation is longer: smaller type on the cover
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{40pt}{44pt}\sffamily\bfseries}\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{21pt}{25pt}\sffamily\bfseries}
+
 \definecolor{OLPcolor}{RGB}{248,154,14}
 \definecolor{OLPdkcolor}{RGB}{104,65,6}
 \definecolor{OLPltcolor}{RGB}{248,203,137}
@@ -238,6 +241,21 @@
     \expandafter\let\csname endmultline*\endcsname\OLP@endmultlinestar
     \begin{multline*}#1\end{multline*}%
   \endgroup\fi}
+\makeatother
+
+% the name in a cross-reference link ("Definition 3.4") is not hyphenated, so that the link cannot run from one
+% page to the next: such a link also covers the foot of the one page and the head of the next (Codex found two in the
+% Turkish books, 21 Dec 2026). On LuaTeX the right-to-left builds close every link at the end of its line instead
+% (open-logic-rtl.tex).
+\makeatletter
+\ifdefined\directlua\else
+  \newlanguage\OLP@nohyphlang
+  \zcsetup{namefont=\language\OLP@nohyphlang}
+  % a web address broken over the lines of a bibliography entry or a photo credit would run onto the next page in
+  % the same way: those entries are not broken across pages (the photo credits: a setting at the head of their list)
+  \AddToHook{env/thebibliography/begin}{\interlinepenalty=10000\relax}
+  \AtBeginDocument{\addtocontents{pcr}{\protect\interlinepenalty=10000\protect\relax}}
+\fi
 \makeatother
 
 \begin{document}

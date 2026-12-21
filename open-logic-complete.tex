@@ -41,6 +41,20 @@
 
 \pagestyle{plain}
 
+% the name in a cross-reference link ("Definition 3.4") is not hyphenated, so that the link cannot run from one
+% page to the next: such a link also covers the foot of the one page and the head of the next (Codex found two in the
+% Turkish books, 21 Dec 2026). On LuaTeX the right-to-left builds close every link at the end of its line instead
+% (open-logic-rtl.tex).
+\makeatletter
+\ifdefined\directlua\else
+  \newlanguage\OLP@nohyphlang
+  \zcsetup{namefont=\language\OLP@nohyphlang}
+  % a web address broken over the lines of a bibliography entry or a photo credit would run onto the next page in
+  % the same way: those entries are not broken across pages (the photo credits: a setting at the head of their list)
+  \AddToHook{env/thebibliography/begin}{\interlinepenalty=10000\relax}
+  \AtBeginDocument{\addtocontents{pcr}{\protect\interlinepenalty=10000\protect\relax}}
+\fi
+\makeatother
 % Fitting, as in the textbooks: a display, proof tree or table wider than the line is scaled down to the line;
 % what fits is set as before. The page numbers of the contents get a box as wide as four digits.
 \usepackage{adjustbox}
@@ -215,6 +229,9 @@
     \makeoddhead{giheadings}{\OLPfithead{\slshape\rightmark}}{}{}%
   \fi}
 \makeatother
+% a display of several lines may break between them, at a high cost (amsmath: penalty 9999), where it would
+% otherwise run past the foot of the page: its lines are taller in this script
+\allowdisplaybreaks[1]
 
 \begin{document}
 
