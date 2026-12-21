@@ -70,15 +70,15 @@ $\Gamma \Proves !B$۔}{}
 چونکہ $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_1 \subseteq \Gamma$،
 ایس لئی $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$، سو $\Gamma \Proves \lfalse$۔
 
-\item اسیں منّنے آں کہ $\Gamma_0 \cup\{!A\} \Proves \lfalse$۔
+\item اسیں منّنے آں کہ $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض\\ 
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & اخذ دا قضیہ\\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\ \end{derivation}
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض\\ 
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & اخذ دا قضیہ\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ \end{derivation}
 
-\item اسیں منّنے آں کہ $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ تے
+\item اسیں منّنے آں کہ $\Gamma \cup \{ !A \} \Proves \lfalse$ تے
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 
 \begin{derivation} 
@@ -115,7 +115,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & فرض\\ 
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\\end{derivation}
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\\end{derivation}
 
 سو $\Gamma \Proves !A$۔ ایہو جیہا !!{derivation} شروع کر کے وکھا سکدے آں کہ
 $\Gamma \Proves !B$۔}}
@@ -125,7 +125,7 @@ $\Gamma \Proves !B$۔}}
 
 % prop:provability-mp 
 \tagitem{defIf}{}{ \iftag{probIf}{مشق۔}{
-سانجھا محدود $\Gamma_0 \subseteq \Gamma$ چُنو جیہدے لئی
+اسیں دوویں منّنے آں کہ
 $\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
 
 \begin{derivation} 
@@ -133,7 +133,7 @@ $\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
 2. & $\Gamma_0 \Proves !A \lif !B $ & فرض\\ 
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\\end{derivation}
 
-چونکہ $\Gamma_0 \subseteq \Gamma$، ایس دا مطلب اے کہ $\Gamma
+چونکہ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$، ایس دا مطلب اے کہ $\Gamma
 \Proves !B$۔}}
 
 % prop:provability-lif 
@@ -176,7 +176,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 \end{thm}
 
 \begin{proof} منّ لو $!A_1,\ldots,!A_n$، $!A$ دا $\Gamma$ توں ثبوت اے، سو $!A=!A_n$۔ کوئی متغیر $x$ چُنو جیہڑا $!A_1,\ldots,!A_n$ وچ نہیں آؤندا، تے نویں لڑی ویکھو: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ایہو جیہی لڑی $\Subst{!A}{x}{c}$ دا $\Gamma$ توں ثبوت اے۔ اصل وچ، ہر $i=1,\ldots,n$ لئی:
-\begin{itemize} \item جے $!A_i$ مسلّمہ اے، تاں $\Subst{!A_i}{x}{c}$ وی مسلّمہ اے۔
+\begin{itemize} \item جے $!A$ مسلّمہ اے، تاں $\Subst{!A_i}{x}{c}$ وی مسلّمہ اے۔
 \item جے $!A_i \in \Gamma$، تاں چونکہ $c$، $\Gamma$ وچ نہیں، ایس لئی $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$۔
 \item جے $!A_i$، $!A_j$ تے $!A_j \lif !A_i$ توں ملدا اے، تاں $\Subst{!A_i}{x}{c}$، $\Subst{!A_j}{x}{c}$ تے $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ توں MP نال نکلدا اے۔
@@ -195,7 +195,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 جے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ آزاد اے تے $y$، $!A$ وچ آزاد نہیں، تاں $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{c}$ وچ !!{free for} اے۔
 \end{lem}
 
-\begin{proof} جے $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{c}$ وچ !!{free for} نہیں، تاں $y$ دی کوئی آزاد موجودگی $\Subst{!A}{y}{c}$ وچ مسوّر $\lforall[x]$ دی حد وچ آؤندی اے۔ پر فرض مطابق $y$، $!A$ وچ آزاد نہیں، سو ایہ ساری موجودگیاں بدل $\Subst{}{y}{c}$ توں آؤندیاں نیں۔ ایس لئی $c$ دی کوئی موجودگی $\lforall[x]$ دی حد وچ آؤندی اے تے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} نہیں۔
+\begin{proof} جے $x$، $y$ دی تھاں پاؤن لئی $\Subst{!A}{y}{x}$ وچ !!{free for} نہیں، تاں $y$ دی کوئی آزاد موجودگی $\Subst{!A}{y}{c}$ وچ مسوّر $\lforall[x]$ دی حد وچ آؤندی اے۔ پر فرض مطابق $y$، $!A$ وچ آزاد نہیں، سو ایہ ساری موجودگیاں بدل $\Subst{}{y}{c}$ توں آؤندیاں نیں۔ ایس لئی $c$ دی کوئی موجودگی $\lforall[x]$ دی حد وچ آؤندی اے تے $x$، $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} نہیں۔
 \end{proof}
 
 \begin{lem}[بندھا متغیر بدلنا]

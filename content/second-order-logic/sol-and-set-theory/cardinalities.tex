@@ -20,9 +20,9 @@
 \begin{prop}
 ایہ فارمولا $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
-      \eq[x][y])]] \land \lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])])])]
+\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+      \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
+      \lif \eq/[y][u(x)])]])]
 \end{multline*}
 متغیر قدر بندی~$s$ دے لحاظ نال اُدوں تے صرف اُدوں پورا اتردا اے جدوں
 $s(X)$ لامتناہی ہووے۔
@@ -31,11 +31,9 @@ $s(X)$ لامتناہی ہووے۔
 \begin{prop}
 ایہ فارمولا $\fn{Count}(X) \ident $
 \begin{multline*}
-(\lnot\lexists[x][X(x)] \lor {} \\
-\lexists[z][\lexists[u][(X(z) \land
+\lexists[z][\lexists[u][(X(z) \land 
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
-)
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
 \end{multline*}
 متغیر قدر بندی~$s$ دے لحاظ نال اُدوں تے صرف اُدوں پورا اتردا اے جدوں
 $s(X)$، !!{enumerable} ہووے۔
@@ -49,19 +47,17 @@ $s(X)$، !!{enumerable} ہووے۔
 سیٹاں دی کارڈینیلٹی پہلی لامتناہی کارڈینیلٹی اے، جیہنوں
 ~$\aleph_0$ (”الیف-ناٹ“ یا ”الیف-زیرو“) آکھدے نیں۔ اگلا
 لامتناہی سائز~$\aleph_1$ اے۔ ایہ اوہ سب توں چھوٹا سائز اے جیہڑا
-کسے غیر قابلِ شمار سیٹ دا ہو سکدا اے؛ایہو جیہا سیٹ نہ متناہی ہوندا
-اے نہ سائز~$\aleph_0$ رکھدا اے۔ اسیں ”$X$ دا سائز $\aleph_0$
+کسے سیٹ دا قابلِ شمار ہوئے بغیر ہو سکدا اے (یعنی سائز~$\aleph_0$
+دا ہوئے بغیر)۔ اسیں ”$X$ دا سائز $\aleph_0$
 اے“ ایویں تعریف کر سکدے آں:
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$۔
 سیٹ~$X$ دا سائز~$\aleph_1$ اُدوں تے صرف اُدوں اے جدوں
-اوہدا ہر اوہ ذیلی سیٹ جیہڑا سائز وچ اوہدے توں گھٹ اے، یا تاں
-متناہی ہووے یا اوہدا سائز~$\aleph_0$ ہووے۔ اصل سیٹ آپ نہ
-متناہی ہووے تے نہ اوہدا سائز~$\aleph_0$ ہووے۔
-ایس لئی اسیں ایہ فارمولا لکھ سکدے آں:
-$\fn{Aleph_1}(X) \ident \lforall[Y][((Y \subseteq X \land
-  \lnot\cardeq{Y}{X}) \lif
+اوہدے سارے ذیلی سیٹ یا تاں متناہی ہون یا اوہناں دا
+سائز~$\aleph_0$ ہووے، پر اوہ آپ سائز~$\aleph_0$ دا نہ ہووے۔
+ایس لئی اسیں ایہنوں ایس فارمولے نال ظاہر کر سکدے آں:
+$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
   (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Count}(X)$۔ سائز~$\aleph_2$ وی ایس طرح تعریف ہوندا اے، وغیرہ۔
+\fn{Aleph}_0(X)$۔ سائز~$\aleph_2$ وی ایس طرح تعریف ہوندا اے، وغیرہ۔
 
 اک سائز خاص دلچسپی رکھدا اے: استمرار (continuum) دی کارڈینیلٹی۔
 ایہ~$\Pow{\Nat}$ دا سائز اے، یعنی اوہی سائز جیہڑا~$\Real$ دا اے۔

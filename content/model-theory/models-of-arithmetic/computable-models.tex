@@ -30,7 +30,7 @@ $\Th{Q}$ تے $\Th{PA}$ ورگے حسابی نظرییاں دے غیر
 معیاری نمونیاں وچ لازماً غیر معیاری عنصر ہوندے نیں۔
 ایس لئی اوہناں دے دائریاں وچ عموماً~$\Nat$ دے
 نال ہور !!{element}s وی ہوندے نیں۔ پر کوئی وی
-گنتی وار لامتناہی !!{structure} کسے وی !!{denumerable}
+قابلِ شمار !!{structure} کسے وی !!{denumerable}
 سیٹ اُتے بنایا جا سکدا اے، جیویں~$\Nat$ اُتے۔
 سو دائرہ~$\Nat$ رکھن والے غیر معیاری نمونے وی
 موجود نیں۔ ایسے نمونے~$\Struct{M}$ وچ یقیناً
@@ -63,23 +63,23 @@ $\Domain{K} = \Nat
   \end{cases}\\
   \Assign{+}{K}(x, y) & =
   \begin{cases}
-    x+y & \text{جے $x, y \in\Nat$}\\
+    x+y & \text{جے $x$، $y \in\Nat$}\\
     a & \text{باقی حالتاں وچ}
   \end{cases}\\
   \Assign{\times}{K}(x, y) & =
   \begin{cases}
-    xy & \text{جے $x, y \in\Nat$}\\
+    xy & \text{جے $x$، $y \in\Nat$}\\
     0 & \text{جے $x=0$ یا $y=0$}\\
     a & \text{باقی حالتاں وچ}\\
   \end{cases}\\
   \Assign{<}{K} & =
   \Setabs{\tuple{x,y}}{x, y \in \Nat \text{ تے } x<y} \cup
-  \Setabs{\tuple{x,a}}{x \in \Domain{K}}
+  \Setabs{\tuple{x,a}}{n \in \Domain{K}}
 \end{align*}
 پر $\Domain{K}$ !!{denumerable} اے تے ایس لئی
 ~$\Nat$ دے ہم تعداد اے۔ مثال دے طور اُتے
 $g\colon \Nat \to \Domain{K}$ جس لئی $g(0) =
-a$ تے $g(n) = n-1$، $n>0$ لئی، !!a{bijection}
+a$ تے $g(n) = n+1$، $n>0$ لئی، !!a{bijection}
 اے۔ ایس نوں نویں نمونے~$\Struct{K'}$، جو
 ~$\Th{Q}$ دا نمونہ اے، تے $\Struct{K}$ وچکار
 ہم شکلی وچ بدل سکدے آں۔ $\Struct{K'}$ وچ
@@ -101,13 +101,13 @@ $\Assign{\prime}{K'}(0) = 0$۔
 \begin{align*}
 \Assign{+}{K'}(x, y) & =
   \begin{cases}
-    x+y-1 & \text{جے $x, y >0$}\\
+    x+y-1 & \text{جے $x$، $y >0$}\\
     0 & \text{باقی حالتاں وچ}
   \end{cases}\\
   \Assign{\times}{K'}(x, y) & =
   \begin{cases}
     1 & \text{جے $x = 1$ یا $y = 1$}\\
-    xy - x - y + 2 & \text{جے $x, y > 1$}\\
+    xy - x - y + 2 & \text{جے $x$، $y > 1$}\\
     0 & \text{باقی حالتاں وچ}\\
   \end{cases}
 \end{align*}
@@ -139,7 +139,7 @@ $\Domain{L'} = \Nat$ ہووے تے جو
 \end{explain}
 
 \begin{thm}[ٹیننبام دا قضیہ]
-ہم شکلی دے لحاظ نال~$\Struct{N}$،~$\Th{PA}$ دا اکلوٹا قابلِ حساب
+$\Struct{N}$،~$\Th{PA}$ دا اکلوٹا قابلِ حساب
 نمونہ اے۔
 \end{thm}
 

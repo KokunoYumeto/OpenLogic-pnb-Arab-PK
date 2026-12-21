@@ -63,20 +63,19 @@
 استقرا دی بنیاد وچ لمبائی~$1$ دے ہر !!{derivation} لئی دعویٰ
 ثابت کردے آں۔ $!B$ دا $\Gamma \cup \{!A\}$ توں لمبائی~$1$
 والا !!^a{derivation} اکّلے $!B$ اُتے مشتمل اے؛ جے ایہہ درست اے
-تاں یا تاں $!B \in \Gamma \cup \{!A\}$ اے یا مسلّمہ اے۔ جے
+تاں $!B$ یا تاں $\in \Gamma \cup \{!A\}$ اے یا مسلّمہ اے۔ جے
 $!B \in \Gamma$ اے یا مسلّمہ اے، تاں $\Gamma \Proves !B$۔
 نالے \olref[prp]{ax:lif1} توں $\Gamma
 \Proves !B \lif (!A \lif !B)$ وی اے؛ فیر \olref{prop:mp} توں
 $\Gamma \Proves !A \lif !B$ ملدا اے۔ جے $!B \in \{ !A\}$
 اے، تاں $\Gamma \Proves !A \lif !B$، کیوں جے ایس حالت وچ آخری
-!!{formula}~$!A \lif !B$ اوہی $!A \lif !A$ اے، جیہڑا اسیں
+!!{sentence}~$!A \lif !B$ اوہی $!A \lif !A$ اے، جیہڑا اسیں
 \olref[pro]{ex:identity} وچ !!{derive} کیتا اے۔
 
 استقرائی قدم وچ فرض کرو $!B$ دا $\Gamma \cup \{!A\}$ توں
 !!a{derivation} ایسے قدم~$!B$ اُتے ختم ہوندا اے جیہڑا قاعدۂ
-اثباتِ مقدم نال درست ٹھہردا اے۔ \iftag{FOL}{مسوّری قاعدیاں دیاں ہور
-صورتاں \olref[ddq]{thm:deduction-thm-q} وچ ثابت کیتیاں نیں۔}{}
-(جے آخری قدم ایس قاعدے\iftag{FOL}{ یا \QR}{} نال درست
+اثباتِ مقدم نال درست ٹھہردا اے۔
+(جے آخری قدم ایس قاعدے نال درست
 نہیں ٹھہردا، تاں $!B \in \Gamma$ اے، $!B
 \ident !A$ اے، یا $!B$ مسلّمہ اے؛ تے استقرا دی بنیاد والی
 اوہی دلیل لاگو ہوندی اے۔) تاں !!{derivation} دے کجھ پچھلے قدم
@@ -106,7 +105,6 @@ $\Gamma \cup \{!A\} \Proves !C \lif !B$ تے $\Gamma \cup \{!A\}
 \begin{prop}
   \ollabel{prop:derivfacts}
 \begin{enumerate}
-% PNBAXD-003: پہلے نتیجے دے دو کھلے رہ گئے بریکٹ بند کیتے۔
 \item $\Proves (!A \lif !B) \lif ((!B \lif !C)
   \lif (!A \lif !C))$؛ \ollabel{derivfacts:a}
 \item جے $\Gamma \cup \{ \lnot !A\}

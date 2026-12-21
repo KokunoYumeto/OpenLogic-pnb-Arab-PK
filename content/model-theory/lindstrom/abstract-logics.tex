@@ -59,14 +59,11 @@ $\tuple{L, \models_L}$ وچ \emph{جملہ وار ہم ارز} ہوندیاں ن
 \item (\emph{توسیع دی خاصیت}) ہر $!E \in L(\Lang{L})$ لئی
   اک \emph{محدود} ذیلی سیٹ $\Lang{L'}$ موجود اے، جو
   $\Lang{L}$ دا اے،
-  ایس طرح کہ $!E \in L(\Lang{L'})$ تے رشتہ $\Struct{M} \models_L !E$ صرف
+  ایس طرح کہ رشتہ $\Struct{M} \models_L !E$ صرف
   $\Struct{M}$ دے $\Lang{L'}$ تک گھٹائے روپ اُتے منحصر ہووے؛
   یعنی جے $\Struct{M}$ تے $\Struct{N}$ دا $\Lang{L'}$ تک
   گھٹایا روپ اکّو ہووے، تاں $\Struct{M}
   \models_L !E$ جے تے صرف جے $\Struct{N} \models_L !E$۔
-  ہور عام طور اُتے، جے $!E \in L(\Lang{L'})$ تے $\Lang{L'} \subseteq \Lang{L}$،
-  تاں اک $\Lang{L}$-!!{structure}، $!E$ نوں اوہدوں تے صرف اوہدوں
-  پورا کردی اے جدوں اوہدا $\Lang{L'}$ تک گھٹایا روپ $!E$ نوں پورا کرے۔
 \item (\emph{ہم شکلی دی خاصیت}) جے $\Struct{M} \models_L !E$
   تے $\Struct{M} \simeq \Struct{N}$، تاں
   $\Struct{N} \models_L !E$ وی۔
@@ -77,10 +74,8 @@ $\tuple{L, \models_L}$ وچ \emph{جملہ وار ہم ارز} ہوندیاں ن
   رکھ کے بنے، تاں ہر !!{structure}~$\Struct{M}$ تے
   !!{sentence}~$!E$ لئی $\Struct{M}
   \models_L !E$ جے تے صرف جے $\Struct{M}' \models_L !E'$،
-  جتھے $\Struct{M}'$ اک $\Lang{L}'$-!!{structure} اے جو
-  $\Lang{L}$ دی اصل ساخت دے اکو دائرے تے تعبیراں نال بن دی اے؛
-  صرف علامتاں دے ناں بدل دے نیں، تے سارے نویں ناں آپس وچ وکھرے نیں۔
-  ایتھے $!E' \in L(\Lang{L}')$۔
+  جتھے $\Struct{M}'$، $\Lang{L}$ دے مطابق
+  $\Lang{L}'$-!!{structure} اے تے $!E' \in L(\Lang{L}')$۔
 \item (\emph{بولین خاصیت}) تجریدی منطق $\tuple{L,
   \models_L}$ بولین رابطیاں دے تحت ایس معنی وچ بند اے
   کہ ہر $!E \in L(\Lang{L})$ لئی کوئی~$!F \in
@@ -88,14 +83,14 @@ $\tuple{L, \models_L}$ وچ \emph{جملہ وار ہم ارز} ہوندیاں ن
   جے تے صرف جے $\Struct{M} \not\models_L !E$، تے ہر
   $!E$ تے $!F$ لئی کوئی $!G$ موجود اے جس لئی
   $\Mod(L){!G} = \Mod(L){!E} \cap
-  \Mod(L){!F}$۔ ایس طرح بند جوہری !!{formula}s تے ہور
+  \Mod(L){!F}$۔ ایس طرح جوہری !!{formula}s تے ہور
   رابطیاں لئی وی۔
 \item (\emph{مسوّر دی خاصیت}) ہر مستقل $c$ جو $\Lang{L}$ وچ اے
-  تے $!E \in L(\Lang{L})$ لئی کوئی $!F \in L(\Lang{L'})$
+  تے $!E \in L(\Lang{L})$ لئی کوئی $!F \in L(\Lang{L})$
   موجود اے ایس طرح کہ
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
-  \Mod[L](L){!E} \text{ کسے $a \in \Domain{M}$ لئی}},
+  \Mod[L](L){!E} \text{ کسے } a \in \Domain{M} \text{ لئی}},
   \]
   جتھے $\Lang{L'} = \Lang{L} \setminus \{c\}$، تے
   $\Expan{M}{a}$، $\Struct{M}$ دی $\Lang{L}$ تک اوہ توسیع
@@ -106,16 +101,14 @@ $\tuple{L, \models_L}$ وچ \emph{جملہ وار ہم ارز} ہوندیاں ن
   L(\Lang{L} \cup \{R,c_1,\ldots,c_n\})$ موجود اے، جس نوں
   $!E$ دا $\Atom{R}{x, c_1, \dots c_n}$ تک
   \emph{نسبتی روپ} آکھدے نیں، ایس طرح کہ ہر
-  !!{structure}~$\Struct{M}$ لئی، جدوں منتخب دائرہ غیر خالی ہووے
-  تے اصل زبان دے ہر مستقل دی قدر ایس وچ ہووے۔ ایس باب دیاں
-  تعلقی زباناں لئی ایہ شرطاں اوہ دائرہ ذیلی ساخت بناون لئی لازم نیں:
+  !!{structure}~$\Struct{M}$ لئی:
   \[
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ اوہدوں تے
     صرف اوہدوں جدوں } \Struct{N} \models_L !E,
   \]
   جتھے $\Struct{N}$، $\Struct{M}$ دی اوہ ذیلی ساخت اے
   جس دا !!{domain}
-  $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1, \dots, b_n} \in X}$
+  $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$
   اے (ویکھو \olref[bas][sub]{rem:substructure})، تے
   $\Expan{M}{X, b_1, \ldots,
     b_n}$، $\Struct{M}$ دی اوہ توسیع اے جو بالترتیب
@@ -150,8 +143,7 @@ $\tuple{L_2,
   منطق لئی زیادہ تر سیدھیاں نیں۔ صرف ایہ یاد رکھو کہ توسیع
   دی خاصیت غیر متعلقہ علامتاں توں آزادی
   (Extensionality/Relevance) اُتے آ ٹکدی اے، تے !!a{sentence} $!E$
-  دا $\Atom{R}{x, c_1, \dots, c_n}$ تک نسبتی روپ لبھن لئی
-  پہلاں وجودی مسوّراں نوں نفی تے عمومی مسوّر دے مساوی روپ وچ لکھو؛ فیر تکراری طور اُتے
+  دا $\Atom{R}{x, c_1, \dots, c_n}$ تک نسبتی روپ
   ہر !!{subformula} $\lforall[x][!F]$ دی تھاں
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$
   رکھ کے لبھدا اے۔ ہور ایہ کہ جے

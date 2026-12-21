@@ -56,7 +56,6 @@ $\lforall$ دے قاعدیاں وچ $t$ اک بند ٹرم اے (ایہوجیہ�
 توں سوا)۔ اسیں $a$ نوں \Elim{\lexists} استنباط دا
 \emph{ایگن متغیر} آکھدے آں۔
 
-% PNBNTD-002: source says absent from premises, but universal introduction has premise A(a); use conclusion and undischarged assumptions.
 \Intro{\lforall} تے \Elim{\lexists} لئی اُتّے وکھ وکھ دتیاں
 نہ آؤن دیاں شرطاں، انہاں استنباطاں دیاں \emph{ایگن متغیر دیاں شرطاں}
 آکھیاں جاندیاں نیں۔
@@ -84,7 +83,6 @@ $\Atom{\Obj P}{a,a}$ توں~$\Intro\lforall$ نال درست طور تے اخذ 
 \end{explain}
 
 \begin{explain}
-% PNBNTD-003: source's "anything" is constrained by its prior closed-term requirement; no further restriction on closed t.
 \Intro{\lexists} تے \Elim{\lforall} وچ بند ٹرم~$t$ اُتے ہور
 کوئی پابندی نہیں، ایس لئی کسے اضافی شرط دی فکر نہیں کرنی پیندی۔
 دوجے پاسے، \Elim{\lexists} تے \Intro{\lforall} دے قاعدیاں وچ
@@ -99,7 +97,7 @@ $\Atom{\Obj P}{a,a}$ توں~$\Intro\lforall$ نال درست طور تے اخذ 
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \DischargeRule{\Elim{\lexists}}{1}
+  \RightLabel{\Elim{\lexists}}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 پر $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$۔

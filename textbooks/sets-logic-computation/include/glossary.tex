@@ -1,0 +1,492 @@
+\newglossaryentry{dtheorem}{
+  name = {استنباط دا قضیہ},
+  description = {کسے مفروضے توں کسے جملے دے منطقی نتیجے تے ثابت پذیری نوں
+    متعلقہ شرطیے دے منطقی نتیجے تے ثابت پذیری نال جوڑدا اے۔ معنوی صورت وچ
+    (\olref[fol][syn][sem]{thm:sem-deduction})، ایہ دسدا اے کہ
+    $\Gamma \cup \{!A\} \Entails !B$ اُدوں تے صرف اُدوں جدوں
+    $\Gamma \Entails !A \lif !B$۔ ثبوتی-نظریاتی صورت وچ، ایہ دسدا اے کہ
+    $\Gamma \cup \{!A\} \Proves !B$ اُدوں تے صرف اُدوں جدوں
+    $\Gamma \Proves !A \lif !B$}}
+
+\newglossaryentry{set-extensionality} {
+  name={عنصراں نال تعیّن (سیٹاں دا)},
+  description={سیٹ $A$ تے~$B$ اکّو نیں، $A = B$، اُدوں تے صرف اُدوں جدوں
+    ~$A$ دا ہر عنصر~$B$ دا وی عنصر ہووے، تے ایس توں اُلٹ وی
+    (\olref[sfr][set][bas]{sec} ویکھو)}}
+
+\newglossaryentry{sat-extensionality}{
+  name = {غیر متعلقہ علامتاں توں آزادی (پورا اترن دی)},
+  description = {کوئی فارمولا~$!A$ پورا اتردا اے یا نہیں، ایہ صرف اوہناں
+    غیر منطقی نشاناں تے آزاد متغیراں دیاں تعبیراں تے قدراں اُتے منحصر اے
+    جیہڑے واقعی~$!A$ وچ آؤندے نیں}}
+
+\newglossaryentry{set} {
+  name={سیٹ},
+  description={شےواں دا اک اکٹھ، جیہدے اُتے ایس گل توں بے نیاز غور کیتا
+    جاندا اے کہ اوہ کیویں مقرر کیتا گیا اے، سیٹ وچ شےواں دی ترتیب کیہ اے، تے
+    اوہ کِنّی واری آئیاں نیں (\olref[sfr][set][bas]{sec} ویکھو)} }
+
+\newglossaryentry{symmetric} {
+  name={متناظر},
+  description={$R$ اُدوں تے صرف اُدوں متناظر اے جدوں، جد وی $Rxy$ ہووے،
+    تاں $Ryx$ وی ہووے (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{cp} {
+  name={کارتیسی حاصلِ ضرب},
+  symbol = {\ensuremath{A \times B}},
+  description={$A$ تے $B$ دے عنصراں دے سارے جوڑیاں دا سیٹ؛
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ تے } y \in B}$
+    (\olref[sfr][set][pai]{sec} ویکھو)} }
+
+\newglossaryentry{subset} {
+  name={ذیلی سیٹ},
+  plural={ذیلی سیٹاں},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {اک سیٹ جیہدا ہر عنصر کسے دتے گئے سیٹ~$B$ دا عنصر ہووے
+    (\olref[sfr][set][sub]{sec} ویکھو)} }
+
+\newglossaryentry{finsequence} {
+  name = {سلسلہ (محدود)},
+  symbol = {\ensuremath{A^*}},
+  description = {~$A$ دے عنصراں دی اک محدود لڑی؛ کسے $n$ لئی $A^n$ دا اک
+    عنصر (\olref[sfr][set][imp]{sec} ویکھو)}}
+
+\newglossaryentry{infsequence} {
+  name = {سلسلہ (لامتناہی)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {~$A$ دے عنصراں دا اک بے خلا، کدی نہ مُکّن والا سلسلہ؛
+    رسمی طور تے اک فنکشن $s\colon \PosInt \to A$
+    (\olref[sfr][set][imp]{sec} ویکھو)}}
+
+\newglossaryentry{ps} {
+  name={ذیلی سیٹاں دا سیٹ},
+  symbol = {\ensuremath{\Pow{A}}},
+  description={کسے سیٹ~$A$ دے سارے \glspl{subset} توں بنیا سیٹ،
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$
+    (\olref[sfr][set][sub]{sec} ویکھو)} }
+
+\newglossaryentry{union} {
+  name={اتحاد},
+  symbol = {\ensuremath{A \cup B}},
+  description={$A$ تے $B$ دوہاں دے سارے عنصراں دا اکٹھا سیٹ:
+    $A \cup B = \Setabs{x}{x \in A \lor x\in B}$
+    (\olref[sfr][set][uni]{sec} ویکھو)} }
+
+\newglossaryentry{intersection} {
+  name={اشتراک},
+  symbol = {\ensuremath{A \cap B}},
+  description={اوہناں ساریاں شےواں دا سیٹ جیہڑیاں $A$ تے~$B$ دوہاں دے عنصر
+    ہون: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (\olref[sfr][set][uni]{sec} ویکھو)} }
+
+\newglossaryentry{difference} {
+  name={فرق},
+  symbol = {\ensuremath{A \setminus B}},
+  description={$A$ دے اوہناں سارے عنصراں دا سیٹ جیہڑے~$B$ دے عنصر نہ ہون:
+    $A \setminus B = \Setabs{x}{x \in A \text{ تے } x \notin B}$
+    (\olref[sfr][set][uni]{sec} ویکھو)} }
+
+\newglossaryentry{disjoint}{
+  name={بے سانجھ},
+  description={دو سیٹ جنہاں وچ کوئی عنصر سانجھا نہ ہووے
+    (\olref[sfr][set][uni]{sec} ویکھو)}}
+
+\newglossaryentry{composition} {
+  name={ترکیب},
+  symbol = {\ensuremath{g \circ f}},
+  description={$f$ تے $g$ نوں «زنجیر وانگ جوڑن» توں بنن والا فنکشن؛
+    $(g \circ f)(x) = g(f(x))$ (\olref[sfr][fun][cmp]{sec} ویکھو)} }
+
+\newglossaryentry{function} {
+  name={فنکشن},
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={اک \gls{fdomain}~$A$ دے ہر عنصر دی ہدف سیٹ~$B$ دے اک عنصر ول
+    نقشہ بندی (\olref[sfr][fun][bas]{sec} ویکھو)} }
+
+\newglossaryentry{fdomain} {
+  name = {دائرۂ تعریف (فنکشن دا)},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {اوہناں شےواں دا سیٹ جنہاں لئی کوئی (جزوی) فنکشن تعریف شدہ
+    اے (\olref[sfr][fun][bas]{sec} ویکھو)}}
+
+\newglossaryentry{range}{
+  name = {حاصل قدراں دا سیٹ},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {ہدف سیٹ دا اوہ ذیلی سیٹ جیہڑا اصل وچ $f$ ولوں آؤٹ پٹ وجوں
+    ملدا اے؛ $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ کسے $x \in A$ لئی}}$
+    (\olref[sfr][fun][bas]{sec} ویکھو)}}
+
+\newglossaryentry{graph} {
+  name={گراف (فنکشن دا)},
+  description={اوہ تعلق $R_f \subseteq A \times B$ جیہڑا
+    $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$ نال تعریف ہوندا اے، جے
+    $f\colon A \pto B$ ہووے (\olref[sfr][fun][rel]{sec} ویکھو)} }
+
+\newglossaryentry{inverse} {
+  name={اُلٹ فنکشن},
+  description={جے $f\colon A \to B$ اک \gls{bijection} ہووے، تاں
+    $f^{-1} \colon B \to A$ اوہ فنکشن اے جیہدے وچ $f^-1(y)$ اوہو اکلوتا
+    $x \in A$ ہوندا اے جیہدے لئی $f(x) = y$
+    (\olref[sfr][fun][inv]{sec} ویکھو)} }
+
+\newglossaryentry{pf} {
+  name={جزوی فنکشن},
+  symbol = {\ensuremath{f \colon A \pto B}},
+  description={اک جزوی فنکشن ایہو جیہی نقشہ بندی اے جیہڑی~$A$ دے ہر عنصر
+    نوں~$B$ دے ودھ توں ودھ اک عنصر نال جوڑدی اے۔ جے $f$،~$B$ دا اک عنصر
+    $x \in A$ نال جوڑے، تاں $f(x)$ تعریف شدہ اے، تے نہیں تاں غیر تعریف شدہ
+    اے (\olref[sfr][fun][par]{sec} ویکھو)} }
+
+\newglossaryentry{tc} {
+  name={تعدی تکمیل},
+  symbol = {\ensuremath{R^+}},
+  description={~$R$ نوں شامل کرن والا سب توں چھوٹا \gls{transitive} تعلق
+    (\olref[sfr][rel][ops]{sec} ویکھو)} }
+
+\newglossaryentry{ir} {
+  name={اُلٹا تعلق},
+  symbol = {\ensuremath{R^{-1}}},
+  description={«اُلٹایا گیا» تعلق $R$؛
+    $R^{-1} = \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$
+    (\olref[sfr][rel][ops]{sec} ویکھو)} }
+
+\newglossaryentry{preorder} {
+  name={پیش ترتیب},
+  description={اک \gls{reflexive} تے \gls{transitive} تعلق
+    (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{po} {
+  name={جزوی ترتیب},
+  description={اک \gls{reflexive}، \gls{anti-symmetric}، \gls{transitive}
+    تعلق (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{to} {
+  name={کُل ترتیب},
+  description={\gls{lo} ویکھو}}
+
+\newglossaryentry{irreflexive} {
+  name={اپنے آپ نال تعلق نہ ہون والا},
+  description={$R$ اپنے آپ نال تعلق نہ ہون والا اے جے کسے وی $x \in A$ لئی
+    $Rxx$ نہ ہووے (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{asymmetric} {
+  name={یک طرفہ},
+  description={$R$ یک طرفہ اے جے کسے وی جوڑے $x,y\in A$ لئی $Rxy$ تے $Ryx$
+    دونیں نہ ہون (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{so} {
+  name={سخت ترتیب},
+  description={اک \gls{irreflexive}، \gls{asymmetric} تے \gls{transitive}
+    تعلق (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{slo} {
+  name={سخت خطی ترتیب},
+  description={اک باہم قابلِ موازنہ \gls{so}
+    (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{lo} {
+  name={خطی ترتیب},
+  description={اک باہم قابلِ موازنہ \gls{po}
+    (\olref[sfr][rel][ord]{sec} ویکھو)} }
+
+\newglossaryentry{br} {
+  name={دو رکنی تعلق},
+  description={~$A^{2}$ دا اک ذیلی سیٹ؛ اسیں $\tuple{x, y} \in R$ لئی $Rxy$
+    (یا $xRy$) لکھدے آں (\olref[sfr][rel][set]{sec} ویکھو)} }
+
+\newglossaryentry{reflexive} {
+  name={انعکاسی},
+  description={$R$ اُدوں تے صرف اُدوں انعکاسی اے جدوں ہر $x \in A$ لئی
+    $Rxx$ ہووے (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{transitive} {
+  name={متعدی},
+  description={$R$ اُدوں تے صرف اُدوں متعدی اے جدوں، جد وی $Rxy$ تے $Ryz$
+    ہون، تاں $Rxz$ وی ہووے (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{anti-symmetric} {
+  name={ضد تناظری},
+  description={$R$ اُدوں تے صرف اُدوں ضد تناظری اے جدوں، جد وی $Rxy$ تے
+    $Ryx$ دونیں ہون، تاں $x=y$ ہووے؛ دوجے لفظاں وچ: جے $x\neq y$ ہووے تاں
+    $Rxy$ نہ ہووے یا $Ryx$ نہ ہووے (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{connected} {
+  name={باہم قابلِ موازنہ},
+  description={$R$ باہم قابلِ موازنہ اے جے سارے $x, y\in A$ لئی جنہاں وچ
+    $x \neq y$ ہووے، یا $Rxy$ یا~$Ryx$ ہووے
+    (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{er} {
+  name={ہم ارزیت دا تعلق},
+  description={اک انعکاسی، متناظر تے متعدی تعلق
+    (\olref[sfr][rel][prp]{sec} ویکھو)} }
+
+\newglossaryentry{sf} {
+  name={ہر ہدف قدر لین والا},
+  description={$f \colon A \to B$ اُدوں تے صرف اُدوں ہر ہدف قدر لین والا اے
+    جدوں~$f$ دا حاصل قدراں دا سیٹ پورا~$B$ ہووے، یعنی ہر $y \in B$ لئی گھٹ
+    توں گھٹ اک $x \in A$ ایسا ہووے کہ~$f(x) = y$
+    (\olref[sfr][fun][kin]{sec} ویکھو)} }
+
+\newglossaryentry{if} {
+  name={انجیکٹو},
+  description={$f \colon A \to B$ اُدوں تے صرف اُدوں انجیکٹو اے جدوں ہر
+    $y \in B$ لئی ودھ توں ودھ اک $x \in A$ ایسا ہووے کہ~$f(x) = y$؛ ہم ارز
+    طور تے، جے جدوں وی $x \neq x'$ ہووے تاں $f(x) \neq f(x')$
+    (\olref[sfr][fun][kin]{sec} ویکھو)} }
+
+\newglossaryentry{bijection} {
+  name={دوطرفی نقشہ بندی},
+  description={اک ایہو جیہا فنکشن جیہڑا ہر ہدف قدر لین والا وی ہووے تے
+    انجیکٹو وی (\olref[sfr][fun][kin]{sec} ویکھو)} }
+
+\newglossaryentry{enumeration} {
+  name={گنتی وار فہرست},
+  description={کسے سیٹ~$A$ دے سارے عنصراں دی اک ممکنہ طور تے لامتناہی فہرست؛
+    رسمی طور تے اک ہر ہدف قدر لین والا فنکشن $f\colon \Nat \to A$
+    (\olref[sfr][siz][enm]{sec} ویکھو)} }
+
+\newglossaryentry{equinumerous} {
+  name={ہم تعداد},
+  description={$A$ تے $B$ اُدوں تے صرف اُدوں ہم تعداد نیں جدوں $A$ توں $B$
+    ول اک کُل دوطرفی نقشہ بندی موجود ہووے
+    (\olref[sfr][siz][equ]{sec} ویکھو)} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={محدود طور تے پورا ہون جوگا},
+  description={$\Gamma$ اُدوں تے صرف اُدوں محدود طور تے پورا ہون جوگا اے
+    جدوں ہر محدود $\Gamma_0 \subseteq \Gamma$ پورا ہون جوگا ہووے
+    (\olref[fol][com][com]{sec} ویکھو)} }
+
+\newglossaryentry{mcs} {
+  name={مکمل بے تضاد سیٹ},
+  description={جملیاں دا اک سیٹ اُدوں تے صرف اُدوں مکمل تے بے تضاد اے جدوں
+    اوہ بے تضاد ہووے، تے ہر جملے~$!A$ لئی یا $!A$ یا $\lnot !A$ سیٹ وچ ہووے
+    (\olref[fol][com][ccs]{sec} ویکھو)} }
+
+\newglossaryentry{mos} {
+  name={نمونہ},
+  description={اوہ ساخت جیہدے وچ~$\Gamma$ دا ہر جملہ سچا ہووے،~$\Gamma$ دا
+    اک نمونہ اے (\olref[fol][mat][exs]{sec} ویکھو)} }
+
+\newglossaryentry{closed} {
+  name={بند},
+  description={جملیاں دا اک سیٹ~$\Gamma$ اُدوں تے صرف اُدوں بند اے جدوں،
+    جد وی $\Gamma \Entails !A$ ہووے، تاں $!A \in \Gamma$۔ سیٹ
+    $\Setabs{!A}{\Gamma \Entails !A}$،~$\Gamma$ دی بندش اے
+    (\olref[fol][mat][int]{sec} ویکھو)} }
+
+\newglossaryentry{derivability} {
+  name={اخذ ہون دی اہلیت},
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={سیکوئنٹ حساب وچ، $!A$،~$\Gamma$ توں اخذ ہون جوگ اے جے کسے
+    \gls{sequent} $\Gamma_0 \Sequent !A$ دا اک \gls{derivation} موجود ہووے
+    جتھے $\Gamma_0 \subseteq \Gamma$،~$\Gamma$ دے جملیاں دا اک محدود سلسلہ
+    ہووے (\olref[fol][seq][ptn]{sec} ویکھو)۔ فطری استنباط وچ، $!A$،~$\Gamma$
+    توں اخذ ہون جوگ اے جے کوئی ایسا اخذ موجود ہووے جیہدا آخری فارمولا~$!A$
+    ہووے تے جیہدے وچ ہر مفروضہ یا تاں خارج ہووے یا~$\Gamma$ وچ ہووے
+    (\olref[fol][ntd][ptn]{sec} ویکھو)} }
+
+\newglossaryentry{theorem} {
+  name={قضیہ},
+  symbol = {\ensuremath{\Proves !A}},
+  description={سیکوئنٹ حساب وچ، اک فارمولا~$!A$ (منطق دا) اک قضیہ اے جے
+    سیکوئنٹ $\Sequent !A$ دا کوئی اخذ موجود ہووے
+    (\olref[fol][seq][ptn]{sec} ویکھو)۔ فطری استنباط وچ، اک فارمولا~$!A$ اک
+    قضیہ اے جے $!A$ دا کوئی ایسا اخذ موجود ہووے جیہدے سارے مفروضے
+    \gls{discharged} ہون (\olref[fol][ntd][ptn]{sec} ویکھو)۔ اسیں ایہ وی
+    آکھدے آں کہ $!A$ کسے نظریے~$\Gamma$ دا اک قضیہ اے جے $\Gamma \Proves !A$} }
+
+\newglossaryentry{consistent} {
+  name={بے تضاد},
+  description={سیکوئنٹ حساب وچ، جملیاں دا اک سیٹ~$\Gamma$ اُدوں تے صرف
+    اُدوں بے تضاد اے جدوں $\Gamma_0 \subseteq \Gamma$ والے کسے \gls{sequent}
+    $\Gamma_0 \Sequent \quad$ دا کوئی \gls{derivation} نہ ہووے
+    (\olref[fol][seq][ptn]{sec} ویکھو)۔ فطری استنباط وچ، $\Gamma$ اُدوں تے
+    صرف اُدوں بے تضاد اے جدوں $\Gamma \Proves/ \lfalse$
+    (\olref[fol][ntd][ptn]{sec} ویکھو)۔ جے $\Gamma$ بے تضاد نہ ہووے، تاں اوہ
+    متضاد اے۔} }
+
+\newglossaryentry{inconsistent} {
+  name={متضاد},
+  description = {\gls{consistent} ویکھو}}
+
+\newglossaryentry{derivation} {
+  name={اخذ},
+  description={سیکوئنٹ حساب وچ، سیکوئنٹاں دا اک درخت جیہدے وچ ہر سیکوئنٹ
+    یا تاں ابتدائی سیکوئنٹ ہووے یا اپنے عین اُتّے والے سیکوئنٹاں توں کسے
+    استنباطی قاعدے راہیں نکلے (\olref[fol][seq][rul]{sec} ویکھو)۔ فطری
+    استنباط وچ، فارمولیاں دا اک درخت جیہدے وچ ہر فارمولا یا تاں مفروضہ ہووے
+    یا اپنے عین اُتّے والے فارمولیاں توں کسے استنباطی قاعدے راہیں نکلے
+    (\olref[fol][ntd][rul]{sec} ویکھو)} }
+
+\newglossaryentry{eigenvariable}{
+  name = {ایگن متغیر},
+  description = {سیکوئنٹ حساب وچ، کسے $\LeftR{\lexists}$ یا
+    $\RightR{\lforall}$ استنباط دے مقدمے وچ اک خاص ثابتہ نشان جیہڑا نتیجے
+    وچ نہیں آ سکدا (\olref[fol][seq][rul]{sec} ویکھو)۔ فطری استنباط وچ،
+    کسے $\Elim{\lexists}$ یا $\Intro{\lforall}$ استنباط دے مقدمے وچ اک خاص
+    ثابتہ نشان جیہڑا نتیجے وچ یا کسے وی \gls{undischarged} مفروضے وچ نہیں
+    آ سکدا (\olref[fol][ntd][rul]{sec} ویکھو)}}
+
+\newglossaryentry{discharged}{
+  name = {خارج},
+  description = {اک !!a{derivation} وچ کوئی \gls{assumption} اپنے ہِٹھاں
+    آؤن والے کسے استنباطی قاعدے نال خارج کیتا جا سکدا اے (فیر قاعدے تے
+    مفروضے نوں اکّو لیبل دتا جاندا اے، مثلاً $[!A]^2$)۔ جے ایہ خارج نہ کیتا
+    جاوے، تاں ایہ غیر خارج کہلاندا اے (\olref[fol][ntd][rul]{sec} ویکھو)}}
+
+\newglossaryentry{undischarged}{
+  name = {غیر خارج},
+  description = {\gls{discharged} ویکھو}}
+
+\newglossaryentry{assumption}{
+  name = {مفروضہ},
+  description = {اک فارمولا جیہڑا اک !!a{derivation} وچ سب توں اُتّے ہوندا
+    اے، جیہنوں ابتدائی فارمولا وی آکھدے نیں۔ ایہ \gls{discharged} یا غیر
+    خارج ہو سکدا اے (\olref[fol][ntd][rul]{sec} ویکھو)}}
+
+\newglossaryentry{soundness} {
+  name={صحت مندی},
+  description={اک !!a{derivation} نظام دی خاصیت: ایہ صحت مند اے جے جدوں وی
+    $\Gamma \Proves !A$ ہووے تاں $\Gamma \Entails !A$
+    (\olref[fol][seq][sou]{sec} تے \olref[fol][ntd][sou]{sec} ویکھو)} }
+
+\newglossaryentry{sequent}{
+  name={سیکوئنٹ},
+  description = {$\Gamma \Sequent \Delta$ دے روپ دی اک عبارت جتھے $\Gamma$
+    تے $\Delta$ جملیاں دے محدود سلسلے نیں
+    (\olref[fol][seq][rul]{sec} ویکھو)} }
+
+\newglossaryentry{sentence} {
+  name={جملہ},
+  description={اوہ فارمولا جیہدے وچ کوئی \gls{free} متغیر نہ ہووے۔
+    (\olref[fol][syn][fvs]{sec} ویکھو)} }
+
+\newglossaryentry{variable assignment} {
+  name={متغیر قدر بندی},
+  plural={متغیر قدر بندیاں},
+  description={اک \gls{function} جیہڑا ہر متغیر نوں~$\Domain M$ دے اک عنصر
+    ول بھیجدا اے (\olref[fol][syn][sat]{sec} ویکھو)} }
+
+\newglossaryentry{$x$-variant} {
+  name={$x$-بدل قدر بندی},
+  sort={x-بدل قدر بندی},
+  description={دو \glspl{variable assignment}، $x$-بدل قدر بندیاں ہوندیاں
+    نیں، $s \sim_x s'$، جے اوہ ودھ توں ودھ ایس گل وچ وکھریاں ہون کہ اوہ~$x$
+    نوں کیہ قدر دیندیاں نیں (\olref[fol][syn][sat]{sec} ویکھو)} }
+
+\newglossaryentry{valid} {
+  name={معتبر},
+  symbol = {\ensuremath{\Entails !A}},
+  description={اک جملہ $!A$ اُدوں تے صرف اُدوں \emph{معتبر} اے جدوں ہر
+    \gls{structure}~$\Struct M$ لئی $\Sat{M}{!A}$
+    (\olref[fol][syn][sem]{sec} ویکھو)} }
+
+\newglossaryentry{entailment} {
+  name={منطقی نتیجہ},
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={جملیاں دے سیٹ~$\Gamma$ توں جملہ~$!A$ اُدوں تے صرف اُدوں
+    منطقی طور تے نکلدا اے جدوں ہر اوہ \gls{structure}~$\Struct M$ لئی جیہدے
+    واسطے $\Sat{M}{\Gamma}$ ہووے، $\Sat{M}{!A}$ وی ہووے
+    (\olref[fol][syn][sem]{sec} ویکھو)} }
+
+\newglossaryentry{satisfiable} {
+  name={پورا ہون جوگا},
+  description={جملیاں دا اک سیٹ~$\Gamma$ پورا ہون جوگا اے جے کسے
+    \gls{structure}~$\Struct M$ لئی $\Sat{M}{\Gamma}$ ہووے، نہیں تاں اوہ
+    پورا ہون جوگا نہیں (\olref[fol][syn][sem]{sec} ویکھو)} }
+
+\newglossaryentry{cs} {
+  name={ڈھکی ہوئی},
+  description={اک \gls{structure} جیہدے دائرے دا ہر عنصر کسے بند ٹرم دی
+    قدر ہووے (\olref[fol][syn][str]{sec} ویکھو)} }
+
+\newglossaryentry{subformula} {
+  name={ذیلی فارمولا},
+  description={کسے فارمولے دا اوہ حصہ جیہڑا خود اک فارمولا ہووے
+    (\olref[fol][syn][sbf]{sec} ویکھو)} }
+
+\newglossaryentry{free for} {
+  name={بدل لئی آزاد},
+  description={اک ٹرم~$t$، $x$ لئی~$!A$ وچ بدل لئی آزاد اے جے $!A$ وچ~$x$
+    دی کوئی وی \gls{free} آمد کسے ایسے مسوّر دے دائرۂ اثر وچ نہ آوے جیہڑا
+    ~$t$ وچ کسے متغیر نوں پابند کردا ہووے
+    (\olref[fol][syn][sub]{sec} ویکھو)} }
+
+\newglossaryentry{church-turing thesis} {
+  name={چرچ--ٹیورنگ دا دعویٰ},
+  description={دسدا اے کہ مؤثر طریقۂ کار راہیں قابلِ حساب ہر شے
+    ٹیورنگ-حسابی اے (\olref[tur][mac][ctt]{sec} ویکھو)} }
+
+\newglossaryentry{completeness} {
+  name={تمامیت},
+  description={اک !!a{derivation} نظام دی خاصیت؛ ایہ مکمل اے جے، جدوں وی
+    $\Gamma$ توں $!A$ منطقی طور تے نکلے، تاں اک ایسا اخذ وی موجود ہووے جیہڑا
+    $\Gamma \Proves !A$ قائم کرے؛ ہم ارز طور تے، اُدوں تے صرف اُدوں جدوں
+    جملیاں دا ہر \gls{consistent} سیٹ \gls{satisfiable} ہووے
+    (\olref[fol][com][int]{sec} ویکھو)} }
+
+\newglossaryentry{formula} {
+  name={فارمولا},
+  description={پہلے درجے دی زبان~$\Lang L$ دیاں اوہ عبارتاں جیہڑیاں تعلقاں
+    یا خاصیتاں دا اظہار کردیاں نیں، یا سچیاں یا جھوٹھیاں ہوندیاں نیں
+    (\olref[fol][syn][frm]{sec} ویکھو)} }
+
+\newglossaryentry{structure} {
+  name={ساخت},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={پہلے درجے دی زبان دی اک تعبیر، جیہڑی اک \gls{sdomain} تے
+    زبان دے ثابتہ، محمول تے فنکشن نشاناں دیاں تعبیراں توں بندی اے
+    (\olref[fol][syn][str]{sec} ویکھو)} }
+
+\newglossaryentry{sdomain} {
+  name = {دائرہ (ساخت دا)},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {اوہ غیر خالی سیٹ جتھوں اک \gls{structure} تعبیراں تے
+    متغیراں دیاں قدراں لیندی اے (\olref[fol][syn][str]{sec} ویکھو)}}
+
+\newglossaryentry{halting problem} {
+  name={رُکّن دا مسئلہ},
+  description={(کسے وی $e$، $n$ لئی) ایہ طے کرن دا مسئلہ کہ کی ٹیورنگ
+    مشین~$M_e$،~$n$ لکیراں دے انپٹ اُتے رُکدی اے یا نہیں
+    (\olref[tur][und][hal]{sec} ویکھو)} }
+
+\newglossaryentry{bound} {
+  name={پابند},
+  description={کسے متغیر دی اوہ آمد جیہڑی اوہی متغیر ورتن والے کسے مسوّر دے
+    دائرۂ اثر وچ ہووے (\olref[fol][syn][fvs]{sec} ویکھو)}
+}
+
+\newglossaryentry{free} {
+  name={آزاد},
+  description={کسے متغیر دی اک آمد جیہڑی \gls{bound} نہ ہووے
+    (\olref[fol][syn][fvs]{sec} ویکھو)}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {محدود گواہی دا قضیہ},
+  description = {دسدا اے کہ جملیاں دا ہر \gls{finitely satisfiable} سیٹ
+    پورا ہون جوگا اے (\olref[fol][com][com]{sec} ویکھو)}}
+
+\newglossaryentry{ls}{
+  name = {لووینہائم--سکولم دا قضیہ},
+  description = {دسدا اے کہ جملیاں دے ہر پورے ہون جوگے سیٹ دا اک گنتی وار
+    فہرست بنن جوگ نمونہ ہوندا اے (\olref[fol][com][dls]{sec} ویکھو)}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {چرچ--ٹیورنگ دا قضیہ},
+  description = {دسدا اے کہ کوئی ایسی ٹیورنگ مشین نہیں جیہڑی فیصلہ کرے کہ
+    پہلے درجے دی منطق دا دتا ہویا جملہ \gls{valid} اے یا نہیں
+    (\olref[tur][und][uns]{sec} ویکھو)}}
+
+\newglossaryentry{decision problem}{
+  name = {فیصلے دا مسئلہ},
+  description = {ایہ فیصلہ کرن دا مسئلہ کہ پہلے درجے دی منطق دا دتا ہویا
+    جملہ \gls{valid} اے یا نہیں (\gls{Church-Turing
+    Theorem} ویکھو)}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {تمامیت دا قضیہ},
+  description = {دسدا اے کہ پہلے درجے دی منطق مکمل اے: جملیاں دا ہر
+    \gls{consistent} سیٹ \gls{satisfiable} اے}}

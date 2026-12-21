@@ -38,12 +38,12 @@ $\lforall[x][\lforall[y][\eq[(x + y)][(y+x)]]]$ غلط اے، پر
   \end{cases}\\
   \Assign{+}{K}(x, y) & =
   \begin{cases}
-    x+y & \text{جے $x, y \in\Nat$}\\
+    x+y & \text{جے $x$، $y \in\Nat$}\\
     a & \text{باقی حالتاں وچ}
   \end{cases}\\
   \Assign{\times}{K}(x, y) & =
   \begin{cases}
-    xy & \text{جے $x, y \in\Nat$}\\
+    xy & \text{جے $x$، $y \in\Nat$}\\
     0 & \text{جے $x = 0$ یا $y = 0$}\\
     a & \text{باقی حالتاں وچ}\\
   \end{cases}\\
@@ -79,10 +79,10 @@ $x \nsless y$ نوں $\tuple{x,y} \in \Assign{<}{K}$ لئی لکھیے۔
 \end{array}
 \qquad
 \begin{array}{c|ccc}
-  x \nstimes y & 0 & m>0 & a \\
+  x \nstimes y & 0 & m & a \\
   \hline
   0 & 0 & 0 & 0 \\
-  n>0 & 0 & nm & a \\
+  n & 0 & nm & a \\
   a & 0 & a & a \\
 \end{array}
 \]
@@ -110,7 +110,7 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc
 \intertext{باقی حالت ایہ اے کہ $y \in \Domain{K}$ ہووے پر $x =
   a$۔ اتھے ایہناں حالتاں نوں وی وکھ کرنا پئے گا کہ $y =
-  n$ معیاری اے یا $y = a$:}
+  n$ معیاری اے یا $y = b$:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc
 \end{align*}
@@ -143,7 +143,7 @@ $\Sat/{K}{\lforall[x][\lnot x<x]}$۔ ایس توں ظاہر ہوندا اے
 \begin{ex}
 \ollabel{ex:model-L-of-Q} اوہ !!{structure}~$\Struct{L}$ لو جہدا
 دائرہ $\Domain{L} = \Nat \cup \{a, b\}$ اے تے
-$\Assign{\Obj{0}}{L} = 0$، $\Assign{\prime}{L} = \nssucc$، $\Assign{+}{L} = \nsplus$
+$\Assign{\prime}{L} = \nssucc$، $\Assign{+}{L} = \nsplus$
 دیاں تعبیراں ایہناں جدولاں نال دتیاں گئیاں نیں:
 \[
 \begin{array}{c|c}
@@ -177,7 +177,7 @@ x^\nssucc = (x \nsplus y)^\nssucc$۔
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{جے $x$ معیاری ہووے پر $y$ غیر معیاری ہووے، تاں}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

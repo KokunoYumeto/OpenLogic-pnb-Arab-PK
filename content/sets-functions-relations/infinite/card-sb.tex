@@ -21,22 +21,19 @@ $h \colon A \to B$ موجود اے۔
 تھوڑی آن لائن تلاش وی وکھا دیندی اے کہ $\sqrt{2}$ دی غیر ناطقیت وانگ
 ایس قضیے دے \emph{کئی} دلچسپ تے وکھرے ثبوت موجود نیں۔
 
-\olref[sfr][infinite][dedekind]{Closure} ورگی علامت بندی ورتو۔ حامل
-سیٹ (carrier set) C اُتے خود نقشے (self-map/endofunction) f تے اوس
-حامل دے ذیلی سیٹ B لئی رکھو
+\olref[sfr][infinite][dedekind]{Closure} ورگی علامت بندی ورتدے ہوئے، رکھو
 \[
-\Closureofunder{f}{B} = \bigcap \Setabs{X \subseteq C}{\text{$B \subseteq X$ تے $X$، $f$-بند اے}}
+\Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X \text{ تے $X$، $f$-بند اے}}
 \]
-ہر ایسے سیٹ $B$ تے فنکشن~$f$ لئی۔ ایس طرح
+ہر سیٹ $B$ تے فنکشن~$f$ لئی۔ ایس طرح
 $\Closureofunder{f}{B}$، B نال پیدا کیتی سب توں چھوٹی بندش (least
 generated closure)، یعنی سب توں چھوٹا $f$-بند سیٹ اے جیہدے وچ~$B$
 شامل اے، ایس معنٰی وچ کہ:
-% PNBINF-004 ماخذ دی درستی: f نوں حامل C دا خود نقشہ، B نوں C دا ذیلی سیٹ تے X نوں حامل دے ذیلی سیٹاں وچ چلدا مقرر کیتا اے؛ ماخذ دی بے قید ”ہر فنکشن“ والی عبارت بندش دے وجود تے اگلے اطلاق لئی لازم حامل دائرہ نہیں دیندی۔
 
 \begin{lem}\ollabel{Closureprops}
-	ہر ایسے حامل خود نقشے $f$ تے ہر حامل ذیلی سیٹ $B$ لئی:
+	ہر فنکشن $f$ تے ہر $B$ لئی:
 	\begin{enumerate}
-		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$، یعنی بندش وچ اوہ ذیلی سیٹ شامل اے؛ تے
+		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$؛ تے
 		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$، $f$-بند اے؛ تے
 		\item\ollabel{Closuresmallest} جے $X$، $f$-بند اے تے $B
 		\subseteq X$، تاں لازماً $\Closureofunder{f}{B} \subseteq X$۔
@@ -52,7 +49,7 @@ generated closure)، یعنی سب توں چھوٹا $f$-بند سیٹ اے جی
 
 \begin{prop}\ollabel{sbhelper}
 درمیانے سیٹ والے معاون نتیجے (sandwich helper) مطابق، جے
-$A \subseteq B \subseteq C$ تے $\cardeq{A}{C}$، تاں $\cardeq{A}{B}$ تے~$\cardeq{B}{C}$۔
+$A \subseteq B \subseteq C$ تے $\cardeq{A}{C}$، تاں $\cardeq{A}{B}$ تے~$\cardeq{}{C}$۔
 \end{prop}
 
 \begin{proof}

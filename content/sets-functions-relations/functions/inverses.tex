@@ -66,23 +66,20 @@ $f(x) = y$، تاں $g(y)$ بالکل طے نہیں ہوندا۔ ہور لفظا
 \end{explain}
 
 \begin{prop}
-جے دائرۂ تعریف (domain) خالی نہیں تے $f\colon A \to B$،
-!!{injective} (اک بہ اک؛ injective) اے، تاں اک
+جے $f\colon A \to B$، !!{injective} (اک بہ اک؛ injective) اے تے $A \neq \emptyset$، تاں اک
 \emph{کھبا اُلٹ} (left inverse) $g\colon B \to A$،~$f$ دا اے جیہدے لئی
 $g(f(x)) = x$، ہر $x \in A$ اُتے۔
-% Source correction OLFUN-001: require nonempty A; exact condition is A nonempty or B empty.
 \end{prop}
 
 \begin{proof}
-من لو کہ دائرۂ تعریف خالی نہیں تے $f\colon A \to B$،
-!!{injective} (اک بہ اک؛ injective) اے۔ اک $y \in B$ اُتے غور
+من لو کہ $f\colon A \to B$، !!{injective} (اک بہ اک؛ injective) اے تے $A \neq \emptyset$۔ اک $y \in B$ اُتے غور
 کرو۔ جے $y \in \ran{f}$، تاں کوئی $x \in A$ اے جیہدے لئی
 $f(x) = y$۔ کیوں جے $f$، !!{injective} اے، اک بہ اک ہون کرکے
 ایہو جہا اکو~$x \in A$ اے۔ فیر
 اسی تعریف کر سکدے آں: $g(y) = x$، یعنی
 $g(y)$ ``اوہ'' $x \in A$ اے جیہدے لئی $f(x) = y$۔ جے
 $y \notin \ran{f}$، تاں اسی ایہنوں کسے وی~$a \in A$ نال جوڑ سکدے
-آں۔ دائرۂ تعریف خالی نہ ہون دی شرط کرکے اسی اک $a \in A$ چُن
+آں۔ سو، اسی اک $a \in A$ چُن
 سکدے آں تے
 $g\colon B \to A$ نوں ایویں تعریف کر سکدے آں:
 \[
@@ -170,8 +167,7 @@ $f(f^{-1}(y)) = y$، ہر $x \in A$ تے $y \in B$ لئی۔
 $f' \colon A \to \ran{f}$ پیدا کردا اے، $f'(x) = f(x)$ رکھ کے ہر
 $x \in A$ لئی۔ صاف اے
 کہ جے $f$، !!{injective} اے، تاں $f'$، !!{bijective} اے، سو
-\olref{prop:bijection-inverse} موجب اوہدا اک اُلٹ اے، جیہڑا
-\olref{prop:inverse-unique} موجب اکلوتا اے۔ علامت
+\olref{prop:bijection-inverse} موجب اوہدا اک اکلوتا اُلٹ اے۔ علامت
 دی اک بہت چھوٹی جیہی ڈھیل (minor abuse of notation) نال اسی کدی
 کدی $f'$ دے اُلٹ نوں بس ``~$f$ دا اُلٹ'' آکھ دیندے آں۔
 \end{explain}

@@ -56,9 +56,9 @@ $\eq[(a' + \num{n}')][(a + \num{n}')']$ ثابت کردا اے۔ساڈے کول:
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{مسلّمے $!Q_5$ نال} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
-  \text{استقرائی مفروضے،برابری دی ہم آہنگی تے جمع دے جانشینی مسلّمے نال} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
+  \text{استقرائی مفروضہ} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
   \text{\olref{step5} تے \olref{step6} نال۔} \notag
 \end{align}
 \end{proof}
@@ -168,7 +168,7 @@ a][\num{m+1}]$ اے،~$!Q_4$ نال،تے ایس لئی $a < \num{m+1}$،~$!Q_8$
 $\lexists[z][\eq[(z' + b)][\num{m}]]$ دے برابر اے۔ فرض کرو $c$ وچ ایہ خاصیت اے۔
 جے $\eq[(c' + b)][\num{m}]$،تاں $\eq[(c' + b)'][\num{m}']$ وی۔$!Q_5$
 نال $\eq[(c' + b)'][(c' + b')]$۔ایس لئی $\eq[(c' +
-b')][\num{m}']$۔اسیں $\lexists[u][\eq[(u' + b')][\num{m+1}]]$،~$c$ نوں وجودی تعمیم دا گواہ بنا کے حاصل کردے آں،تے ایہ یاد رکھدے آں کہ $\num{m}'
+b')][\num{m}']$۔اسیں $\lexists[u][\eq[(u' + b')][\num{m+1}]]$،~$c'$ اُتے وجودی تعمیم کر کے حاصل کردے آں،تے ایہ یاد رکھدے آں کہ $\num{m}'
 \ident \num{m+1}$۔ایس لئی جے $b < \num{m}$،تاں $b' < \num{m+1}$،
 تے ایس لئی $a < \num{m+1}$۔
 
@@ -187,7 +187,7 @@ $\eq[b'][\num{m}']$،تے ایس لئی $\eq[a][\num{m+1}]$۔
   
 \begin{prop}
 \ollabel{prop:rep-minimization}
-جے $!A_g(x, z, y)$ باقاعدہ فنکشن $g(x, z)$ دی~$\Th{Q}$ وچ نمائندگی کردا اے، تاں
+جے $!A_g(x, z, y)$، $g(x, z)$ دی~$\Th{Q}$ وچ نمائندگی کردا اے، تاں
 \[
 !A_f(z,y) \ident !A_g(y, z, \Obj 0) \land \lforall[w][(w < y \lif \lnot
   !A_g(w, z, \Obj 0))]

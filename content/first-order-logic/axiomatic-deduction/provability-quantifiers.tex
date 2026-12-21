@@ -26,17 +26,14 @@
 \end{thm}
 
 \begin{proof}
-% PNBAXD-015: ہمیشہ صادق والی مسلّمی سطر تے اثباتِ مقدم دا آخری جواز واضح کیتا۔
 استنباط دے قضیے نال $\Gamma \Proves \ltrue \lif !A(c)$۔ چونکہ
 $c$ نہ $\Gamma$ وچ آؤندا اے تے نہ~$\top$ وچ، ساڈے کول $\Gamma \Proves
-\ltrue \lif \lforall[x][!A(x)]$ ملدا اے۔ چونکہ \olref[prp]{ax:ltrue} مطابق
-$\Proves \ltrue$، \olref[ded]{prop:mp} نال
+\ltrue \lif \lforall[x][!A(x)]$ ملدا اے۔ فیر استنباط دے قضیے نال،
 $\Gamma \Proves \lforall[x][!A(x)]$۔
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-ہر بند ٹرم~$t$ لئی:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$۔}{}
 
@@ -45,8 +42,6 @@ $\Gamma \Proves \lforall[x][!A(x)]$۔
 \end{prop}
 
 \begin{proof}
-% PNBAXD-014: q1/q2 دی اصل بند ٹرم والی حد صاف کیتی۔
-دونوں حالتاں وچ مثال لئی ورتیا ٹرم بند اے۔
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{\olref[qua]{ax:q2} تے استنباط دے قضیے توں۔}{}
 \tagitem{prvAll}{\olref[qua]{ax:q1} تے استنباط دے قضیے توں۔}{}

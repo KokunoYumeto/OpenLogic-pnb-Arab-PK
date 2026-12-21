@@ -83,12 +83,12 @@
 }
 
 \iftag{FOL}{%
-ہُن اسیں بند ٹرماں لئی جانچاں گے کہ واقعی $\Value{t}{M(\Gamma^*)} = t$۔
+ہُن اسیں جانچاں گے کہ واقعی $\Value{t}{M(\Gamma^*)} = t$۔
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel} فرض کرو $\Struct M(\Gamma^*)$،
 \olref{defn:termmodel} دا ٹرماں توں بنا نمونہ اے؛
-تاں ہر بند ٹرم لئی $\Value{t}{M(\Gamma^*)} = t$۔
+تاں $\Value{t}{M(\Gamma^*)} = t$۔
 \end{lem}
 \begin{proof}
 ثبوت $t$ اُتے استقرا نال اے۔ بنیاد وچ، جدوں $t$
@@ -155,8 +155,8 @@
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$۔
     چونکہ $\Domain{M(\Gamma^*)}$،~$\Lang{L}$ دے
     بند ٹرماں توں بنیا اے، ایس لئی ایہ اُدوں
-    تے صرف اُدوں ہووے گا جدوں متغیر-قدر بندی~$s$ تے بند ٹرم~$t$
-    موجود ہون جیہناں لئی $s(x) = t$ تے
+    تے صرف اُدوں ہووے گا جدوں گھٹ توں گھٹ اک بند ٹرم~$t$
+    موجود ہووے جیہدے لئی $s(x) = t$ تے
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$۔
     \olref[fol][syn][ext]{prop:ext-formulas} مطابق
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ اُدوں تے صرف
@@ -174,7 +174,7 @@
     یاد کرو $\Domain{M(\Gamma^*)}$،
     ~$\Lang{L}$ دے بند ٹرماں توں بنیا اے؛
     ایس لئی ہر بند ٹرم~$t$ لئی $s(x) = t$
-    والی متغیر-قدر بندی ملدی اے، تے ہر متغیر-قدر
+    ایسی اک متغیر-قدر بندی اے، تے ہر متغیر-قدر
     بندی لئی $s(x)$ کوئی بند ٹرم~$t$ اے۔
     \olref[fol][syn][ext]{prop:ext-formulas} مطابق
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ اُدوں تے
@@ -301,32 +301,19 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
     (\olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}
     مطابق)۔}}}{}
 
-\tagitem{prvIff}{%
-\iftag{probIff}{%
-  \indcase!{!A}{!B \liff !C}{}}{%
-  \indcase{!A}{!B \liff !C}
-    {قضیاتی قاعدیاں تے \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}
-    مطابق، دوناں شرطیاں لئی \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}
-    نوں وی ورت کے، $(!B\liff !C)\in\Gamma^*$ اُدوں تے صرف اُدوں
-    جدوں $!B$ تے $!C$ دونیں~$\Gamma^*$ وچ ہون یا دونیں نہ ہون۔
-    استقرا دے مفروضیاں مطابق ایہ اُدوں تے صرف اُدوں اے جدوں
-    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$} وچ
-    $!B$ تے $!C$ دی صداقتی قدر اکّو ہووے، تے ایہی $!B\liff !C$
-    دے پورا ہون دی شرط اے۔}}}{}
-
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
       اُدوں تے صرف اُدوں جدوں
-      $\Sat{M(\Gamma^*)}{!B(t)}$ ہر بند ٹرم~$t$ لئی
+      $\Sat{M(\Gamma^*)}{!B(t)}$ ہر ٹرم~$t$ لئی
       (\olref{prop:quant-termmodel})۔ استقرا دے
       مفروضے مطابق ایہ اُدوں تے صرف اُدوں جدوں
-      $!B(t) \in \Gamma^*$ ہر بند ٹرم~$t$ لئی؛
+      $!B(t) \in \Gamma^*$ ہر ٹرم~$t$ لئی؛
       \olref[hen]{prop:saturated-instances} مطابق
       ایہ اگوں اُدوں تے صرف اُدوں جدوں
-      $\lforall[x][!B(x)] \in \Gamma^*$۔}}}{}
+      $\lforall[x][!A(x)] \in \Gamma^*$۔}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
@@ -334,11 +321,11 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
       اُدوں تے صرف اُدوں جدوں
       $\Sat{M(\Gamma^*)}{!B(t)}$ گھٹ توں
-      گھٹ اک بند ٹرم~$t$ لئی
+      گھٹ اک ٹرم~$t$ لئی
       (\olref{prop:quant-termmodel})۔ استقرا دے
       مفروضے مطابق ایہ اُدوں تے صرف اُدوں جدوں
       $!B(t) \in \Gamma^*$ گھٹ توں گھٹ اک
-      بند ٹرم~$t$ لئی۔ ہُن
+      ٹرم~$t$ لئی۔ ہُن
       \olref[hen]{prop:saturated-instances} مطابق
       ایہ اگوں اُدوں تے صرف اُدوں جدوں
       $\lexists[x][!B(x)] \in \Gamma^*$۔}}}{}

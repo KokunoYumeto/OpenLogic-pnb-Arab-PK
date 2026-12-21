@@ -37,12 +37,11 @@
   \item دوناں $\{\sFmla{\False}{!A}, \sFmla{\True}{!A \land !B}\}$ تے
     $\{\sFmla{\False}{!B}, \sFmla{\True}{!A \land !B}\}$ لئی بند
     !!{tableau}s موجود نیں:
-% PNBTAB-011: normalize eight malformed sFmla sign/formula argument pairs in the four conjunction/disjunction trees.
     \begin{oltableau}{}
       [\sFmla{\False}{\formula{A}}, just=\TAss
         [\sFmla{\True}{\formula{A} \land \formula{B}}, just=\TAss
-          [\sFmla{\True}{\formula{A}},just={\TRule{\True}{\land}[2]}
-            [\sFmla{\True}{\formula{B}},just={\TRule{\True}{\land}[2]}, close
+          [\sFmla{\True{\formula{A}}},just={\TRule{\True}{\land}[2]}
+          [\sFmla{\True{\formula{B}}},just={\TRule{\True}{\land}[2]}, close
             ]
           ]
         ]
@@ -51,8 +50,8 @@
     \begin{oltableau}{}
       [\sFmla{\False}{\formula{B}}, just=\TAss
         [\sFmla{\True}{\formula{A} \land \formula{B}}, just=\TAss
-          [\sFmla{\True}{\formula{A}},just={\TRule{\True}{\land}[2]}
-            [\sFmla{\True}{\formula{B}},just={\TRule{\True}{\land}[2]}, close
+          [\sFmla{\True{\formula{A}}},just={\TRule{\True}{\land}[2]}
+          [\sFmla{\True{\formula{B}}},just={\TRule{\True}{\land}[2]}, close
             ]
           ]
         ]

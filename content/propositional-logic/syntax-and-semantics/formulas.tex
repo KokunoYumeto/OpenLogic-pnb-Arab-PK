@@ -33,13 +33,13 @@
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional}؛ conditional)}{}%
   \iftag{prvIff}{\ycomma $\liff$ (دو شرطیہ؛ biconditional،
     !!{biconditional})}{}%
-\item رموزِ اوقاف (punctuation marks): $($، $)$، تے کوما۔
+\item رموزِ اوقاف (punctuation marks): (، )، تے کوما۔
 \end{enumerate}
 
 اسیں قضیاتی منطق دی ایس زبان (language) نوں $\Lang L_0$ نال ظاہر کردے
 آں۔
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
 اُتے متعارف کرائے ابتدائی رابطیاں (primitive connectives) دے نال نال،
 اسیں ایہ \emph{تعریف شدہ (defined)} علامات وی ورتدے آں:
 \startycommalist
@@ -49,7 +49,6 @@
   \iftag{defIf}{\ycomma $\lif$ (شرطیہ، !!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (دو شرطیہ، !!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (کذب، !!{falsity})}{}%
-% PNBPL-001 ماخذ دی درستی: اندرلے defTrue شرطی حکم دی خالی تیسری شاخ ماخذ وچ رہ گئی اے؛ ایتھے اوہ عین خالی شاخ شامل اے۔
   \iftag{defTrue}{\ycomma $\ltrue$ (صدق، !!{truth})}{}۔}{}
 
 \begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
@@ -175,7 +174,6 @@ $!B \ast !C$ لکھاں گے۔
   \iftag{prvOr}{$\lnot(\lnot !A \lor \lnot !B)$}{$\lnot (!A \lif
     \lnot !B)$} دا مخفف (abbreviation) اے۔}{}
 
-% PNBPL-002 ماخذ دی درستی: پہلی متبادل عبارت دے آخری قوس دی شروع والی قوس ماخذ وچ رہ گئی اے؛ ایتھے پوری جوڑی شامل اے۔
 \tagitem{defIf}{$!A \lif !B$،
   \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}
   دا مخفف (abbreviation) اے۔}{}

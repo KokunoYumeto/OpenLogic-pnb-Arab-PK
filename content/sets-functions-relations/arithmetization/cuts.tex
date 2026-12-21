@@ -61,13 +61,12 @@ $\lambda$ اے جیہڑا $S$ دی بالائی حد (upper bound) اے، یعن
 
 \begin{proof}
 $S$ کٹاں دا کوئی وی غیر خالی سیٹ ہووے جیہدی بالائی حد اے۔ مقرر کرو کہ
-$\lambda = \bigcup S$؛ ایہ ایس خاندان دا اتحاد (union) اے۔
+$\lambda = \bigcup S$۔
 %\Setabs{p \in \Rat}{(\exists \alpha \in S)p \in \alpha}$$
 پہلاں اسی دعویٰ کردے آں کہ $\lambda$ اک کٹ اے:
 \begin{enumerate}
 \item کیوں جو $S$ غیر خالی اے، ایس لئی گھٹ توں گھٹ اک کٹ $S$ وچ اے، سو
 $\emptyset \neq \lambda$۔
-% PNBARI-006 ماخذ دی درستی: ایتھے کٹ دی موجودگی بالائی حد توں نہیں بلکہ S دے غیر خالی ہون توں نکلدی اے۔
 کیوں جو $S$ کٹاں دا سیٹ اے، $\lambda \subseteq \Rat$۔ کیوں جو $S$ دی
 بالائی حد اے، کوئی $p \in \Rat$ ہر کٹ $\alpha \in S$ وچوں غائب اے۔
 سو $p\notin \lambda$، تے ایس لئی $\lambda \subsetneq \Rat$۔
@@ -100,11 +99,10 @@ $\lambda$، $S$ دی \emph{سب توں چھوٹی} بالائی حد (least uppe
 	\alpha + \beta &= \Setabs{p + q}{p \in \alpha \land q \in \beta}\\
 %	\alpha - \beta &\defis \Setabs{p - q}{p \in \alpha \land q \in \Rat \setminus \beta}\\
 	\alpha \times \beta &=
-	\Setabs{p \times q}{0 \leq p \in \alpha \land 0 \leq q \in \beta} \cup 0_\Real & \text{جے $\alpha, \beta \geq 0_\Real$}
+	\Setabs{p \times q}{0 \leq p \in \alpha \land 0 \leq q \in \beta} \cup 0^\mathbb{R} & \text{جے }\alpha, \beta \geq 0_\Real
 %	\alpha \div \beta &\defis
 %	\Setabs{\nicefrac{p}{q}}{p \in \alpha \land q \in \Rat \setminus \beta}  & \text{جے }\alpha \geq 0_\Real, \beta > 0_\Real
 \end{align*}
-% PNBARI-007 ماخذ دی درستی: ناطق p دی جاگذاری p_Real اے؛ ایس لئی ضرب وچ حقیقی صفر وی 0_Real اے، اک واری آیا 0^R نہیں۔
 ضرب دے دوجے معاملے سنبھالن لئی، پہلاں مقرر کرو: %کہ $0_\Real \times \alpha = 0_\Real = \alpha \times 0_\Real$، تے شامل کرو:
 \begin{align*}
 	-\alpha &= \Setabs{p - q}{p < 0 \land q \notin \alpha}
@@ -113,14 +111,14 @@ $\lambda$، $S$ دی \emph{سب توں چھوٹی} بالائی حد (least uppe
 \begin{align*}
 	\alpha \times \beta &\defis
 	\begin{cases}
-		\mathord{-}\alpha \times \mathord{-}\beta &\text{جے $\alpha < 0_\Real$ تے $\beta < 0_\Real$}\\
-		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{جے $\alpha < 0_\Real$ تے $\beta \geq 0_\Real$}\\
-		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{جے $\alpha \geq 0_\Real$ تے $\beta < 0_\Real$}
+		\mathord{-}\alpha \times \mathord{-}\beta &\text{جے }\alpha < 0_\Real\text{ تے }\beta < 0_\Real\\
+		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{جے }\alpha < 0_\Real \text{ تے }\beta > 0_\Real\\
+		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{جے }\alpha > 0_\Real \text{ تے }\beta < 0_\Real
 	\end{cases}
 \end{align*}
 فیر ساڈے نوں جانچنا پینا اے کہ ایہناں وچوں ہر تعریف ہمیشہ اک کٹ دیندی
 اے۔ آخر وچ ساڈے نوں اک سوکھا (پر لمبا چوڑا) مظاہرہ کرنا پینا اے کہ
 ایویں تعریف کیتے کٹ عین اوہو جیہا ورتاؤ کردے نیں جیہو جیہا اوہناں نوں
-کرنا چاہیدا اے۔ ایتھے کٹ توں مراد cut اے۔ پر اسی ایہ سارا کم
+کرنا چاہیدا اے۔ پر اسی ایہ سارا کم
 \olref[check]{sec} ول بھیج دے آں۔
 \end{document}

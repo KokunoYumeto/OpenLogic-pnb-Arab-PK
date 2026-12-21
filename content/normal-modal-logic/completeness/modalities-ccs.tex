@@ -24,8 +24,10 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
   \in \Delta$}۔ ایس شرط نوں جہان وچ سچائی دی تعریف نال، \iftag{prvBox}{$\Box !A$}{$\Diamond !A$} لئی، جوڑ کے ایہ ملدا اے۔
 \[
 \iftag{prvBox}{%
-  \text{$\Box!A \in \Delta$ اُدوں تے صرف اُدوں جدوں ہر ایسے $\Delta'$ لئی جیہدے لئی $R^\Sigma\Delta\Delta'$، $!A \in \Delta'$}}{%
-  \text{$\Diamond!A \in \Delta$ اُدوں تے صرف اُدوں جدوں گھٹ توں گھٹ اک ایسے $\Delta'$ لئی جیہدے لئی $R^\Sigma\Delta\Delta'$، $!A \in \Delta'$}}
+  \Box!A \in \Delta \text{ اُدوں تے صرف اُدوں جدوں } !A \in \Delta' \text{
+    ہر ایسے $\Delta'$ لئی جیہدے لئی } R^\Sigma\Delta\Delta'}{%
+  \Diamond!A \in \Delta \text{ اُدوں تے صرف اُدوں جدوں } !A \in \Delta' \text{ گھٹ توں گھٹ اک
+    ایسے } \Delta' \text{ لئی جیہدے لئی } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{کھبے توں سجے والا رخ ویکھو۔ ایہ آکھدا اے کہ جے
   $\Box !A \in \Delta$، تاں $!A \in \Delta'$، کسے وی $!A$ تے کسے وی ایسے
@@ -70,8 +72,8 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اُدوں تے صرف اُدوں جدوں $!A \in
 
 \begin{proof}
   جے $\Gamma \Proves[\Sigma] !A$، تاں ایسے $!B_1$, \dots, $!B_k \in \Gamma$ نیں کہ $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_k \lif !A)\cdots)$۔ کیوں جے $\Sigma$ نارمل اے، قاعدہ \RK{} مطابق
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
+  (!B_n \lif !A)\cdots)$۔ کیوں جے $\Sigma$ نارمل اے، قاعدہ \RK{} مطابق
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
   \Box!A)\cdots)$، جتھے صاف اے کہ $\Box!B_1$، \dots، $\Box!B_k \in
   \Box\Gamma$۔ سو تعریف مطابق $\Box\Gamma \Proves[\Sigma] \Box
   !A$۔

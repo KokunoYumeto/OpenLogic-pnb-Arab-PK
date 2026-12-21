@@ -64,7 +64,7 @@ w)$ سچ اے جتھے~$!T(M, w)$ سچ اے۔ ایس
 دیاں تعبیراں~$M$ دے انپٹ~$w$ اُتے چلن دیاں
 مکمل حالتاں توں ملن گیاں۔ مثال لئی،
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ اُدوں تے صرف اُدوں
-جدوں~$M$ انپٹ~$w$ اُتے~$n$ قدم چلن توں بعد
+جدوں~$T$ انپٹ~$w$ اُتے~$n$ قدم چلن توں بعد
 حالت~$q$ وچ اے تے خانہ~$m$ پڑھ رہی اے۔
 ہن چونکہ مفروضے مطابق~$!T(M, w) \Entails !E(M, w)$،
 تے تعمیر مطابق~$\Sat{M}{!T(M,
@@ -85,9 +85,9 @@ $!C(M, w, n)$ ایہ !!{sentence} ہووے:
 جتھے~$q$، $M$ دی ویلے~$n$ والی حالت اے،
 $M$ خانہ~$m$ ویلے~$n$ اُتے پڑھ رہی اے، خانے~$i$
 وچ نشان~$\sigma_i$ ویلے~$n$ اُتے اے، $0
-\le i \le k$ لئی؛ تے~$k$ پورے انپٹ لفظ~$w$ دی لمبائی
-تے ویلے~$n$ تک سر دے پہنچے ہوۓ سب توں سجّے خانے دے نمبر وچوں
-وڈا اے (سر دی ابتدائی جگہ~$1$ وی شامل اے)۔
+\le i \le k$ لئی، تے~$k$ ویلے~$0$ اُتے پٹی دا سب توں
+سجّا غیر خالی خانہ اے، یا~$n$ قدم چُکن توں بعد سر
+دے پہنچے ہوئے سب توں سجّے خانے دا نمبر اے، جیہڑا وی وڈا ہووے۔
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -115,35 +115,31 @@ w)$ لازم کردے نیں:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-کیوں جے~$\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
+کیوں جے~$\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
 \num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
 \num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$،
-ایس لئی کہ~$\tuple{q,\sigma} \in X$ اے۔
+ایس لئی کہ~$\tuple{q',\sigma'} \in X$ اے۔
 \end{proof}
 
 \begin{explain}
 ایس لئی جے~$M$ انپٹ $w$ اُتے رُکدی اے، تاں
 کوئی~$n$ ایہو جیہا اے کہ~$!C(M,
 w, n) \Entails !E(M,w)$۔ ہن اسی دکھاواں گے
-کہ ہر اُس ویلے~$n$ لئی، جتھے مشین پہلاں نہ رُکی
-ہووے، $!T(M, w) \Entails !C(M, w, n)$۔
+کہ کسے وی ویلے~$n$ لئی،
+$!T(M, w) \Entails !C(M, w, n)$۔
 \end{explain}
 
 \begin{lem}
 \ollabel{lem:config}
-ہر~$n$ لئی، جے~$M$، $n$ قدم چُکن توں پہلاں
+ہر~$n$ لئی، جے~$M$، $n$ قدم چُکن توں بعد
 نہ رُکی ہووے، تاں~$!T(M, w)
 \Entails !C(M, w, n)$۔
 \end{lem}
 
 \begin{proof}
-استقرا دی بنیاد: جے~$n = 0$ تے $w$ خالی نہیں، تاں~$!C(M, w, 0)$
-دے عطف دے سارے جزو~$!T(M, w)$ دے عطف وچ نیں۔ جے $w$ خالی اے،
-تاں $k=1$ اے۔ انپٹ دے پچھلے خالی حصے دا مسلّمہ تے
-$\num{0}<\num{1}$، $\Obj S_\TMblank(\num{1},\num{0})$ دیندے نیں۔
-تعدّی نال $\num{1}<x\lif\num{0}<x$ ملدا اے، سو اوہی مسلّمہ
-$\num{1}$ توں اگلے خالی حصے والا جزو وی دیندا اے۔ ایس طرح دوہاں
-صورتاں وچ $!T(M,w)$ سارے جزو لازم کردا اے۔
+استقرا دی بنیاد: جے~$n = 0$، تاں~$!C(M, w, 0)$
+دے عطف دے جزو وی~$!T(M, w)$ دے عطف دے جزو نیں، ایس لئی
+ایہدے توں لازم آندے نیں۔
 
 استقرائی مفروضہ: جے~$M$، $n$ویں قدم توں پہلاں
 نہ رُکی ہووے، تاں~$!T(M,w) \Entails !C(M, w, n)$۔
@@ -151,7 +147,7 @@ $\num{1}$ توں اگلے خالی حصے والا جزو وی دیندا اے۔
 مکمل حالت بیان نہ کردا ہووے) تاں~$!T(M, w) \Entails
 !C(M, w, n+1)$۔
 
-فرض کرو~$n \ge 0$، تے~$n$ قدم چُکن توں بعد
+فرض کرو~$n > 0$، تے~$n$ قدم چُکن توں بعد
 $M$، انپٹ~$w$ اُتے شروع ہو کے، حالت~$q$ وچ
 خانہ~$m$ پڑھ رہی اے۔ چونکہ~$M$، $n$ قدم چُکن
 توں بعد نہیں رُکدی، ہِٹھلیاں تِن صورتاں وچوں
@@ -197,8 +193,8 @@ $M$، انپٹ~$w$ اُتے شروع ہو کے، حالت~$q$ وچ
 \intertext{ہن سانوں ایہ ملدا اے:}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad\bigwedge_{\substack{0\le i\le k\\ i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {}\\
+& \qquad\Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 ایہ نتیجہ ایویں ملدا اے: پہلی لکیر پچھلے شرطیہ دے
@@ -250,10 +246,10 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
-& \lforall[y][((\Obj Q_{q}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{$!T(M,w)$ دا اک جزو اے۔ جے~$m>0$،
   تاں~$l = m - 1$ رکھو (یعنی~$m = l+1$)۔ اُتلے
@@ -261,17 +257,17 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}', \num{n}))
+\num{n}') \land !A(\num{l}, \num{n}))
 \intertext{دوجی صورت وچ~$l = m = 0$ رکھو تے دوجے
   جزو توں نکلن والا ہِٹھلا !!{sentence} ویکھو:}
-& ((\Obj Q_{q}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
 \intertext{دوہاں وچوں ہر اک جملے نال ایہ نتیجہ نکلدا اے:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-&\qquad  \bigwedge_{\substack{0\le i\le k\\ i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {} \\
+&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
 & \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
@@ -283,8 +279,8 @@ $!C(M, w, n+1)$ اے۔
 
 \item صورت~\olref{stay} مشق لئی چھڈدے آں۔
 \end{enumerate}
-اسی دکھا دتا کہ ہر اُس~$n$ لئی، جیہدے توں پہلاں
-مشین نہ رُکی ہووے، $!T(M, w) \Entails !C(M, w, n)$۔
+اسی دکھا دتا کہ کسے وی~$n$ لئی،
+$!T(M, w) \Entails !C(M, w, n)$۔
 \end{proof}
 
 \begin{prob}
@@ -295,7 +291,7 @@ $!C(M, w, n+1)$ اے۔
 \begin{prob}
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ دا اک
 !!a{derivation}، $\Obj S_{\sigma_i}(\num{i}, \num{n})$
-تے~$!A(\num{m}, \num{n})$ توں، نال $!T(M,w)$ وچ $<$ دے جانشین دی ودھت تے تعدّی دے مسلّمے ورت کے، دیو (ایس مفروضے ہِٹھ کہ~$i \neq
+تے~$!A(m, n)$ توں دیو (ایس مفروضے ہِٹھ کہ~$i \neq
 m$، یعنی یا~$i < m$ یا~$m < i$)۔
 \end{prob}
 
@@ -317,8 +313,7 @@ $!T(M, w) \lif
 \end{lem}
 
 \begin{proof}
-\olref{lem:config} توں سانوں پتا اے کہ رُکّن توں
-پہلاں یا رُکّن دے ویلے~$n$
+\olref{lem:config} توں سانوں پتا اے کہ کسے وی ویلے~$n$
 اُتے مکمل حالت دا بیان~$!C(M, w, n)$، جیہڑا~$M$
 دی ویلے~$n$ اُتے مکمل حالت دسدے، $!T(M, w)$
 توں نکلدا اے۔ فرض کرو~$M$، $k$ قدم چُکن توں
@@ -368,9 +363,6 @@ $\prime$ دی تعبیر جانشین فنکشن تے~$<$ دی تعبیر “ت�
 ہور لفظاں وچ، اسی !!{structure}~$\Struct{M}$
 ایویں بناندے آں کہ اوہ~$M$ دا انپٹ~$w$
 اُتے حقیقی چلن قدم بہ قدم بیان کرے۔
-جے مشین رُک جائے تاں بعدلے ویلّیاں لئی آخری
-رُکّن والی مکمل حالت اوہو جیہی رکھو؛ ایویں
-تعبیراں سارے قدرتی عددی ویلّیاں اُتے مقرر ہو جاندیاں نیں۔
 صاف اے کہ~$\Sat{M}{!T(M, w)}$۔ جے
 $\Entails !T(M, w) \lif !E(M, w)$،
 تاں~$\Sat{M}{!E(M, w)}$ وی، یعنی:

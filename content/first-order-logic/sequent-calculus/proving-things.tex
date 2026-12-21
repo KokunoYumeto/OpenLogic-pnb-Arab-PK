@@ -72,7 +72,6 @@ $!B \Sequent !A$ عام طور تے اخذ ہون جوگ نہیں (not derivable
 جے اسیں $\lnot !A \lor !B$ نوں مقدم دے باہرلے سرے ول لے جائیے، تاں
 \LeftR{\lor} قاعدہ لا سکدے آں۔ خاکے (schema) مطابق ایہ دو اوپری سیکوئنٹاں وچ
 اینج ونڈیا جانا چاہیدا اے:
-% PNBSEQ-001 ماخذ دی درستی: ہِٹھ دِتیاں چار تھاواں اُتے فارمولے صرف مقدم دے اندر بدلدے نیں، ایس لئی Right Exchange دی تھاں Left Exchange اے؛ نتیجے والے پاسے دیاں دو Right Exchange ورتوں جوں دیاں توں نیں۔
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$\lnot !A, !A \fCenter !B$
@@ -80,7 +79,7 @@ $!B \Sequent !A$ عام طور تے اخذ ہون جوگ نہیں (not derivable
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -99,7 +98,7 @@ $!B \Sequent !A$ عام طور تے اخذ ہون جوگ نہیں (not derivable
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -120,7 +119,7 @@ $!B \Sequent !A$ عام طور تے اخذ ہون جوگ نہیں (not derivable
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -142,7 +141,7 @@ Weakening تے اک Exchange دی لوڑ اے۔
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -169,11 +168,10 @@ connectives) $\lor$ تے $\lnot$ نیں۔ ایتھے \LeftR{\lor} یا \RightR{\
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-% PNBSEQ-002 ماخذ دی درستی: ہِٹھلے دونیں متبادل سیکوئنٹاں وچ B دی نفی ماخذ توں رہ گئی سی؛ مثال دے آخرلے سیکوئنٹ تے اگلے سارے ثبوتی درخت not-B ورتدے نیں۔
 ہُن ساڈے کول \LeftR{\land} یا \LeftR{\lor} قاعدہ ویکھن دی چون اے۔ آؤ ویکھئیے
 کہ \LeftR{\land} لاؤن نال کی ہُندا اے: اسیں سیکوئنٹ $!A,
-\lnot !A \lor \lnot !B \Sequent \quad$ یا سیکوئنٹ $!B, \lnot !A
-\lor \lnot !B \Sequent \quad$، دونواں وچوں کسے نال شروع کر سکدے آں۔ کیوں جے
+\lnot !A \lor !B \Sequent \quad$ یا سیکوئنٹ $!B, \lnot !A
+\lor !B \Sequent \quad$، دونواں وچوں کسے نال شروع کر سکدے آں۔ کیوں جے
 !!{derivation}، $!A$ تے $!B$ دے لحاظ نال متناظر (symmetric) اے، سو پہلا چُن لئیے:
 \begin{prooftree}
 \AxiomC{}
@@ -334,6 +332,6 @@ connectives) $\lor$ تے $\lnot$ نیں۔ ایتھے \LeftR{\lor} یا \RightR{\
 \item $(!A \lif !B) \lif !A \Sequent !A$۔
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$۔
 \end{enumerate}
-(ایہناں لئی $\RightR{\Contraction}$ قاعدہ فائدہ مند اے۔)
+(ایہناں ساریاں لئی $\RightR{\Contraction}$~قاعدہ ضروری اے۔)
 \end{prob}
 \end{document}

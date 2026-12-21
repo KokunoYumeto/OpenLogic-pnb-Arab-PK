@@ -31,7 +31,7 @@
 پیش رفت ایہ سی کہ شرط \olref{repeatedapplication} نوں سیٹ تھیوری دے
 لفظاں وچ ایس طرح نواں بیان کیتا جاوے:
 \begin{enumerate}
-	\item[3$'$.] قدرتی عدد اوہ سب توں چھوٹا سیٹ نیں جیہڑا $0$ نوں شامل کردا تے
+	\item[3$'$.] قدرتی عدد اوہ سب توں چھوٹا سیٹ نیں جیہڑا
 	جانشین فنکشن \emph{تحت بند (closed under)} اے: یعنی سیٹ دے کسے
 	وی !!{element} اُتے $s$ لاگو کریے، تاں نتیجے وچ ایس سیٹ دا اک
 	ہور !!{element} ملدا اے۔
@@ -39,13 +39,11 @@
 ہُن ایس گل نوں قدم بہ قدم کھولنا ضروری اے۔
 
 \begin{defn}\ollabel{Closure}
-	ہر ایسے فنکشن $f$ لئی جیہڑا اپنے حامل سیٹ (carrier set) $A$ دا خود نقشہ
-	(self-map/endofunction) اے، حامل دا ذیلی سیٹ $X$، $f$-\emph{بند}
+	ہر فنکشن $f$ لئی، سیٹ $X$، $f$-\emph{بند}
 	{اُدوں تے صرف اُدوں} اے جدوں $(\forall x \in X)f(x) \in X$۔ ہُن
-	اوسے حامل دے ہر $o$ لئی تعریف کرو:
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X \subseteq A}{\text{$o \in X$ تے $X$، $f$-بند اے}}$$
+	ہر $o$ لئی تعریف کرو:
+	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ تے }X\text{، $f$-بند اے}}$$
 \end{defn}
-% PNBINF-002 ماخذ دی درستی: تعریف وچ f نوں اپنے حامل سیٹ دا خود نقشہ، X نوں حامل دا ذیلی سیٹ تے o نوں اوس حامل دا رکن مقرر کیتا اے؛ ایس دائرے بناں اگلی سطر دا A بے تعارف رہندا تے حاصل قدراں دا گواہ لازماً بند نہیں ہوندا۔
 
 ایس لئی $\closureofunder{f}{o}$ اوہناں سارے $f$-بند سیٹاں دا اشتراک
 (intersection) اے جیہناں وچ $o$، !!a{element} اے۔ بدیہی طور تے
@@ -53,7 +51,7 @@ $\closureofunder{f}{o}$، \emph{سب توں چھوٹا} $f$-بند سیٹ، یع
 چھوٹی پیدا کیتی بندش (least generated closure) اے جیہدے وچ $o$،
 !!a{element} اے۔ اگلا نتیجہ ایس بدیہی خیال نوں باقاعدہ درست ثابت کردا اے:
 \begin{lem}\ollabel{closureproperties}
-	ہر ایسے فنکشن $f$ تے ہر $o \in A$ لئی، جتھے A اوس خود نقشے دا حامل سیٹ اے:
+	ہر فنکشن $f$ تے ہر $o \in A$ لئی:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$؛ تے
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$، $f$-بند اے؛ تے

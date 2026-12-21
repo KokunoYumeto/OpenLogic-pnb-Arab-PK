@@ -40,14 +40,14 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$ \Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
@@ -83,10 +83,9 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 \end{tabular}
 \caption{وجدانی منطق لئی \Log{G3i} دے قاعدے۔
-$\RightR{\forall}$ تے $\LeftR{\exists}$ وچ !!{constant}~$a$ نتیجے والے سیکوئنٹ وچ نہیں آؤنا چاہیدا۔ $\Gamma$، !!{formula}s دا کثیر سیٹ اے، تے $\Delta$ خالی ہو سکدا اے یا اکّو !!{formula} رکھ سکدا اے۔ مسلّمیاں وچ !!{formula}~$!C$ جوہری ہونا چاہیدا اے۔ گھٹ توں گھٹ حساب \Log{G3m}، \Log{G3i} دا غیر خالی سجّے
-پاسیاں والا حصہ ورتدا اے، $\lnot !A$ نوں $!A\lif\lfalse$
-دا چھوٹا روپ سمجھدا اے تے نفی دے ابتدائی قاعدے تے کذب دے
-مسلّمے $\lfalse,\Gamma\Sequent\Delta$ ہٹا دیندا اے۔}
+$\RightR{\forall}$ تے $\LeftR{\exists}$ وچ !!{constant}~$a$ نتیجے والے سیکوئنٹ وچ نہیں آؤنا چاہیدا۔ $\Gamma$، !!{formula}s دا کثیر سیٹ اے، تے $\Delta$ خالی ہو سکدا اے یا اکّو !!{formula} رکھ سکدا اے۔ مسلّمیاں وچ !!{formula}~$!C$ جوہری ہونا چاہیدا اے۔
+\Log{G1m}، \Log{G1i} ای اے پر $\lfalse, \Gamma \Sequent
+\Delta$ مسلّمیاں توں بناں۔}
 \ollabel{tab:G3i}
 \end{table}
 

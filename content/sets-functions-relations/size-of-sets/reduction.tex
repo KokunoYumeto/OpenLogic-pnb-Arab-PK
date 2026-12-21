@@ -43,8 +43,7 @@ $f\colon A \to B$ تعریف کرنا اے۔ جے $x_1$, $x_2$, \dots{}،
 ~$A$ دی گنتی وار فہرست اے، تاں $f(x_1)$, $f(x_2)$, \dots{}،
 ~$B$ دی گنتی وار فہرست (enumeration) ہووے گی۔ ساڈی صورت وچ اسی ہر
 ہدف قدر لین والا فنکشن $f\colon \Pow{\PosInt} \to \Bin^\omega$ لبھ
-رہے آں؛ ایہ ڈومین توں ہدف ول تقلیل دی سمت (direction of reduction)
-نوں پکا کردا اے۔
+رہے آں۔
 
 \begin{prob}
 وکھاؤ کہ جے کوئی اک بہ اک (!!{injective}) فنکشن $g\colon B \to A$
@@ -55,14 +54,14 @@ $f\colon A \to B$ تعریف کرنا اے۔ جے $x_1$, $x_2$, \dots{}،
 \end{prob}
 
 \begin{proof}[{\olref[nen]{thm:nonenum-pownat}} دا تقلیلی ثبوت]
-ایہ تقلیلی ثبوت (proof by reduction) اے۔ فرض کرو کہ
+فرض کرو کہ
 $\Pow{\PosInt}$، !!{enumerable} ہوندا، تے ایس لئی اوہدی اک
 گنتی وار فہرست $Z_{1}$, $Z_{2}$, $Z_{3}$, \dots{} ہوندی۔
 
 فنکشن $f \colon \Pow{\PosInt} \to \Bin^\omega$ ایویں تعریف کرو کہ
-$f(Z)$ اوہ خاصیتی ثنائی لڑی (characteristic binary sequence) $s$ ہووے
-جیہدے لئی $s(n) = 1$ عین اوس ویلے جدوں
-$n \in Z$، تے ہور صورت وچ $s(n) = 0$ ہووے۔
+$f(Z)$ اوہ لڑی $s_{k}$ ہووے
+جیہدے لئی $s_{k}(n) = 1$ عین اوس ویلے جدوں
+$n \in Z$، تے ہور صورت وچ $s_k(n) = 0$ ہووے۔
 ایہ صاف طور تے اک فنکشن تعریف کردا اے، کیوں جے جدوں وی
 $Z \subseteq \PosInt$ ہووے، ہر $n \in \PosInt$ یا تاں $Z$ دا
 عنصر (!!a{element}) اے یا نہیں۔ مثال لئی، مثبت جفت عدداں (positive
@@ -115,10 +114,9 @@ $\Bin$ متناہی (finite) اے۔) ایہ وی یاد رکھو کہ فنکشن
 \dots{} وچ~$B$ دے سارے !!{element}s دے شامل ہون دی ضمانت نہیں
 ہو سکدی۔ مثال لئی،
 \[
-h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}111\dots
+h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}
 \]
-ایتھے اکاں دی لامتناہی ثنائی پونچھ (infinite binary tail) ہر نتیجے نوں
-ہدف سیٹ دی لامتناہی لڑی بناؤندی اے۔ ایہ اک فنکشن $h\colon \PosInt \to
+اک فنکشن $h\colon \PosInt \to
 \Bin^\omega$ تعریف کردا اے، پر $\PosInt$، !!{enumerable} اے۔
 \end{explain}
 
@@ -152,7 +150,7 @@ $P$ مثبت صحیح عدداں دے سیٹ توں سیٹ $\{0\}$ ول فنکش
 \end{prob}
 
 \begin{prob}
-$S$ مثبت صحیح عدداں (positive integers) دے سیٹ توں سیٹ $\{0,1\}$ ول
+$S$ مثبت صحیح عدداں (positive integers) دے سیٹ توں سیٹ \{0,1\} ول
 سارے ہر ہدف قدر لین والے (!!{surjective}) فنکشناں دا سیٹ ہووے،
 یعنی~$S$ سارے !!{surjective}
 ~$f\colon \PosInt \to \Bin$ اُتے مشتمل اے۔ وکھاؤ کہ~$S$،
