@@ -121,7 +121,10 @@
 \providecommand*{\coloneq}{\mathrel{\mathop:}=}
 
 % مشین دیاں تصویراں وچ شروع والی حالت دے تیر اُتے لکھیا لفظ
-\AtBeginDocument{\tikzset{initial text/.try=شروع}}
+% The word stands in a box of its own, set from right to left. Without the box, babel 26.16 (TeX Live 2026)
+% and luaotfload's HarfBuzz shaper stop on it inside a TikZ node (assert(currdir == dir) in
+% luaotfload-harf-plug.lua), and the word is left out of the diagram
+\AtBeginDocument{\tikzset{initial text/.try={\hbox{\textdir TRT شروع}}}}
 
 % Fitting, as in the SLC driver of this localization (21 Dec 2026): no line of a translated textbook may stick out
 % beyond the margin. The textbooks keep Richard's drivers, so the fitting is here, where LOCALIZATION.md puts redefinitions;
