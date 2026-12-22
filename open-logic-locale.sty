@@ -292,11 +292,11 @@
 \setlocalecaption{urdu}{contributors}{حصے دار}
 \renewcommand*{\olremixedby}{\OLPauthor{} ولوں نویں ترتیب}
 \renewcommand*{\olacknowledgements}
-  {اوپن لاجک پروجیکٹ یونیورسٹی آف کیلگری دے
-  \href{https://taylorinstitute.ucalgary.ca/}{ٹیلر انسٹی ٹیوٹ فار ٹیچنگ اینڈ
-  لرننگ} تے البرٹا اوپن ایجوکیشنل ریسورسز (ABOER) پہل قدمی دی فیاضانہ مدد دا
-  شکریہ ادا کردا اے۔ ایہ پہل قدمی البرٹا حکومت دی سرمایہ کاری نال ممکن ہوئی
-  اے۔}
+  {اوپن لاجک پروجیکٹ یونیورسٹی آف کیلگری دے ٹیلر انسٹی ٹیوٹ فار ٹیچنگ
+  اینڈ لرننگ تے البرٹا اوپن ایجوکیشنل ریسورسز (ABOER) پہل قدمی دی فیاضانہ
+  مدد دا، تے نیچرل سائنسز اینڈ انجینئرنگ ریسرچ کونسل آف کینیڈا (NSERC) دی
+  مدد دا شکریہ ادا کردا اے۔ ABOER پہل قدمی البرٹا حکومت دی سرمایہ کاری نال
+  ممکن ہوئی اے۔}
 \renewcommand*{\olillustrations}
   {سرورق دیاں تصویراں \href{http://mattleadbeater.com}{میتھیو لیڈبیٹر} نے
   بنائیاں نیں، تے
@@ -321,19 +321,34 @@
   \href{http://openlogicproject.org/}{OLP} /
   \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory. The list of works is in English, from left to right; these
-% words are for the citations in the text.
-
-\setlocalecaption{urdu}{biband}{\bibtextword{تے}{and}}
-\setlocalecaption{urdu}{bibetal}{\bibtextword{تے ہور}{et~al.}}
-\setlocalecaption{urdu}{bibnodate}{س۔ن۔}
-
-\newif\ifbiblist
-\DeclareRobustCommand*{\bibtextword}[2]{\ifbiblist#2\else#1\fi}
-\AddToHook{env/thebibliography/begin}{\biblisttrue
-  \def\bibwordlang{\ifx\protect\relax english\else\ollanguage\fi}}
+% The words of the bibliography, for biblatex (it has no file for this
+% language: British English is the base)
+\DeclareLanguageMapping{urdu}{british}
+% The list of works is in English, from left to right; these words are
+% for the citations in the text.
+\DefineBibliographyStrings{urdu}{%
+  bibliography = {کتابیات},
+  and = {تے},
+  andothers = {تے ہور},
+  nodate = {س۔ن۔},
+  page = {ص},
+  pages = {ص},
+  chapter = {\chaptername},}
 
 % The right-to-left mark before the bracket keeps both brackets of a
 % citation such as Dawson (1997) at the year.
-\AtBeginDocument{\setcitestyle{open={\char"200F (}}}
+\DeclareDelimFormat[textcite]{nameyeardelim}{\addspace\ifdefstring{\languagename}{urdu}{\char"200F }{}}
+
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
+
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother

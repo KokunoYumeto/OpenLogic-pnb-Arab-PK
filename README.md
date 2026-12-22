@@ -20,7 +20,7 @@
 
 ## تیاری
 
-ایہ ریپوزٹری OpenLogic دے ترجمیاں دی بنتر اُتے چلدی اے ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): ایس ریپوزٹری نوں OpenLogic دے اندر `locale/pnb` دے ناں نال کلون کرو۔ LuaLaTeX تے latexmk لوڑیندے نیں۔ `latexmkrc` LuaLaTeX ورتدی اے تے PDF دے ناں وچ `-pnb` جوڑدی اے۔ نستعلیق فونٹ (Noto Nastaliq Urdu) `fonts/` وچ اے، تے فونٹاں تے سجے توں کھبے لکھن دیاں ترتیباں `open-logic-rtl.tex` وچ نیں۔
+ایہ ریپوزٹری OpenLogic دے ترجمیاں دی بنتر اُتے چلدی اے ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): ایس ریپوزٹری نوں OpenLogic دے اندر `locale/pnb` دے ناں نال کلون کرو۔ LuaLaTeX تے latexmk لوڑیندے نیں۔ `latexmkrc` LuaLaTeX ورتدی اے تے PDF دے ناں وچ `-pnb` جوڑدی اے۔ نستعلیق فونٹ (Noto Nastaliq Urdu) `fonts/` وچ اے، تے فونٹاں تے سجے توں کھبے لکھن دیاں ترتیباں `open-logic-fonts.sty` وچ نیں۔
 
 ```sh
 git clone https://github.com/OpenLogicProject/OpenLogic
