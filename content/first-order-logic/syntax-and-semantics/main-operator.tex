@@ -12,8 +12,7 @@
 
 \begin{explain}
 !!a{formula}~$!A$ بناؤن وچ سب توں آخر ورتے عملگر
-دی گل کرنا اکثر فائدہ مند ہوندا اے۔ ایس عملگر نوں
-~$!A$ دا \emph{مرکزی عامل} آکھدے آں۔ وجدانی طور
+دی گل کرنا اکثر فائدہ مند ہوندا اے۔ ایس عملگر نوں~$!A$ دا \emph{مرکزی عامل} آکھدے آں۔ وجدانی طور
 تے ایہ $!A$ دا ”سب توں باہرا“ عملگر اے۔ مثال
 لئی، $\lnot !A$ دا مرکزی عامل $\lnot$ اے،
 تے $(!A \lor !B)$ دا مرکزی عامل $\lor$ اے، وغیرہ۔
@@ -27,26 +26,19 @@
 \begin{enumerate}
 \item \indcase*{!A}{!A}{$\indfrm$ دا کوئی !!{main operator} نہیں۔}
 
-\tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$ دا !!{main operator}
-  ~$\lnot$ اے۔}}{}
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$ دا !!{main operator}~$\lnot$ اے۔}}{}
 
-\tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\indfrm$ دا !!{main operator}
-  ~$\land$ اے۔}}{}
+\tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\indfrm$ دا !!{main operator}~$\land$ اے۔}}{}
 
-\tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\indfrm$ دا !!{main operator}
-  ~$\lor$ اے۔}}{}
+\tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\indfrm$ دا !!{main operator}~$\lor$ اے۔}}{}
 
-\tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\indfrm$ دا !!{main operator}
-  ~$\lif$ اے۔}}{}
+\tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\indfrm$ دا !!{main operator}~$\lif$ اے۔}}{}
 
-\tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\indfrm$ دا !!{main operator}
-  ~$\liff$ اے۔}}{}
+\tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\indfrm$ دا !!{main operator}~$\liff$ اے۔}}{}
 
-\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{$\indfrm$ دا !!{main operator}
-  ~$\lforall$ اے۔}}{}
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{$\indfrm$ دا !!{main operator}~$\lforall$ اے۔}}{}
 
-\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{$\indfrm$ دا !!{main operator}
-  ~$\lexists$ اے۔}}{}
+\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{$\indfrm$ دا !!{main operator}~$\lexists$ اے۔}}{}
 \end{enumerate}
 \end{defn}
 
@@ -59,18 +51,17 @@ $!C$، $(!E \lif !D)$ اے، ایس لئی $\lif$ دی
 
 \begin{explain}
 ایہ اک فنکشن دی \emph{بازگشتی} تعریف اے، جیہڑا سارے
-غیر ایٹمی !!{formula}s نوں اوہناں دے !!{main operator}
+غیر جوہری !!{formula}s نوں اوہناں دے !!{main operator}
 دی آمد نال جوڑدا اے۔ جس طرح !!{formula}s
 استقرائی طور تے تعریف کیتے گئے نیں، ہر
 !!{formula}~$!A$، \olref{def:main-op} دیاں
 صورتاں وچوں اک پوری کردا اے۔ ایہ ضمانت دیندا
-اے کہ ہر غیر ایٹمی !!{formula}~$!A$ لئی
+اے کہ ہر غیر جوہری !!{formula}~$!A$ لئی
 !!a{main
   operator} موجود اے۔ کیوں جے ہر !!{formula}
 ایہناں شرطاں وچوں صرف اک پوری کردا اے، تے
 ہر صورت وچ اوہ چھوٹے !!{formula}s وی اکّو طرح
-متعین نیں جیہناں توں $!A$ بنیا اے، اس لئی
-~$!A$ دے !!{main
+متعین نیں جیہناں توں $!A$ بنیا اے، اس لئی~$!A$ دے !!{main
   operator} دی آمد اکّو اے، تے ایس طرح
 اسیں اک فنکشن تعریف کر دتا اے۔
 \end{explain}
@@ -89,7 +80,7 @@ $!C$، $(!E \lif !D)$ اے، ایس لئی $\lif$ دی
 \begin{tabular}{c | c | c}
 !!^{main operator} & !!{formula} دی قسم & مثال\\
 \hline
-کوئی نہیں & ایٹمی (!!{formula}) &
+کوئی نہیں & جوہری (!!{formula}) &
 \iftag{prvFalse}{$\lfalse$,}{}
 \iftag{prvTrue}{$\ltrue$,}{}
 $\Atom{R}{t_1, \dots, t_n}$,

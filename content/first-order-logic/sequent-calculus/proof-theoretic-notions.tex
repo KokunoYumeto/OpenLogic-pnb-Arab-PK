@@ -38,7 +38,7 @@ $\Proves/ !A$ لکھدے آں۔
 \begin{defn}[!!^{derivability}]
 !!^a{sentence}~$!A$، !!{sentence}s دے سیٹ~$\Gamma$ توں
 \emph{!!{derivable}} اے، $\Gamma \Proves !A$، اُدوں تے صرف اُدوں جدوں
-کوئی محدود ذیلی سیٹ~$\Gamma_0 \subseteq \Gamma$ تے کوئی سلسلہ
+کوئی متناہی ذیلی سیٹ~$\Gamma_0 \subseteq \Gamma$ تے کوئی سلسلہ
 $\Gamma_0'$ ایہو جہا ہووے جیہڑا~$\Gamma_0$ وچلے !!{sentence}s دا ہووے،
 تے $\Log{LK}$، $\Gamma_0' \Sequent !A$ نوں !!{derive}s کرے۔ جے $!A$، $\Gamma$ توں
 !!{derivable} نہیں تاں اسیں $\Gamma \Proves/ !A$ لکھدے آں۔
@@ -47,8 +47,7 @@ $\Gamma_0'$ ایہو جہا ہووے جیہڑا~$\Gamma_0$ وچلے !!{sentence}
 سکیڑن، کمزور کرن تے تبادلے دے قاعدیاں کرکے~$\Gamma_0'$ وچ
 !!{sentence}s دی ترتیب تے گنتی نال فرق نہیں پیندا: جے سیکوئنٹ
 $\Gamma_0' \Sequent !A$ !!{derivable} اے، تاں $\Gamma_0'' \Sequent !A$
-وی اے، ہر اوہ~$\Gamma_0''$ لئی جیہدے وچ اوہی !!{sentence}s نیں جیہڑے
-~$\Gamma_0'$ وچ نیں۔ مثال لئی، جے
+وی اے، ہر اوہ~$\Gamma_0''$ لئی جیہدے وچ اوہی !!{sentence}s نیں جیہڑے~$\Gamma_0'$ وچ نیں۔ مثال لئی، جے
 $\Gamma_0 = \{!B, !C\}$ اے، تاں $\Gamma_0' = \tuple{!B, !B, !C}$ تے
 $\Gamma_0'' = \tuple{!C, !C, !B}$ دونیں ایہو جہے سلسلے نیں جنہاں وچ
 صرف~$\Gamma_0$ دے !!{sentence}s نیں۔ جے ایہناں وچوں اک والا سیکوئنٹ
@@ -63,16 +62,16 @@ $\Gamma_0'' = \tuple{!C, !C, !B}$ دونیں ایہو جہے سلسلے نیں �
   \RightLabel{\LeftR{\Weakening}}
   \UnaryInf$!C, !C, !B \fCenter !A$
 \end{prooftree}
-ہُن توں اسیں آکھاں گے کہ جے~$\Gamma_0$، !!{sentence}s دا محدود سیٹ اے،
+ہُن توں اسیں آکھاں گے کہ جے~$\Gamma_0$، !!{sentence}s دا متناہی سیٹ اے،
 تاں $\Gamma_0 \Sequent !A$ ہر اوہ سیکوئنٹ اے جیہدے مقدم وچ~$\Gamma_0$
 دے !!{sentence}s دا سلسلہ ہووے؛ تے جے لوڑ پئے تاں سکیڑن، تبادلے تے کمزور
 کرن دے قدم بنا دَسے شامل سمجھاں گے۔
 
 \begin{defn}[بے تضادی (Consistency)]
 جملیاں دا سیٹ~$\Gamma$ \emph{متضاد (inconsistent)} اے اُدوں تے صرف
-اُدوں جدوں کوئی محدود ذیلی سیٹ~$\Gamma_0 \subseteq \Gamma$ ایہو جہا ہووے
+اُدوں جدوں کوئی متناہی ذیلی سیٹ~$\Gamma_0 \subseteq \Gamma$ ایہو جہا ہووے
 کہ $\Log{LK}$، $\Gamma_0 \Sequent \quad$ نوں !!{derive}s کرے۔ جے~$\Gamma$
-متضاد نہیں، یعنی جے ہر محدود~$\Gamma_0 \subseteq \Gamma$ لئی $\Log{LK}$،
+متضاد نہیں، یعنی جے ہر متناہی~$\Gamma_0 \subseteq \Gamma$ لئی $\Log{LK}$،
 $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں اوہنوں
 \emph{بے تضاد (consistent)} آکھدے آں۔
 \end{defn}
@@ -94,10 +93,10 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 \end{prop}
 
 \begin{proof}
-منّ لو $\Gamma \Proves !A$، یعنی کوئی محدود~$\Gamma_0
+منّ لو $\Gamma \Proves !A$، یعنی کوئی متناہی~$\Gamma_0
 \subseteq \Gamma$ ایہو جہا اے کہ $\Gamma_0 \Sequent !A$
 !!{derivable} اے۔ چونکہ $\Gamma \subseteq \Delta$ اے، ایس لئی~$\Gamma_0$
-،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ سو $\Gamma_0 \Sequent !A$ دا
+،~$\Delta$ دا وی متناہی ذیلی سیٹ اے۔ سو $\Gamma_0 \Sequent !A$ دا
 !!{derivation} ایہ وی وکھاؤندا اے کہ $\Delta \Proves !A$۔
 \end{proof}
 
@@ -108,9 +107,9 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 \end{prop}
 
 \begin{proof}
-جے $\Gamma \Proves !A$ اے، تاں کوئی محدود~$\Gamma_0 \subseteq \Gamma$
+جے $\Gamma \Proves !A$ اے، تاں کوئی متناہی~$\Gamma_0 \subseteq \Gamma$
 تے کوئی !!a{derivation}~$\pi_0$، $\Gamma_0 \Sequent !A$ دا اے۔ جے
-$\{!A\} \cup \Delta \Proves !B$ اے، تاں کسے محدود ذیلی سیٹ~$\Delta_0
+$\{!A\} \cup \Delta \Proves !B$ اے، تاں کسے متناہی ذیلی سیٹ~$\Delta_0
 \subseteq \Delta$ لئی کوئی !!a{derivation}~$\pi_1$، $!A, \Delta_0
 \Sequent !B$ دا اے۔ ہِٹھلا !!{derivation} ویکھو:
 \begin{prooftree}
@@ -149,22 +148,22 @@ $\Gamma$ اُدوں تے صرف اُدوں متضاد اے جدوں $\Gamma \Pro
 \begin{prop}[محدود گواہی (Compactness)]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
-  \item جے $\Gamma \Proves !A$ اے، تاں کوئی محدود ذیلی سیٹ $\Gamma_0
+  \item جے $\Gamma \Proves !A$ اے، تاں کوئی متناہی ذیلی سیٹ $\Gamma_0
     \subseteq \Gamma$ ایہو جہا اے کہ $\Gamma_0 \Proves !A$۔
-  \item جے~$\Gamma$ دا ہر محدود ذیلی سیٹ بے تضاد اے، تاں~$\Gamma$ بے تضاد اے۔
+  \item جے~$\Gamma$ دا ہر متناہی ذیلی سیٹ بے تضاد اے، تاں~$\Gamma$ بے تضاد اے۔
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-    \item جے $\Gamma \Proves !A$ اے، تاں کوئی محدود ذیلی سیٹ
+    \item جے $\Gamma \Proves !A$ اے، تاں کوئی متناہی ذیلی سیٹ
       $\Gamma_0 \subseteq \Gamma$ ایہو جہا اے کہ سیکوئنٹ $\Gamma_0
       \Sequent !A$ دا کوئی !!a{derivation} اے۔ ایس لئی $\Gamma_0
       \Proves !A$۔
-    \item جے~$\Gamma$ متضاد اے، تاں کوئی محدود ذیلی سیٹ~$\Gamma_0
+    \item جے~$\Gamma$ متضاد اے، تاں کوئی متناہی ذیلی سیٹ~$\Gamma_0
       \subseteq \Gamma$ ایہو جہا اے کہ $\Log{LK}$، $\Gamma_0 \Sequent
       \quad$ نوں !!{derive}s کردا اے۔ پر فیر~$\Gamma_0$،~$\Gamma$ دا اک
-      متضاد محدود ذیلی سیٹ اے۔
+      متضاد متناہی ذیلی سیٹ اے۔
   \end{enumerate}
 \end{proof}
 

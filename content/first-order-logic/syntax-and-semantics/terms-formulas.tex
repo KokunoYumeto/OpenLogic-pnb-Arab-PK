@@ -44,15 +44,15 @@ $\Atom{f}{t_1, \ldots, t_n}$ نوں اکیلا $f$
 \emph{!!{formula}s} دا سیٹ~$\Frm[L]$، زبان~$\Lang L$ لئی،
 اینج استقرائی طور تے تعریف کیتا جاندا اے:
 \begin{enumerate}
-\tagitem{prvFalse}{$\lfalse$ اک ایٹمی !!{formula} اے۔}{}
+\tagitem{prvFalse}{$\lfalse$ اک جوہری !!{formula} اے۔}{}
 
-\tagitem{prvTrue}{$\ltrue$ اک ایٹمی !!{formula} اے۔}{}
+\tagitem{prvTrue}{$\ltrue$ اک جوہری !!{formula} اے۔}{}
 
 \item جے $R$ اک $n$-مقامی !!{predicate} اے جو~$\Lang L$ دا اے، تے $t_1$, \dots, $t_n$، $\Lang L$ دے ٹرم نیں، تاں $\Atom{R}{t_1,\ldots, t_n}$ اک
-  ایٹمی !!{formula} اے۔
+  جوہری !!{formula} اے۔
 
 \item جے $t_1$ تے $t_2$، $\Lang L$ دے ٹرم نیں، تاں $\Atom{\eq}{t_1, t_2}$
-  اک ایٹمی !!{formula} اے۔
+  اک جوہری !!{formula} اے۔
 
 \tagitem{prvNot}{جے $!A$، !!a{formula} اے، تاں $\lnot !A$ وی
   !!a{formula} اے۔}{}
@@ -83,18 +83,18 @@ $\Atom{f}{t_1, \ldots, t_n}$ نوں اکیلا $f$
 ٹرماں دے سیٹ تے !!{formula}s دے سیٹ دیاں تعریفاں
 \emph{استقرائی تعریفاں} نیں۔ بنیادی طور تے اسیں
 !!{formula}s دا سیٹ لامتناہی مرحلیاں وچ بناؤندے آں۔
-پہلے مرحلے وچ اسیں سارے ایٹمی فارمولیاں نوں فارمولے
+پہلے مرحلے وچ اسیں سارے جوہری فارمولیاں نوں فارمولے
 قرار دیندے آں؛ ایہ تعریف دیاں پہلیاں کجھ صورتاں، یعنی
 \iftag{prvTrue}{$\ltrue$, }{}%
 \iftag{prvFalse}{$\lfalse$, }{}%
 $\Atom{R}{t_1,\dots,t_n}$ تے $\Atom{\eq}{t_1,t_2}$
-والیاں صورتاں دے مطابق اے۔ ایس لئی ”ایٹمی
+والیاں صورتاں دے مطابق اے۔ ایس لئی ”جوہری
 !!{formula}“ دا مطلب ایس روپ دا کوئی وی !!{formula} اے۔
 
 تعریف دیاں ہور صورتاں پہلے بنائے !!{formula}s توں
 نویں !!{formula}s بناؤن دے قاعدے دیندیاں نیں۔
-دوجے مرحلے وچ اسیں اوہناں نال ایٹمی !!{formula}s توں
-!!{formula}s بنا سکدے آں۔ تیجے مرحلے وچ اسیں ایٹمی
+دوجے مرحلے وچ اسیں اوہناں نال جوہری !!{formula}s توں
+!!{formula}s بنا سکدے آں۔ تیجے مرحلے وچ اسیں جوہری
 فارمولیاں تے دوجے مرحلے وچ ملے فارمولیاں توں نویں
 فارمولے بناؤندے آں، تے ایویں اگے۔ !!{formula} صرف
 اوہ شے اے جیہڑی آخرکار کسے ایہو جہے مرحلے اُتے
@@ -130,11 +130,11 @@ $\lnot \Atom{\eq}{t_1,t_2}$ نوں $\eq/[t_1][t_2]$
 
 \tagitem{defTrue}{$\ltrue$،
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$، کسے
-    مقرر ایٹمی !!{formula}~$!A$ لئی} دا مخفف اے۔}{}
+    مقرر جوہری !!{formula}~$!A$ لئی} دا مخفف اے۔}{}
 
 \tagitem{defFalse}{$\lfalse$،
   \iftag{prvTrue}{$\lnot\ltrue$}{$(!A \land \lnot !A)$، کسے
-    مقرر ایٹمی !!{formula}~$!A$ لئی} دا مخفف اے۔}{}
+    مقرر جوہری !!{formula}~$!A$ لئی} دا مخفف اے۔}{}
 
 \tagitem{defNot}{$\lnot !A$، $!A \lif \lfalse$ دا مخفف اے۔}{}
 
@@ -216,7 +216,7 @@ $\Obj f^2_0(t_1, t_2)$، $\Atom{\Obj A^2_0}{t_1, t_2}$
 \begin{lem}[\emph{!!{formula}s اُتے استقرا دا اصول}]
     \ollabel{thm:frmind}
     فرض کرو $\Lang L$ پہلے درجے دی زبان اے۔
-    جے کوئی خاصیت~$P$ سارے ایٹمی !!{formula}s لئی
+    جے کوئی خاصیت~$P$ سارے جوہری !!{formula}s لئی
     درست ہووے، تے اینج وی ہووے کہ
     %
     \begin{enumerate}

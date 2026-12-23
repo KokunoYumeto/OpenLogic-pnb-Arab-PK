@@ -1,0 +1,778 @@
+file	paragraphs	fixed	his	note	utc
+content/applied-modal-logic/applied-modal-logic.tex	5	0	0	matches his text	2026-12-22T21:08Z
+content/applied-modal-logic/epistemic-logic/bisimulations.tex	13	2	0	hedges restored x2	2026-12-22T21:08Z
+content/applied-modal-logic/epistemic-logic/epistemic-logic.tex	4	0	0	matches his text (metatheory = مابعد نظریہ here, ماورائے elsewhere; noted)	2026-12-22T21:08Z
+content/applied-modal-logic/epistemic-logic/introduction.tex	4	4	0	small words x3; correspondence-theory sentence	2026-12-22T21:08Z
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	17	2	0	intended; finiteness condition (ours) removed	2026-12-22T21:09Z
+content/applied-modal-logic/epistemic-logic/properties-accessibility.tex	9	7	0	hedges x4; counterexample sentence restored; counterexample = ردّی مثال (later)	2026-12-22T21:10Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	17	0	0	matches his text	2026-12-22T21:10Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex	16	2	0	small words x2	2026-12-22T21:10Z
+content/applied-modal-logic/epistemic-logic/relational-models.tex	6	2	0	However; "becomes"	2026-12-22T21:10Z
+content/applied-modal-logic/epistemic-logic/truth-at-w.tex	11	2	0	In fact; his "relation" put back	2026-12-22T21:10Z
+content/applied-modal-logic/temporal-logic/extra-temporal-operators.tex	7	1	0	intended	2026-12-22T21:10Z
+content/applied-modal-logic/temporal-logic/introduction.tex	6	4	0	small words x4	2026-12-22T21:11Z
+content/applied-modal-logic/temporal-logic/possible-histories.tex	7	3	0	small words x3	2026-12-22T21:11Z
+content/applied-modal-logic/temporal-logic/properties-accessibility.tex	6	2	0	linear order term x2; \rule struts in the table left (layout)	2026-12-22T21:11Z
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	20	1	1	hedge; his slip denumerables	2026-12-22T21:11Z
+content/applied-modal-logic/temporal-logic/temporal-logic.tex	4	0	0	matches his text	2026-12-22T21:11Z
+content/computability/computability-theory/application-fixed-point.tex	6	5	0	essentially, But; three corrections of ours (partial f, undefined index cases) taken out, his proof put back	2026-12-22T21:12Z
+content/computability/computability-theory/ce-closed-cup-cap.tex	11	2	0	empty-set passage (ours) removed; trivially	2026-12-22T21:12Z
+content/computability/computability-theory/ce-sets.tex	5	1	0	quotation marks restored	2026-12-22T21:12Z
+content/computability/computability-theory/coding-computations.tex	4	3	0	head-position addition (ours) removed; +2 end sweep (tape x2)	2026-12-22T21:12Z
+content/computability/computability-theory/complement-ce.tex	8	3	2	computably; quotes; his slips d/e x2; +1 end sweep (iff جے تے صرف جے)	2026-12-22T21:12Z
+content/computability/computability-theory/complete-ce-sets.tex	9	6	0	quotes/possible; membership; three corrections of ours (K/K_0 direction x2, Post) taken out; +1 end sweep (iff جے تے صرف جے)	2026-12-22T21:13Z
+content/computability/computability-theory/computability-theory.tex	26	1	0	editorial note put back (ours)	2026-12-22T21:13Z
+content/computability/computability-theory/computable-sets.tex	5	0	0	matches his text	2026-12-22T21:13Z
+content/computability/computability-theory/def-functions-self-reference.tex	4	1	0	Again	2026-12-22T21:13Z
+content/computability/computability-theory/equiv-ce-defs.tex	15	1	0	short-title term	2026-12-22T21:13Z
+content/computability/computability-theory/fixed-point-thm.tex	17	14	0	implicit; diag gloss; lambda term x6; argument = دلیل x6 (later)	2026-12-22T21:14Z
+content/computability/computability-theory/halting-problem.tex	6	0	0	matches his text	2026-12-22T21:14Z
+content/computability/computability-theory/introduction.tex	6	3	0	matches his text; argument = دلیل x3 (later)	2026-12-22T21:14Z
+content/computability/computability-theory/k-1.tex	9	6	0	quotes; clearly; argument = دلیل x1 (later); +2 end sweep (iff جے تے صرف جے)	2026-12-22T21:14Z
+content/computability/computability-theory/no-universal-function.tex	6	1	1	title (ours); his slip total/universal	2026-12-22T21:14Z
+content/computability/computability-theory/non-comp-set.tex	9	0	0	matches his text	2026-12-22T21:14Z
+content/computability/computability-theory/normal-form.tex	11	2	0	iff form; added phrase removed	2026-12-22T21:14Z
+content/computability/computability-theory/prop-reduce.tex	12	7	0	quotation marks x4; many-one (ours); +2 end sweep (iff جے تے صرف جے)	2026-12-22T21:15Z
+content/computability/computability-theory/reducibility.tex	7	4	0	quotation marks x3; "a notion called"; +1 end sweep (iff جے تے صرف جے)	2026-12-22T21:15Z
+content/computability/computability-theory/rice-theorem.tex	14	4	0	certainly; "nontrivial" rendered by paraphrase, left; argument = دلیل x3 (later)	2026-12-22T21:15Z
+content/computability/computability-theory/russells-paradox.tex	8	3	0	small additions x2; hedge	2026-12-22T21:15Z
+content/computability/computability-theory/s-m-n.tex	4	2	2	his slips x/e x2; argument = دلیل x2 (later)	2026-12-22T21:15Z
+content/computability/computability-theory/total.tex	6	1	0	hedge	2026-12-22T21:15Z
+content/computability/computability-theory/universal-part-function.tex	4	6	1	note that; his slip recursive/partial recursive; argument = دلیل x5 (later)	2026-12-22T21:15Z
+content/computability/computability.tex	5	1	0	chapter names removed	2026-12-22T21:16Z
+content/computability/recursive-functions/bounded-minimization.tex	6	0	2	his slips x2	2026-12-22T21:16Z
+content/computability/recursive-functions/composition.tex	7	11	2	his slips x2; +11 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:17Z
+content/computability/recursive-functions/examples.tex	21	1	0	matches his text; +1 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:17Z
+content/computability/recursive-functions/general-recursive-functions.tex	4	0	0	matches his text	2026-12-22T21:17Z
+content/computability/recursive-functions/halting-problem.tex	5	0	0	matches his text	2026-12-22T21:17Z
+content/computability/recursive-functions/introduction.tex	4	3	0	gloss removed; English names put into the edition's terms	2026-12-22T21:17Z
+content/computability/recursive-functions/non-pr-functions.tex	8	12	1	formulas \#(0), \#(S) put back (ours); repetitions claim put back (ours); his slip code/notation; +4 end sweep (n-place -جگہ to -مقامی, unary); +5 end sweep (intuitive)	2026-12-22T21:17Z
+content/computability/recursive-functions/normal-form.tex	4	1	0	matches his text; +1 end sweep (intuitive)	2026-12-22T21:17Z
+content/computability/recursive-functions/notation-pr-functions.tex	5	8	0	enumerating term; +7 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:18Z
+content/computability/recursive-functions/other-recursions.tex	4	1	0	exotic	2026-12-22T21:18Z
+content/computability/recursive-functions/partial-functions.tex	12	1	0	matches his text; +1 end sweep (intuitive)	2026-12-22T21:18Z
+content/computability/recursive-functions/pr-functions-computable.tex	4	0	0	matches his text	2026-12-22T21:18Z
+content/computability/recursive-functions/pr-functions.tex	15	13	0	quotation marks; +12 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:18Z
+content/computability/recursive-functions/pr-relations.tex	12	1	1	his slip less-than/leq; \mbox to \text in the cases (layout) left; +1 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:18Z
+content/computability/recursive-functions/primes.tex	7	0	1	his slip x/y	2026-12-22T21:18Z
+content/computability/recursive-functions/primitive-recursion.tex	7	3	1	his slip h(x)/h(x+1); +3 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:18Z
+content/computability/recursive-functions/recursive-functions.tex	21	0	0	matches his text	2026-12-22T21:18Z
+content/computability/recursive-functions/sequences.tex	21	1	0	so-called	2026-12-22T21:18Z
+content/computability/recursive-functions/trees.tex	6	3	0	cumulative "up to level" reading (ours) taken out x3	2026-12-22T21:19Z
+content/content.tex	23	1	0	much	2026-12-22T21:19Z
+content/counterfactuals/counterfactuals.tex	4	0	0	matches his text	2026-12-22T21:19Z
+content/counterfactuals/introduction/counterfactuals.tex	7	1	0	matches his text; +1 paradoxes of the material conditional (earlier NOLEDGER sweep row)	2026-12-22T21:19Z
+content/counterfactuals/introduction/introduction.tex	6	0	0	matches his text	2026-12-22T21:19Z
+content/counterfactuals/introduction/material-conditional.tex	6	0	0	matches his text	2026-12-22T21:19Z
+content/counterfactuals/introduction/paradoxes-material.tex	7	3	0	paradox term; of course; try to	2026-12-22T21:20Z
+content/counterfactuals/introduction/strict-conditional.tex	9	3	0	paradox term x2; surely	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex	7	0	2	his slips light/strike x2	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/contraposition.tex	5	0	0	matches his text	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/introduction.tex	5	0	0	matches his text	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/minimal-change-semantics.tex	8	0	0	matches his text	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/sphere-models.tex	11	0	0	matches his text	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/transitivity.tex	9	2	0	of course; metaphysical	2026-12-22T21:20Z
+content/counterfactuals/minimal-change-semantics/true-false.tex	5	0	0	matches his text	2026-12-22T21:20Z
+content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex	16	0	0	matches his text	2026-12-22T21:20Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-propositional.tex	5	0	0	matches his text	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-quantifiers.tex	5	0	0	matches his text	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex	8	1	0	eigenvariable term	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem.tex	16	1	0	matches his text; contrapositive (later)	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/identity.tex	10	0	0	matches his text	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex	19	1	0	matches his text; contrapositive (later)	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/provability-consistency.tex	15	0	0	matches his text	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/provability-propositional.tex	10	1	0	respectively sentence put back neutral	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex	8	0	0	matches his text	2026-12-22T21:21Z
+content/first-order-logic/axiomatic-deduction/provability.tex	54	8	3	terms: monotonicity x2, deduction theorem x4, constants x2; his slips x3	2026-12-22T21:22Z
+content/first-order-logic/axiomatic-deduction/proving-things-quant.tex	4	0	0	matches his text	2026-12-22T21:22Z
+content/first-order-logic/axiomatic-deduction/proving-things.tex	9	3	0	our only rule; of course x2	2026-12-22T21:22Z
+content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	9	1	0	trivially	2026-12-22T21:23Z
+content/first-order-logic/axiomatic-deduction/soundness.tex	15	2	0	trivially; contrapositive	2026-12-22T21:23Z
+content/first-order-logic/beyond/beyond.tex	10	0	0	matches his text	2026-12-22T21:23Z
+content/first-order-logic/beyond/higher-order-logic.tex	8	20	0	term = ٹرم throughout (18 places); intuitively x2; +1 end sweep (unary/binary/n-place)	2026-12-22T21:24Z
+content/first-order-logic/beyond/introduction.tex	5	2	0	higher-type; +1 NOLEDGER (semantics term معنیات)	2026-12-22T21:24Z
+content/first-order-logic/beyond/intuitionistic-logic.tex	24	12	0	soundness x2; obvious; monotone; counterexample; +1 end sweep (intuitive); +4 end sweep (iff جے تے صرف جے); +2 end sweep (valid)	2026-12-22T21:25Z
+content/first-order-logic/beyond/many-sorted-logic.tex	6	6	0	ours: added conditions on sorts removed; +5 end sweep (unary/binary/n-place)	2026-12-22T21:25Z
+content/first-order-logic/beyond/modal-logics.tex	7	8	0	ours x3 removed; trivially; sound; +1 end sweep (unary/binary/n-place); +2 end sweep (intuitive)	2026-12-22T21:25Z
+content/first-order-logic/beyond/other-logics.tex	5	1	0	defeasible	2026-12-22T21:25Z
+content/first-order-logic/beyond/second-order-logic.tex	14	15	0	term x3; sound x2; +9 end sweep (unary/binary/n-place); +1 end sweep (valid)	2026-12-22T21:26Z
+content/first-order-logic/completeness/compactness-direct.tex	21	1	0	ours: identity addition removed	2026-12-22T21:26Z
+content/first-order-logic/completeness/compactness.tex	14	2	0	soundness; of course	2026-12-22T21:26Z
+content/first-order-logic/completeness/complete-consistent-sets.tex	22	1	0	ours: saturated removed	2026-12-22T21:26Z
+content/first-order-logic/completeness/completeness-thm.tex	12	3	0	in-this-case; complete x2	2026-12-22T21:26Z
+content/first-order-logic/completeness/completeness.tex	13	0	0	matches his text	2026-12-22T21:26Z
+content/first-order-logic/completeness/construction-of-model.tex	26	1	1	his slip A/B; +1 end sweep (n-place -جگہ to -مقامی, unary)	2026-12-22T21:26Z
+content/first-order-logic/completeness/downward-ls.tex	7	1	0	denumerable	2026-12-22T21:27Z
+content/first-order-logic/completeness/henkin-expansions.tex	19	3	0	counterexample; enumeration; +1 end sweep (derivation gender)	2026-12-22T21:27Z
+content/first-order-logic/completeness/identity.tex	17	2	0	however; +1 end sweep (one-place)	2026-12-22T21:27Z
+content/first-order-logic/completeness/introduction.tex	6	2	0	or rather; +1 NOLEDGER (derivation agreement)	2026-12-22T21:27Z
+content/first-order-logic/completeness/lindenbaums-lemma.tex	9	2	0	enumeration; trivial	2026-12-22T21:27Z
+content/first-order-logic/completeness/maximally-consistent-sets.tex	24	2	0	completeness, negation, word order; contrapositive	2026-12-22T21:27Z
+content/first-order-logic/completeness/outline.tex	12	2	0	saturated gloss; suitable	2026-12-22T21:28Z
+content/first-order-logic/first-order-logic.tex	15	0	0	matches his text	2026-12-22T21:28Z
+content/first-order-logic/introduction/first-order-logic.tex	6	8	0	contingent; valid; +5 NOLEDGER (semantics term معنیات); +1 sweep: truth trees	2026-12-22T21:28Z
+content/first-order-logic/introduction/formulas.tex	11	2	0	then again; word order	2026-12-22T21:28Z
+content/first-order-logic/introduction/introduction.tex	11	0	0	matches his text	2026-12-22T21:28Z
+content/first-order-logic/introduction/models-theories.tex	5	7	0	ours x3: characterize sentence, non-empty, language restriction; +1 NOLEDGER (semantics term معنیات); +1 spelling; +2 end sweep (unary/binary/n-place)	2026-12-22T21:29Z
+content/first-order-logic/introduction/satisfaction.tex	7	2	2	in turn; his slips constants/predicates, 1-2-3; +1 NOLEDGER (semantics term معنیات)	2026-12-22T21:29Z
+content/first-order-logic/introduction/semantic-notions.tex	5	4	0	of course; many of them; +2 NOLEDGER (semantics term معنیات)	2026-12-22T21:29Z
+content/first-order-logic/introduction/sentences.tex	6	0	0	matches his text	2026-12-22T21:29Z
+content/first-order-logic/introduction/soundness-completeness.tex	7	2	0	matches his text; +1 NOLEDGER (semantics term معنیات); +1 spelling	2026-12-22T21:29Z
+content/first-order-logic/introduction/substitution.tex	4	3	0	ours x2 removed; +1 NOLEDGER (semantics term معنیات)	2026-12-22T21:29Z
+content/first-order-logic/introduction/syntax.tex	4	0	0	matches his text	2026-12-22T21:29Z
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	5	2	0	ours x2 removed	2026-12-22T21:29Z
+content/first-order-logic/models-theories/expressing-relations.tex	10	6	0	ours: greater than one removed; +4 end sweep (iff جے تے صرف جے); +1 end sweep (two-place)	2026-12-22T21:30Z
+content/first-order-logic/models-theories/introduction.tex	7	0	0	matches his text	2026-12-22T21:30Z
+content/first-order-logic/models-theories/models-theories.tex	8	0	0	matches his text	2026-12-22T21:30Z
+content/first-order-logic/models-theories/set-theory.tex	11	2	0	non-trivial; +1 end sweep (iff جے تے صرف جے)	2026-12-22T21:30Z
+content/first-order-logic/models-theories/size-of-structures.tex	8	7	0	ours x2 removed; +5 end sweep (iff جے تے صرف جے)	2026-12-22T21:30Z
+content/first-order-logic/models-theories/theories.tex	11	4	0	metaphysicians; +3 end sweep (unary/binary/n-place)	2026-12-22T21:30Z
+content/first-order-logic/natural-deduction/derivations.tex	8	0	0	matches his text	2026-12-22T21:31Z
+content/first-order-logic/natural-deduction/identity.tex	9	3	0	gender agreement with the derivation token x3	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/natural-deduction.tex	16	0	0	matches his text	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/proof-theoretic-notions.tex	21	9	0	gender agreement with the derivation token x8; contrapositive term	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/propositional-rules.tex	14	1	0	positive	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/provability-consistency.tex	13	10	0	gender agreement with the derivation token x10	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/provability-propositional.tex	10	2	0	gender agreement with the derivation token x2	2026-12-22T21:32Z
+content/first-order-logic/natural-deduction/provability-quantifiers.tex	9	6	0	constant term; ours: closed-term line removed; derivation agreement x4	2026-12-22T21:33Z
+content/first-order-logic/natural-deduction/proving-things-quant.tex	12	3	0	try and; constant term; continue using a	2026-12-22T21:33Z
+content/first-order-logic/natural-deduction/proving-things.tex	15	3	0	ours x2 (end-sequent, on the left) put back; trivial	2026-12-22T21:33Z
+content/first-order-logic/natural-deduction/quantifier-rules.tex	12	4	0	constant term; derivation agreement; ours x2 put back (eigenvariable condition sentence; no restrictions on t)	2026-12-22T21:34Z
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	6	0	1	his slip sequents	2026-12-22T21:34Z
+content/first-order-logic/natural-deduction/soundness-identity.tex	5	0	0	matches his text	2026-12-22T21:34Z
+content/first-order-logic/natural-deduction/soundness.tex	28	8	0	a kind of; ours x2 (reference, list of rules); contrapositive term; derivation agreement x4	2026-12-22T21:34Z
+content/first-order-logic/proof-systems/axiomatic-deduction.tex	7	5	0	complete term x2; ours: Gamma sentence; gloss removed; +1 complete calculus مکمل (sweep)	2026-12-22T21:34Z
+content/first-order-logic/proof-systems/introduction.tex	8	1	0	derivation agreement	2026-12-22T21:36Z
+content/first-order-logic/proof-systems/natural-deduction.tex	7	2	0	ours: each connective two rules; added rule name removed	2026-12-22T21:36Z
+content/first-order-logic/proof-systems/proof-systems.tex	8	0	0	matches his text	2026-12-22T21:36Z
+content/first-order-logic/proof-systems/sequent-calculus.tex	6	0	1	his slip m/m	2026-12-22T21:36Z
+content/first-order-logic/proof-systems/tableaux.tex	7	1	0	structure agreement	2026-12-22T21:36Z
+content/first-order-logic/sequent-calculus/derivations.tex	5	3	0	added glosses/correct removed	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/identity.tex	9	1	0	may be familiar	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	20	6	0	ours: editorial natural deduction put back; derivation agreement x5	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/propositional-rules.tex	10	0	0	matches his text (subsection glosses are typographic)	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/provability-consistency.tex	14	8	0	derivation agreement x8	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/provability-propositional.tex	9	3	0	derivation agreement x3	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/provability-quantifiers.tex	6	3	0	constant term; derivation agreement x2	2026-12-22T21:37Z
+content/first-order-logic/sequent-calculus/proving-things-quant.tex	7	2	0	derivation agreement x2	2026-12-22T21:38Z
+content/first-order-logic/sequent-calculus/proving-things.tex	18	19	1	agreement (derivation, inference, sentence) x15; structural-rule terms x4; his slip ¬A∨B	2026-12-22T21:39Z
+content/first-order-logic/sequent-calculus/quantifier-rules.tex	11	1	0	ours: no restrictions on t	2026-12-22T21:39Z
+content/first-order-logic/sequent-calculus/rules-and-proofs.tex	8	1	0	intuitive term	2026-12-22T21:39Z
+content/first-order-logic/sequent-calculus/sequent-calculus.tex	16	0	0	matches his text	2026-12-22T21:39Z
+content/first-order-logic/sequent-calculus/soundness-identity.tex	6	0	0	matches his text	2026-12-22T21:39Z
+content/first-order-logic/sequent-calculus/soundness.tex	21	9	0	ours: right-weakening addition removed; variable assignment term x2; contrapositive; derivation agreement x5	2026-12-22T21:40Z
+content/first-order-logic/sequent-calculus/structural-rules.tex	11	1	0	derivation agreement	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/assignments.tex	47	1	1	his slip s/s1,s2; semantics term	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/covered-structures.tex	7	0	0	matches his text	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/extensionality.tex	19	1	0	constant term	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	17	1	0	full stop put back inside the iftag	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	30	0	1	his slip L_0	2026-12-22T21:40Z
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	14	0	0	matches his text	2026-12-22T21:41Z
+content/first-order-logic/syntax-and-semantics/intro-semantics.tex	4	4	0	semantics term x3; ours: functions from the domain to itself put back; +1 NOLEDGER (truth table term)	2026-12-22T21:41Z
+content/first-order-logic/syntax-and-semantics/intro-syntax.tex	3	2	0	semantics term; so-called	2026-12-22T21:41Z
+content/first-order-logic/syntax-and-semantics/introduction.tex	5	3	0	terms (semantics, connective, validity, entailment, satisfiability, truth table); ours: functions from tuples removed; so-called	2026-12-22T21:41Z
+content/first-order-logic/syntax-and-semantics/main-operator.tex	15	1	1	intuitively; his slip atomic case	2026-12-22T21:42Z
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	44	7	0	constant term x3; consequent term x2; hedge "probably guess" x2	2026-12-22T21:42Z
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	20	1	0	contrapositive term	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/semantics.tex	9	1	0	semantics term in the chapter title	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/structures.tex	10	2	0	constant term; sound term	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/subformulas.tex	19	0	0	matches his text	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/substitution.tex	23	2	0	holds (informal) x2	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/syntax-and-semantics.tex	17	1	0	syntax and semantics terms in the chapter title	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/syntax.tex	11	0	0	matches his text	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	39	0	0	matches his text	2026-12-22T21:43Z
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	36	4	0	"syntactic" added x2; ours: non-atomic restriction x2 removed	2026-12-22T21:43Z
+content/first-order-logic/tableaux/derivations.tex	7	0	0	matches his text	2026-12-22T21:43Z
+content/first-order-logic/tableaux/identity.tex	8	0	2	his slips A(s_2) for A(s_1); t_1,t_2 for s_1,s_2	2026-12-22T21:44Z
+content/first-order-logic/tableaux/proof-theoretic-notions.tex	21	2	0	ours: subseteq put back (his slip); attaching spelled out removed	2026-12-22T21:44Z
+content/first-order-logic/tableaux/propositional-rules.tex	13	0	0	matches his text	2026-12-22T21:44Z
+content/first-order-logic/tableaux/provability-consistency.tex	16	0	1	his slip C_n/C_m	2026-12-22T21:44Z
+content/first-order-logic/tableaux/provability-propositional.tex	9	0	0	matches his text	2026-12-22T21:44Z
+content/first-order-logic/tableaux/provability-quantifiers.tex	6	1	0	constant term	2026-12-22T21:44Z
+content/first-order-logic/tableaux/proving-things-quant.tex	9	3	0	have-to typo x2; more likely	2026-12-22T21:44Z
+content/first-order-logic/tableaux/proving-things.tex	14	2	0	only	2026-12-22T21:45Z
+content/first-order-logic/tableaux/quantifier-rules.tex	11	1	0	ours: "no further restriction on the closed term" put back to his wording	2026-12-22T21:45Z
+content/first-order-logic/tableaux/rules-and-proofs.tex	8	2	0	intuitive term x2	2026-12-22T21:45Z
+content/first-order-logic/tableaux/soundness-identity.tex	6	2	0	trivially term; variable assignment term	2026-12-22T21:45Z
+content/first-order-logic/tableaux/soundness.tex	22	2	1	his slip B/A; variable assignment term; contrapositive term	2026-12-22T21:45Z
+content/first-order-logic/tableaux/tableaux.tex	16	0	1	his slip natural deduction for tableaux	2026-12-22T21:45Z
+content/history/biographies/alan-turing.tex	10	0	0	matches his text	2026-12-22T21:45Z
+content/history/biographies/alfred-tarski.tex	7	0	0	matches his text	2026-12-22T21:46Z
+content/history/biographies/alonzo-church.tex	7	1	0	validity term	2026-12-22T21:46Z
+content/history/biographies/bertrand-russell.tex	9	0	0	matches his text	2026-12-22T21:46Z
+content/history/biographies/biographies.tex	13	0	0	matches his text	2026-12-22T21:46Z
+content/history/biographies/emmy-noether.tex	8	3	0	so-called; misspelling; well-founded term	2026-12-22T21:46Z
+content/history/biographies/ernst-zermelo.tex	8	0	0	matches his text	2026-12-22T21:46Z
+content/history/biographies/georg-cantor.tex	8	1	0	lose interest	2026-12-22T21:46Z
+content/history/biographies/gerhard-gentzen.tex	8	4	0	natural deduction, sequent calculus, consistency terms; date put back; members	2026-12-22T21:47Z
+content/history/biographies/julia-robinson.tex	9	0	0	matches his text	2026-12-22T21:47Z
+content/history/biographies/kurt-goedel.tex	11	1	0	completeness theorem term	2026-12-22T21:47Z
+content/history/biographies/rozsa-peter.tex	9	2	0	incompleteness term; primitive recursive term	2026-12-22T21:47Z
+content/history/history.tex	4	0	0	matches his text	2026-12-22T21:47Z
+content/history/set-theory/cantor-plane.tex	10	0	0	matches his text	2026-12-22T21:47Z
+content/history/set-theory/hilbert-curve.tex	11	2	1	misspelling; intuitive term; his slip (a,b) for I	2026-12-22T21:48Z
+content/history/set-theory/infinitesimals.tex	10	2	0	perhaps; ours: Berkeley section number put back	2026-12-22T21:48Z
+content/history/set-theory/limits.tex	11	1	0	misspelling	2026-12-22T21:48Z
+content/history/set-theory/mythology.tex	7	3	0	intuition term x4	2026-12-22T21:48Z
+content/history/set-theory/pathologies.tex	7	6	0	misspelling x4; smoothly; intuition/intuitive terms	2026-12-22T21:49Z
+content/history/set-theory/set-theory.tex	3	0	0	matches his text	2026-12-22T21:49Z
+content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex	11	0	0	matches his text	2026-12-22T21:49Z
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	12	0	0	matches his text	2026-12-22T21:49Z
+content/incompleteness/arithmetization-syntax/coding-symbols.tex	7	3	0	of course; i.e. x2	2026-12-22T21:49Z
+content/incompleteness/arithmetization-syntax/coding-terms.tex	12	1	0	n-place term	2026-12-22T21:50Z
+content/incompleteness/arithmetization-syntax/introduction.tex	6	3	0	of course; just a small step	2026-12-22T21:50Z
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	13	3	0	constant term x2; antecedent term	2026-12-22T21:50Z
+content/incompleteness/arithmetization-syntax/proofs-in-lk.tex	21	6	3	ours: pi_2 two-premise clarification removed; additions removed x2; iff->if; grammar; of course; his slips d, d, x	2026-12-22T21:50Z
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	27	4	0	grammar; additions removed; iff->if x2	2026-12-22T21:51Z
+content/incompleteness/arithmetization-syntax/substitution.tex	7	0	0	matches his text	2026-12-22T21:51Z
+content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex	15	4	0	in fact x2; in essence; simply	2026-12-22T21:51Z
+content/incompleteness/incompleteness-provability/fixed-point-lemma.tex	13	8	0	compare-it; being diagonalized; of course x2; now; in fact; just; really; grammar	2026-12-22T21:52Z
+content/incompleteness/incompleteness-provability/godels-paper.tex	3	0	0	matches his text	2026-12-22T21:52Z
+content/incompleteness/incompleteness-provability/incompleteness-provability.tex	11	0	0	matches his text	2026-12-22T21:52Z
+content/incompleteness/incompleteness-provability/introduction.tex	9	5	0	ours: second theorem statement restored to his rough form; essentially; what's called; conceptual; syntactic objects	2026-12-22T21:53Z
+content/incompleteness/incompleteness-provability/lob-thm.tex	10	6	0	ours: consistency hypothesis removed; modus ponens x2; of course; reflect; sound	2026-12-22T21:54Z
+content/incompleteness/incompleteness-provability/provability-conditions.tex	5	3	0	intuitively; in fact; lazy	2026-12-22T21:54Z
+content/incompleteness/incompleteness-provability/rosser-thm.tex	9	5	0	ours: inconsistent case restored; shorter; aside; there are; fixed	2026-12-22T21:55Z
+content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex	13	1	0	abstract	2026-12-22T21:55Z
+content/incompleteness/incompleteness-provability/tarski-thm.tex	16	3	0	would have to; ours: "such a language" x2 restored to "a language"	2026-12-22T21:56Z
+content/incompleteness/incompleteness.tex	8	0	0	matches his text	2026-12-22T21:56Z
+content/incompleteness/introduction/definitions.tex	32	14	0	of course; two-place x3; grammar; antecedent x2; even; strong enough; prototypical; non-trivial; +2 end sweep (iff جے تے صرف جے)	2026-12-22T21:57Z
+content/incompleteness/introduction/historical-background.tex	19	12	0	essentially; syllogism gloss; ours: mathematics x2, Russell 1902, theorem statements x2; fierce; so-called; unfortunately; second aim; stronger; lethal	2026-12-22T21:58Z
+content/incompleteness/introduction/introduction.tex	6	0	0	matches his text	2026-12-22T21:58Z
+content/incompleteness/introduction/overview.tex	9	3	0	goals; acceptable theory; in fact	2026-12-22T21:59Z
+content/incompleteness/introduction/undecidability.tex	18	1	0	nice	2026-12-22T21:59Z
+content/incompleteness/representability-in-q/basic-representable.tex	29	3	0	in the end; entirely; 2-place	2026-12-22T21:59Z
+content/incompleteness/representability-in-q/beta-function.tex	12	2	0	more clever; in fact; again	2026-12-22T22:00Z
+content/incompleteness/representability-in-q/c-representable.tex	20	5	0	ours: function, axiom 5 added, conclusion moved, consistent theory added; +1 end sweep (propositional spelling)	2026-12-22T22:00Z
+content/incompleteness/representability-in-q/c.tex	3	0	0	matches his text	2026-12-22T22:00Z
+content/incompleteness/representability-in-q/comp-representable.tex	5	4	0	ours: primitive recursion added, consistency added x2; in fact; even	2026-12-22T22:01Z
+content/incompleteness/representability-in-q/composition-representable.tex	11	1	0	1-place	2026-12-22T22:01Z
+content/incompleteness/representability-in-q/introduction.tex	10	4	0	in fact x2; it turns out; actually	2026-12-22T22:01Z
+content/incompleteness/representability-in-q/minimization-representable.tex	29	3	1	of course; again; trivially; his: step6 swap	2026-12-22T22:02Z
+content/incompleteness/representability-in-q/prim-rec.tex	5	0	1	his: h(x, vec z)	2026-12-22T22:02Z
+content/incompleteness/representability-in-q/representability-in-q.tex	13	0	0	matches his text	2026-12-22T22:02Z
+content/incompleteness/representability-in-q/representable-comp.tex	9	5	1	satisfiable; intuitive; just; his: A vs A_f; +2 end sweep (iff جے تے صرف جے)	2026-12-22T22:02Z
+content/incompleteness/representability-in-q/representing-relations.tex	8	1	0	simultaneously	2026-12-22T22:02Z
+content/incompleteness/representability-in-q/sigma1-completeness.tex	28	3	2	in fact; lemma term; conjunction term; his: t_2 = n, Q_3 for Q_2	2026-12-22T22:03Z
+content/incompleteness/representability-in-q/undecidability.tex	6	2	0	conjunction; +1 end sweep (Gödel number)	2026-12-22T22:03Z
+content/incompleteness/theories-computability/complete-decidable.tex	7	3	0	ours: inconsistent case and code remarks removed, reduction remarks removed; simultaneous search	2026-12-22T22:03Z
+content/incompleteness/theories-computability/computably-axiomatizable.tex	6	1	0	ours: semi-decision remarks removed	2026-12-22T22:04Z
+content/incompleteness/theories-computability/consis-with-q.tex	11	2	0	not only, in fact, does not disagree; deduction theorem	2026-12-22T22:04Z
+content/incompleteness/theories-computability/extensions-of-q-not-decidable.tex	10	3	0	trivial; ours: S(\num n) x2	2026-12-22T22:04Z
+content/incompleteness/theories-computability/first-incompleteness.tex	6	1	0	ours: "in an extension" removed	2026-12-22T22:04Z
+content/incompleteness/theories-computability/inseparability.tex	6	0	1	his: R(#(D_S(num u)),y)	2026-12-22T22:04Z
+content/incompleteness/theories-computability/interpretability.tex	11	3	0	counterexample; ours: consistent added; trivia	2026-12-22T22:05Z
+content/incompleteness/theories-computability/introduction.tex	5	1	0	probably best	2026-12-22T22:05Z
+content/incompleteness/theories-computability/oconsis-ext-of-q-undec.tex	6	0	0	matches his text	2026-12-22T22:05Z
+content/incompleteness/theories-computability/q-is-ce.tex	6	0	1	his: T for A_T	2026-12-22T22:05Z
+content/incompleteness/theories-computability/theories-computability.tex	13	0	0	matches his text	2026-12-22T22:05Z
+content/intuitionistic-logic/introduction/axiomatic-derivations.tex	9	3	0	grammar x3 (derivation gender, word order)	2026-12-22T22:05Z
+content/intuitionistic-logic/introduction/bhk-interpretation.tex	17	3	0	intuitive; Ok; however	2026-12-22T22:06Z
+content/intuitionistic-logic/introduction/constructive-reasoning.tex	12	5	0	in contrast to; more constructive; really; just; for whatever reasons	2026-12-22T22:07Z
+content/intuitionistic-logic/introduction/introduction.tex	7	0	0	matches his text	2026-12-22T22:07Z
+content/intuitionistic-logic/introduction/natural-deduction.tex	30	9	1	derivation gender x8; however; his: A_1 and A_1	2026-12-22T22:07Z
+content/intuitionistic-logic/introduction/syntax.tex	14	1	0	not so, with two exceptions; of course	2026-12-22T22:07Z
+content/intuitionistic-logic/intuitionistic-logic.tex	6	0	0	matches his text	2026-12-22T22:08Z
+content/intuitionistic-logic/semantics/introduction.tex	10	3	0	intuitively; monotonic x2	2026-12-22T22:08Z
+content/intuitionistic-logic/semantics/propositions.tex	7	0	0	matches his text	2026-12-22T22:08Z
+content/intuitionistic-logic/semantics/relational-models.tex	9	3	0	entailment; monotone x2	2026-12-22T22:09Z
+content/intuitionistic-logic/semantics/semantic-notions.tex	10	1	1	entails; his: proof of item 1 argues item 2	2026-12-22T22:09Z
+content/intuitionistic-logic/semantics/semantics.tex	4	0	0	matches his text	2026-12-22T22:09Z
+content/intuitionistic-logic/semantics/topological-semantics.tex	11	3	0	ours: topology/topological space restored, note that still; grammar; entails	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/canonical-model.tex	6	1	0	monotonicity	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/completeness-thm.tex	7	0	0	matches his text	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/decidability.tex	7	0	0	matches his text	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/lindenbaum.tex	18	3	0	reduced; spelling; one fewer disjunction	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/soundness-axd.tex	8	0	0	matches his text	2026-12-22T22:10Z
+content/intuitionistic-logic/soundness-completeness/soundness-completeness.tex	4	1	0	provability	2026-12-22T22:11Z
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	19	2	2	entails; trivially; his: A and B for B and C, missing braces	2026-12-22T22:11Z
+content/intuitionistic-logic/soundness-completeness/truth-lemma.tex	6	0	0	matches his text	2026-12-22T22:11Z
+content/intuitionistic-logic/tableaux/introduction.tex	6	4	0	i.e. pairs; ours: modal restored; intuitively; grammar	2026-12-22T22:11Z
+content/intuitionistic-logic/tableaux/proofs.tex	4	0	0	matches his text	2026-12-22T22:11Z
+content/intuitionistic-logic/tableaux/rules.tex	12	2	1	intuitively clear; analogously; his: signs in T-> rule text	2026-12-22T22:11Z
+content/intuitionistic-logic/tableaux/soundness.tex	22	2	3	however; grammar; his: broken monotonicity sentence, new formulas, Proves for Entails	2026-12-22T22:12Z
+content/intuitionistic-logic/tableaux/tableaux.tex	4	1	0	draft chapter	2026-12-22T22:12Z
+content/lambda-calculus/church-rosser/beta-eta-reduction.tex	12	0	1	his: bredone for beredone	2026-12-22T22:12Z
+content/lambda-calculus/church-rosser/beta-reduction.tex	11	1	1	just; his: M' for N'	2026-12-22T22:12Z
+content/lambda-calculus/church-rosser/church-rosser.tex	3	0	0	matches his text	2026-12-22T22:12Z
+content/lambda-calculus/church-rosser/definitions-and-properties.tex	12	2	1	however; trivial; his: P, Q for P_m, Q_n	2026-12-22T22:12Z
+content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex	16	0	1	his: arrow in rule 2	2026-12-22T22:13Z
+content/lambda-calculus/church-rosser/parallel-beta-reduction.tex	18	1	2	ours: "in one step" qualifiers removed, further, though; his: rule 2 arrow, R for R'	2026-12-22T22:13Z
+content/lambda-calculus/introduction/basic-pr-lambda.tex	5	1	0	projections	2026-12-22T22:13Z
+content/lambda-calculus/introduction/church-rosser.tex	5	0	0	matches his text	2026-12-22T22:14Z
+content/lambda-calculus/introduction/composition.tex	3	1	0	but	2026-12-22T22:14Z
+content/lambda-calculus/introduction/computable-lambda.tex	4	2	0	intentions clearer; in a similar way	2026-12-22T22:14Z
+content/lambda-calculus/introduction/currying.tex	5	6	1	quite; n-place x6; his: P for N	2026-12-22T22:14Z
+content/lambda-calculus/introduction/fixed-point-combinator.tex	2	1	0	in fact	2026-12-22T22:15Z
+content/lambda-calculus/introduction/introduction.tex	16	0	0	matches his text	2026-12-22T22:15Z
+content/lambda-calculus/introduction/lambda-computable.tex	4	1	0	addition removed	2026-12-22T22:15Z
+content/lambda-calculus/introduction/lambda-definability.tex	7	4	0	iterators; n-ary; +2 end sweep (iff جے تے صرف جے)	2026-12-22T22:15Z
+content/lambda-calculus/introduction/minimization.tex	6	0	1	his: primitive recursive for lambda definable	2026-12-22T22:15Z
+content/lambda-calculus/introduction/overview.tex	8	3	0	convenient; of course; grammar	2026-12-22T22:15Z
+content/lambda-calculus/introduction/primitive-recursion.tex	11	3	2	finally; projections; spelling; his: H for F, z for x	2026-12-22T22:16Z
+content/lambda-calculus/introduction/reduction.tex	6	1	0	intuitively	2026-12-22T22:16Z
+content/lambda-calculus/introduction/syntax.tex	7	5	0	constant x3; again; ours: bound/free refinement removed	2026-12-22T22:16Z
+content/lambda-calculus/lambda-calculus.tex	7	1	0	redundant	2026-12-22T22:16Z
+content/lambda-calculus/lambda-definability/arithmetical-functions.tex	16	3	0	actually; intuitively; as we might think, encoding of pairs	2026-12-22T22:16Z
+content/lambda-calculus/lambda-definability/fixpoints.tex	14	1	0	reduce	2026-12-22T22:16Z
+content/lambda-calculus/lambda-definability/introduction.tex	9	5	0	of course x2; grammar; many-place; identity function	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/lambda-definability.tex	4	0	0	matches his text	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex	5	1	0	not only	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/lists.tex	7	1	0	Church numerals	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/minimization.tex	7	0	0	matches his text	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/pairs.tex	6	1	0	intuitively	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/partial-recursive-functions.tex	5	1	0	intuitive	2026-12-22T22:17Z
+content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex	17	4	0	projections; n-ary x2 lines; grammar	2026-12-22T22:18Z
+content/lambda-calculus/lambda-definability/truth-values.tex	8	1	0	passes to x	2026-12-22T22:18Z
+content/lambda-calculus/syntax/abbreviated-syntax.tex	5	2	0	of course; again	2026-12-22T22:18Z
+content/lambda-calculus/syntax/alpha.tex	35	5	2	identity function; grammar; not only; just; his: duplicate item, M' for M''; +1 end sweep (iff جے تے صرف جے)	2026-12-22T22:18Z
+content/lambda-calculus/syntax/beta.tex	16	4	0	intuition; actually; however; useful	2026-12-22T22:18Z
+content/lambda-calculus/syntax/conversion.tex	3	1	0	lambda calculus	2026-12-22T22:18Z
+content/lambda-calculus/syntax/de-bruijn.tex	12	1	0	ours: first occurrence removed	2026-12-22T22:18Z
+content/lambda-calculus/syntax/eta.tex	14	2	0	premise; similarly	2026-12-22T22:18Z
+content/lambda-calculus/syntax/free-variables.tex	14	1	1	intuitively; his: N for M	2026-12-22T22:19Z
+content/lambda-calculus/syntax/substitution.tex	18	2	3	actually; identity function; his: Q, y for x, x/y swapped	2026-12-22T22:19Z
+content/lambda-calculus/syntax/syntax.tex	12	0	0	matches his text	2026-12-22T22:19Z
+content/lambda-calculus/syntax/term-revisited.tex	15	1	0	intuitively	2026-12-22T22:19Z
+content/lambda-calculus/syntax/terms.tex	6	0	0	matches his text	2026-12-22T22:19Z
+content/lambda-calculus/syntax/unique-readability.tex	11	0	0	matches his text	2026-12-22T22:19Z
+content/many-valued-logic/infinite-valued-logics/goedel.tex	13	0	0	matches his text	2026-12-22T22:19Z
+content/many-valued-logic/infinite-valued-logics/infinite-valued-logics.tex	5	0	0	matches his text	2026-12-22T22:19Z
+content/many-valued-logic/infinite-valued-logics/introduction.tex	4	0	1	his: n <= m for n <= m-1	2026-12-22T22:20Z
+content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex	12	0	0	matches his text	2026-12-22T22:20Z
+content/many-valued-logic/many-valued-logic.tex	7	0	0	matches his text	2026-12-22T22:20Z
+content/many-valued-logic/sequent-calculus/introduction.tex	9	0	0	matches his text	2026-12-22T22:20Z
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	19	5	0	initial sequent; monotonicity; transitivity; each; +1 end sweep (derivation gender)	2026-12-22T22:20Z
+content/many-valued-logic/sequent-calculus/propositional-rules.tex	23	0	0	matches his text	2026-12-22T22:20Z
+content/many-valued-logic/sequent-calculus/rules-and-proofs.tex	10	0	1	his: Gamma_1 for Gamma_i	2026-12-22T22:20Z
+content/many-valued-logic/sequent-calculus/sequent-calculus.tex	6	0	0	matches his text	2026-12-22T22:21Z
+content/many-valued-logic/sequent-calculus/structural-rules.tex	6	1	0	exchange	2026-12-22T22:21Z
+content/many-valued-logic/syntax-and-semantics/connectives.tex	6	0	0	matches his text	2026-12-22T22:21Z
+content/many-valued-logic/syntax-and-semantics/formulas.tex	5	0	0	matches his text	2026-12-22T22:21Z
+content/many-valued-logic/syntax-and-semantics/introduction.tex	6	3	0	not just; however; oblique	2026-12-22T22:21Z
+content/many-valued-logic/syntax-and-semantics/matrices.tex	5	2	0	matrix titles	2026-12-22T22:21Z
+content/many-valued-logic/syntax-and-semantics/semantic-notions.tex	9	6	0	satisfiable; unsatisfiable; transitivity	2026-12-22T22:22Z
+content/many-valued-logic/syntax-and-semantics/sublogics.tex	7	1	0	contrapositive	2026-12-22T22:22Z
+content/many-valued-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T22:22Z
+content/many-valued-logic/syntax-and-semantics/valuations-sat.tex	6	0	0	matches his text	2026-12-22T22:22Z
+content/many-valued-logic/three-valued-logics/goedel.tex	9	1	0	not every ... also	2026-12-22T22:22Z
+content/many-valued-logic/three-valued-logics/introduction.tex	4	2	0	just; quite	2026-12-22T22:22Z
+content/many-valued-logic/three-valued-logics/kleene.tex	15	4	0	oblique; do better; non-trivial	2026-12-22T22:23Z
+content/many-valued-logic/three-valued-logics/lukasiewicz.tex	18	3	0	after all; really; one-place	2026-12-22T22:23Z
+content/many-valued-logic/three-valued-logics/multiple-designation.tex	23	0	2	his: B for C twice	2026-12-22T22:23Z
+content/many-valued-logic/three-valued-logics/three-valued-logics.tex	7	0	0	matches his text	2026-12-22T22:23Z
+content/methods/induction/induction-on-N.tex	14	3	1	modus ponens; his: n for k; even if it isn't	2026-12-22T22:24Z
+content/methods/induction/induction.tex	8	0	0	matches his text	2026-12-22T22:24Z
+content/methods/induction/inductive-definitions.tex	14	0	0	matches his text	2026-12-22T22:24Z
+content/methods/induction/introduction.tex	6	0	0	matches his text; deduction as استخراج beside inference استنباط, glossary point	2026-12-22T22:24Z
+content/methods/induction/relations.tex	19	0	0	matches his text	2026-12-22T22:24Z
+content/methods/induction/strong-induction.tex	6	1	1	equivalently, of course; his: P(0) for P(l)	2026-12-22T22:25Z
+content/methods/induction/structural-induction.tex	11	2	0	argument; ours: non-empty removed	2026-12-22T22:25Z
+content/methods/methods.tex	5	0	0	matches his text	2026-12-22T22:25Z
+content/methods/proofs/cant-do-it.tex	7	0	0	matches his text	2026-12-22T22:25Z
+content/methods/proofs/example-1.tex	10	2	0	oblique; just	2026-12-22T22:25Z
+content/methods/proofs/example-2.tex	5	1	0	excluded middle	2026-12-22T22:25Z
+content/methods/proofs/inference-patterns.tex	42	5	1	just; of course; biconditional; his: x for A	2026-12-22T22:26Z
+content/methods/proofs/introduction.tex	7	3	0	natural deduction; valid; completeness theorem	2026-12-22T22:26Z
+content/methods/proofs/proof-by-contradiction.tex	18	19	1	proof by contradiction; contradiction; trivially; his: C for A cup B	2026-12-22T22:27Z
+content/methods/proofs/proofs.tex	12	0	0	matches his text	2026-12-22T22:27Z
+content/methods/proofs/reading-proofs.tex	11	0	0	matches his text	2026-12-22T22:28Z
+content/methods/proofs/resources.tex	7	0	0	matches his text	2026-12-22T22:28Z
+content/methods/proofs/starting-proofs.tex	6	0	0	matches his text	2026-12-22T22:28Z
+content/methods/proofs/using-definitions.tex	13	1	0	non-trivial	2026-12-22T22:28Z
+content/model-theory/basics/basics.tex	9	0	0	matches his text	2026-12-22T22:28Z
+content/model-theory/basics/dlo.tex	7	3	0	two-place; transitivity; argument	2026-12-22T22:28Z
+content/model-theory/basics/isomorphism.tex	10	3	0	n-place; ours: parameter condition removed	2026-12-22T22:28Z
+content/model-theory/basics/nonstandard-arithmetic.tex	14	15	0	n-place; satisfiable; isomorphism; irreflexive; well-founded; elementary equivalence; total/transitive; equivalence relation/class; dense; complete	2026-12-22T22:29Z
+content/model-theory/basics/overspill.tex	5	4	0	constants; ours: three additions removed	2026-12-22T22:30Z
+content/model-theory/basics/partial-iso.tex	23	16	0	n-place; constants; recursively; quantifier rank / quantifier-free	2026-12-22T22:31Z
+content/model-theory/basics/reducts-and-expansions.tex	7	5	0	simply; ours: domain remark removed; singular; n-place	2026-12-22T22:31Z
+content/model-theory/basics/substructures.tex	4	8	0	obviously; ours: three additions removed; constant; n-place	2026-12-22T22:31Z
+content/model-theory/basics/theory-of-m.tex	10	6	0	ours: three additions removed; complete; two-place; consistent	2026-12-22T22:31Z
+content/model-theory/interpolation/definability.tex	8	9	0	n-place; conjunction; ours: five additions or changes removed	2026-12-22T22:32Z
+content/model-theory/interpolation/interpolation-proof.tex	14	9	1	contrapositive; maximally consistent; his: M2 for M1	2026-12-22T22:32Z
+content/model-theory/interpolation/interpolation.tex	6	0	0	matches his text	2026-12-22T22:33Z
+content/model-theory/interpolation/introduction.tex	4	1	0	more: added assumption removed	2026-12-22T22:33Z
+content/model-theory/interpolation/separation.tex	9	5	1	contraposition; conjunction; his: delta for H	2026-12-22T22:33Z
+content/model-theory/lindstrom/abstract-logics.tex	7	13	0	relation; ours: constants; satisfaction relation; recursive; constant; gloss; +3 end sweep (iff جے تے صرف جے)	2026-12-22T22:34Z
+content/model-theory/lindstrom/introduction.tex	2	1	0	constants	2026-12-22T22:34Z
+content/model-theory/lindstrom/lindstrom-proof.tex	11	5	0	quantifier rank; constants; relation; +1 end sweep (natural numbers); +1 end sweep (iff جے تے صرف جے)	2026-12-22T22:34Z
+content/model-theory/lindstrom/lindstrom.tex	6	0	0	matches his text	2026-12-22T22:34Z
+content/model-theory/lindstrom/ls-property.tex	12	9	1	satisfiable; ours: constants; relation; his: N* superscript	2026-12-22T22:34Z
+content/model-theory/model-theory.tex	7	1	0	simply	2026-12-22T22:34Z
+content/model-theory/models-of-arithmetic/computable-models.tex	10	1	1	at least; his: n for x	2026-12-22T22:34Z
+content/model-theory/models-of-arithmetic/introduction.tex	4	2	1	his: missing x; Gödel number; +1 end sweep (derivation gender)	2026-12-22T22:35Z
+content/model-theory/models-of-arithmetic/models-of-arithmetic.tex	8	0	0	matches his text	2026-12-22T22:35Z
+content/model-theory/models-of-arithmetic/models-of-pa.tex	32	4	0	scare quotes; again; clearly; complete	2026-12-22T22:35Z
+content/model-theory/models-of-arithmetic/models-of-q.tex	11	5	2	scare quotes; commutative; his: b for a, y for a	2026-12-22T22:35Z
+content/model-theory/models-of-arithmetic/non-standard-models.tex	11	1	0	matches his text; +1 end sweep (doubled surjective)	2026-12-22T22:36Z
+content/model-theory/models-of-arithmetic/standard-models.tex	15	7	0	just; ours: in fact, domain; +4 end sweep (doubled surjective)	2026-12-22T22:36Z
+content/normal-modal-logic/axioms-systems/axioms-systems.tex	3	0	0	matches his text	2026-12-22T22:36Z
+content/normal-modal-logic/axioms-systems/consistency.tex	7	2	0	ours: model restriction removed; contrapositively	2026-12-22T22:36Z
+content/normal-modal-logic/axioms-systems/derived-rules.tex	22	3	0	obviously; we know; ours: label swap undone	2026-12-22T22:37Z
+content/normal-modal-logic/axioms-systems/duals.tex	5	1	0	contraposing	2026-12-22T22:37Z
+content/normal-modal-logic/axioms-systems/introduction.tex	9	1	0	metatheoretical	2026-12-22T22:37Z
+content/normal-modal-logic/axioms-systems/logics-proofs.tex	10	0	0	matches his text	2026-12-22T22:37Z
+content/normal-modal-logic/axioms-systems/more-proofs-in-K.tex	12	0	0	matches his text	2026-12-22T22:37Z
+content/normal-modal-logic/axioms-systems/normal-logics.tex	16	5	0	of course x2; quotes; ours: normal added, proof completion removed	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/proofs-in-K.tex	12	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/proofs-modal-systems.tex	10	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/provability-from-set.tex	4	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/provability-properties.tex	5	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/soundness.tex	5	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/axioms-systems/systems-distinct.tex	16	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/completeness/canonical-models.tex	4	0	0	matches his text	2026-12-22T22:38Z
+content/normal-modal-logic/completeness/complete-consistent-sets.tex	17	1	1	not just; his: lif for liff	2026-12-22T22:38Z
+content/normal-modal-logic/completeness/completeness-K.tex	11	1	0	contrapositively	2026-12-22T22:38Z
+content/normal-modal-logic/completeness/completeness.tex	3	0	0	matches his text	2026-12-22T22:39Z
+content/normal-modal-logic/completeness/frame-completeness.tex	19	2	0	as desired added; unfortunately	2026-12-22T22:39Z
+content/normal-modal-logic/completeness/introduction.tex	7	2	0	contrapositive; simply	2026-12-22T22:39Z
+content/normal-modal-logic/completeness/lindenbaums-lemma.tex	12	2	0	ours: at most; union	2026-12-22T22:39Z
+content/normal-modal-logic/completeness/modalities-ccs.tex	27	3	2	ours: iff for whenever; contrapositive x2; his: k/n, missing Sigma	2026-12-22T22:39Z
+content/normal-modal-logic/completeness/truth-lemma.tex	17	0	0	matches his text	2026-12-22T22:39Z
+content/normal-modal-logic/filtrations/S5-decidable.tex	5	0	0	matches his text	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/S5-fmp.tex	12	2	0	trivial; genitive	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/euclidean-filtrations.tex	9	1	0	transitivity	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/examples-of-filtrations.tex	23	0	0	matches his text	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/filtrations-def.tex	19	1	0	however	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/filtrations.tex	3	0	0	matches his text	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/finite.tex	5	0	0	matches his text	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/introduction.tex	9	6	1	simply; of course; in fact; transitivity; his: Box B some v; +2 ours: partition restored (sweep)	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/more-filtrations.tex	8	1	0	however	2026-12-22T22:40Z
+content/normal-modal-logic/filtrations/preliminaries.tex	10	2	0	ours: partition restored; transitivity	2026-12-22T22:41Z
+content/normal-modal-logic/frame-definability/definability.tex	16	2	1	contrapositive x2; his: missing [w]	2026-12-22T22:41Z
+content/normal-modal-logic/frame-definability/equivalence-S5.tex	14	1	0	contrapositively	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/first-order-definability.tex	8	2	0	two-place	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/frame-definability.tex	3	0	0	matches his text	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/frames.tex	8	1	0	not only	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/introduction.tex	7	2	0	simply; as we say	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/properties-accessibility.tex	15	1	0	irreflexive	2026-12-22T22:42Z
+content/normal-modal-logic/frame-definability/second-order-definability.tex	15	10	0	one-place/two-place x7; not just; of course; assignment	2026-12-22T22:43Z
+content/normal-modal-logic/normal-modal-logic.tex	10	1	0	metatheory	2026-12-22T22:43Z
+content/normal-modal-logic/sequent-calculus/introduction.tex	4	1	0	not known; added sentence removed	2026-12-22T22:44Z
+content/normal-modal-logic/sequent-calculus/more-rules.tex	13	6	0	matches his text; +6 end sweep (derivation gender)	2026-12-22T22:44Z
+content/normal-modal-logic/sequent-calculus/proofs-in-K.tex	8	2	0	matches his text; +2 end sweep (derivation gender)	2026-12-22T22:44Z
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	6	0	0	matches his text	2026-12-22T22:44Z
+content/normal-modal-logic/sequent-calculus/sequent-calculus.tex	3	0	0	matches his text	2026-12-22T22:44Z
+content/normal-modal-logic/syntax-and-semantics/entailment.tex	9	0	1	matches his text; his: set braces for tuple	2026-12-22T22:44Z
+content/normal-modal-logic/syntax-and-semantics/introduction.tex	9	10	0	modal propositions gloss; unary; ours x3 (S5 extension, necessity, 1963); in the plural; in fact; dynamic logic gloss; most; transitive etc.	2026-12-22T22:45Z
+content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex	26	0	1	matches his text; his: plural token	2026-12-22T22:45Z
+content/normal-modal-logic/syntax-and-semantics/modal-validity.tex	9	1	0	not just	2026-12-22T22:46Z
+content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex	7	5	0	tautology x2; propositional x2; modus ponens; ours: tautological instances	2026-12-22T22:46Z
+content/normal-modal-logic/syntax-and-semantics/relational-models.tex	6	0	0	matches his text	2026-12-22T22:46Z
+content/normal-modal-logic/syntax-and-semantics/schemas.tex	21	2	0	atomic components; however	2026-12-22T22:46Z
+content/normal-modal-logic/syntax-and-semantics/substitution.tex	5	0	2	matches his text; his: substitution scope x2	2026-12-22T22:47Z
+content/normal-modal-logic/syntax-and-semantics/syntax-and-semantics.tex	3	0	0	matches his text	2026-12-22T22:47Z
+content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	8	3	2	excluded middle; untranslated or; contrapositively; his: definition cited, lif for liff	2026-12-22T22:47Z
+content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex	11	0	1	matches his text; his: missing [w]	2026-12-22T22:47Z
+content/normal-modal-logic/syntax-and-semantics/truth-in-model.tex	9	0	0	matches his text	2026-12-22T22:47Z
+content/normal-modal-logic/tableaux/completeness.tex	21	0	7	matches his text; his x7: missing prefix, F for T in or, Box without formula, closed for complete, B for C x3	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/countermodels.tex	5	6	4	not just; in fact; explicit; not only x2, actually; of course x2; his x4: T for F, rule, converse formula, prefix	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/introduction.tex	5	3	0	unsatisfiable; or just; intuitively	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/more-rules.tex	8	0	1	matches his text; his: formula given for 5	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/more-soundness.tex	19	0	2	matches his text; his x2: f(sigma).n, 4r-Diamond conclusion	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/proofs-in-K.tex	6	0	0	matches his text	2026-12-22T22:48Z
+content/normal-modal-logic/tableaux/rules-for-K.tex	13	4	1	intuitively; ours: other worlds; modal operator; unsound; his: T-Box for F-Box	2026-12-22T22:49Z
+content/normal-modal-logic/tableaux/simple-S5.tex	5	1	0	universal	2026-12-22T22:49Z
+content/normal-modal-logic/tableaux/soundness.tex	24	5	4	contrapositive; however; unsatisfiable x2; clearly; his x4: missing prefix, A for B x2, Proves for Entails	2026-12-22T22:49Z
+content/normal-modal-logic/tableaux/tableaux.tex	4	0	0	matches his text	2026-12-22T22:50Z
+content/open-logic-about.tex	4	1	0	may not yet be	2026-12-22T22:50Z
+content/proof-theory/cut-elimination/ce-largest.tex	20	1	1	trivially; his: Delta for Delta'	2026-12-22T22:50Z
+content/proof-theory/cut-elimination/ce-topmost.tex	37	0	5	matches his text; his x5: A for !A, stray comma, Delta for Delta' x2, lower cut conclusion	2026-12-22T22:51Z
+content/proof-theory/cut-elimination/cut-elimination.tex	3	0	0	matches his text	2026-12-22T22:51Z
+content/proof-theory/cut-elimination/interpolation.tex	33	7	2	trivially; just; n-place; equivalent; complete theory x3; his: plain-brace predicate, L_1 L_2	2026-12-22T22:52Z
+content/proof-theory/cut-elimination/introduction.tex	9	4	1	complete x3; just; his: Cut label for CutCS	2026-12-22T22:52Z
+content/proof-theory/cut-elimination/intuitionistic.tex	1	0	2	matches his text; his x2: sequents in the draft fragment	2026-12-22T22:52Z
+content/proof-theory/cut-elimination/midsequent.tex	17	9	2	tautology x2; his x2: pi_1', pi_3 label; +7 end sweep (propositional spelling)	2026-12-22T22:53Z
+content/proof-theory/natural-deduction/grafting.tex	11	3	3	detour quotes; in fact + normalization theorem; actually; his x3: B->C, N1c for N2c, delta	2026-12-22T22:53Z
+content/proof-theory/natural-deduction/introduction.tex	10	12	0	natural deduction x5 + natural x2; only natural; complete; intuitionistic x3; what's known as	2026-12-22T22:54Z
+content/proof-theory/natural-deduction/natural-deduction.tex	3	1	0	natural deduction title; imports match his	2026-12-22T22:54Z
+content/proof-theory/natural-deduction/quantifiers.tex	12	3	2	substitution; natural deduction; propositional; his x2: A(x,c), display copied from the forall case	2026-12-22T22:55Z
+content/proof-theory/natural-deduction/rules-N1.tex	1	0	0	matches his text	2026-12-22T22:55Z
+content/proof-theory/natural-deduction/rules-N2.tex	1	0	1	matches his text; his: forall/exists macros in caption	2026-12-22T22:55Z
+content/proof-theory/natural-deduction/rules-proofs.tex	16	3	5	just; important/also; more complicated; his x5: trees of sequents, A_2 for A_3, N2 for N1 table, sequent S, delta_1 height	2026-12-22T22:55Z
+content/proof-theory/natural-deduction/sequents.tex	15	5	2	natural deduction x4; actually/also; height named twice; his x2: G1 for N1, delta'	2026-12-22T22:56Z
+content/proof-theory/natural-deduction/translation-G2i.tex	8	0	9	matches his text; his x9: C for Delta, G2ci, N2c, weakening label, delta/delta_1 x2, pi for delta x2, A for B	2026-12-22T22:56Z
+content/proof-theory/natural-deduction/translation-N2i.tex	6	0	2	matches his text; his x2: N2i for G2i, label in G2 sequent	2026-12-22T22:56Z
+content/proof-theory/normalization/introduction.tex	5	6	2	of course; efficient x2 + only to; natural deduction x2; intuitionistic; his x2: delta_1 twice, delta_2 label	2026-12-22T22:57Z
+content/proof-theory/normalization/normalization-thm.tex	9	4	0	ours x2: his topmost rightmost maximal cut restored (edition had a post-order rule); actually; +2 maximal = defined term	2026-12-22T22:58Z
+content/proof-theory/normalization/normalization.tex	3	0	0	matches his text; imports match his	2026-12-22T22:58Z
+content/proof-theory/normalization/permutations.tex	13	3	3	permute in quotes; unchanged; would be violated; his x3: B or C, \exists x2	2026-12-22T22:59Z
+content/proof-theory/normalization/reductions.tex	10	2	2	only maximal cut; unchanged; his x2: delta_4, label x for y	2026-12-22T22:59Z
+content/proof-theory/normalization/segments.tex	8	0	1	matches his text; his: FalseInt left out of the remark	2026-12-22T22:59Z
+content/proof-theory/normalization/translations.tex	20	1	5	ours: his incomplete sentence restored; his x5: 2i, N2c, delta', labelled G2i sequent, Gamma_1'	2026-12-22T23:00Z
+content/proof-theory/proof-search/completeness.tex	24	5	3	m-place x2; constants; complete x2; his x3: Delta_n, t_n, Domain^n	2026-12-22T23:01Z
+content/proof-theory/proof-search/introduction.tex	10	6	0	better/naive; natural deduction; more complicated; efficient; proves (no verb); complete	2026-12-22T23:01Z
+content/proof-theory/proof-search/proof-search.tex	3	0	0	matches his text; imports match his	2026-12-22T23:01Z
+content/proof-theory/proof-search/rules-Tc.tex	1	0	1	matches his text; his: plain forall in label	2026-12-22T23:01Z
+content/proof-theory/proof-search/search-algorithm.tex	17	2	0	efficient; key	2026-12-22T23:02Z
+content/proof-theory/proof-search/tableaux.tex	14	3	1	natural deduction; truth trees; just; his: plain forall	2026-12-22T23:02Z
+content/proof-theory/proof-theory.tex	4	1	0	still added; imports match his	2026-12-22T23:02Z
+content/proof-theory/propositions-as-types/introduction.tex	9	10	0	natural deduction x4; intuitively; argument x3; domain/range x2	2026-12-22T23:03Z
+content/proof-theory/propositions-as-types/normalization.tex	19	3	2	natural deduction; argument; not only; his x2: cut rank of or-redex, O_2	2026-12-22T23:03Z
+content/proof-theory/propositions-as-types/proof-terms.tex	10	7	3	not only/but also; argument x2; 2-place, 1-place; natural deduction; so-called; his x3: lower-case m, c^or lacks (N), !M for N	2026-12-22T23:04Z
+content/proof-theory/propositions-as-types/proofs-to-terms.tex	6	4	0	natural deduction; simply amounts to; ours: his uniqueness statement restored (edition had "up to renaming", propositional part); just	2026-12-22T23:04Z
+content/proof-theory/propositions-as-types/propositions-as-types.tex	4	3	0	ours x2: his editorial remarks restored (product type, conversions); a lot more; imports match his	2026-12-22T23:05Z
+content/proof-theory/propositions-as-types/reduction.tex	10	5	1	natural deduction x2; simply; reductum; of course; his: M_2 twice	2026-12-22T23:05Z
+content/proof-theory/propositions-as-types/rules-tN2.tex	1	1	0	intuitionistic natural deduction in caption	2026-12-22T23:05Z
+content/proof-theory/propositions-as-types/rules-tN3.tex	1	2	0	intuitionistic natural deduction; serving as	2026-12-22T23:05Z
+content/proof-theory/propositions-as-types/sequent-natural-deduction.tex	11	5	2	natural deduction x5 (one inside not only/but also); his x2: A and A, garbled example	2026-12-22T23:05Z
+content/proof-theory/propositions-as-types/terms-to-proofs.tex	4	1	0	antecedent	2026-12-22T23:06Z
+content/proof-theory/propositions-as-types/type-preservation.tex	9	2	0	progress x2	2026-12-22T23:06Z
+content/proof-theory/propositions-as-types/types.tex	13	3	0	intuitively x2; natural deduction	2026-12-22T23:06Z
+content/proof-theory/sequent-calculus/admissible-derivable.tex	20	1	1	intuitive; his: liff-left conclusion	2026-12-22T23:06Z
+content/proof-theory/sequent-calculus/interpretation-rules.tex	10	7	1	equivalent; complete x2; intuitionistic x4; at all; his: true/false sides reversed	2026-12-22T23:07Z
+content/proof-theory/sequent-calculus/introduction.tex	14	7	0	antecedent/succedent x2; just x2; complete; not just/but (2 rows)	2026-12-22T23:07Z
+content/proof-theory/sequent-calculus/invertibility.tex	25	2	2	hp-invertible term; same proof -> a proof; his x2	2026-12-22T23:08Z
+content/proof-theory/sequent-calculus/proof-examples.tex	22	1	6	intuitionistic; his x6 (Gamma, LeftR label, weakening, depth clause, land/contraction, Pi)	2026-12-22T23:09Z
+content/proof-theory/sequent-calculus/quantifiers.tex	10	1	1	his: LeftR-forall label; ours: garbled eigenvariable sentence restored	2026-12-22T23:09Z
+content/proof-theory/sequent-calculus/rules-G1c.tex	1	0	0	matches his text (centering, bold headings and column spacing are typography)	2026-12-22T23:09Z
+content/proof-theory/sequent-calculus/rules-G1i.tex	1	1	0	intuitionistic (caption)	2026-12-22T23:09Z
+content/proof-theory/sequent-calculus/rules-G2c.tex	1	0	0	matches his text (centering and bold headings are typography)	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/rules-G3c.tex	1	0	0	matches his text (centering, bold headings and column spacing are typography)	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/rules-G3i.tex	1	1	1	intuitionistic (caption); his: G1m for G3m	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/rules-LK.tex	1	0	0	matches his text (centering, bold headings and column spacing are typography)	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/rules-mG3i.tex	1	1	2	intuitionistic (caption); his: mG1m, duplicate label	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/rules-proofs.tex	13	1	1	constant; his: Proves[4]	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/sequent-calculus.tex	3	0	0	matches his text	2026-12-22T23:10Z
+content/proof-theory/sequent-calculus/translations.tex	9	1	2	complete; his x2 (G3c for G1c, reference direction)	2026-12-22T23:11Z
+content/propositional-logic/propositional-logic.tex	13	1	0	terms	2026-12-22T23:11Z
+content/propositional-logic/syntax-and-semantics/completeness.tex	14	1	0	compactness	2026-12-22T23:11Z
+content/propositional-logic/syntax-and-semantics/formation-sequences.tex	13	6	0	efficient; more; sequence; added initial subsequence; ours x2 (length restored)	2026-12-22T23:12Z
+content/propositional-logic/syntax-and-semantics/formulas.tex	31	9	0	added formation labels x5, limiting clause, formation rules, in this order twice; two-place	2026-12-22T23:13Z
+content/propositional-logic/syntax-and-semantics/introduction.tex	6	4	0	intuitively; scare quotes; so-called; expressions	2026-12-22T23:13Z
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	20	7	0	added connective labels in unique readability x7	2026-12-22T23:14Z
+content/propositional-logic/syntax-and-semantics/semantic-notions.tex	14	3	0	added glosses x3 (semantic entailment, semantic modus ponens, Cut)	2026-12-22T23:14Z
+content/propositional-logic/syntax-and-semantics/soundness.tex	5	1	1	modus ponens; his: third item	2026-12-22T23:14Z
+content/propositional-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T23:14Z
+content/propositional-logic/syntax-and-semantics/valuations-sat.tex	19	9	0	added glosses x9 (fixed formula, negative satisfaction, case labels x7)	2026-12-22T23:15Z
+content/reference/fraktur-alphabet/fraktur-alphabet.tex	2	0	0	matches his text (column gap is typography)	2026-12-22T23:15Z
+content/reference/greek-alphabet/greek-alphabet.tex	2	0	0	matches his text (letter names transliterated; column alignment is RTL layout)	2026-12-22T23:15Z
+content/reference/reference.tex	5	2	0	alphabets; etc.	2026-12-22T23:15Z
+content/second-order-logic/metatheory/compactness.tex	7	0	1	his: Gamma for Gamma_0	2026-12-22T23:15Z
+content/second-order-logic/metatheory/introduction.tex	4	6	0	complete x2; effectively; ours x3 (proof-system qualification, LS language condition)	2026-12-22T23:16Z
+content/second-order-logic/metatheory/loewenheim-skolem.tex	7	0	0	matches his text	2026-12-22T23:16Z
+content/second-order-logic/metatheory/metatheory.tex	7	0	0	matches his text	2026-12-22T23:16Z
+content/second-order-logic/metatheory/second-order-arithmetic.tex	15	3	1	antecedent; in fact; should be; his: A_+ clause	2026-12-22T23:16Z
+content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex	6	5	0	complete x2; one-/two-place x3	2026-12-22T23:16Z
+content/second-order-logic/second-order-logic.tex	6	0	0	matches his text	2026-12-22T23:16Z
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	7	1	0	so-called	2026-12-22T23:17Z
+content/second-order-logic/sol-and-set-theory/comparing-sets.tex	12	1	0	one-place	2026-12-22T23:17Z
+content/second-order-logic/sol-and-set-theory/introduction.tex	3	1	0	spelling	2026-12-22T23:17Z
+content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	17	10	1	one-/two-place; iff x2; valid x4; power of the continuum (2 rows); ours: countable; his: s(Z)	2026-12-22T23:18Z
+content/second-order-logic/sol-and-set-theory/sol-and-set-theory.tex	7	0	0	matches his text	2026-12-22T23:18Z
+content/second-order-logic/syntax-and-semantics/expressive-power.tex	7	6	0	spelling x3; two-place x2; conjunct	2026-12-22T23:18Z
+content/second-order-logic/syntax-and-semantics/inf-count.tex	10	7	0	one-place; hence; spelling; we are done; antecedent; consequent (2 rows)	2026-12-22T23:18Z
+content/second-order-logic/syntax-and-semantics/introduction.tex	4	3	0	ours: n-place functions from M to M; 1-place x2	2026-12-22T23:19Z
+content/second-order-logic/syntax-and-semantics/language-of-sol.tex	5	0	1	his: denumerable}s	2026-12-22T23:19Z
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	19	8	0	n-place x8	2026-12-22T23:19Z
+content/second-order-logic/syntax-and-semantics/semantic-notions.tex	5	1	0	of course	2026-12-22T23:19Z
+content/second-order-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	matches his text	2026-12-22T23:19Z
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	14	4	1	spelling; n-place x2; just; his: denumerable}s	2026-12-22T23:20Z
+content/set-theory/card-arithmetic/card-arithmetic.tex	3	0	0	matches his text	2026-12-22T23:20Z
+content/set-theory/card-arithmetic/ch.tex	22	6	1	certainly; in fact; non-trivial; very; for all ZFC tells us; his: definition of a; +1 sequence	2026-12-22T23:20Z
+content/set-theory/card-arithmetic/expotough.tex	14	2	0	really; more subtle	2026-12-22T23:21Z
+content/set-theory/card-arithmetic/fix.tex	19	7	0	indeed/desperately; intuitively x3; non-trivial; very; trivially	2026-12-22T23:21Z
+content/set-theory/card-arithmetic/opps.tex	23	2	0	might help; simply	2026-12-22T23:21Z
+content/set-theory/card-arithmetic/simp.tex	16	1	0	of course	2026-12-22T23:21Z
+content/set-theory/cardinals/cardinals.tex	3	0	0	matches his text	2026-12-22T23:21Z
+content/set-theory/cardinals/cardsasords.tex	11	3	0	just x2; simply	2026-12-22T23:22Z
+content/set-theory/cardinals/classing.tex	28	3	0	trivial; equivalent; ours: not a natural number	2026-12-22T23:22Z
+content/set-theory/cardinals/cp.tex	4	0	0	matches his text	2026-12-22T23:22Z
+content/set-theory/cardinals/hp.tex	9	1	0	very similar	2026-12-22T23:22Z
+content/set-theory/cardinals/milestone.tex	4	1	0	equivalent	2026-12-22T23:22Z
+content/set-theory/choice/banach.tex	9	4	0	worse; suggest; to be sure; ours: volume of the pieces	2026-12-22T23:23Z
+content/set-theory/choice/choice.tex	3	0	0	matches his text	2026-12-22T23:23Z
+content/set-theory/choice/countablechoice.tex	19	8	0	intuitive x2; sequence x4; much funnier; equivalent	2026-12-22T23:24Z
+content/set-theory/choice/hartogs.tex	9	1	1	equivalent; his: B subset of R	2026-12-22T23:24Z
+content/set-theory/choice/introduction.tex	3	1	0	equivalent	2026-12-22T23:24Z
+content/set-theory/choice/justifications.tex	10	5	0	indeed; equivalent x3; very	2026-12-22T23:25Z
+content/set-theory/choice/tarskiscott.tex	11	1	0	rather	2026-12-22T23:25Z
+content/set-theory/choice/vitali.tex	34	3	2	much more; trivial; intuitively; his: inverse rotations, rho in C	2026-12-22T23:26Z
+content/set-theory/choice/wellorderingproblem.tex	15	4	1	equivalent x2; equivalence; intuitively; his: delta <= alpha	2026-12-22T23:26Z
+content/set-theory/ord-arithmetic/addition.tex	23	8	0	simply; intuitive x3; sequence; nice; striking; ours: cited theorem restored	2026-12-22T23:27Z
+content/set-theory/ord-arithmetic/exponentiation.tex	6	3	2	nice; equinumerous; sequence; his: finfun direction, finfun(alpha,gamma)	2026-12-22T23:27Z
+content/set-theory/ord-arithmetic/introduction.tex	4	0	0	matches his text	2026-12-22T23:27Z
+content/set-theory/ord-arithmetic/multiplication.tex	16	4	0	simply x2; indeed; intuitive	2026-12-22T23:28Z
+content/set-theory/ord-arithmetic/ord-arithmetic.tex	3	0	0	matches his text	2026-12-22T23:28Z
+content/set-theory/ord-arithmetic/using-addition.tex	17	3	0	equivalent x2; equinumerous	2026-12-22T23:28Z
+content/set-theory/ordinals/basic.tex	32	3	0	comparable; sequence x2	2026-12-22T23:29Z
+content/set-theory/ordinals/idea.tex	4	6	0	sequence x6	2026-12-22T23:29Z
+content/set-theory/ordinals/introduction.tex	4	1	0	intuitive	2026-12-22T23:29Z
+content/set-theory/ordinals/iso.tex	21	4	1	comparing; intuitively; comparable; ours+his: domain of f	2026-12-22T23:30Z
+content/set-theory/ordinals/milestone.tex	3	0	0	matches his text	2026-12-22T23:30Z
+content/set-theory/ordinals/opps.tex	12	1	0	trivially	2026-12-22T23:30Z
+content/set-theory/ordinals/ordinals.tex	3	0	0	matches his text	2026-12-22T23:30Z
+content/set-theory/ordinals/ordtype.tex	11	0	0	matches his text	2026-12-22T23:30Z
+content/set-theory/ordinals/replacement.tex	9	2	0	intuitive idea; already guaranteed	2026-12-22T23:30Z
+content/set-theory/ordinals/vn.tex	6	1	0	for some b	2026-12-22T23:31Z
+content/set-theory/ordinals/wo.tex	11	0	0	matches his text	2026-12-22T23:31Z
+content/set-theory/replacement/absinf.tex	12	4	0	morally x2; ours: added condition on the axiom, footnote on Z and the stages	2026-12-22T23:31Z
+content/set-theory/replacement/extrinsic.tex	12	4	0	rather; quite; intuitively; merely	2026-12-22T23:31Z
+content/set-theory/replacement/finiteaxiomatizability.tex	8	1	0	trivially	2026-12-22T23:32Z
+content/set-theory/replacement/introduction.tex	4	1	0	suggesting	2026-12-22T23:32Z
+content/set-theory/replacement/limofsize.tex	7	3	0	quite badly; intuitive x2	2026-12-22T23:32Z
+content/set-theory/replacement/ref.tex	4	5	0	intuitively; equivalent; equivalence; ours: arbitrarily many x2	2026-12-22T23:32Z
+content/set-theory/replacement/refproofs.tex	16	5	2	equivalent; easily; sequence; trivial; just; his: index m, Replacement for Reflection	2026-12-22T23:33Z
+content/set-theory/replacement/replacement.tex	3	0	0	matches his text	2026-12-22T23:33Z
+content/set-theory/replacement/strength.tex	6	1	0	intuitively	2026-12-22T23:33Z
+content/set-theory/set-theory.tex	2	0	1	part driver; title and imports match his; the paragraph-break "look" item from pbfix (the hook after a blank line) checked: no break of his dropped	2026-12-22T23:33Z
+content/set-theory/spine/foundation.tex	16	2	1	simply x2; his: b for B	2026-12-22T23:34Z
+content/set-theory/spine/idea.tex	5	1	0	spelling	2026-12-22T23:34Z
+content/set-theory/spine/rank.tex	16	1	0	intuitively	2026-12-22T23:34Z
+content/set-theory/spine/recursion.tex	20	1	0	trivially	2026-12-22T23:34Z
+content/set-theory/spine/spine.tex	3	0	0	matches his text	2026-12-22T23:34Z
+content/set-theory/spine/stagesbasics.tex	14	4	0	trivial; ours: conversely x2; indeed	2026-12-22T23:35Z
+content/set-theory/spine/zf.tex	8	0	0	matches his text	2026-12-22T23:35Z
+content/set-theory/story/cumulative-approach.tex	6	0	0	matches his text	2026-12-22T23:35Z
+content/set-theory/story/extensionality.tex	6	0	0	matches his text	2026-12-22T23:35Z
+content/set-theory/story/grundgesetze.tex	10	0	0	matches his text	2026-12-22T23:35Z
+content/set-theory/story/predicativity.tex	14	7	2	ours+his: not non-self-membered, rejecting the VCP; after all; is; maybe; clearly; again	2026-12-22T23:36Z
+content/set-theory/story/russells-paradox-again.tex	10	3	0	just x2; simply	2026-12-22T23:36Z
+content/set-theory/story/story.tex	3	0	0	matches his text	2026-12-22T23:36Z
+content/set-theory/story/urelements.tex	6	2	0	makes sense; spelling	2026-12-22T23:36Z
+content/set-theory/z/arbintersections.tex	5	2	0	dangerously; simply	2026-12-22T23:36Z
+content/set-theory/z/infinity-again.tex	18	4	0	intuitively; intuitive; simply; very	2026-12-22T23:37Z
+content/set-theory/z/milestone.tex	5	1	0	ours: Choice qualification removed	2026-12-22T23:37Z
+content/set-theory/z/nat.tex	7	2	0	metaphysical; intuitive	2026-12-22T23:37Z
+content/set-theory/z/pairs.tex	12	1	0	simply	2026-12-22T23:37Z
+content/set-theory/z/powerset.tex	10	1	0	spelling; the pun on "Powersets ... powerful" is rendered with طاقت والے سیٹ in that paragraph (idiom, left)	2026-12-22T23:37Z
+content/set-theory/z/separation.tex	21	2	1	ours+his: convention clause; intuitively	2026-12-22T23:38Z
+content/set-theory/z/story.tex	3	0	0	matches his text	2026-12-22T23:38Z
+content/set-theory/z/union.tex	4	0	0	matches his text	2026-12-22T23:38Z
+content/set-theory/z/z.tex	3	0	0	matches his text	2026-12-22T23:38Z
+content/sets-functions-relations/arithmetization/arithmetization.tex	4	0	0	matches his text	2026-12-22T23:38Z
+content/sets-functions-relations/arithmetization/cauchy.tex	20	32	1	sequence = سلسلہ x24 lines; added glosses x3; obvious thought; his: q_R < r	2026-12-22T23:40Z
+content/sets-functions-relations/arithmetization/checking-details.tex	26	6	0	very similar; emphasis on that; proper glosses x2; simply	2026-12-22T23:41Z
+content/sets-functions-relations/arithmetization/cuts.tex	10	1	0	proper gloss	2026-12-22T23:41Z
+content/sets-functions-relations/arithmetization/integers.tex	12	12	0	subtitle; obviously/evidently x3; just x5; easy way; continuing; definitions; ours: well-definedness clause; purely; idea is easy; well-behaved; all/pretty	2026-12-22T23:42Z
+content/sets-functions-relations/arithmetization/rationals.tex	5	9	0	subtitle; fraction/denominator labels; a bit; cross-multiplication sentence; indeed; it allows us to say; we say; ours: representative clause; purpose clause	2026-12-22T23:43Z
+content/sets-functions-relations/arithmetization/reals.tex	10	3	1	emphasis on can; ours+his: Tennenbaum's dates; morally	2026-12-22T23:44Z
+content/sets-functions-relations/arithmetization/reflections.tex	10	6	0	sequence; ever; trivial x2; emphasis on what; just not that straightforward	2026-12-22T23:44Z
+content/sets-functions-relations/functions/composition.tex	8	2	0	of course; composition of f with g	2026-12-22T23:45Z
+content/sets-functions-relations/functions/function-basics.tex	17	0	1	his: n/x	2026-12-22T23:45Z
+content/sets-functions-relations/functions/function-kinds.tex	16	8	0	most/a kind of; iff x3; by cases label; bijective gloss	2026-12-22T23:45Z
+content/sets-functions-relations/functions/functions-relations.tex	13	8	2	iff x2; extensionality; functional-relation label; ours+his x2: relation on A x B, restriction remark; +2 end sweep (stale source-correction comments)	2026-12-22T23:46Z
+content/sets-functions-relations/functions/functions.tex	8	0	0	matches his text	2026-12-22T23:46Z
+content/sets-functions-relations/functions/inverses.tex	24	13	0	obvious question; quite; inverse notation; good candidate; yet; glosses x5; so-called; inverse function label	2026-12-22T23:47Z
+content/sets-functions-relations/functions/isomorphic-functions.tex	4	1	0	bijection term	2026-12-22T23:47Z
+content/sets-functions-relations/functions/partial-functions.tex	10	1	0	added sentence	2026-12-22T23:47Z
+content/sets-functions-relations/inductive-defs-proofs/introduction.tex	27	4	1	too complicated; domain; tags x2; his: 2k for k^2	2026-12-22T23:47Z
+content/sets-functions-relations/infinite/card-sb.tex	15	9	1	in fact; glosses/labels x6; his: cardeq{}{C}; just	2026-12-22T23:48Z
+content/sets-functions-relations/infinite/dedekind-algebra.tex	17	7	0	intuitive x2 (was بدیہی); glosses/labels x6; quite generally	2026-12-22T23:49Z
+content/sets-functions-relations/infinite/dedekind-induction.tex	10	12	1	trivial; consequently x2; ours+his: proof step; might; schema label; free-variable remark; non-trivial; much; six equations	2026-12-22T23:49Z
+content/sets-functions-relations/infinite/dedekinds-proof.tex	12	14	0	spelling; obviously; after all; isomorphic remark; own/logicist; seems; word logic; just; at least; plural; we know/paradox; naivety	2026-12-22T23:50Z
+content/sets-functions-relations/infinite/hilberts-hotel.tex	4	4	0	obviously; successor gloss; our translation; proper/range glosses	2026-12-22T23:50Z
+content/sets-functions-relations/infinite/infinite.tex	3	0	0	matches his text	2026-12-22T23:51Z
+content/sets-functions-relations/relations/equivalence-relations.tex	12	1	0	just	2026-12-22T23:51Z
+content/sets-functions-relations/relations/graphs.tex	6	2	0	incredibly; only natural	2026-12-22T23:51Z
+content/sets-functions-relations/relations/operations.tex	17	1	1	ours+his: R+ notation note	2026-12-22T23:51Z
+content/sets-functions-relations/relations/orders.tex	26	1	1	ours+his: in general	2026-12-22T23:51Z
+content/sets-functions-relations/relations/reflections.tex	6	5	0	quick; extremely; non-trivial; reductio	2026-12-22T23:52Z
+content/sets-functions-relations/relations/relations-as-sets.tex	9	1	1	close; his: I for Id	2026-12-22T23:52Z
+content/sets-functions-relations/relations/relations-complete.tex	10	0	0	matches his text	2026-12-22T23:52Z
+content/sets-functions-relations/relations/relations.tex	9	0	0	matches his text	2026-12-22T23:52Z
+content/sets-functions-relations/relations/special-properties.tex	12	0	0	matches his text	2026-12-22T23:52Z
+content/sets-functions-relations/relations/trees.tex	17	1	1	ours+his: non-empty	2026-12-22T23:52Z
+content/sets-functions-relations/sets-functions-relations-complete.tex	9	0	0	matches his text	2026-12-22T23:53Z
+content/sets-functions-relations/sets-functions-relations.tex	7	1	0	should ensure	2026-12-22T23:53Z
+content/sets-functions-relations/sets/basics.tex	11	3	0	indeed x2; set-builder label	2026-12-22T23:53Z
+content/sets-functions-relations/sets/important-sets.tex	6	2	0	continuum; indeed	2026-12-22T23:53Z
+content/sets-functions-relations/sets/pairs-and-products.tex	16	1	0	induction label	2026-12-22T23:53Z
+content/sets-functions-relations/sets/proofs-about-sets.tex	12	0	0	matches his text	2026-12-22T23:54Z
+content/sets-functions-relations/sets/russells-paradox.tex	11	0	0	matches his text	2026-12-22T23:54Z
+content/sets-functions-relations/sets/sets.tex	8	0	0	matches his text	2026-12-22T23:54Z
+content/sets-functions-relations/sets/subsets.tex	15	1	0	compare	2026-12-22T23:54Z
+content/sets-functions-relations/sets/unions-and-intersections.tex	26	0	0	matches his text	2026-12-22T23:54Z
+content/sets-functions-relations/size-of-sets/comparing-size.tex	15	17	0	iff x11; intuitively; glosses; therefore	2026-12-22T23:56Z
+content/sets-functions-relations/size-of-sets/enumerability-alt.tex	16	32	0	iff x5; intuitive; ceiling; back and forth; induction label; 22 doubled terms; +1 bijection gloss in editorial	2026-12-22T23:59Z
+content/sets-functions-relations/size-of-sets/enumerability.tex	32	19	0	iff x10; equivalent x3; bijection gloss; doubled token glosses; redundant enumerations; back and forth	2026-12-23T00:00Z
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	15	22	0	intuitive; iff x2; added labels and paraphrases; doubled terms	2026-12-23T00:01Z
+content/sets-functions-relations/size-of-sets/introduction.tex	4	3	0	intuitively; doubled glosses	2026-12-23T00:01Z
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	15	28	2	iff x4; trivially; intuitively; sequence; binary added; after all; bijection term; doubled terms; his x2	2026-12-23T00:02Z
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	23	33	2	sequence -> silsila throughout; iff x4; added labels (anti-diagonal, bit flip, coordinate, power set, diagonal subset, membership flip); 2 ours + 2 his; doubled terms	2026-12-23T00:04Z
+content/sets-functions-relations/size-of-sets/pairing-alt.tex	7	2	0	successively; first place label	2026-12-23T00:05Z
+content/sets-functions-relations/size-of-sets/pairing.tex	15	9	4	iff x2; glosses and paraphrases; his x4 (m>0, triangular, cofinite garbled, inverse partial); doubled terms	2026-12-23T00:06Z
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	18	17	0	iff; added glosses and labels; sequence; doubled terms	2026-12-23T00:06Z
+content/sets-functions-relations/size-of-sets/reduction.tex	18	26	0	iff; sequence -> silsila; reduce = taqleel; added glosses and labels; doubled terms	2026-12-23T00:07Z
+content/sets-functions-relations/size-of-sets/schroder-bernstein.tex	7	6	0	intuitive x2; into cases; doubled terms	2026-12-23T00:07Z
+content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	15	2	0	bijection term x2	2026-12-23T00:07Z
+content/sets-functions-relations/size-of-sets/size-of-sets.tex	13	0	0	matches his text	2026-12-23T00:08Z
+content/sets-functions-relations/size-of-sets/zig-zag.tex	9	7	0	added ordered; of course; tuple; paraphrases x4	2026-12-23T00:08Z
+content/turing-machines/machines-computations/church-turing-thesis.tex	5	5	0	mathematical x2; intuition; is an excuse; so-called halting problem	2026-12-23T00:09Z
+content/turing-machines/machines-computations/combining-machines.tex	13	4	0	agreement; all; plural spelling	2026-12-23T00:09Z
+content/turing-machines/machines-computations/configuration.tex	10	3	0	intuitive x2; just; tape content parenthesis	2026-12-23T00:09Z
+content/turing-machines/machines-computations/disciplined-machines.tex	10	1	0	be able to assume	2026-12-23T00:10Z
+content/turing-machines/machines-computations/halting-states.tex	10	3	0	even/odd input; intuitive	2026-12-23T00:10Z
+content/turing-machines/machines-computations/introduction.tex	7	10	4	idealizes; finite added; intuitive x4; 4 ours + 4 his (head start, Zuse, Colossus, rewired)	2026-12-23T00:11Z
+content/turing-machines/machines-computations/machines-computations.tex	12	0	0	matches his text	2026-12-23T00:11Z
+content/turing-machines/machines-computations/representing-tms.tex	27	8	3	intuitively; simply; always; many many; sequence; 3 ours + 3 his (initial state, state one, instruction order)	2026-12-23T00:12Z
+content/turing-machines/machines-computations/turing-machines.tex	5	2	0	merely; tuple	2026-12-23T00:12Z
+content/turing-machines/machines-computations/unary-numbers.tex	19	5	0	of course; sequence x2; actually; argument	2026-12-23T00:13Z
+content/turing-machines/machines-computations/variants.tex	7	2	0	in fact; plural spelling	2026-12-23T00:13Z
+content/turing-machines/turing-machines.tex	4	0	0	matches his text	2026-12-23T00:13Z
+content/turing-machines/undecidability/decision-problem.tex	5	8	0	valid/validity x7; reduce; at all	2026-12-23T00:13Z
+content/turing-machines/undecidability/enumerating-tms.tex	15	7	0	states plural x3; sequence x2; argument; tuple	2026-12-23T00:14Z
+content/turing-machines/undecidability/halting-problem.tex	16	0	0	matches his text	2026-12-23T00:14Z
+content/turing-machines/undecidability/introduction.tex	8	11	0	just; hedge; candidate; easiest; perhaps; such; other machines; and such; cannot be; valid x2	2026-12-23T00:15Z
+content/turing-machines/undecidability/representing-tms.tex	17	12	0	two-place x4, 1-place; input configuration x2; intuitively x2; predecessor; of course, just	2026-12-23T00:16Z
+content/turing-machines/undecidability/trakhtenbrot.tex	20	17	7	valid x4, validity x3; easier; same way; unfortunately; hedge; observe; ensure; input configuration; same as except; iff; infinitely many/must/but; 7 his; +1 complete calculus مکمل (sweep)	2026-12-23T00:17Z
+content/turing-machines/undecidability/undecidability.tex	11	0	0	matches his text	2026-12-23T00:17Z
+content/turing-machines/undecidability/universal-tm.tex	13	3	0	simulated x3 removed	2026-12-23T00:18Z
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	10	11	0	valid x8; index label; always; simply	2026-12-23T00:18Z
+content/turing-machines/undecidability/verification.tex	32	7	11	valid x6; single sentence/best we can do; 11 his (as hi, zh)	2026-12-23T00:19Z
+textbooks/boxes-and-diamonds/bd-metadata.tex	1	0	0	matches his text (metadata: title, subtitle, author and version translated or kept; edition credits and source link are the edition's own; not edited)	2026-12-23T00:20Z
+textbooks/boxes-and-diamonds/bd.tex	33	0	0	matches his text (imports identical; the about-page import goes to the edition's locale copy, as in every edition; headings translated)	2026-12-23T00:20Z
+textbooks/boxes-and-diamonds/include/introduction.tex	7	6	0	intuitively x2; iff x2; so-called x2	2026-12-23T00:20Z
+textbooks/boxes-and-diamonds/include/preface.tex	4	1	0	prerequisite course	2026-12-23T00:21Z
+textbooks/incompleteness-computability/ic-metadata.tex	1	0	0	matches his text (metadata: title, subtitle, author and version translated or kept; edition credits and source link are the edition's own; not edited)	2026-12-23T00:21Z
+textbooks/incompleteness-computability/ic.tex	96	3	0	lambda definability; iff; two-place	2026-12-23T00:21Z
+textbooks/incompleteness-computability/include/ce-theories.tex	12	7	0	sequence x2; tape; alphabet/finite; iff x3	2026-12-23T00:22Z
+textbooks/incompleteness-computability/include/g1-halting-problem.tex	17	5	5	iff x5; 5 his (as hi)	2026-12-23T00:22Z
+textbooks/incompleteness-computability/include/ic-derivations.tex	24	0	5	matches his text; 5 his (as hi)	2026-12-23T00:23Z
+textbooks/incompleteness-computability/include/preface.tex	18	2	1	finite; sequence; 1 his	2026-12-23T00:23Z
+textbooks/incompleteness-computability/include/summary-1.tex	1	0	3	matches his text; 3 his (as hi)	2026-12-23T00:23Z
+textbooks/incompleteness-computability/include/summary-2.tex	3	1	2	iff; 2 his (as hi)	2026-12-23T00:24Z
+textbooks/incompleteness-computability/include/summary-3.tex	1	0	1	matches his text; 1 his (as hi)	2026-12-23T00:24Z
+textbooks/incompleteness-computability/include/summary-4.tex	1	0	0	matches his text	2026-12-23T00:24Z
+textbooks/incompleteness-computability/include/summary-5.tex	4	2	2	iff x2; 2 his (as hi)	2026-12-23T00:25Z
+textbooks/incompleteness-computability/include/summary-6.tex	3	1	1	two-place; 1 his	2026-12-23T00:25Z
+textbooks/incompleteness-computability/include/summary-7.tex	5	0	3	matches his text; 3 his	2026-12-23T00:26Z
+textbooks/incompleteness-computability/include/summary-8.tex	4	3	0	finite; iff; complete calculus	2026-12-23T00:26Z
+textbooks/incompleteness-computability/include/summary-9.tex	4	1	5	finite; 5 his (as hi)	2026-12-23T00:27Z
+textbooks/incompleteness-computability/include/summary-B.tex	4	0	3	matches his text; 3 his (as hi)	2026-12-23T00:27Z
+textbooks/incompleteness-computability/include/summary-C.tex	2	0	2	matches his text; 2 his (as hi)	2026-12-23T00:27Z
+textbooks/intermediate-logic/il-metadata.tex	1	0	0	metadata; title, subtitle, both authors and version kept or translated; edition credits and source link are the edition's own; not edited	2026-12-23T00:27Z
+textbooks/intermediate-logic/il.tex	50	0	0	matches his text (imports identical; the about-page import goes to the edition's locale copy; headings translated)	2026-12-23T00:27Z
+textbooks/intermediate-logic/include/preface.tex	17	5	1	finite; range x2; so-called; Liar sentence contrast; his slips (one row, as te); "transfinite" kept as the edition's «لامتناہی درجیاں والے», its rendering in the Cantor biography and the SLC preface	2026-12-23T00:28Z
+textbooks/intermediate-logic/include/summary-15.tex	1	1	2	iff; 2 his (IL's own summary, read in full)	2026-12-23T00:29Z
+textbooks/intermediate-logic/include/summary-18.tex	4	2	3	iff x2; 3 his (IL's own summary, read in full)	2026-12-23T00:29Z
+textbooks/intermediate-logic/include/tarski-loeb.tex	24	4	1	iff x4; his slips (one row, as hi, zh)	2026-12-23T00:30Z
+textbooks/sequents-proofs-types/include/introduction.tex	2	0	0	matches his text	2026-12-23T00:30Z
+textbooks/sequents-proofs-types/include/preface.tex	4	1	1	prerequisite course; 1 his	2026-12-23T00:30Z
+textbooks/sequents-proofs-types/spt-metadata.tex	1	0	0	metadata; title, subtitle, author and version kept or translated; edition credits and source link are the edition's own; not edited	2026-12-23T00:30Z
+textbooks/sequents-proofs-types/spt.tex	42	1	0	natural deduction part title; imports as his apart from the about page's locale path	2026-12-23T00:31Z
+textbooks/set-theory/include/preface.tex	4	1	0	cumulative iterative conception	2026-12-23T00:31Z
+textbooks/set-theory/settheory-metadata.tex	1	0	0	metadata; title, subtitle, author and version kept or translated; edition credits and source link are the edition's own; not edited	2026-12-23T00:31Z
+textbooks/set-theory/settheory.tex	84	1	3	pathological (spelling of the content's word); 3 his; imports as his apart from the about page's locale path	2026-12-23T00:32Z
+textbooks/sets-logic-computation/include/glossary.tex	79	0	2	matches his text in all 79 entries; 2 his	2026-12-23T00:33Z
+textbooks/sets-logic-computation/include/preface.tex	12	1	3	so-called; 3 his; "transfinite" as the edition's «لامتناہی درجیاں والے» (as in the Cantor biography); the list of labels («قضیے»، «نتیجے»، «لمے»، «لازمی نتیجے») matches the locale's theorem, proposition, lemma and corollary names	2026-12-23T00:35Z
+textbooks/sets-logic-computation/include/summary-1.tex	2	0	1	matches his text; 1 his; "abstraction" rendered descriptively, as the content does (sets/unions-and-intersections)	2026-12-23T00:35Z
+textbooks/sets-logic-computation/include/summary-10.tex	2	0	0	matches his text	2026-12-23T00:35Z
+textbooks/sets-logic-computation/include/summary-11.tex	2	0	1	matches his text; 1 his	2026-12-23T00:36Z
+textbooks/sets-logic-computation/include/summary-12.tex	2	0	1	matches his text; 1 his	2026-12-23T00:36Z
+textbooks/sets-logic-computation/include/summary-14.tex	2	0	1	matches his text; 1 his; unary as «اک نشانی», as in the unary-numbers section title	2026-12-23T00:36Z
+textbooks/sets-logic-computation/include/summary-15.tex	3	0	1	matches his text; 1 his	2026-12-23T00:36Z
+textbooks/sets-logic-computation/include/summary-2.tex	3	0	2	matches his text; 2 his	2026-12-23T00:36Z
+textbooks/sets-logic-computation/include/summary-3.tex	4	0	1	matches his text; 1 his; surjective, injective, bijective as the config tokens (TERMS 52-57)	2026-12-23T00:37Z
+textbooks/sets-logic-computation/include/summary-4.tex	3	0	2	matches his text; 2 his	2026-12-23T00:37Z
+textbooks/sets-logic-computation/include/summary-6.tex	2	0	1	matches his text; 1 his	2026-12-23T00:37Z
+textbooks/sets-logic-computation/include/summary-7.tex	2	0	2	matches his text; 2 his	2026-12-23T00:37Z
+textbooks/sets-logic-computation/include/summary-8.tex	3	0	1	matches his text; 1 his; «مسلّماں» is the content's spelling of the plural of مسلّمہ (as in models-theories/introduction)	2026-12-23T00:37Z
+textbooks/sets-logic-computation/slc-metadata.tex	1	0	0	metadata; title, subtitle, author and version kept or translated; edition credits and source link are the edition's own; not edited	2026-12-23T00:38Z
+textbooks/sets-logic-computation/slc.tex	35	0	0	matches his text; imports and figures as his apart from the about page's locale path; the appendix contents line and the glossary title are the shared build mechanism of all editions	2026-12-23T00:38Z
+textbooks/what-if/include/introduction.tex	11	9	5	intuitively x3; counterintuitive; iff; so-called x4 with paradoxes of the material conditional; 6 his	2026-12-23T00:39Z
+textbooks/what-if/include/preface.tex	3	0	1	matches his text; 1 his	2026-12-23T00:39Z
+textbooks/what-if/paraconsistent-logic.tex	2	0	0	matches his text	2026-12-23T00:39Z
+textbooks/what-if/wi-metadata.tex	1	0	0	metadata; title, subtitle, authors and version kept or translated; edition credits and source link are the edition's own; not edited	2026-12-23T00:39Z
+textbooks/what-if/wi.tex	54	0	0	matches his text; imports as his apart from the about page's locale path; the nml chapter titles «مسلّماتی» follow the content's own nml chapter title (TERMS 203 has «مسلّمی اخذ»; both forms are in use)	2026-12-23T00:40Z

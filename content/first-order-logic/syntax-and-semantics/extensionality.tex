@@ -20,8 +20,7 @@
 
 ایس اصول دا اک سیدھا نتیجہ ایہ اے: جے دو !!{structure}s~$\Struct M$
 تے~$\Struct M'$ کسے جملے~$!A$ وچ آون والے زبان دے سارے اجزا
-دی تعبیر اُتے متفق ہون تے اوہناں دا دائرہ اک ہووے، تاں
-~$\Struct M$ تے~$\Struct M'$ نوں ایہ گل وی اکّو جیہی دسنی
+دی تعبیر اُتے متفق ہون تے اوہناں دا دائرہ اک ہووے، تاں~$\Struct M$ تے~$\Struct M'$ نوں ایہ گل وی اکّو جیہی دسنی
 پئے گی کہ $!A$ سچ اے یا نہیں۔
 \end{explain}
 
@@ -42,7 +41,7 @@
   پہلاں~$t$ اُتے استقرا نال ثابت کرو کہ ہر ٹرم لئی
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$۔ فیر~$!A$ اُتے
   استقرا کرکے قضیہ ثابت کرو؛ بنیادی استقرائی صورت وچ، جدوں $!A$
-  ایٹمی ہووے، ہُن ثابت کیتا دعویٰ ورتو۔
+  جوہری ہووے، ہُن ثابت کیتا دعویٰ ورتو۔
 \end{proof}
 
 \begin{prob}
@@ -73,8 +72,7 @@ $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$۔
 \end{prop}
 
-\begin{proof}
-~$t$ اُتے استقرا نال۔
+\begin{proof}~$t$ اُتے استقرا نال۔
 \begin{enumerate}
 \item جے $t$ ثابتہ نشان اے، مثلاً $t\ident c$، تاں $\Subst{t}{t'}{x} =
   c$، تے $\Value{c}{M}[s] = \Assign{c}{M} =
@@ -86,8 +84,7 @@ $\Value{\Subst{t}{t'}{x}}{M}[s] =
   $\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$۔
 
 \item جے $t \ident x$، تاں $\Subst{t}{t'}{x} = t'$۔ پر
-  $\Value{x}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}] = \Value{t'}{M}[s]$،
-  ~ $\Subst{s}{\Value{t'}{M}[s]}{x}$ دی تعریف مطابق۔
+  $\Value{x}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}] = \Value{t'}{M}[s]$،~ $\Subst{s}{\Value{t'}{M}[s]}{x}$ دی تعریف مطابق۔
 
 \item جے $t \ident \Atom{f}{t_1,\dots,t_n}$، تاں ساڈے کول ایہ اے:
 \begin{multline*}
@@ -102,7 +99,7 @@ $\Value{\Subst{t}{t'}{x}}{M}[s] =
    \Value{t_n}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}])\\
 & \qquad    \text{ استقرائی مفروضے مطابق}\\
 & = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]
-    \text{ $\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ دی تعریف مطابق}
+    \text{ $\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ دی تعریف مطابق }
   \end{aligned}
 \end{multline*}
 \end{enumerate}
@@ -132,8 +129,7 @@ $\Value{\Subst{t}{t'}{x}}{M}[s] =
   دے لحاظ نال قدر یا پورا اترنا ویکھ سکدے آں؛ یا پہلے قدر~$m = \Value{t'}{M}[s]$
   معلوم کر سکدے آں، جیہڑی~$t'$ دی~$\Struct{M}$ وچ~$s$ دے لحاظ
   نال قدر اے؛ ایہ حساب کرکے !!{variable} قدر بندی نوں~$\Subst{s}{m}{x}$
-  بنا سکدے آں، تے فیر~$t$ دی قدر~$\Struct{M}$ تے
-  ~$\Subst{s}{m}{x}$ دے لحاظ نال، یا
+  بنا سکدے آں، تے فیر~$t$ دی قدر~$\Struct{M}$ تے~$\Subst{s}{m}{x}$ دے لحاظ نال، یا
   $\Sat{M}{!A}[\Subst{s}{m}{x}]$ ویکھ سکدے آں۔
   \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
   ضمانت دیندے نیں کہ دوناں راہواں نال اک ہی جواب آوے گا۔

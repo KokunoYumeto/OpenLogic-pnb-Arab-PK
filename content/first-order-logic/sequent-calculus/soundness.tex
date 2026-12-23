@@ -269,7 +269,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 \end{enumerate}
 ہُن دو مقدمیاں والے ممکن استنباطاں اُتے غور کریے۔
 \begin{enumerate}
-\item آخرلا استنباط کٹ (cut) اے؛ فیر~$\pi$ دا آخر ایہ اے:
+\item آخرلا استنباط قطع (cut) اے؛ فیر~$\pi$ دا آخر ایہ اے:
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -356,7 +356,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 \end{cor}
 
 \begin{proof}
-جے $\Gamma \Proves !A$، تاں کسے محدود ذیلی سیٹ $\Gamma_0 \subseteq
+جے $\Gamma \Proves !A$، تاں کسے متناہی ذیلی سیٹ $\Gamma_0 \subseteq
 \Gamma$ لئی $\Gamma_0 \Sequent !A$ دا !!a{derivation} اے۔
 \olref{thm:sequent-soundness} مطابق ہر
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
@@ -372,7 +372,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ وی۔
 
 \begin{proof}
 اسیں عکسِ نقیض ثابت کردے آں۔ فرض کرو کہ $\Gamma$ بے تضاد نہیں۔ فیر کوئی
-محدود $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_0 \Sequent \quad$ دا
+متناہی $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_0 \Sequent \quad$ دا
 !!a{derivation} اے۔ \olref{thm:sequent-soundness} مطابق
 $\Gamma_0 \Sequent \quad$ معتبر اے۔ دوجے لفظاں وچ، ہر
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}

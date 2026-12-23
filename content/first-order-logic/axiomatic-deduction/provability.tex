@@ -18,7 +18,7 @@
 
 \begin{prop}[یک رُخیت] جے $\Gamma \subseteq \Delta$ تے $\Gamma \Proves !A$، تاں $\Delta \Proves !A$ وی اے۔ \end{prop}
 
-\begin{proof} ہر محدود $\Gamma_0 \subseteq \Gamma$،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ ایس لئی $\Gamma_0 \Proves !A$ دا !!a{derivation} ایہ وی وکھاؤندا اے کہ
+\begin{proof} ہر متناہی $\Gamma_0 \subseteq \Gamma$،~$\Delta$ دا وی متناہی ذیلی سیٹ اے۔ ایس لئی $\Gamma_0 \Proves !A$ دا !!a{derivation} ایہ وی وکھاؤندا اے کہ
 $\Delta \Proves !A$۔ \end{proof}
 
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ اُدوں تے صرف اُدوں جدوں $\Gamma\cup \{\lnot!A \}$ متضاد اے۔ \end{prop}
@@ -175,12 +175,12 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 \Proves \lforall[x][\Subst{!A}{x}{c}]$، تے ثبوت وچ $c$ نہیں آؤندا۔
 \end{thm}
 
-\begin{proof} منّ لو $!A_1,\ldots,!A_n$، $!A$ دا $\Gamma$ توں ثبوت اے، سو $!A=!A_n$۔ کوئی متغیر $x$ چُنو جیہڑا $!A_1,\ldots,!A_n$ وچ نہیں آؤندا، تے نویں لڑی ویکھو: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ایہو جیہی لڑی $\Subst{!A}{x}{c}$ دا $\Gamma$ توں ثبوت اے۔ اصل وچ، ہر $i=1,\ldots,n$ لئی:
+\begin{proof} منّ لو $!A_1,\ldots,!A_n$، $!A$ دا $\Gamma$ توں ثبوت اے، سو $!A=!A_n$۔ کوئی متغیر $x$ چُنو جیہڑا $!A_1,\ldots,!A_n$ وچ نہیں آؤندا، تے نواں سلسلہ ویکھو: $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ایہو جیہا سلسلہ $\Subst{!A}{x}{c}$ دا $\Gamma$ توں ثبوت اے۔ اصل وچ، ہر $i=1,\ldots,n$ لئی:
 \begin{itemize} \item جے $!A$ مسلّمہ اے، تاں $\Subst{!A_i}{x}{c}$ وی مسلّمہ اے۔
 \item جے $!A_i \in \Gamma$، تاں چونکہ $c$، $\Gamma$ وچ نہیں، ایس لئی $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$۔
 \item جے $!A_i$، $!A_j$ تے $!A_j \lif !A_i$ توں ملدا اے، تاں $\Subst{!A_i}{x}{c}$، $\Subst{!A_j}{x}{c}$ تے $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ توں MP نال نکلدا اے۔
-\end{itemize} صاف اے کہ !!{constant} $c$ ہُن نویں لڑی وچ نہیں آؤندا۔ ہُن $\Gamma'$ وچ $\Gamma$ دے اوہ !!{formula}s رکھو جیہڑے $\Subst{!A}{x}{c}$ دے !!{derivation} وچ آؤندے نیں۔ فیر $x$، $\Gamma'$ دے کسے !!{formula} وچ آزاد نہیں تے $\Gamma' \Proves \Subst{!A}{x}{c}$۔
+\end{itemize} صاف اے کہ !!{constant} $c$ ہُن نویں سلسلے وچ نہیں آؤندا۔ ہُن $\Gamma'$ وچ $\Gamma$ دے اوہ !!{formula}s رکھو جیہڑے $\Subst{!A}{x}{c}$ دے !!{derivation} وچ آؤندے نیں۔ فیر $x$، $\Gamma'$ دے کسے !!{formula} وچ آزاد نہیں تے $\Gamma' \Proves \Subst{!A}{x}{c}$۔
 عام کرن دے قضیے (\olref{thm:Generalization}) نال $\Gamma'
 \Proves \lforall[x][\Subst{!A}{x}{c}]$۔ یک رُخیت نال لوڑ مطابق $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$۔

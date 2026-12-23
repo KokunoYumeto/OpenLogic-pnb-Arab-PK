@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[pnb]{lam}{syn}{sub}
-\olsection{تھانواں بدلنا}
+\olsection{بدل}
 
 \begin{explain}
 آزاد متغیر ماحول دے متغیراں ول حوالے نیں۔ ایس لئی آزاد متغیر
@@ -15,10 +15,10 @@
 $f$ نوں $\lambd[x][f x]$ وچ کسے خاص ٹرم نال بدل سکدے آں،
 جیویں شناختی فنکشن $\lambd[y][y]$۔
 ایس توں $\lambd[x][(\lambd[y][y]) x]$ ملدا اے۔ آزاد
-متغیراں دی تھاں لامبڈا ٹرم رکھن نوں تھانواں بدلنا آکھدے آں۔
+متغیراں دی تھاں لامبڈا ٹرم رکھن نوں بدل آکھدے آں۔
 \end{explain}
 
-\begin{defn}[تھانواں بدلنا] \ollabel{defn:substitution}
+\begin{defn}[بدل] \ollabel{defn:substitution}
   ٹرم $N$ نوں متغیر $x$ دی تھاں ٹرم $M$ وچ رکھن والے \emph{بدل}، یعنی
   $\Subst{M}{N}{x}$، دی استقرائی تعریف ایہ اے۔
   \begin{enumerate}
@@ -161,7 +161,7 @@ $\Subst{\lambd[y][x]}{y}{x}$ نہیں کر سکدے، کیوں جے ایس
       \Subst{\Subst{(PQ)}{y}{x}}{x}{y}
       &=\Subst{((\Subst{P}{y}{x})(\Subst{Q}{y}{x}))}{x}{y} \\
       &= (\Subst{\Subst{P}{y}{x}}{x}{y})(\Subst{\Subst{Q}{y}{x}}{x}{y}) \\
-      &= (PQ) \text{ استقرائی مفروضے مطابق}
+      &= (PQ) \text{ استقرائی مفروضے مطابق }
     \end{align*}
   \item $M$ دی شکل $\lambd[z][N]$ اے۔ کیوں جے
     $\Subst{\lambd[z][N]}{y}{x}$ معین اے، ایس لئی سانوں پتا اے

@@ -28,7 +28,7 @@ $\{\True, \False\}$ نوں دو صداقتی قدراں (truth values)، ``سچ'
     \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\ }{}
     \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
     \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
-        \True & \text{جے } \pValue{v}(!A) = \False;\\
+        \True & \text{ جے } \pValue{v}(!A) = \False;\\
         \False & \text{ہور صورت وچ۔}
       \end{cases} \\ }{}
     \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
@@ -126,7 +126,7 @@ $\Lang{L_0}$ وچ اک سہ رُکنی رابطہ (ternary connective)~$\diamond
     \pValue{v}( !B ) &
     \text{جے $\pValue{v}(!A) = \True$؛}\\
     \pValue{v}( !C ) &
-    \text{جے $\pValue{v}(!A) = \False $}.
+    \text{جے $\pValue{v}(!A) = \False $.}
   \end{cases}
 \end{gather*}
 ایس رابطے دا صداقتی جدول (truth table) لکھو۔
@@ -134,8 +134,7 @@ $\Lang{L_0}$ وچ اک سہ رُکنی رابطہ (ternary connective)~$\diamond
 
 \begin{thm}[مقامی تعیین (Local Determination)]
 \ollabel{thm:LocalDetermination} منّو کہ $\pAssign{v_1}$ تے
-$\pAssign{v_2}$ ایہو جہیاں !!{valuation}s نیں جیہڑیاں
-~$!A$ وچ آون
+$\pAssign{v_2}$ ایہو جہیاں !!{valuation}s نیں جیہڑیاں~$!A$ وچ آون
 والے !!{propositional
 variable}s اُتے متفق نیں، یعنی
 $\pAssign{v_1}(\Obj p_n) = \pAssign{v_2}(\Obj p_n)$ جدوں وی

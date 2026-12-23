@@ -72,12 +72,11 @@ $\Domain{M} = \Setabs{\Value{\num{n}}{M}}{n
 \end{prop}
 
 \begin{proof}
-اسیں وکھانا اے کہ $\Struct{M}$،
-~$\Struct{N}$ نال ہم شکل اے۔ فنکشن
+اسیں وکھانا اے کہ $\Struct{M}$،~$\Struct{N}$ نال ہم شکل اے۔ فنکشن
 $g\colon \Nat \to \Domain{M}$ ویکھو جیہدی تعریف
 $g(n) = \Value{\num{n}}{M}$ اے۔ مفروضے مطابق
 $g$ !!{surjective} اے۔ ایہ
-اک بہ اک (!!{injective}) وی اے:
+!!{injective} وی اے:
 $\Th{Q} \Proves
 \eq/[\num{n}][\num{m}]$ جدوں $n \neq m$
 ہووے۔ ایس لئی، کیوں جے
@@ -99,8 +98,7 @@ $\Value{\num{n}}{M} \neq
   ایس لئی مطلوبہ برابری
   $g(\Assign{\Obj{0}}{N}) = \Assign{\Obj{0}}{M}$ مل گئی۔
 \item $g(\Assign{\prime}{N}(n)) = g(n+1)$،
-  کیوں جے $\prime$، $\Struct{N}$ وچ
-  ~$\Nat$ اُتے جانشین فنکشن اے۔ فیر
+  کیوں جے $\prime$، $\Struct{N}$ وچ~$\Nat$ اُتے جانشین فنکشن اے۔ فیر
   $g(n+1) = \Value{\num{n+1}}{M}$،
   $g$ دی تعریف توں۔
   پر $\num{n+1}$ اوہو ٹرم اے جو $\num{n}'$،
@@ -111,8 +109,7 @@ $\Value{\num{n}}{M} \neq
   اسیں $g(\Assign{\prime}{N}(n)) =
   \Assign{\prime}{M}(g(n))$ حاصل کردے آں۔
 \item $g(\Assign{+}{N}(n,m)) = g(n+m)$،
-  کیوں جے $+$، $\Struct{N}$ وچ
-  ~$\Nat$ اُتے جمع دا فنکشن اے۔ فیر
+  کیوں جے $+$، $\Struct{N}$ وچ~$\Nat$ اُتے جمع دا فنکشن اے۔ فیر
   $g(n+m) = \Value{\num{n+m}}{M}$،
   $g$ دی تعریف توں۔
   پر $\Th{Q} \Proves
@@ -156,9 +153,8 @@ $\Value{\num{n}}{M} \neq
 $\Struct{M}$ وچ $\num{0}$، $\num{1}$،
 $\num{2}$ وغیرہ نال ناں ملن والے !!{element}s
 ہوندے نیں۔ ایس لئی حیرانی نہیں کہ جے $\Struct{M}$،
-$\num{n}$ دے بارے گھٹ توں گھٹ کجھ بنیادی بیان
-~$\Struct{N}$ وانگ سچے بناؤندی اے، تے $g$ اک بہ اک
-مطابقت وی اے، تاں $g$ ہم شکلی بن جاندا اے۔
+$\num{n}$ دے بارے گھٹ توں گھٹ کجھ بنیادی بیان~$\Struct{N}$ وانگ سچے بناؤندی اے، تے $g$ بائجیکٹو
+وی اے، تاں $g$ ہم شکلی بن جاندا اے۔
 اصل وچ، جے $\Domain{M}$ وچ $\num{n}$
 دے ناں والے عنصراں توں سوا کوئی !!{element}s نہیں،
 تاں ایہی واحد ہم شکلی اے۔
@@ -183,13 +179,13 @@ h(\Assign{\Obj{0}}{N}) =\Assign{\Obj{0}}{M}$،
 
 ہُن $n+1$ دی حالت ویکھو۔ ساڈے کول
 \begin{align*}
-  g(n+1) & = \Value{\num{n+1}}{M} \text{ $g$ دی تعریف توں}\\
-  & = \Value{\num{n}'}{M} \text{ کیوں جے $\num{n+1}\ident \num{n}'$}\\
+  g(n+1) & = \Value{\num{n+1}}{M} \text{ $g$ دی تعریف توں }\\
+  & = \Value{\num{n}'}{M} \text{ کیوں جے $\num{n+1}\ident \num{n}'$ }\\
   & = \Assign{\prime}{M}(\Value{\num{n}}{M})
-    \text{ $\Value{t'}{M}$ دی تعریف توں}\\
-  & = \Assign{\prime}{M}(g(n))  \text{ $g$ دی تعریف توں}\\
-  & = \Assign{\prime}{M}(h(n)) \text{ استقرائی مفروضے توں}\\
-  & = h(\Assign{\prime}{N}(n)) \text{ کیوں جے $h$ ہم شکلی اے}\\
+    \text{ $\Value{t'}{M}$ دی تعریف توں }\\
+  & = \Assign{\prime}{M}(g(n))  \text{ $g$ دی تعریف توں }\\
+  & = \Assign{\prime}{M}(h(n)) \text{ استقرائی مفروضے توں }\\
+  & = h(\Assign{\prime}{N}(n)) \text{ کیوں جے $h$ ہم شکلی اے }\\
   & = h(n+1)
 \end{align*}
 \end{proof}
@@ -206,25 +202,20 @@ $\Assign{\prime}{M}$ دے طور اُتے چن لو،
 پہلے ای مقرر ہو جاندیاں نیں۔ صرف اوہ فنکشن
 $s\colon M \to M \setminus \{z\}$،
 معیاری نمونے وچ~$\Assign{\prime}{M}$ لئی مناسب نیں
-جو اک بہ اک (!!{injective}) تے
+جو !!{injective} تے
 !!{surjective}s دوویں ہون۔ $s$ دے حاصل قدراں دے سیٹ وچ~$z$
 نہیں آ سکدا؛ نہیں تاں
 $\lforall[x][\eq/[\Obj 0][x']]$ غلط ہوندا۔
 ایہ !!{sentence}، $\Struct{N}$ وچ سچ اے،
 تے ایس لئی $\Struct{M}$ وچ وی سچ ہونا چاہیدا اے۔
-فنکشن~$s$ دا اک بہ اک (!!{injective}) ہونا لازم اے،
+فنکشن~$s$ دا !!{injective} ہونا لازم اے،
 کیوں جے جانشین فنکشن~$\Assign{\prime}{N}$،
-$\Struct{N}$ وچ ایداں دا اے، تے
-~$\Assign{\prime}{N}$ دا اک بہ اک (!!{injective}) ہونا
-!!a{sentence} نال بیان کیتا جاندا اے جیہڑا
-~$\Struct{N}$ وچ سچ اے۔ اوہدا
+$\Struct{N}$ وچ ایداں دا اے، تے~$\Assign{\prime}{N}$ دا !!{injective} ہونا
+!!a{sentence} نال بیان کیتا جاندا اے جیہڑا~$\Struct{N}$ وچ سچ اے۔ اوہدا
 !!{surjective} ہونا وی لازم اے، نہیں تاں کوئی
-$x \in M \setminus \{z\}$،
-~$s$ دے دائرۂ تعریف وچ نہ ہوندا؛ یعنی
+$x \in M \setminus \{z\}$،~$s$ دے دائرۂ تعریف وچ نہ ہوندا؛ یعنی
 !!{sentence} $\lforall[x][(\eq[x][\Obj 0] \lor
-\lexists[y][\eq[y'][x]])]$،
-~$\Struct{M}$ وچ غلط ہوندا، حالانکہ
-~$\Struct{N}$ وچ سچ اے۔
+\lexists[y][\eq[y'][x]])]$،~$\Struct{M}$ وچ غلط ہوندا، حالانکہ~$\Struct{N}$ وچ سچ اے۔
 \end{explain}
 
 

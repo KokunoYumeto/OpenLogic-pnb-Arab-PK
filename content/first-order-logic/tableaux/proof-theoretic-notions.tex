@@ -39,7 +39,7 @@ $\Proves/ !A$ لکھدے آں۔
 \begin{defn}[!!^{derivability}]
 !!^a{sentence} $!A$، !!{sentence}s دے سیٹ~$\Gamma$ توں
 \emph{!!{derivable}} اے، یعنی $\Gamma \Proves !A$، اُدوں تے صرف
-اُدوں جدوں کوئی محدود سیٹ $\{!B_1, \dots, !B_n\} \subseteq \Gamma$
+اُدوں جدوں کوئی متناہی سیٹ $\{!B_1, \dots, !B_n\} \subseteq \Gamma$
 موجود ہووے تے ہیٹھ دِتّے سیٹ لئی بند !!{tableau} موجود ہووے:
 \[
 \{
@@ -54,7 +54,7 @@ $\Gamma \Proves/ !A$ لکھدے آں۔
 
 \begin{defn}[بے تضادی (Consistency)]
 !!{sentence}s دا سیٹ~$\Gamma$ \emph{متضاد (inconsistent)} اے اُدوں تے
-صرف اُدوں جدوں کوئی محدود سیٹ $\{!B_1, \dots, !B_n\} \subseteq
+صرف اُدوں جدوں کوئی متناہی سیٹ $\{!B_1, \dots, !B_n\} \subseteq
 \Gamma$ موجود ہووے تے ہیٹھ دِتّے سیٹ لئی بند !!{tableau} موجود ہووے:
 \[
 \{
@@ -72,7 +72,7 @@ $\Gamma \Proves/ !A$ لکھدے آں۔
 \end{prop}
 
 \begin{proof}
-جے $!A \in \Gamma$ اے، تاں $\{!A\}$، $\Gamma$ دا محدود ذیلی سیٹ
+جے $!A \in \Gamma$ اے، تاں $\{!A\}$، $\Gamma$ دا متناہی ذیلی سیٹ
 اے تے ایہ !!{tableau}
 \begin{oltableau}
   [\sFmla{\False}{\formula{A}}, just = \TAss
@@ -90,7 +90,7 @@ $\Gamma \Proves/ !A$ لکھدے آں۔
 \end{prop}
 
 \begin{proof}
-$\Gamma$ دا ہر محدود ذیلی سیٹ، $\Delta$ دا وی محدود ذیلی سیٹ اے۔
+$\Gamma$ دا ہر متناہی ذیلی سیٹ، $\Delta$ دا وی متناہی ذیلی سیٹ اے۔
 \end{proof}
 
 \begin{prop}[تعدیت (Transitivity)]
@@ -100,7 +100,7 @@ $\Gamma$ دا ہر محدود ذیلی سیٹ، $\Delta$ دا وی محدود ذ
 \end{prop}
 
 \begin{proof}
-جے $\{!A\} \cup \Delta \Proves !B$، تاں کوئی محدود ذیلی سیٹ $\Delta_0 =
+جے $\{!A\} \cup \Delta \Proves !B$، تاں کوئی متناہی ذیلی سیٹ $\Delta_0 =
 \{!C_1, \dots, !C_n\} \subseteq \Delta$ موجود اے جیہدے لئی
 \begin{align*}
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
@@ -169,23 +169,23 @@ $\Gamma$ متضاد اے اُدوں تے صرف اُدوں جدوں $\Gamma \Pro
 \begin{prop}[محدود گواہی (Compactness)]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
-  \item جے $\Gamma \Proves !A$، تاں کوئی محدود ذیلی سیٹ $\Gamma_0
+  \item جے $\Gamma \Proves !A$، تاں کوئی متناہی ذیلی سیٹ $\Gamma_0
     \subseteq \Gamma$ موجود اے جیہدے لئی $\Gamma_0 \Proves !A$۔
-  \item جے $\Gamma$ دا ہر محدود ذیلی سیٹ بے تضاد اے، تاں $\Gamma$
+  \item جے $\Gamma$ دا ہر متناہی ذیلی سیٹ بے تضاد اے، تاں $\Gamma$
     وی بے تضاد اے۔
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-    \item جے $\Gamma \Proves !A$، تاں کوئی محدود ذیلی سیٹ
+    \item جے $\Gamma \Proves !A$، تاں کوئی متناہی ذیلی سیٹ
       $\Gamma_0 = \{!B_1, \dots, !B_n\}$ موجود اے تے ایہناں لئی بند !!{tableau}
       موجود اے:
       \[
       \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
       ایہ !!{tableau} $\Gamma_0 \Proves !A$ وی دکھاندا اے۔
-    \item جے $\Gamma$ متضاد اے، تاں کسے محدود ذیلی سیٹ
+    \item جے $\Gamma$ متضاد اے، تاں کسے متناہی ذیلی سیٹ
       $\Gamma_0 = \{!B_1, \dots, !B_n\}$ لئی ہیٹھ دِتّے سیٹ دا بند
       !!{tableau} موجود اے:
       \[

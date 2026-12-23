@@ -23,7 +23,7 @@ sequence)} دے تصور نال کردے آں۔
 علامتاں دیاں لڑیاں (strings of symbols) دا متناہی سلسلہ (finite
 sequence) $\tuple{!A_0,\dotsc,!A_n}$، جیہڑا زبان~$\Lang L_0$ توں اے،
 $!A$ لئی \emph{تشکیل دا سلسلہ (formation sequence)} اے جے
-$!A \ident !A_n$، تے ہر $i \leq n$ لئی یا تاں $!A_i$ ایٹمی فارمولا
+$!A \ident !A_n$، تے ہر $i \leq n$ لئی یا تاں $!A_i$ جوہری فارمولا
  (atomic formula) اے، یا ایہو جہے $j,k < i$ موجود نیں کہ اگلیاں وچوں کوئی اک گل پوری
 ہُندی اے:
 \begin{enumerate}
@@ -69,7 +69,7 @@ sequence) اے، تے ایہ وی اے:
 \end{prop}
 
 \begin{proof}
-منّو $!A$ ایٹمی (atomic) اے۔ تاں سلسلہ~$\tuple{!A}$، $!A$ لئی تشکیل
+منّو $!A$ جوہری (atomic) اے۔ تاں سلسلہ~$\tuple{!A}$، $!A$ لئی تشکیل
 دا سلسلہ (formation sequence) اے۔
 %
 ہُن منّو کہ $!B$ تے~$!C$ دے تشکیل دے سلسلے ترتیب وار
@@ -114,12 +114,12 @@ $k \leq n$۔ تاں $\tuple{!A_0,\dotsc,!A_k}$،~$!A_k$ لئی تشکیل دا �
 
 \begin{thm}
 \ollabel{thm:fseq-frm-equiv}
-$\Frm[L_0]$، زبان~$\Lang L_0$ وچ علامتاں دیاں اوہناں ساریاں لڑیواں
+$\Frm[L_0]$، زبان~$\Lang L_0$ وچ علامتاں دیاں اوہناں ساریاں لڑیاں
 دا سیٹ اے جنہاں دا کوئی تشکیل دا سلسلہ (formation sequence) اے۔
 \end{thm}
 
 \begin{proof}
-$F$ نوں زبان~$\Lang L_0$ وچ علامتاں دیاں اوہناں ساریاں لڑیواں (strings
+$F$ نوں زبان~$\Lang L_0$ وچ علامتاں دیاں اوہناں ساریاں لڑیاں (strings
 of symbols) دا سیٹ منّو جنہاں دا کوئی تشکیل دا سلسلہ اے۔ اسیں
 \olref[pl][syn][fseq]{prop:formed} وچ ویکھ چکے آں کہ
 $\Frm[L_0] \subseteq F$، سو ہُن اسیں اُلٹا رخ ثابت کردے آں۔
@@ -129,7 +129,7 @@ $\Frm[L_0] \subseteq F$، سو ہُن اسیں اُلٹا رخ ثابت کردے
 (strong induction) نال کردے آں۔ ساڈا استقرائی مفروضہ (induction
 hypothesis) اے کہ علامتاں دی ہر اوہ لڑی جیہدے تشکیل دے سلسلے دی
 لمبائی $m < n$ اے، $\Frm[L_0]$ وچ اے۔ تشکیل دے سلسلے دی تعریف موجب
-یا تاں $!A_n$ ایٹمی اے، یا ایہو جہے $j,k < n$ لازماً موجود نیں کہ
+یا تاں $!A_n$ جوہری اے، یا ایہو جہے $j,k < n$ لازماً موجود نیں کہ
 اگلیاں وچوں کوئی اک صورت اے:
 \begin{enumerate}
     \tagitem{prvNot}{$!A_n \ident \lnot !A_j$۔}{}%
@@ -138,7 +138,7 @@ hypothesis) اے کہ علامتاں دی ہر اوہ لڑی جیہدے تشکی
     \tagitem{prvIf}{$!A_n \ident (!A_j \lif !A_k)$۔}{}%
     \tagitem{prvIff}{$!A_n \ident (!A_j \liff !A_k)$۔}{}%
 \end{enumerate}
-ہُن اسیں صورتاں نال دلیل دیندے آں۔ جے $!A_n$ ایٹمی اے تاں
+ہُن اسیں صورتاں نال دلیل دیندے آں۔ جے $!A_n$ جوہری اے تاں
 $!A_n \in \Frm[L_0]$۔ ایس دی بجائے منّو کہ $!A \equiv
 (!A_j \land !A_k)$۔ \olref[pl][syn][fseq]{lem:fseq-init} موجب،
 $\tuple{!A_0,\dotsc,!A_j}$ تے $\tuple{!A_0,\dotsc,!A_k}$ ترتیب وار

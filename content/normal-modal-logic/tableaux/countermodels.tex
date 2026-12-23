@@ -8,16 +8,15 @@
 
 \olfileid[pnb]{nml}{tab}{cou}
 
-\olsection{\usetoken{P}{tableau} توں ردّی نمونے}
+\olsection{\usetoken{P}{tableau} توں تردیدی نمونے}
 
 \begin{explain}
   تمامیت قضیے دا ثبوت صرف ایہ ای نہیں وکھاؤندا کہ جے $\Entails !A$، تاں
-  $\Proves !A$؛ ایہ~$!A$ لئی ردّی نمونہ بناؤن دا طریقہ وی دیندا اے،
+  $\Proves !A$؛ ایہ~$!A$ لئی تردیدی نمونہ بناؤن دا طریقہ وی دیندا اے،
   جے $\Entails/ !A$۔~$\Log{K}$ دی صورت وچ ایہ طریقہ \emph{فیصلہ کرن
     دا طریقہ} اے۔ منّ لو $\Entails/ !A$۔ تاں
   \olref[cpl]{prop:complete-tableau} دے ثبوت توں مکمل !!{tableau}
-  بناؤن دا اک طریقہ ملدا اے۔ ایہ طریقہ اصل وچ ہمیشہ مک جاندا اے۔
-  ~$\Log{K}$ دے قضیاتی قاعدے صرف گھٹ پیچیدگی والے اگیتے والے
+  بناؤن دا اک طریقہ ملدا اے۔ ایہ طریقہ اصل وچ ہمیشہ مک جاندا اے۔~$\Log{K}$ دے قضیاتی قاعدے صرف گھٹ پیچیدگی والے اگیتے والے
   !!{formula}s جوڑدے نیں، یعنی ہر نشان والے فارمولے $\sFmla{S}{!A}[\sigma]$
   لئی اک شاخ اُتے ہر قضیاتی قاعدہ اک واری لانا کافی اے۔ نویں اگیتے صرف
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
@@ -27,8 +26,8 @@
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     تے }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{قاعدہ}{قاعدے} اک توں ودھ وار لانے پے
-  سکدے نیں، پر ہر اگیتے لئی اکّو واری۔ نویں اگیتے محدود گنتی وچ ای
-  بندے نیں۔ سو محدود پڑاواں پچھوں ایس بناوٹ توں یا بند شاخ ملدی اے
+  سکدے نیں، پر ہر اگیتے لئی اکّو واری۔ نویں اگیتے متناہی گنتی وچ ای
+  بندے نیں۔ سو متناہی پڑاواں پچھوں ایس بناوٹ توں یا بند شاخ ملدی اے
   یا مکمل شاخ۔
 
 جدوں کھلی مکمل شاخ والا تابلو بن جائے، تاں
@@ -37,7 +36,7 @@
   سو صرف ایہ ای نہیں کہ جے $\Gamma \Entails !A$، تاں بند !!{tableau} موجود اے تے
   $\Gamma \Proves !A$؛ جے بند !!{tableau} نوں ٹھیک طریقے نال لبھدیاں
   اک «مکمل» !!{tableau} ملے، تاں سانوں صرف $\Gamma \Entails/ !A$ دا پتا ای نہیں
-  لگے گا، بلکہ اسیں اصل وچ ردّی نمونہ وی بنا سکاں گے۔
+  لگے گا، بلکہ اسیں اصل وچ تردیدی نمونہ وی بنا سکاں گے۔
 \end{explain}
 
 \iftag{prvBox}{
@@ -149,7 +148,7 @@
   $V(p) = \{1.2\}$ اے (کیوں جے سطر 11 اُتے $\sFmla{\True}{p}[1.2]$ اے)
   تے $V(q) = \{1.1\}$ اے (کیوں جے سطر 10 اُتے $\sFmla{\True}{q}[1.1]$ اے)۔
   نمونے دی تصویر \olref{fig:counter-Box} وچ اے، تے تسی پرکھ سکدے او کہ ایہ
-  $\Box(p \lor q) \lif (\Box p \lor \Box q)$ دا ردّی نمونہ اے۔
+  $\Box(p \lor q) \lif (\Box p \lor \Box q)$ دا تردیدی نمونہ اے۔
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
@@ -163,7 +162,7 @@
     \end{tikzpicture}
   \end{center}
   \caption{$\Box(p \lor q) \lif (\Box p \lor \Box
-    q)$ دا اک ردّی نمونہ۔}
+    q)$ دا اک تردیدی نمونہ۔}
   \ollabel{fig:counter-Box}
 \end{figure}
 \end{ex}
@@ -277,7 +276,7 @@
   $V(p) = \{1.1\}$ اے (کیوں جے سطر 6 اُتے $\sFmla{\True}{p}[1.1]$ اے)
   تے $V(q) = \{1.2\}$ اے (کیوں جے سطر 7 اُتے $\sFmla{\True}{q}[1.1]$ اے)۔
   نمونے دی تصویر \olref{fig:counter-Diamond} وچ اے، تے تسی پرکھ سکدے او کہ ایہ
-  $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ دا ردّی نمونہ اے۔
+  $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ دا تردیدی نمونہ اے۔
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
@@ -291,7 +290,7 @@
     \end{tikzpicture}
   \end{center}
   \caption{$(\Diamond p \land \Diamond q) \lif
-    \Diamond (p \land q)$ دا اک ردّی نمونہ۔}
+    \Diamond (p \land q)$ دا اک تردیدی نمونہ۔}
   \ollabel{fig:counter-Diamond}
 \end{figure}
 \end{ex}

@@ -22,8 +22,7 @@
 \end{prop}
 
 \begin{proof}
-منّ لو~$!A$ دا~$\Gamma$ توں !!{derivation}~$\delta_1$ اے، تے
-~$\lfalse$ دا $\Gamma \cup \{!A\}$ توں
+منّ لو~$!A$ دا~$\Gamma$ توں !!{derivation}~$\delta_1$ اے، تے~$\lfalse$ دا $\Gamma \cup \{!A\}$ توں
 !!{derivation}~$\delta_2$ اے۔ فیر اسیں ایویں !!{derive} کر سکدے آں:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{!A}{1}$}
@@ -37,8 +36,7 @@
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-نویں !!{derivation} وچ مفروضہ~$!A$ !!{discharged} اے، ایس لئی ایہ
-~$\Gamma$ توں !!a{derivation} اے۔
+نویں !!{derivation} وچ مفروضہ~$!A$ !!{discharged} اے، ایس لئی ایہ~$\Gamma$ توں !!a{derivation} اے۔
 \end{proof}
 
 \begin{prop}
@@ -63,8 +61,7 @@ $\Gamma \cup \{\lnot !A\}$ توں !!a{derivation} حاصل کردے آں:
 ہُن منّ لو $\Gamma \cup \{\lnot !A\}$ متضاد اے، تے
 $\delta_1$ اوہدے مطابق~$\lfalse$ دا !!{derivation} اے جیہدے
 !!{undischarged} مفروضے~$\Gamma \cup \{\lnot !A\}$ وچ نیں۔
-اسیں~$!A$ دا صرف~$\Gamma$ توں !!a{derivation}،
-~$\FalseCl$ ورت کے حاصل کردے آں:
+اسیں~$!A$ دا صرف~$\Gamma$ توں !!a{derivation}،~$\FalseCl$ ورت کے حاصل کردے آں:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
@@ -97,8 +94,7 @@ $\delta_1$ اوہدے مطابق~$\lfalse$ دا !!{derivation} اے جیہدے
     \RightLabel{\Elim{\lnot}}
     \BinaryInfC{$\lfalse$}
   \end{prooftree}
-  چونکہ $\lnot !A \in \Gamma$، سارے !!{undischarged} مفروضے
-  ~$\Gamma$ وچ نیں؛ ایس لئی ایہ وکھاؤندا اے کہ $\Gamma \Proves \lfalse$۔
+  چونکہ $\lnot !A \in \Gamma$، سارے !!{undischarged} مفروضے~$\Gamma$ وچ نیں؛ ایس لئی ایہ وکھاؤندا اے کہ $\Gamma \Proves \lfalse$۔
 \end{proof}
 
 \begin{prop}\ollabel{prop:provability-exhaustive}
@@ -124,8 +120,7 @@ $\delta_1$ اوہدے مطابق~$\lfalse$ دا !!{derivation} اے جیہدے
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-چونکہ مفروضے $!A$ تے $\lnot !A$ دونیں !!{discharged} نیں، ایہ
-~$\lfalse$ دا صرف~$\Gamma$ توں !!a{derivation} اے۔ ایس لئی $\Gamma$
+چونکہ مفروضے $!A$ تے $\lnot !A$ دونیں !!{discharged} نیں، ایہ~$\lfalse$ دا صرف~$\Gamma$ توں !!a{derivation} اے۔ ایس لئی $\Gamma$
 متضاد اے۔
 \end{proof}
 

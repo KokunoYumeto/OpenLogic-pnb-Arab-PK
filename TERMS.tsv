@@ -1,258 +1,283 @@
-english	translation
-height	اُچائی
-hp	hp
-depth	ڈونگھائی
-language	زبان
-formula	فارمولا
-subformula	ذیلی فارمولا
-sentence	جملہ
-variable	متغیر
-propositional variable	قضیاتی متغیر
-constant symbol	ثابتہ نشان
-predicate symbol	محمول نشان
-function symbol	فنکشن نشان
-logical operator	منطقی عامل
-main operator	مرکزی عامل
-free for	بدل لئی آزاد
-identity predicate	برابری دی علامت
-conditional	شرطیہ
-biconditional	دو شرطیہ
-falsity	کذب
-truth	صدق
-structure	ساخت
-valuation	قدر بندی
-domain	دائرہ
-value	قدر
-relational model	تعلقاں والا نمونہ
-derivation	اخذ
-derive	اخذ
-derivable	اخذ ہون جوگ
-derivability	اخذ ہون دی اہلیت
-non-derivability	اخذ نہ ہو سکّن
-derivation	ثبوت
-derive	ثابت
-deriving	ثابت کرن
-derivable	ثابت ہو سکّن جوگ
-introduction	شامل کرن دا
-elimination	ہٹاؤن دا
-tableau	تابلو
-signed formula	علامت لایا فارمولا
-complete	کامل
-axiomatizable	مسلّماتی طور متعین ہون جوگ
-axiomatized	مسلّمیاں نال متعین
-axiomatizability	مسلّماتی طور متعین ہون دی اہلیت
-represents	نمائندگی
-discharge	خارج
-discharged	خارج
-undischarged	غیر خارج
-enumerable	گنتی وار فہرست بنن جوگ
-non-enumerable	گنتی وار فہرست نہ بنن جوگ
-denumerable	گنتی وار لامتناہی
-element	عنصر
-injective	انجیکٹو
-injection	اک بہ اک نقشہ بندی
-surjective	ہر ہدف قدر لین والا
-surjection	ہر ہدف قدر لین والی نقشہ بندی
-bijective	بائجیکٹو
-bijection	دوطرفی نقشہ بندی
-decidable	فیصلہ کرن جوگ
-computably enumerable	قابلِ حساب گنتی وار فہرست بنن جوگ
-c.e.\@	قابلِ حساب گنتی وار فہرست بنن جوگ
-parameter	پیرامیٹر
-$\lambd$-define	لامبڈا نال متعین
-$\lambd$-defined	متعین
-$\lambd$-definable	لامبڈا نال متعین ہون جوگ
-red	لال
-blue	نیلا
-green	ہرا
-sentences	جملے
-research fellowship	تحقیق دا وظیفہ (in context: تحقیق دے وظیفے اُتے)
-punched tape	سوراخاں والی پٹی
-Tommy Flowers	ٹامی فلاورز
-free generators (of a group)	آزاد پیدا کرن والے رکن (generators)
-potent (set)	اپنے رکناں دے ذیلی سیٹاں تحت بند
-universal closure	ہمہ گیر مسوّراں نال بند کیتے روپ
-Skolemization	سکولم کاری
-universally closed tautology	ہمیشہ صادق فارمولے دے سارے آزاد متغیر ہمہ گیر مسوّراں نال بند کرکے
-identity axiom; generalized identity proof	اکّو فارمولا دوناں پاسیاں والا مسلّمہ؛ اکّو فارمولا دوناں پاسیاں والا عمومی ثبوت
-renamed ambient language	نوں ناں بدل کے مقرر کیتی زبان لو
-postorder	ذیلی درختاں پچھوں جڑ والی ترتیب
-principal beta relation	مرکزی بیٹا تعلق
-full weak normalization	پوری کمزور نارملائزیشن
-well-founded induction	پکّی بنیاد والے استقرا
-head position	پڑھن-لکھن والے سر دی جگہ
-leftmost-outermost reduction	سبھ توں کھبے بیرونی ترین ریڈیکس دی تقلیل
-decoder	ڈی کوڈ کرن والا ٹرم
-binding tree	پابندی دا درخت
-Curry’s paradoxical combinator	کری دا پیراڈوکس والا کمبینیٹر
-truth-functional modal operators	صداقتی فنکشوناں اُتے ٹکے جہتی عامل
-tautological instance	ہمیشہ سچے فارمولیاں توں بدل نال بنیاں مثالاں
-expansion of a structure	ودھایا روپ
-equivalence class; partition block	ہم ارزیت دا طبقہ؛ ونڈ دا حصہ
-truth constant; biconditional	صدق دا مستقل؛ دو شرطیہ
-constructively verified	تعمیری طور اُتے ثابت کیتا ہویا
-topological space	ٹوپولوجی والی فضا
-set-coded hierarchy recursion	سیٹ دے طور اُتے کوڈ کیتی درجہ بندی دی بازگشت
-domain / codomain	دائرۂ تعریف / ہدف سیٹ
-binary expansion	دوئی پھیلاؤ
-preimage (input pair)	مدخلی جوڑی
-uniformly Cauchy; uniform convergence	یکساں طور اُتے کوشی؛ حد ول جانا یکساں
-parameterization	پیرامیٹر بندی
-polygonal map; linear interpolation	ٹکڑہ وار خطی نقشہ بندی؛ وچکار خطی طریقے نال قدراں مقرر کرنا
-convex (closed square)	محدب
-compact (unit interval)	کمپیکٹ
-subsequence	ذیلی لڑی
-interpolant (formula)	درمیانی فارمولا؛ درمیانی فارمولے
-logic	منطق
-mathematics	ریاضی
-set	سیٹ
-element / member of a set	عنصر / رکن
-extensionality	عنصراں نال تعیّن
-empty set	خالی سیٹ
-if and only if	اُدوں تے صرف اُدوں ... جدوں
-perfect number; proper divisor	کامل عدد؛ اوہ ونڈن والا عدد جو اوس عدد دے برابر نہ ہووے
-subset / proper subset / power set	ذیلی سیٹ / حقیقی ذیلی سیٹ / ذیلی سیٹاں دا سیٹ
-natural / integer / rational / real; infinite; string; sequence	قدرتی عدد / صحیح عدد / ناطق عدد / حقیقی عدد؛ لامتناہی؛ لڑی؛ سلسلہ
-ordered pair / n-tuple / Cartesian product	ترتیب وار جوڑا / ترتیب وار n-ٹپل / کارتیسی حاصلِ ضرب
-paradox / comprehension / inconsistent / axiom / induction	تضاد / خاصیت توں سیٹ بنانا / بے مطابقت / مسلّمہ / ریاضیاتی استقرا
-union / intersection / disjoint / set difference / index	اتحاد / اشتراک / بے سانجھ / سیٹاں دا فرق / اشاریہ
-relation; binary relation; identity relation; irreflexive; strict order	تعلق؛ دو رکنی تعلق؛ اکو ہون دا تعلق؛ اپنے آپ نال تعلق نہ ہون والا؛ سخت ترتیب
-formal metalogic; formal methods; predicate; proposition; metaphysical identity; reductionism	رسمی ماورائے منطق؛ رسمی طریقے؛ محمول؛ قضیہ؛ مابعد الطبیعیاتی یکسانیت؛ تحویلیت
-reflexive; transitive; symmetric; anti-symmetric; connected; asymmetric	انعکاسی؛ متعدی؛ متناظر؛ ضد تناظری؛ باہم قابلِ موازنہ؛ یک طرفہ
-equivalence relation; equivalent; equivalence class; quotient; modular arithmetic	ہم ارزیت دا تعلق؛ ہم ارز؛ ہم ارزیت دا طبقہ؛ خارج قسمت سیٹ؛ باقی اُتے مبنی حساب
-preorder; partial order; total/linear order; extension; initial segment; reflexive closure	پیش ترتیب؛ جزوی ترتیب؛ کُل/خطی ترتیب؛ ودھاؤ دا تعلق؛ مُڈھلا ٹکڑا؛ انعکاسی تکمیل
-graph; node; vertex; edge; directed graph; discrete mathematics	گراف؛ گرہ؛ راس؛ کنارا؛ سمت دار گراف؛ گسستہ ریاضی
-tree; root; ancestor; successor; predecessor/parent; least element; well-ordered; finitely branching; maximal chain; subtree; lemma	درخت؛ جڑ؛ پُرکھ؛ جانشین؛ پیشرو/والد گرہ؛ سب توں چھوٹا عنصر؛ حُسنِ ترتیب والا؛ ہر گرہ اُتے محدود شاخاں والا؛ ہور نہ ودھ سکن والی زنجیر؛ ذیلی درخت؛ معاون قضیہ
-inverse relation; relative product; restriction; application/image; transitive closure; reflexive transitive closure	اُلٹا تعلق؛ نسبتی حاصل ضرب؛ تحدید؛ اطلاق؛ تعدی تکمیل؛ انعکاسی تعدی تکمیل
-syntax tree; completeness theorem; propositional logic; first-order logic; computability theory; derivation	نحوی درخت؛ تمامیت دا مسئلہ؛ قضیاتی منطق؛ پہلے درجے دی منطق؛ قابلِ حسابیت دا نظریہ؛ اخذ
-function; mapping; domain; codomain; range; input/argument; output/value; black box	فنکشن؛ نقشہ بندی؛ دائرۂ تعریف؛ ہدف سیٹ؛ حاصل قدراں دا سیٹ؛ انپٹ/دلیل؛ آؤٹ پٹ/قدر؛ کالا ڈبّا
-extensionality	عنصراں نال تعیّن دا اصول
-ordered pair / unordered pair / n-tuple / Cartesian product	ترتیب وار جوڑا / بے ترتیب جوڑا / ترتیب وار n-ٹپل / کارتیسی حاصلِ ضرب
-paradox / contradiction / comprehension / consistent / inconsistent / axiom / mathematical induction	پیراڈوکس / تضاد / خاصیت توں سیٹ بنانا / موافق / غیر موافق / مسلّمہ / ریاضیاتی استقرا
-relation; relations as sets; order relation; binary relation; identity relation; order; irreflexive; strict order; empty relation; universal relation	تعلق؛ سیٹاں دے روپ وچ تعلق؛ ترتیبی تعلق؛ دو رکنی تعلق؛ اکو ہون دا تعلق؛ ترتیب؛ اپنے آپ نال تعلق نہ ہون والا؛ سخت ترتیب؛ خالی تعلق؛ ہمہ گیر تعلق
-philosophical reflections; predicate; proposition; singular term; metaphysical identity; set-theoretic reductionism; concept horse paradox; treating-as	فلسفیانہ سوچ بچار؛ محمول؛ قضیہ؛ واحدی اصطلاح؛ مابعد الطبیعیاتی یکسانیت؛ سیٹ نظریاتی تحویلیت؛ تصور گھوڑا پیراڈوکس؛ ... دے طور تے ورتنا
-reflexivity/reflexive; transitivity/transitive; symmetry/symmetric; anti-symmetry/anti-symmetric; connectivity/connected; asymmetry/asymmetric	انعکاسیت/انعکاسی؛ تعدیت/متعدی؛ تناظر/متناظر؛ ضد تناظر/ضد تناظری؛ باہمی موازنہ پذیری/باہم قابلِ موازنہ؛ یک طرفہ ہونا/یک طرفہ
-equivalence relation; equivalent; equivalence class; partition; quotient; modular arithmetic	ہم ارزیت دا تعلق؛ ہم ارز؛ ہم ارزیت دا طبقہ؛ ونڈ؛ خارج قسمت سیٹ؛ باقی اُتے مبنی حساب
-order relation; preorder; partial order; total/linear order; strict order; strict total/linear order; divisibility order; extension relation; initial segment; diagonal; reflexive closure	ترتیبی تعلق؛ پیش ترتیب؛ جزوی ترتیب؛ کُل/خطی ترتیب؛ سخت ترتیب؛ سخت کُل/خطی ترتیب؛ پورا ونڈن دا تعلق؛ ودھاؤ دا تعلق؛ مُڈھلا ٹکڑا؛ قطر؛ انعکاسی تکمیل
-graph; node; vertex; edge; directed graph; discrete mathematics; isolated vertex	گراف؛ گرہ؛ راس؛ کنارا/کناریاں؛ سمت دار گراف؛ گسستہ ریاضی؛ الگ تھلگ راس
-tree; finite/infinite tree; root; ancestor; successor/child; predecessor/parent; least element; well-ordered; finitely branching; branch/maximal chain; infinite binary tree; subtree; König's lemma; weak König's lemma	درخت؛ محدود/لامتناہی درخت؛ جڑ؛ پُرکھ؛ جانشین/بچہ؛ پیشرو/والد گرہ؛ سب توں چھوٹا عنصر؛ حُسنِ ترتیب والا؛ ہر راس دے محدود جانشیناں والا؛ شاخ/ہور نہ ودھ سکن والی زنجیر؛ لامتناہی دو شاخی درخت؛ ذیلی درخت؛ K\H{o}nig دا معاون قضیہ؛ K\H{o}nig دا کمزور معاون قضیہ
-operations on relations; inverse relation; relative product; two-sided restriction; application/image; positive relation power; transitive closure; reflexive transitive closure	تعلقاں اُتے عمل؛ اُلٹا تعلق؛ نسبتی حاصل ضرب؛ دو پاسیاں والی تحدید؛ اطلاق/حاصل قدراں دا سیٹ؛ تعلق دی مثبت قوت؛ تعدی تکمیل؛ انعکاسی تعدی تکمیل
-syntax tree; completeness theorem; propositional logic; first-order logic; computability theory; derivation	نحوی درخت؛ تمامیت دا قضیہ؛ قضیاتی منطق؛ پہلے درجے دی منطق؛ قابلِ حسابیت دا نظریہ؛ اخذ
-surjective/surjection; injective/injection; bijective/bijection; one-to-one correspondence	ہر ہدف قدر لینے والا/سرجیکٹو؛ اک بہ اک/انجیکٹو؛ اک بہ اک تے ہر ہدف قدر لینے والا/بائجیکٹو؛ اک بہ اک مطابقت
-graph of a function; functional relation; well-defined; function restriction; image/application	فنکشن دا گراف؛ فنکشنی تعلق؛ صحیح طور تے تعریف شدہ؛ فنکشن دی تحدید؛ عکس/اطلاق
-inverse function; left inverse; right inverse; Axiom of Choice; undo	اُلٹا فنکشن؛ کھبا اُلٹ؛ سجا اُلٹ؛ چُناؤ دا مسلّم؛ اثر واپس موڑنا
-composition of functions; compose; relative product analogue	فنکشناں دی ترکیب؛ ترتیب نال لاگو کرنا؛ نسبتی حاصل ضرب دا مماثل عمل
-partial function; total function; defined/undefined; serial relation	جزوی فنکشن (partial function)؛ کُل فنکشن (total function)؛ تعریف شدہ/غیر تعریف شدہ (defined/undefined)؛ سریئل (serial: ہر پہلے رکن لئی کوئی دوسرا رکن رکھنے والا) تعلق
-size/cardinality of a set; finite; infinite; actual infinity	سیٹ دا سائز/کارڈینیلٹی؛ متناہی؛ لامتناہی؛ بالفعل لامتناہیت
-enumeration; enumerable; countable/uncountable; list	گنتی وار فہرست؛ گنتی وار فہرست بنن جوگ؛ قابلِ شمار/ناقابلِ شمار؛ لسٹ/فہرست
-position in a list; repetition; redundant enumeration; recursive definition	فہرست دا مقام؛ دہراؤ؛ وادھو دہراؤ والی گنتی وار فہرست؛ بازگشتی تعریف
-ceiling function; round up	چھت فنکشن؛ اگلے سب توں نیڑے صحیح عدد ول اُتے پورا کرنا
-Cantor zig-zag method; array; row; column; axis; one-dimensional	کانتور دا زگ زیگ طریقہ؛ جدول؛ قطار؛ کالم؛ محور؛ اک جہتی
-pairing function; encode; code; decode; triangular number	جوڑی فنکشن؛ کوڈ کرنا؛ کوڈ؛ ڈی کوڈ کرنا؛ تکونی عدد
-non-negative rational number; truth table/function; cofinite subset	غیر منفی ناطق عدد؛ صداقتی جدول/فنکشن؛ ہم متناہی ذیلی سیٹ
-alternative pairing function; odd-numbered position; power/exponent; partial inverse	متبادل جوڑی فنکشن؛ طاق نمبر والا مقام؛ قوت/قوت نما؛ جزوی اُلٹ فنکشن
-non-enumerable set; Cantor diagonal method; diagonalization	گنتی وار فہرست نہ بنن جوگ/ناقابلِ شمار سیٹ؛ کانتور دا قطری طریقہ؛ قطری بناوٹ
-binary omega-sequence; anti-diagonal sequence; diagonal subset of a power set; membership flip	لامتناہی ثنائی لڑی؛ اُلٹی قطری لڑی؛ قطری ذیلی سیٹ؛ رکنیت نوں اُلٹنا
-reduction; direction of reduction; characteristic sequence; infinite binary tail	تقلیل؛ تقلیل دی سمت؛ خاصیتی ثنائی لڑی؛ لامتناہی ثنائی پونچھ
-equinumerosity; equinumerous sets; same size	ہم تعدادیت؛ ہم تعداد سیٹ؛ اکّو سائز دے سیٹ
-no larger than; smaller than; cardinal comparison; strict cardinal inequality	سائز وچ وڈا نہیں؛ سائز وچ چھوٹا؛ کارڈینیل موازنہ؛ سخت کارڈینیل نامساوات
-Cantor's theorem; diagonal subset; extensionality; arbitrary element	کانتور دا قضیہ؛ قطری ذیلی سیٹ؛ عنصراں نال تعیّن دا اصول؛ من مانا رکن
-Schroder-Bernstein theorem; mutual injections; comparison in both directions	شروڈر-برنسٹین دا قضیہ؛ دوہاں پاسیاں ول انجیکشن؛ موازنہ دے دونیں رخ
-set-theoretic enumeration; initial segment of natural numbers; zero-based indexing	سیٹ تھیوری دے لحاظ نال گنتی وار فہرست؛ قدرتی عدداں دا مُڈھلا سیٹ؛ صفر توں اشاریہ بندی
-binary digit; string entry; zero-based row and column coordinates	ثنائی ہندسہ؛ لڑی دی قدر؛ صفر توں گنی قطار تے کالم
-arithmetization; construction of number systems in naive set theory	اعدادی تشکیل؛ سادہ سیٹ تھیوری وچ عددی نظاماں دی بناوٹ
-integer as an equivalence class of ordered pairs; induced arithmetic and order; treating naturals as integers	صحیح عدد بطور ترتیب وار جوڑیاں دا ہم ارزیت طبقہ؛ طبقیاں اُتے جمع، ضرب تے ترتیب؛ قدرتی عدد نوں صحیح عدد سمجھ کے ورتنا
-rational number as an equivalence class of integer pairs; nonzero denominator; cross multiplication; treating integers as rationals	ناطق عدد بطور صحیح عددی جوڑیاں دا ہم ارزیت طبقہ؛ غیر صفر مخرج؛ آڑی ضرب؛ صحیح عدد نوں ناطق عدد سمجھ کے ورتنا
-ordered field; irrational number; nonnegative principal square root; even and odd; geometric infinite descent	ترتیب دار میدان؛ غیر ناطق عدد؛ غیر منفی اصل جذر؛ جفت تے طاق؛ ہندسی نزولی دلیل
-completeness property; upper bound; least upper bound; continuum; gaps in the rational line	تکمیلیت دی خاصیت؛ بالائی حد؛ سب توں چھوٹی بالائی حد؛ استمراری خط؛ ناطق خط دے خلا
-Dedekind cut; lower half; nonempty proper initial segment of the rationals with no greatest element	ڈیڈیکائنڈ کٹ؛ نچلا حصہ؛ ناطق عدداں دا غیر خالی حقیقی مُڈھلا ٹکڑا جیہدا کوئی سب توں وڈا رکن نہیں
-embedding rationals into reals; completeness of cuts; union as least upper bound; operations on cuts	ناطق عدداں نوں حقیقی عدداں وچ سماونا؛ کٹاں دی تکمیلیت؛ اتحاد بطور سب توں چھوٹی بالائی حد؛ کٹاں اُتے عمل
-set-theoretic construction versus representation; embedding theories; rival realizations; metaphysical identity	سیٹ-تھیوری بناوٹ بمقابلہ بطور سیٹ ورتنا؛ نظریے نوں سیٹ تھیوری وچ سماونا؛ متبادل بناوٹاں؛ مابعدالطبیعیاتی شناخت
-commutative ring; ordered ring; associativity; commutativity; identity; additive inverse; distributivity; trichotomy	تبادلی حلقہ؛ ترتیب دار حلقہ؛ شرکتیت؛ تبادلیت؛ شناختی رکن؛ جمعی اُلٹ؛ تقسیمیت؛ سہ شقیت
-Cauchy sequence; epsilon-measured precision; tends to zero in the limit	کوشی لڑی؛ ایپسلون نال نپی درستی؛ حد وچ صفر ول جانا
-real number as an equivalence class of Cauchy sequences; constant-sequence embedding; representative-independent order	حقیقی عدد بطور کوشی لڑیواں دا ہم ارزیت طبقہ؛ مستقل لڑی راہیں ناطق عدد دی سماوٹ؛ نمائندے توں بے نیاز ترتیب
-recursive bisection; decreasing upper and increasing lower approximants; completeness by least upper bound	بازگشتی نصف بندی؛ گھٹدی بالائی تے ودھدی زیریں تقریب؛ سب توں چھوٹی بالائی حد
-Hilbert's Hotel; finite/infinite hotel contrast; shifting every guest to the successor-numbered room	ہلبرٹ دا ہوٹل؛ متناہی تے لامتناہی ہوٹل دا تقابل؛ ہر مہمان نوں اک نمبر اگلے کمرے وچ بھیجنا
-Dedekind-infinite set; injection into a proper subset; omitted point from the range	ڈیڈیکائنڈ لامتناہی سیٹ؛ اپنے حقیقی ذیلی سیٹ ول انجیکشن؛ حاصل قدراں وچوں رہ گیا رکن
-successor function; repeated application; closure under a self-map; least closed subset generated by a point	جانشین فنکشن؛ وار وار اطلاق؛ خود نقشے تحت بند ذیلی سیٹ؛ نقطے نال پیدا ہوئی سب توں چھوٹی بندش
-Dedekind algebra; carrier self-map; distinguished point outside the range; injectivity; generated closure	ڈیڈیکائنڈ الجبرا؛ حامل سیٹ اُتے خود نقشہ؛ حاصل قدراں توں باہر خاص رکن؛ انجیکشن؛ پیدا کیتی بندش
-arithmetical induction; induction schema with parameters; free variables; recursive arithmetic definitions	حسابی استقرا؛ پیرامیٹراں والا استقرائی خاکہ؛ آزاد متغیر؛ جمع، ضرب تے قوت دیاں بازگشتی تعریفاں
-isomorphism of Dedekind algebras; structuralism; mathematical role rather than metaphysical identity	ڈیڈیکائنڈ الجبریاں دی ہم شکلی؛ ساختیت پسندی؛ مابعدالطبیعیاتی پہچان دی بجائے ریاضیاتی کردار
-Dedekind's logicist project; pure laws of thought; realm or totality of thoughts; plurality-to-set gap	ڈیڈیکائنڈ دا منطقیت والا منصوبہ؛ فکر دے خالص قانون؛ خیالاں دی کُلّیت؛ بہتیاں شےواں توں اک سیٹ تک خلا
-closure generated by a subset under an endofunction; least closed carrier subset; piecewise helper bijection	خود نقشے تحت ذیلی سیٹ نال پیدا بندش؛ سب توں چھوٹا بند حامل ذیلی سیٹ؛ دو صورتاں والی معاون دوطرفی نقشہ بندی
-closure proof of Schröder-Bernstein; sandwich helper; image-set chain and inverse composition	شروڈر-برنسٹین دا بندش والا ثبوت؛ درمیانے سیٹ دا معاون نتیجہ؛ عکس سیٹاں دی زنجیر تے اُلٹی نقشہ بندی دی ترکیب
-classical propositional logic; proof systems; completeness theorem; excluded predicates, terms and quantifiers; first-order reuse and structure-to-valuation substitution	کلاسیکی قضیاتی منطق؛ ثبوتی نظام؛ تمامیت دا قضیہ؛ محمول، اصطلاح تے مسوّر؛ پہلے درجے دی منطق توں مشروط شمولیت؛ ساخت دے مقابل قدر بندی
-syntax and semantics; induction on formulas; gentle introductory treatment	نحو تے معنیات؛ فارمولیاں اُتے استقرا نال ثبوت؛ آسان تعارف
-propositional variable and connective; truth value; truth-functional semantics; material conditional	قضیاتی متغیر تے قضیاتی رابطہ؛ صداقتی قدر؛ صداقتی-فنکشنی معنیات؛ مادی شرطیہ
-satisfaction in a valuation; tautology; entailment; satisfiability	قدر بندی وچ پورا اترنا؛ ہمیشہ صادق فارمولا؛ منطقی نتیجہ؛ اکٹھے پورے ہون جوگتا
-inductive formation rules; unique readability; Polish notation	تشکیل دے استقرائی قاعدے؛ اکّو طرح نال پڑھن جوگ؛ پولش علامت نگاری
-negation; conjunction; disjunction; conditional or implication; biconditional or material equivalence; truth and falsity constants	نفی؛ عطف؛ فصل؛ شرطیہ یا لزوم؛ دو شرطیہ یا مادی ہم ارزی؛ صدق تے کذب دے مستقل
-propositional constant; atomic formula; primitive and defined symbol; informal abbreviation	قضیاتی مستقل؛ ایٹمی فارمولا؛ ابتدائی تے تعریف شدہ علامت؛ غیر رسمی مخفف
-syntactic identity; symbol string; concatenation; substring and symbol position	نحوی یکسانیت؛ علامتاں دی لڑی؛ جوڑ؛ ذیلی لڑی تے علامت دا مقام
-principle of induction on formulas; operator-closed property class; least generated class	فارمولیاں اُتے استقرا دا اصول؛ عامل لاون نال بند خاصیت والی جماعت؛ سب توں چھوٹی پیدا کیتی جماعت
-balanced formula; proper initial segment; unique parsing or readability	متوازن فارمولا؛ پورے توں چھوٹا مُڈھلا ٹکڑا؛ اکّو طرح نال تجزیاتی پڑھت
-uniform substitution; simultaneous substitution; occurrence of a variable	یکساں بدل؛ اکّو ویلے بدل؛ متغیر دی ہر واری آمد
-formation sequence; bottom-up step-by-step construction; redundant junk formula	تشکیل دا سلسلہ؛ ہِٹھوں اُتّے ول قدم بہ قدم بناوٹ؛ فالتو یا وادھو فارمولا
-initial formation subsequence; converse equivalence; ordinary and strong induction on sequence length or terminal index	مُڈھلا تشکیلی ذیلی سلسلہ؛ اُلٹے رخ دی ہم ارزی؛ سلسلے دی لمبائی اُتے عام تے مضبوط استقرا
-valuation; evaluation function; two truth values; truth table	قدر بندی؛ قدر معلوم کرن والا فنکشن؛ دو صداقتی قدراں؛ صداقتی جدول
-local determination; agreement on occurring propositional variables	مقامی تعیین؛ فارمولے وچ آون والے قضیاتی متغیراں اُتے اتفاق
-inductive satisfaction of a formula; negative satisfaction notation; satisfaction of a formula set	فارمولے دا قدر بندی نال پورا اترنا؛ منفی پورا اترن دی علامت؛ فارمولیاں دے سیٹ دا اکٹھا پورا اترنا
-satisfiable; unsatisfiable; tautology; contingent formula	پورا ہون جوگ؛ پورا ہون جوگ نہیں؛ ہمیشہ صادق فارمولا؛ اتفاقی فارمولا
-semantic entailment; monotonicity; Transitivity or Cut; semantic deduction theorem	منطقی نتیجہ؛ یک رُخیت؛ تعدیت یا کٹ؛ معنوی استنباط دا قضیہ
-derivation system; purely syntactic finite derivation; mechanical verification	ثبوتی نظام؛ سراسر نحوی محدود اخذ؛ مشینی طریقے نال درستی دی جانچ
-axiomatic derivation; axiom; inference rule; metatheoretical handling	مسلّمی اخذ؛ مسلّمہ؛ استنباطی قاعدہ؛ ماورائے نظریاتی سنبھال
-natural deduction; truth tree or tableaux proof; sequent calculus; resolution method; tree-shaped dependency	فطری استنباط؛ صداقتی درخت یا تابلو ثبوت؛ سیکوئنٹ حساب؛ ریزولیوشن دا طریقہ؛ درختی انحصار
-theoremhood and derivability; validity; soundness; completeness; Proves versus Entails	قضیہ ہونا تے اخذ ہون جوگتا؛ منطقی اعتبار؛ صحت مندی؛ تمامیت؛ نحوی Proves دے مقابل معنوی Entails
-consistency and inconsistency; syntactic counterpart of satisfiability and unsatisfiability; explosive derivability	بے تضادی تے تضاد؛ پورا ہون جوگتا تے پورا ہون جوگ نہ ہونا دا نحوی ہم منصب؛ ہر شے دا اخذ
-sequent; sequent calculus; pair of possibly empty sentence sequences	سیکوئنٹ؛ سیکوئنٹ حساب؛ ممکنہ طور تے خالی جملہ-سلسلیاں دی جوڑی
-initial sequent or axiom; derivation root; left and right side; weakening	ابتدائی سیکوئنٹ یا مسلّمہ؛ اخذ دی جڑ؛ کھبا تے سجا پاسا؛ کمزور کرن دا قاعدہ
-natural deduction; proof by cases; indirect proof; conditional proof; introduction and elimination rules	فطری استنباط؛ صورتاں راہیں ثبوت؛ بالواسطہ ثبوت؛ شرطیہ ثبوت؛ تعارفی تے اخراجی قاعدے
-premise and conclusion; antecedent and consequent; disjunct	مقدمہ تے نتیجہ؛ مقدم تے تالی؛ فصلی جز
-assumption; temporary hypothetical assumption; discharge and undischarged assumption	مفروضہ؛ وقتی مفروضہ؛ مفروضہ خارج کرنا تے خارج نہ کیتا مفروضہ
-proof-theoretic semantics; natural-deduction rules taken to give meanings of logical operators	ثبوتی-نظریاتی معنیات؛ فطری استنباط دے قاعدیاں راہیں منطقی رابطیاں دے معنی
-signed formula; truth-value sign; tableau; downward-branching tree	علامت لایا فارمولا؛ صداقتی قدر دی علامت؛ تابلو؛ ہِٹھاں ول شاخاں کڈھن والا درخت
-closed and open tableau; matching signed pair; saturated open branch; satisfying structure read-off	بند تے کھلا تابلو؛ میل کھاندی علامتی جوڑی؛ سارے قابلِ اطلاق قاعدیاں والی کھلی شاخ؛ پورا کرن والی بناوٹ پڑھ کے کڈھنا
-tableau derivability from a finite premise subset; false goal and true premises; tableau inconsistency	محدود مقدماتی ذیلی سیٹ توں تابلو اخذ؛ نتیجے اُتے کذب تے مقدمیاں اُتے صدق؛ تابلو حساب وچ تضاد
-axiom schema; governing connective; primitive connective; minimal or single-axiom system	مسلّمہ خاکہ؛ رابطے اُتے لاگو مسلّمہ؛ ابتدائی رابطہ؛ گھٹ توں گھٹ یا اک مسلّمے والا نظام
-rule of inference; sufficient condition for justification; modus ponens; earlier-line scope	استنباط دا قاعدہ؛ جواز لئی کافی شرط؛ قاعدۂ اثباتِ مقدم؛ پہلاں جواز پائیاں سطراں
-Frege system; Hilbert system; metatheoretical ease versus practical proof difficulty	فریگ نظام؛ ہلبرٹ نظام؛ نظام بارے ثبوت دی نسبتاً سَوکھ؛ عملی ثبوت لبھن تے لکھن دی اوکھ
-Gentzen's standard sequent calculus LK; classical first-order logic; prfLK proof-system material tag	Gentzen دا معیاری سیکوئنٹ حساب LK؛ کلاسیکی پہلے درجے دی منطق؛ prfLK ثبوتی-نظام مواد ٹیگ
-finite possibly empty sequent sides; antecedent; succedent	محدود، ممکنہ طور تے خالی سیکوئنٹ پاسے؛ مقدم؛ تالی
-intuitive sequent truth condition; empty antecedent; empty succedent; valid sequent	مقدم دے سارے جملے تاں تالی دا گھٹ توں گھٹ اک جملہ؛ خالی مقدم؛ خالی تالی؛ معتبر سیکوئنٹ
-append to right or left end of a sequence; concatenation in Gamma-then-Delta order	سلسلے دے سجے یا کھبے سرے اُتے شامل کرنا؛ Gamma فیر Delta سلسلیاں دا جوڑ
-initial sequent; identity form; tagged truth-right and falsity-left initial forms	ابتدائی سیکوئنٹ؛ A sequent A روپ؛ prvTrue نال سجے صدق تے prvFalse نال کھبے کذب دے روپ
-logical and structural rules; main operator in lower sequent; left and right rule versions	منطقی تے ساختی قاعدے؛ ہِٹھلے سیکوئنٹ دا مرکزی عامل؛ کھبے تے سجے روپ
-propositional LK left/right rule schemata and asymmetric premise shapes	قضیاتی قاعدے؛ نفی، عطف، فصل تے شرطیہ دے کھبے/سجے قاعدے؛ اک یا دو مقدمیاں والے روپ
-closed term; term containing no variables	بند ٹرم؛ اوہ ٹرم جیہدے وچ متغیر نہ ہون
-eigenvariable; formally a fresh constant absent from the lower sequent; historical name	ایگن متغیر؛ ہِٹھلے سیکوئنٹ وچ نہ آؤن والا مستقل؛ تاریخی ناں
-A(x), A(t), capture-aware substitution notation, and one-or-more but not necessarily all reverse occurrence replacement	A(x) آزاد x والا فارمولا؛ A(t) بطور Subst؛ اک یا ودھ پر لازمی نہیں ساریاں t دیاں آمدواں نوں پابند x نال بدلنا
-unrestricted closed-term pair versus eigenvariable freshness in lower and upper sequents	بند t اُتے کوئی ہور پابندی نہیں؛ ایگن مستقل a ہِٹھلے سیکوئنٹ وچ غیر حاضر تے اُتّے والے سیکوئنٹ وچ A(a) توں باہر غیر حاضر
-soundness necessity of the eigenvariable condition and invalid existential-to-universal sequent	صحت مندی لئی ایگن متغیر دی شرط؛ صرف معتبر سیکوئنٹ اخذ کرنا؛ وجودی A توں کلی A والا غیر معتبر سیکوئنٹ
-structural rules; rearrangement needed to place acted-on sentences at a far sequent end	ساختی قاعدے؛ سیکوئنٹ پاسیاں نوں مُڑ ترتیب دینا؛ عامل جملے نوں بالکل کھبے یا سجے سرے اُتے لیانا
-Weakening; add an arbitrary sentence on the left or right sequent side	کمزور کرنا (Weakening)؛ کھبے یا سجے پاسے اک جملہ شامل کرنا
-Contraction; combine two identical sentence occurrences into one on either sequent side	سکیڑنا (Contraction)؛ دو اکّو جیہے جملیاں نوں اک آمد وچ ملا دینا
-Exchange; swap adjacent sentences within one sequent side while preserving contexts	تبادلہ (Exchange)؛ اکّے پاسے نال نال آؤندے جملیاں دی تھاں آپو وچ بدلنا
-double inference lines as shorthand for a series of weakening, contraction and exchange inferences	دُہریاں استنباطی لیکاں؛ کمزور کرن، سکیڑن تے تبادلے دے استنباطاں دے سلسلے دا مختصر اشارہ
-Cut rule; reuse and combine derivations; eliminate the shared cut sentence between two premises	کٹ دا قاعدہ (Cut)؛ اخذاں نوں مُڑ ورتنا تے اکٹھیاں کرنا؛ سانجھے A نوں وچوں کڈھنا
-LK derivation; inductive generation; finite sequent tree; end-sequent; derivable in LK	LK اخذ؛ استقرائی بناوٹ؛ سیکوئنٹاں دا محدود درخت؛ آخرلا سیکوئنٹ؛ LK وچ اخذ ہون جوگ
-rule-schema instantiation by premise matching; metavariable roles; empty sequence contexts	قاعدے دے عام روپ نال مقدمے دا میل؛ علامتی تھاواں وچ خاص جملے رکھنا؛ خالی Gamma/Pi/Delta سیاق
-combine two derivations by right conjunction; premise order determines conjunct order	دو اخذاں نوں سجے عطف نال اکٹھیاں کرنا؛ مقدمیاں دی ترتیب نال C عطف D یا D عطف C
-formal meta-logic; formal methods	رسمی ماورائے منطق (formal meta-logic)؛ رسمی طریقہ کار (formal methods)
-logical operator; primitive	منطقی عامل (logical operators)؛ بنیادی مانیا گیا (primitive)
-sample driver file (LaTeX project)	نمونے دی ڈرائیور فائل (sample driver file)
-Naive Set Theory	سادہ سیٹ تھیوری (Naive Set Theory)
-set-builder notation	مختصر علامتی لکھت (set-builder notation)
-alphabet; finite string; empty string; string length; finite sequence; infinite sequence; one-way infinite list	حرفاں دا مجموعہ؛ محدود لڑی؛ خالی لڑی؛ لڑی دی لمبائی؛ محدود سلسلہ؛ لامتناہی سلسلہ؛ اک پاسے ول لامتناہی فہرست
-triple / quadruple / recursive definition / grid / word over a set	تِن-ٹپل / چار-ٹپل / بازگشتی تعریف / قطاراں تے کالماں والا جال / سیٹ اُتے لفظ
-self-membered / non-self-membered / set of all sets / naive set theory / rigour	اپنے آپ دا رکن / اپنے آپ دا رکن نہ ہون / سارے سیٹاں دا سیٹ / سادہ سیٹ نظریہ / باقاعدگی
-Stages-are-key	مرحلے بنیاد نیں
-Stages-are-ordered	مرحلے ترتیب وچ نیں
-Stages-accumulate	مرحلیاں وچ سیٹ اکٹھے ہُندے نیں
-Stages-keep-going	مرحلے جاری رہندے نیں
-Stages-hit-infinity	مرحلے لامتناہیت تک پہنچدے نیں
-Limitation-of-size	وڈائی دی حد
-Stages-are-inexhaustible	مرحلے مُکدے نہیں
-Stages-are-super-cofinal	ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے
-is atomic	$#3$ جوہری اے۔
-exercise.	مشق۔
-equation	مساوات
+english	translation	source
+height	اُچائی	ours
+hp	hp	ours
+depth	ڈونگھائی	ours
+language	زبان	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (زبان)
+formula	فارمولا	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا)
+subformula	ذیلی فارمولا	ours
+sentence	جملہ	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ)
+variable	متغیر	Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر)
+propositional variable	قضیاتی متغیر	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی) ; Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر)
+constant symbol	ثابتہ نشان	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (نشان) ; ours for: constant symbol
+predicate symbol	محمول نشان	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (نشان) ; ours for: predicate symbol
+function symbol	فنکشن نشان	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (نشان) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن)
+logical operator	منطقی عامل	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (منطقی عامل)
+main operator	مرکزی عامل	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (عامل) ; ours for: main operator
+free for	بدل لئی آزاد	ours
+identity predicate	برابری دی علامت	ours
+conditional	شرطیہ	ours
+biconditional	دو شرطیہ	ours
+falsity	کذب	ours
+truth	صدق	ours
+structure	ساخت	ours
+valuation	قدر بندی	ours
+domain	دائرہ	ours
+value	قدر	Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (قدر)
+relational model	تعلقاں والا نمونہ	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نمونہ)
+derivation	اخذ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ)
+derive	اخذ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ)
+derivable	اخذ ہون جوگ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ)
+derivability	اخذ ہون دی اہلیت	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ)
+non-derivability	اخذ نہ ہو سکّن	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ)
+derivation	ثبوت	ours
+derive	ثابت	ours
+deriving	ثابت کرن	ours
+derivable	ثابت ہو سکّن جوگ	ours
+introduction	شامل کرن دا	ours
+elimination	ہٹاؤن دا	ours
+tableau	تابلو	ours
+signed formula	علامت لایا فارمولا	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: signed formula
+complete	کامل	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (کامل)
+axiomatizable	مسلّماتی طور متعین ہون جوگ	ours
+axiomatized	مسلّمیاں نال متعین	ours
+axiomatizability	مسلّماتی طور متعین ہون دی اہلیت	ours
+represents	نمائندگی	ours
+discharge	خارج	ours
+discharged	خارج	ours
+undischarged	غیر خارج	ours
+enumerable	گنتی وار فہرست بنن جوگ	ours
+non-enumerable	گنتی وار فہرست نہ بنن جوگ	ours
+denumerable	گنتی وار لامتناہی	ours
+element	عنصر	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (عنصر)
+injective	انجیکٹو	ours
+injection	اک بہ اک نقشہ بندی	ours
+surjective	ہر ہدف قدر لین والا	ours
+surjection	ہر ہدف قدر لین والی نقشہ بندی	ours
+bijective	بائجیکٹو	ours
+bijection	دوطرفی نقشہ بندی	ours
+decidable	فیصلہ کرن جوگ	ours
+minimization; regular minimization; bounded minimization	کمترین قدر دی تلاش؛ باقاعدہ کمترین قدر دی تلاش؛ محدود کمترین قدر دی تلاش	ours
+computably enumerable	قابلِ حساب گنتی وار فہرست بنن جوگ	ours
+c.e.\@	قابلِ حساب گنتی وار فہرست بنن جوگ	ours
+parameter	پیرامیٹر	ours
+$\lambd$-define	لامبڈا نال متعین	ours
+$\lambd$-defined	لامبڈا نال متعین	ours
+$\lambd$-definable	لامبڈا نال متعین ہون جوگ	ours
+red	لال	ours
+blue	نیلا	ours
+green	ہرا	ours
+sentences	جملے	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ)
+research fellowship	تحقیق دا وظیفہ (in context: تحقیق دے وظیفے اُتے)	ours
+punched tape	سوراخاں والی پٹی	ours
+Tommy Flowers	ٹامی فلاورز	ours
+free generators (of a group)	آزاد پیدا کرن والے رکن (generators)	ours
+potent (set)	اپنے رکناں دے ذیلی سیٹاں تحت بند	ours
+universal closure	ہمہ گیر مسوّراں نال بند کیتے روپ	ours
+Skolemization	سکولم کاری	ours
+universally closed tautology	ہمیشہ صادق فارمولے دے سارے آزاد متغیر ہمہ گیر مسوّراں نال بند کرکے	ours
+identity axiom; generalized identity proof	اکّو فارمولا دوناں پاسیاں والا مسلّمہ؛ اکّو فارمولا دوناں پاسیاں والا عمومی ثبوت	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ, ثبوت) ; ours for: identity axiom, generalized identity proof
+renamed ambient language	نوں ناں بدل کے مقرر کیتی زبان لو	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (زبان) ; ours for: renamed ambient language
+postorder	ذیلی درختاں پچھوں جڑ والی ترتیب	ours
+principal beta relation	مرکزی بیٹا تعلق	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: principal beta relation
+full weak normalization	پوری کمزور نارملائزیشن	ours
+well-founded induction	پکّی بنیاد والے استقرا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; ours for: well-founded induction
+head position	پڑھن-لکھن والے سر دی جگہ	ours
+leftmost-outermost reduction	سبھ توں کھبے بیرونی ترین ریڈیکس دی تقلیل	ours
+complete development (beta, beta-eta)	مکمل تقلیل	ours
+decoder	ڈی کوڈ کرن والا ٹرم	ours
+binding tree	پابندی دا درخت	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت) ; ours for: binding tree
+Curry’s paradoxical combinator	کری دا پیراڈوکس والا کمبینیٹر	Urdu Wikipedia, متناقضہ https://ur.wikipedia.org/wiki/متناقضہ (پیراڈوکس) ; ours for: Curry’s paradoxical combinator
+truth-functional modal operators	صداقتی فنکشناں اُتے ٹکے جہتی عامل	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (عامل) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: truth-functional modal operators
+tautological instance	ہمیشہ سچے فارمولیاں توں بدل نال بنیاں مثالاں	ours
+expansion of a structure	ودھایا روپ	ours
+equivalence class; partition block	ہم ارزیت دا طبقہ؛ ونڈ دا حصہ	ours
+truth constant; biconditional	صدق دا مستقل؛ دو شرطیہ	ours
+constructively verified	تعمیری طور اُتے ثابت کیتا ہویا	ours
+topological space	ٹوپولوجی والی فضا	ours
+set-coded hierarchy recursion	سیٹ دے طور اُتے کوڈ کیتی درجہ بندی دی بازگشت	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: set-coded hierarchy recursion
+domain / codomain	دائرۂ تعریف / ہدف سیٹ	ours
+binary expansion	دوئی پھیلاؤ	ours
+preimage (input pair)	مدخلی جوڑی	ours
+uniformly Cauchy; uniform convergence	یکساں طور اُتے کوشی؛ حد ول جانا یکساں	ours
+parameterization	پیرامیٹر بندی	ours
+polygonal map; linear interpolation	ٹکڑہ وار خطی نقشہ بندی؛ وچکار خطی طریقے نال قدراں مقرر کرنا	Urdu Wikipedia, خطی الجبرا https://ur.wikipedia.org/wiki/خطی_الجبرا (خطی) ; ours for: polygonal map, linear interpolation
+convex (closed square)	محدب	ours
+compact (unit interval)	کمپیکٹ	ours
+subsequence	ذیلی لڑی	ours
+interpolant (formula)	درمیانی فارمولا؛ درمیانی فارمولے	ours
+logic	منطق	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (منطق)
+mathematics	ریاضی	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&lllimit=500&format=json&titles=Paradox|Set_(mathematics)|Function_(mathematics)|Logic|Mathematical_logic|Theorem|Axiom|Proposition|Mathematical_induction|Natural_number|Integer|Rational_number|Real_number|Infinity|Isomorphism|Algorithm|Turing_machine|Graph_(discrete_mathematics)|Tree_(graph_theory)|Variable_(mathematics)|Equation|Mathematics|Geometry|Algebra|Number|Prime_number|Set_theory|Philosophy|Semantics|Syntax|Truth|Proof_(truth)|Mathematical_proof|Deductive_reasoning|Inductive_reasoning|Syllogism|Contradiction|Logical_connective|Negation|Probability|Statistics|Zero|Matrix_(mathematics)|Vector_space|Calculus|Derivative|Integral|Limit_(mathematics)|Sequence|Fraction (ریاضی)
+set	سیٹ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ)
+element / member of a set	عنصر / رکن	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (عنصر) ; ours for: member of a set
+extensionality	عنصراں نال تعیّن	ours
+extensional (logic, as against intensional); extensionality and extensional equality (lambda calculus)	امتدادی؛ امتدادی برابری	Rekhta Dictionary (Platts), امتداد https://www.rekhta.org/urdudictionary?keyword=امتداد (امتدادی) ; ours for: extensionality and extensional equality (lambda calculus)
+extensionality, also called relevance (first-order semantics: satisfaction depends only on the symbols that occur)	غیر متعلقہ علامتاں توں آزادی	ours
+empty set	خالی سیٹ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: empty set
+if and only if	اُدوں تے صرف اُدوں ... جدوں	ours
+intuitive; intuitively; intuition	وجدانی؛ وجدانی طور تے؛ وجدان	Rekhta Dictionary, وجدانی https://www.rekhta.org/urdudictionary?keyword=وجدانی (وجدانی)
+intuitionistic; intuitionism	وجدانیت پسند؛ وجدانیت	ours
+trivial; trivially; non-trivial	بدیہی؛ بدیہی طور تے؛ غیر بدیہی	Rekhta Dictionary, بدیہی https://www.rekhta.org/urdudictionary?keyword=بدیہی (بدیہی)
+semantic; semantically	معنوی؛ معنوی طور تے	Rekhta Dictionary, معنوی https://www.rekhta.org/urdudictionary?keyword=معنوی (معنوی)
+perfect number; proper divisor	کامل عدد؛ اوہ ونڈن والا عدد جو اوس عدد دے برابر نہ ہووے	ours
+subset / proper subset / power set	ذیلی سیٹ / حقیقی ذیلی سیٹ / ذیلی سیٹاں دا سیٹ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: subset, proper subset, power set
+natural / integer / rational / real; infinite; string; sequence	قدرتی عدد / صحیح عدد / ناطق عدد / حقیقی عدد؛ لامتناہی؛ لڑی؛ سلسلہ	Urdu Wikipedia, قدرتی عدد https://ur.wikipedia.org/wiki/قدرتی_عدد (قدرتی عدد, صحیح عدد) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (ناطق عدد, حقیقی عدد) ; Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی) ; ours for: string, sequence
+ordered pair / n-tuple / Cartesian product	مرتب جوڑا / مرتب n-ٹپل / کارتیسی حاصلِ ضرب	Urdu Wikipedia, مرتب جوڑا https://ur.wikipedia.org/wiki/مرتب_جوڑا (مرتب جوڑا) ; ours for: n-tuple, Cartesian product
+paradox / comprehension / inconsistent / axiom / induction	پیراڈوکس / خاصیت توں سیٹ بنانا / متضاد / مسلّمہ / ریاضیاتی استقرا	Urdu Wikipedia, متناقضہ https://ur.wikipedia.org/wiki/متناقضہ (پیراڈوکس) ; Rekhta Dictionary, متضاد https://www.rekhta.org/urdudictionary?keyword=متضاد (متضاد) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; ours for: comprehension
+union / intersection / disjoint / set difference / index	اتحاد / اشتراک / بے سانجھ / سیٹاں دا فرق / اشاریہ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: union, intersection, disjoint, set difference, index
+relation; binary relation; identity relation; irreflexive; strict order	تعلق؛ دو رکنی تعلق؛ اکو ہون دا تعلق؛ اپنے آپ نال تعلق نہ ہون والا؛ سخت ترتیب	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: binary relation, identity relation, irreflexive, strict order
+formal metalogic; formal methods; predicate; proposition; metaphysical identity; reductionism	رسمی ماورائے منطق؛ رسمی طریقے؛ محمول؛ قضیہ؛ مابعد الطبیعیاتی یکسانیت؛ تحویلیت	Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (ماورائے, مابعد الطبیعیات) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (رسمی) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیہ) ; ours for: formal methods, predicate, metaphysical identity, reductionism
+reflexive; transitive; symmetric; anti-symmetric; connected; asymmetric	انعکاسی؛ متعدی؛ متناظر؛ ضد تناظری؛ باہم قابلِ موازنہ؛ یک طرفہ	ours
+equivalence relation; equivalent; equivalence class; quotient; modular arithmetic	ہم ارزیت دا تعلق؛ ہم ارز؛ ہم ارزیت دا طبقہ؛ خارج قسمت سیٹ؛ باقی اُتے مبنی حساب	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: equivalence relation, equivalent, equivalence class, quotient, modular arithmetic
+preorder; partial order; total/linear order; extension; initial segment; reflexive closure	پیش ترتیب؛ جزوی ترتیب؛ کُل/خطی ترتیب؛ ودھاؤ دا تعلق؛ مُڈھلا ٹکڑا؛ انعکاسی تکمیل	Urdu Wikipedia, خطی الجبرا https://ur.wikipedia.org/wiki/خطی_الجبرا (خطی) ; ours for: preorder, partial order, total/linear order, extension, initial segment, reflexive closure
+graph; node; vertex; edge; directed graph; discrete mathematics	گراف؛ گرہ؛ راس؛ کنارا؛ سمت دار گراف؛ گسستہ ریاضی	Urdu Wikipedia, گراف (ریاضی) https://ur.wikipedia.org/wiki/گراف_(ریاضی) (گراف, راس, کنارہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&lllimit=500&format=json&titles=Paradox|Set_(mathematics)|Function_(mathematics)|Logic|Mathematical_logic|Theorem|Axiom|Proposition|Mathematical_induction|Natural_number|Integer|Rational_number|Real_number|Infinity|Isomorphism|Algorithm|Turing_machine|Graph_(discrete_mathematics)|Tree_(graph_theory)|Variable_(mathematics)|Equation|Mathematics|Geometry|Algebra|Number|Prime_number|Set_theory|Philosophy|Semantics|Syntax|Truth|Proof_(truth)|Mathematical_proof|Deductive_reasoning|Inductive_reasoning|Syllogism|Contradiction|Logical_connective|Negation|Probability|Statistics|Zero|Matrix_(mathematics)|Vector_space|Calculus|Derivative|Integral|Limit_(mathematics)|Sequence|Fraction (ریاضی) ; ours for: node, directed graph, discrete mathematics
+tree; root; ancestor; successor; predecessor/parent; least element; well-ordered; finitely branching; maximal chain; subtree; lemma	درخت؛ جڑ؛ پُرکھ؛ جانشین؛ پیشرو/والد گرہ؛ سب توں چھوٹا عنصر؛ حُسنِ ترتیب والا؛ ہر گرہ اُتے متناہی شاخاں والا؛ ہور نہ ودھ سکن والی زنجیر؛ ذیلی درخت؛ معاون قضیہ	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت, شاخ) ; Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (عنصر) ; Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی) ; ours for: root, ancestor, successor, predecessor/parent, least element, well-ordered, maximal chain, subtree, lemma
+inverse relation; relative product; restriction; application/image; transitive closure; reflexive transitive closure	اُلٹا تعلق؛ نسبتی حاصل ضرب؛ تحدید؛ اطلاق؛ تعدی تکمیل؛ انعکاسی تعدی تکمیل	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: inverse relation, relative product, restriction, application/image, transitive closure, reflexive transitive closure
+syntax tree; completeness theorem; propositional logic; first-order logic; computability theory; derivation	نحوی درخت؛ تمامیت دا قضیہ؛ قضیاتی منطق؛ پہلے درجے دی منطق؛ قابلِ حسابیت دا نظریہ؛ اخذ	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو) ; Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی, منطق, اخذ) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; ours for: completeness theorem, first-order logic, computability theory
+function; mapping; domain; codomain; range; input/argument; output/value; black box	فنکشن؛ نقشہ بندی؛ دائرۂ تعریف؛ ہدف سیٹ؛ حاصل قدراں دا سیٹ؛ انپٹ/دلیل؛ آؤٹ پٹ/قدر؛ کالا ڈبّا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Rekhta Dictionary, دلیل https://www.rekhta.org/urdudictionary?keyword=دلیل (دلیل) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (قدر) ; ours for: mapping, domain, codomain, range, input/argument, output/value, black box
+extensionality	عنصراں نال تعیّن دا اصول	ours
+ordered pair / unordered pair / n-tuple / Cartesian product	مرتب جوڑا / بے ترتیب جوڑا / مرتب n-ٹپل / کارتیسی حاصلِ ضرب	Urdu Wikipedia, مرتب جوڑا https://ur.wikipedia.org/wiki/مرتب_جوڑا (مرتب جوڑا) ; ours for: unordered pair, n-tuple, Cartesian product
+paradox / contradiction / comprehension / consistent / inconsistent / axiom / mathematical induction	پیراڈوکس / تضاد / خاصیت توں سیٹ بنانا / بے تضاد / متضاد / مسلّمہ / ریاضیاتی استقرا	Urdu Wikipedia, متناقضہ https://ur.wikipedia.org/wiki/متناقضہ (پیراڈوکس) ; Rekhta Dictionary, تضاد https://www.rekhta.org/urdudictionary?keyword=تضاد (تضاد) ; Rekhta Dictionary, متضاد https://www.rekhta.org/urdudictionary?keyword=متضاد (متضاد) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ, ریاضیاتی) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; ours for: comprehension
+relation; relations as sets; order relation; binary relation; identity relation; order; irreflexive; strict order; empty relation; universal relation	تعلق؛ سیٹاں دے روپ وچ تعلق؛ ترتیبی تعلق؛ دو رکنی تعلق؛ اکو ہون دا تعلق؛ ترتیب؛ اپنے آپ نال تعلق نہ ہون والا؛ سخت ترتیب؛ خالی تعلق؛ ہمہ گیر تعلق	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: order relation, binary relation, identity relation, order, irreflexive, strict order, empty relation, universal relation
+philosophical reflections; predicate; proposition; singular term; metaphysical identity; set-theoretic reductionism; concept horse paradox; treating-as	فلسفیانہ سوچ بچار؛ محمول؛ قضیہ؛ واحدی اصطلاح؛ مابعد الطبیعیاتی یکسانیت؛ سیٹ نظریاتی تحویلیت؛ تصور گھوڑا پیراڈوکس؛ ... دے طور تے ورتنا	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (فلسفیانہ, قضیہ) ; Rekhta Dictionary, اصطلاح https://www.rekhta.org/urdudictionary?keyword=اصطلاح (اصطلاح) ; Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (مابعد الطبیعیات) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; Urdu Wikipedia, متناقضہ https://ur.wikipedia.org/wiki/متناقضہ (پیراڈوکس) ; ours for: philosophical reflections, predicate, singular term, metaphysical identity, set-theoretic reductionism, concept horse paradox, treating-as
+reflexivity/reflexive; transitivity/transitive; symmetry/symmetric; anti-symmetry/anti-symmetric; connectivity/connected; asymmetry/asymmetric	انعکاسیت/انعکاسی؛ تعدیت/متعدی؛ تناظر/متناظر؛ ضد تناظر/ضد تناظری؛ باہمی موازنہ پذیری/باہم قابلِ موازنہ؛ یک طرفہ ہونا/یک طرفہ	ours
+equivalence relation; equivalent; equivalence class; partition; quotient; modular arithmetic	ہم ارزیت دا تعلق؛ ہم ارز؛ ہم ارزیت دا طبقہ؛ ونڈ؛ خارج قسمت سیٹ؛ باقی اُتے مبنی حساب	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: equivalence relation, equivalent, equivalence class, partition, quotient, modular arithmetic
+order relation; preorder; partial order; total/linear order; strict order; strict total/linear order; divisibility order; extension relation; initial segment; diagonal; reflexive closure	ترتیبی تعلق؛ پیش ترتیب؛ جزوی ترتیب؛ کُل/خطی ترتیب؛ سخت ترتیب؛ سخت کُل/خطی ترتیب؛ پورا ونڈن دا تعلق؛ ودھاؤ دا تعلق؛ مُڈھلا ٹکڑا؛ قطر؛ انعکاسی تکمیل	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; Urdu Wikipedia, خطی الجبرا https://ur.wikipedia.org/wiki/خطی_الجبرا (خطی) ; ours for: order relation, preorder, partial order, total/linear order, strict order, strict total/linear order, divisibility order, extension relation, initial segment, diagonal, reflexive closure
+graph; node; vertex; edge; directed graph; discrete mathematics; isolated vertex	گراف؛ گرہ؛ راس؛ کنارا/کناریاں؛ سمت دار گراف؛ گسستہ ریاضی؛ الگ تھلگ راس	Urdu Wikipedia, گراف (ریاضی) https://ur.wikipedia.org/wiki/گراف_(ریاضی) (گراف, راس, کنارہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&lllimit=500&format=json&titles=Paradox|Set_(mathematics)|Function_(mathematics)|Logic|Mathematical_logic|Theorem|Axiom|Proposition|Mathematical_induction|Natural_number|Integer|Rational_number|Real_number|Infinity|Isomorphism|Algorithm|Turing_machine|Graph_(discrete_mathematics)|Tree_(graph_theory)|Variable_(mathematics)|Equation|Mathematics|Geometry|Algebra|Number|Prime_number|Set_theory|Philosophy|Semantics|Syntax|Truth|Proof_(truth)|Mathematical_proof|Deductive_reasoning|Inductive_reasoning|Syllogism|Contradiction|Logical_connective|Negation|Probability|Statistics|Zero|Matrix_(mathematics)|Vector_space|Calculus|Derivative|Integral|Limit_(mathematics)|Sequence|Fraction (ریاضی) ; ours for: node, directed graph, discrete mathematics, isolated vertex
+tree; finite/infinite tree; root; ancestor; successor/child; predecessor/parent; least element; well-ordered; finitely branching; branch/maximal chain; infinite binary tree; subtree; König's lemma; weak König's lemma	درخت؛ متناہی/لامتناہی درخت؛ جڑ؛ پُرکھ؛ جانشین/بچہ؛ پیشرو/والد گرہ؛ سب توں چھوٹا عنصر؛ حُسنِ ترتیب والا؛ ہر راس دے متناہی جانشیناں والا؛ شاخ/ہور نہ ودھ سکن والی زنجیر؛ لامتناہی دو شاخی درخت؛ ذیلی درخت؛ K\H{o}nig دا معاون قضیہ؛ K\H{o}nig دا کمزور معاون قضیہ	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت, شاخ) ; Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی, متناہی) ; Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (عنصر) ; ours for: root, ancestor, successor/child, predecessor/parent, least element, well-ordered, finitely branching, branch/maximal chain, infinite binary tree, subtree, König's lemma, weak König's lemma
+operations on relations; inverse relation; relative product; two-sided restriction; application/image; positive relation power; transitive closure; reflexive transitive closure	تعلقاں اُتے عمل؛ اُلٹا تعلق؛ نسبتی حاصل ضرب؛ دو پاسیاں والی تحدید؛ اطلاق/حاصل قدراں دا سیٹ؛ تعلق دی مثبت قوت؛ تعدی تکمیل؛ انعکاسی تعدی تکمیل	Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; Urdu Wikipedia, لاگرتھم https://ur.wikipedia.org/wiki/لاگرتھم (قوت) ; ours for: operations on relations, inverse relation, relative product, two-sided restriction, application/image, positive relation power, transitive closure, reflexive transitive closure
+syntax tree; completeness theorem; propositional logic; first-order logic; computability theory; derivation	نحوی درخت؛ تمامیت دا قضیہ؛ قضیاتی منطق؛ پہلے درجے دی منطق؛ قابلِ حسابیت دا نظریہ؛ اخذ	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو) ; Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی, منطق, اخذ) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; ours for: completeness theorem, first-order logic, computability theory
+surjective/surjection; injective/injection; bijective/bijection; one-to-one correspondence	ہر ہدف قدر لین والا/ہر ہدف قدر لین والی نقشہ بندی؛ انجیکٹو/اک بہ اک نقشہ بندی؛ بائجیکٹو/دوطرفی نقشہ بندی؛ اک بہ اک مطابقت	ours
+graph of a function; functional relation; well-defined; function restriction; image/application	فنکشن دا گراف؛ فنکشنی تعلق؛ صحیح طور تے تعریف شدہ؛ فنکشن دی تحدید؛ عکس/اطلاق	Urdu Wikipedia, گراف (ریاضی) https://ur.wikipedia.org/wiki/گراف_(ریاضی) (گراف) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (تعریف) ; ours for: well-defined, function restriction, image/application
+inverse function; left inverse; right inverse; Axiom of Choice; undo	اُلٹا فنکشن؛ کھبا اُلٹ؛ سجا اُلٹ؛ چُون دا مسلّمہ؛ اثر واپس موڑنا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ) ; ours for: inverse function, left inverse, right inverse, Axiom of Choice, undo
+composition of functions; compose; relative product analogue	فنکشناں دی ترکیب؛ ترتیب نال لاگو کرنا؛ نسبتی حاصل ضرب دا مماثل عمل	Urdu Wikipedia, تفاعل (ریاضیات) https://ur.wikipedia.org/wiki/تفاعل_(ریاضیات) (ترکیب) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: compose, relative product analogue
+partial function; total function; defined/undefined; serial relation	جزوی فنکشن (partial function)؛ کُل فنکشن (total function)؛ تعریف شدہ/غیر تعریف شدہ (defined/undefined)؛ سریئل (serial: ہر پہلے رکن لئی کوئی دوسرا رکن رکھنے والا) تعلق	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (تعریف) ; Urdu Wikipedia, تثنیہ تعلق https://ur.wikipedia.org/wiki/تثنیہ_تعلق (تعلق) ; ours for: partial function, total function, defined/undefined, serial relation
+serial; seriality (of an accessibility relation, frame or model in modal logic)	ہر جہان توں رسائی والا؛ ہر جہان توں رسائی	ours
+dense; weakly dense; dense linear order	گھنا؛ کمزور طور تے گھنا؛ گھنی خطی ترتیب	Rekhta Dictionary, گھنا https://www.rekhta.org/urdudictionary?keyword=گھنا (گھنا) ; Urdu Wikipedia, خطی الجبرا https://ur.wikipedia.org/wiki/خطی_الجبرا (خطی) ; ours for: weakly dense, dense linear order
+multiset; multiplicity	کثیر سیٹ؛ کثرت	Rekhta Dictionary (Platts), کثرت https://www.rekhta.org/urdudictionary?keyword=کثرت (کثرت) ; ours for: multiset
+label; labelled; discharge label	لیبل؛ لیبل والا؛ اخراج دا لیبل	Rekhta Dictionary, لیبل https://www.rekhta.org/urdudictionary?keyword=لیبل (لیبل) ; ours for: discharge label
+compactness; compactness theorem	محدود گواہی؛ محدود گواہی دا قضیہ	Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; ours for: compactness, compactness theorem
+size/cardinality of a set; finite; infinite; actual infinity	سیٹ دا سائز/کارڈینیلٹی؛ متناہی؛ لامتناہی؛ بالفعل لامتناہیت	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی, لامتناہی) ; ours for: size/cardinality of a set, actual infinity
+enumeration; enumerable; countable/uncountable; list	گنتی وار فہرست؛ گنتی وار فہرست بنن جوگ؛ قابلِ شمار/ناقابلِ شمار؛ لسٹ/فہرست	Rekhta Dictionary, نا قابلِ شمار https://www.rekhta.org/urdudictionary?keyword=قابل شمار (قابلِ شمار) ; ours for: enumeration, enumerable, list
+position in a list; repetition; redundant enumeration; recursive definition	فہرست دا مقام؛ دہراؤ؛ وادھو دہراؤ والی گنتی وار فہرست؛ بازگشتی تعریف	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (تعریف) ; ours for: position in a list, repetition, redundant enumeration, recursive definition
+ceiling function; round up	چھت فنکشن؛ اگلے سب توں نیڑے صحیح عدد ول اُتے پورا کرنا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: ceiling function, round up
+Cantor zig-zag method; array; row; column; axis; one-dimensional	کانتور دا زگ زیگ طریقہ؛ جدول؛ قطار؛ کالم؛ محور؛ اک جہتی	ours
+pairing function; encode; code; decode; triangular number	جوڑی فنکشن؛ کوڈ کرنا؛ کوڈ؛ ڈی کوڈ کرنا؛ تکونی عدد	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: pairing function, encode, code, decode, triangular number
+non-negative rational number; truth table/function; cofinite subset	غیر منفی ناطق عدد؛ صداقتی جدول/فنکشن؛ ہم متناہی ذیلی سیٹ	Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (ناطق عدد) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: non-negative rational number, truth table/function, cofinite subset
+alternative pairing function; odd-numbered position; power/exponent; partial inverse	متبادل جوڑی فنکشن؛ طاق نمبر والا مقام؛ قوت/قوت نما؛ جزوی اُلٹ فنکشن	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Urdu Wikipedia, 2 (عدد) https://ur.wikipedia.org/wiki/2_(عدد) (قوت نما) ; Urdu Wikipedia, لاگرتھم https://ur.wikipedia.org/wiki/لاگرتھم (قوت) ; ours for: alternative pairing function, odd-numbered position, partial inverse
+non-enumerable set; Cantor diagonal method; diagonalization	گنتی وار فہرست نہ بنن جوگ/ناقابلِ شمار سیٹ؛ کانتور دا قطری طریقہ؛ قطری بناوٹ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: non-enumerable set, Cantor diagonal method, diagonalization
+binary omega-sequence; anti-diagonal sequence; diagonal subset of a power set; membership flip	لامتناہی ثنائی سلسلہ؛ اُلٹا قطری سلسلہ؛ قطری ذیلی سیٹ؛ رکنیت نوں اُلٹنا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: binary omega-sequence, anti-diagonal sequence, diagonal subset of a power set, membership flip
+reduction; direction of reduction; characteristic sequence; infinite binary tail	تقلیل؛ تقلیل دی سمت؛ خاصیتی ثنائی لڑی؛ لامتناہی ثنائی پونچھ	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی) ; ours for: reduction, direction of reduction, characteristic sequence, infinite binary tail
+equinumerosity; equinumerous sets; same size	ہم تعدادیت؛ ہم تعداد سیٹ؛ اکّو سائز دے سیٹ	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: equinumerosity, equinumerous sets, same size
+no larger than; smaller than; cardinal comparison; strict cardinal inequality	سائز وچ وڈا نہیں؛ سائز وچ چھوٹا؛ کارڈینیل موازنہ؛ سخت کارڈینیل نامساوات	ours
+Cantor's theorem; diagonal subset; extensionality; arbitrary element	کانتور دا قضیہ؛ قطری ذیلی سیٹ؛ عنصراں نال تعیّن دا اصول؛ من مانا رکن	Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; ours for: diagonal subset, extensionality, arbitrary element
+Schroder-Bernstein theorem; mutual injections; comparison in both directions	شروڈر-برنسٹین دا قضیہ؛ دوہاں پاسیاں ول اک بہ اک نقشہ بندیاں؛ موازنہ دے دونیں رخ	Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; ours for: mutual injections, comparison in both directions
+set-theoretic enumeration; initial segment of natural numbers; zero-based indexing	سیٹ نظریے دے لحاظ نال گنتی وار فہرست؛ قدرتی عدداں دا مُڈھلا سیٹ؛ صفر توں اشاریہ بندی	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; Urdu Wikipedia, قدرتی عدد https://ur.wikipedia.org/wiki/قدرتی_عدد (قدرتی عدد) ; ours for: set-theoretic enumeration, initial segment of natural numbers, zero-based indexing
+binary digit; string entry; zero-based row and column coordinates	ثنائی ہندسہ؛ لڑی دی قدر؛ صفر توں گنی قطار تے کالم	ours
+arithmetization; construction of number systems in naive set theory	اعدادی تشکیل؛ سادہ سیٹ نظریے وچ عددی نظاماں دی بناوٹ	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: arithmetization, construction of number systems in naive set theory
+integer as an equivalence class of ordered pairs; induced arithmetic and order; treating naturals as integers	صحیح عدد بطور مرتب جوڑیاں دا ہم ارزیت طبقہ؛ طبقیاں اُتے جمع، ضرب تے ترتیب؛ قدرتی عدد نوں صحیح عدد سمجھ کے ورتنا	Urdu Wikipedia, مرتب جوڑا https://ur.wikipedia.org/wiki/مرتب_جوڑا (مرتب جوڑا) ; Urdu Wikipedia, قدرتی عدد https://ur.wikipedia.org/wiki/قدرتی_عدد (صحیح عدد, قدرتی عدد) ; ours for: integer as an equivalence class of ordered pairs, induced arithmetic and order, treating naturals as integers
+rational number as an equivalence class of integer pairs; nonzero denominator; cross multiplication; treating integers as rationals	ناطق عدد بطور صحیح عددی جوڑیاں دا ہم ارزیت طبقہ؛ غیر صفر مخرج؛ آڑی ضرب؛ صحیح عدد نوں ناطق عدد سمجھ کے ورتنا	Urdu Wikipedia, قدرتی عدد https://ur.wikipedia.org/wiki/قدرتی_عدد (صحیح عدد) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (ناطق عدد) ; ours for: rational number as an equivalence class of integer pairs, nonzero denominator, cross multiplication, treating integers as rationals
+ordered field; irrational number; nonnegative principal square root; even and odd; geometric infinite descent	ترتیب دار میدان؛ غیر ناطق عدد؛ غیر منفی اصل جذر؛ جفت تے طاق؛ ہندسی نزولی دلیل	ours
+completeness property; upper bound; least upper bound; continuum; gaps in the rational line	تکمیلیت دی خاصیت؛ بالائی حد؛ سب توں چھوٹی بالائی حد؛ استمراری خط؛ ناطق خط دے خلا	ours
+Dedekind cut; lower half; nonempty proper initial segment of the rationals with no greatest element	ڈیڈیکائنڈ کٹ؛ نچلا حصہ؛ ناطق عدداں دا غیر خالی حقیقی مُڈھلا ٹکڑا جیہدا کوئی سب توں وڈا رکن نہیں	Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (ناطق عدد) ; ours for: Dedekind cut, lower half, nonempty proper initial segment of the rationals with no greatest element
+embedding rationals into reals; completeness of cuts; union as least upper bound; operations on cuts	ناطق عدداں نوں حقیقی عدداں وچ سماونا؛ کٹاں دی تکمیلیت؛ اتحاد بطور سب توں چھوٹی بالائی حد؛ کٹاں اُتے عمل	Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (حقیقی عدد, ناطق عدد) ; ours for: embedding rationals into reals, completeness of cuts, union as least upper bound, operations on cuts
+set-theoretic construction versus representation; embedding theories; rival realizations; metaphysical identity	سیٹ نظریاتی بناوٹ بمقابلہ بطور سیٹ ورتنا؛ نظریے نوں سیٹ نظریے وچ سماونا؛ متبادل بناوٹاں؛ مابعدالطبیعیاتی شناخت	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (مابعد الطبیعیات) ; ours for: set-theoretic construction versus representation, embedding theories, rival realizations, metaphysical identity
+commutative ring; ordered ring; associativity; commutativity; identity; additive inverse; distributivity; trichotomy	تبادلی حلقہ؛ ترتیب دار حلقہ؛ شرکتیت؛ تبادلیت؛ شناختی رکن؛ جمعی اُلٹ؛ تقسیمیت؛ سہ شقیت	ours
+Cauchy sequence; epsilon-measured precision; tends to zero in the limit	کوشی سلسلہ؛ ایپسلون نال نپی درستی؛ حد وچ صفر ول جانا	ours
+real number as an equivalence class of Cauchy sequences; constant-sequence embedding; representative-independent order	حقیقی عدد بطور کوشی سلسلیاں دا ہم ارزیت طبقہ؛ مستقل سلسلے راہیں ناطق عدد دی سماوٹ؛ نمائندے توں بے نیاز ترتیب	Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (حقیقی عدد) ; ours for: real number as an equivalence class of Cauchy sequences, constant-sequence embedding, representative-independent order
+recursive bisection; decreasing upper and increasing lower approximants; completeness by least upper bound	بازگشتی نصف بندی؛ گھٹدی بالائی تے ودھدی زیریں تقریب؛ سب توں چھوٹی بالائی حد	ours
+Hilbert's Hotel; finite/infinite hotel contrast; shifting every guest to the successor-numbered room	ہلبرٹ دا ہوٹل؛ متناہی تے لامتناہی ہوٹل دا تقابل؛ ہر مہمان نوں اک نمبر اگلے کمرے وچ بھیجنا	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی, متناہی) ; ours for: Hilbert's Hotel, finite/infinite hotel contrast, shifting every guest to the successor-numbered room
+Dedekind-infinite set; injection into a proper subset; omitted point from the range	ڈیڈیکائنڈ لامتناہی سیٹ؛ اپنے حقیقی ذیلی سیٹ ول اک بہ اک نقشہ بندی؛ حاصل قدراں وچوں رہ گیا رکن	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: injection into a proper subset, omitted point from the range
+successor function; repeated application; closure under a self-map; least closed subset generated by a point	جانشین فنکشن؛ وار وار اطلاق؛ خود نقشے تحت بند ذیلی سیٹ؛ نقطے نال پیدا ہوئی سب توں چھوٹی بندش	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: successor function, repeated application, closure under a self-map, least closed subset generated by a point
+Dedekind algebra; carrier self-map; distinguished point outside the range; injectivity; generated closure	ڈیڈیکائنڈ الجبرا؛ حامل سیٹ اُتے خود نقشہ؛ حاصل قدراں توں باہر خاص رکن؛ انجیکٹو ہونا؛ پیدا کیتی بندش	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (الجبرا) ; ours for: carrier self-map, distinguished point outside the range, injectivity, generated closure
+arithmetical induction; induction schema with parameters; free variables; recursive arithmetic definitions	حسابی استقرا؛ پیرامیٹراں والا استقرائی خاکہ؛ آزاد متغیر؛ جمع، ضرب تے قوت دیاں بازگشتی تعریفاں	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (تعریف) ; ours for: arithmetical induction, induction schema with parameters, free variables, recursive arithmetic definitions
+isomorphism of Dedekind algebras; structuralism; mathematical role rather than metaphysical identity	ڈیڈیکائنڈ الجبریاں دی ہم شکلی؛ ساختیت پسندی؛ مابعدالطبیعیاتی پہچان دی بجائے ریاضیاتی کردار	Urdu Wikipedia, مشاکلت https://ur.wikipedia.org/wiki/مشاکلت (ہم شکلی) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (الجبرا) ; Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (مابعد الطبیعیات) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ریاضیاتی) ; ours for: structuralism, mathematical role rather than metaphysical identity
+isomorphism; isomorphic	ہم شکلی؛ ہم شکل	Urdu Wikipedia, مشاکلت https://ur.wikipedia.org/wiki/مشاکلت (ہم شکلی)
+Dedekind's logicist project; pure laws of thought; realm or totality of thoughts; plurality-to-set gap	ڈیڈیکائنڈ دا منطقیت والا منصوبہ؛ فکر دے خالص قانون؛ خیالاں دی کُلّیت؛ بہتیاں شےواں توں اک سیٹ تک خلا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: Dedekind's logicist project, pure laws of thought, realm or totality of thoughts, plurality-to-set gap
+closure generated by a subset under an endofunction; least closed carrier subset; piecewise helper bijection	خود نقشے تحت ذیلی سیٹ نال پیدا بندش؛ سب توں چھوٹا بند حامل ذیلی سیٹ؛ دو صورتاں والی معاون دوطرفی نقشہ بندی	ours
+closure proof of Schröder-Bernstein; sandwich helper; image-set chain and inverse composition	شروڈر-برنسٹین دا بندش والا ثبوت؛ درمیانے سیٹ دا معاون نتیجہ؛ عکس سیٹاں دی زنجیر تے اُلٹی نقشہ بندی دی ترکیب	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; Urdu Wikipedia, تفاعل (ریاضیات) https://ur.wikipedia.org/wiki/تفاعل_(ریاضیات) (ترکیب) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: closure proof of Schröder-Bernstein, sandwich helper, image-set chain and inverse composition
+classical propositional logic; proof systems; completeness theorem; excluded predicates, terms and quantifiers; first-order reuse and structure-to-valuation substitution	کلاسیکی قضیاتی منطق؛ ثبوتی نظام؛ تمامیت دا قضیہ؛ محمول، ٹرم تے مسوّر؛ پہلے درجے دی منطق توں مشروط شمولیت؛ ساخت دے مقابل قدر بندی	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی, منطق) ; ours for: classical propositional logic; proof systems; completeness theorem; excluded predicates, terms and quantifiers; first-order reuse and structure-to-valuation substitution
+syntax and semantics; induction on formulas; gentle introductory treatment	نحو تے معنیات؛ فارمولیاں اُتے استقرا نال ثبوت؛ آسان تعارف	Rekhta Dictionary, معنیات https://www.rekhta.org/urdudictionary?keyword=معنیات (معنیات) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو, استقرا) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: gentle introductory treatment
+propositional variable and connective; truth value; truth-functional semantics; material conditional	قضیاتی متغیر تے قضیاتی رابطہ؛ صداقتی قدر؛ صداقتی-فنکشنی معنیات؛ مادی شرطیہ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی) ; Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (قدر) ; Rekhta Dictionary, معنیات https://www.rekhta.org/urdudictionary?keyword=معنیات (معنیات) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; ours for: propositional variable and connective, truth value, truth-functional semantics, material conditional
+satisfaction in a valuation; tautology; entailment; satisfiability	قدر بندی وچ پورا اترنا؛ ہمیشہ صادق فارمولا؛ منطقی نتیجہ؛ اکٹھے پورے ہون جوگتا	ours
+inductive formation rules; unique readability; Polish notation	تشکیل دے استقرائی قاعدے؛ اکّو طرح نال پڑھن جوگ؛ پولش علامت نگاری	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; ours for: inductive formation rules, unique readability, Polish notation
+negation; conjunction; disjunction; conditional or implication; biconditional or material equivalence; truth and falsity constants	نفی؛ عطف؛ فصل؛ شرطیہ یا لزوم؛ دو شرطیہ یا مادی ہم ارزی؛ صدق تے کذب دے مستقل	ours
+propositional constant; atomic formula; primitive and defined symbol; informal abbreviation	قضیاتی مستقل؛ جوہری فارمولا؛ ابتدائی تے تعریف شدہ علامت؛ غیر رسمی مخفف	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی, تعریف) ; Rekhta Dictionary, جوہری https://www.rekhta.org/urdudictionary?keyword=جوہری (جوہری) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: propositional constant, primitive and defined symbol, informal abbreviation
+syntactic identity; symbol string; concatenation; substring and symbol position	نحوی یکسانیت؛ علامتاں دی لڑی؛ جوڑ؛ ذیلی لڑی تے علامت دا مقام	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو) ; ours for: syntactic identity, symbol string, concatenation, substring and symbol position
+principle of induction on formulas; operator-closed property class; least generated class	فارمولیاں اُتے استقرا دا اصول؛ عامل لاون نال بند خاصیت والی جماعت؛ سب توں چھوٹی پیدا کیتی جماعت	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (عامل) ; ours for: principle of induction on formulas, operator-closed property class, least generated class
+balanced formula; proper initial segment; unique parsing or readability	متوازن فارمولا؛ پورے توں چھوٹا مُڈھلا ٹکڑا؛ اکّو طرح نال تجزیاتی پڑھت	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: balanced formula, proper initial segment, unique parsing or readability
+uniform substitution; simultaneous substitution; occurrence of a variable	یکساں بدل؛ اکّو ویلے بدل؛ متغیر دی ہر واری آمد	Rekhta Dictionary (Platts), بدل https://www.rekhta.org/urdudictionary?keyword=بدل (بدل) ; Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر) ; ours for: uniform substitution, simultaneous substitution, occurrence of a variable
+substitution (of a term for a variable, of formulas for variables)	بدل	Rekhta Dictionary (Platts), بدل https://www.rekhta.org/urdudictionary?keyword=بدل (بدل)
+formation sequence; bottom-up step-by-step construction; redundant junk formula	تشکیل دا سلسلہ؛ ہِٹھوں اُتّے ول قدم بہ قدم بناوٹ؛ فالتو یا وادھو فارمولا	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: formation sequence, bottom-up step-by-step construction, redundant junk formula
+initial formation subsequence; converse equivalence; ordinary and strong induction on sequence length or terminal index	مُڈھلا تشکیلی ذیلی سلسلہ؛ اُلٹے رخ دی ہم ارزی؛ سلسلے دی لمبائی اُتے عام تے مضبوط استقرا	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; ours for: initial formation subsequence, converse equivalence, ordinary and strong induction on sequence length or terminal index
+valuation; evaluation function; two truth values; truth table	قدر بندی؛ قدر معلوم کرن والا فنکشن؛ دو صداقتی قدراں؛ صداقتی جدول	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (فنکشن) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (قدر) ; ours for: valuation, evaluation function, two truth values, truth table
+local determination; agreement on occurring propositional variables	مقامی تعیین؛ فارمولے وچ آون والے قضیاتی متغیراں اُتے اتفاق	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی) ; Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر) ; ours for: local determination, agreement on occurring propositional variables
+inductive satisfaction of a formula; negative satisfaction notation; satisfaction of a formula set	فارمولے دا قدر بندی نال پورا اترنا؛ منفی پورا اترن دی علامت؛ فارمولیاں دے سیٹ دا اکٹھا پورا اترنا	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: inductive satisfaction of a formula, negative satisfaction notation, satisfaction of a formula set
+satisfiable; unsatisfiable; tautology; contingent formula	پورا ہون جوگ؛ پورا ہون جوگ نہیں؛ ہمیشہ صادق فارمولا؛ اتفاقی فارمولا	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; ours for: satisfiable, unsatisfiable, tautology, contingent formula
+semantic entailment; monotonicity; Transitivity or Cut; semantic deduction theorem	منطقی نتیجہ؛ یک رُخیت؛ تعدیت یا قطع؛ معنوی استنباط دا قضیہ	Rekhta Dictionary, قطع https://www.rekhta.org/urdudictionary?keyword=قطع (قطع) ; Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Rekhta Dictionary, معنوی https://www.rekhta.org/urdudictionary?keyword=معنوی (معنوی) ; Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; ours for: semantic entailment, monotonicity, Transitivity or Cut
+deduction theorem	استنباط دا قضیہ	Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ)
+derivation system; purely syntactic finite derivation; mechanical verification	ثبوتی نظام؛ سراسر نحوی متناہی اخذ؛ مشینی طریقے نال درستی دی جانچ	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو) ; ours for: derivation system, purely syntactic finite derivation, mechanical verification
+axiomatic derivation; axiom; inference rule; metatheoretical handling	مسلّماتی اخذ؛ مسلّمہ؛ استنباطی قاعدہ؛ ماورائے نظریاتی سنبھال	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّماتی, مسلّمہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (ماورائے) ; ours for: inference rule, metatheoretical handling
+natural deduction; truth tree or tableaux proof; sequent calculus; resolution method; tree-shaped dependency	فطری استنباط؛ صداقتی درخت یا تابلو ثبوت؛ سیکوئنٹ حساب؛ ریزولیوشن دا طریقہ؛ درختی انحصار	Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت) ; ours for: natural deduction, truth tree or tableaux proof, sequent calculus, resolution method, tree-shaped dependency
+theoremhood and derivability; validity; soundness; completeness; Proves versus Entails	قضیہ ہونا تے اخذ ہون جوگتا؛ منطقی اعتبار؛ صحت مندی؛ تمامیت؛ نحوی Proves دے مقابل معنوی Entails	Urdu Wikipedia, قضیہ https://ur.wikipedia.org/wiki/قضیہ (قضیہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; ours for: validity, soundness, completeness, Proves versus Entails
+consistency and inconsistency; syntactic counterpart of satisfiability and unsatisfiability; explosive derivability	بے تضادی تے تضاد؛ پورا ہون جوگتا تے پورا ہون جوگ نہ ہونا دا نحوی ہم منصب؛ ہر شے دا اخذ	Rekhta Dictionary, تضاد https://www.rekhta.org/urdudictionary?keyword=تضاد (تضاد) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (نحو) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; ours for: syntactic counterpart of satisfiability and unsatisfiability, explosive derivability
+maximal; maximally consistent; maximality	زیادہ توں زیادہ؛ زیادہ توں زیادہ بے تضاد؛ زیادہ توں زیادہ بے تضادی	Rekhta Dictionary, تضاد https://www.rekhta.org/urdudictionary?keyword=تضاد (تضاد) ; ours for: maximal, maximally consistent, maximality
+sequent; sequent calculus; pair of possibly empty sentence sequences	سیکوئنٹ؛ سیکوئنٹ حساب؛ ممکنہ طور تے خالی جملہ-سلسلیاں دی جوڑی	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ) ; ours for: sequent, sequent calculus, pair of possibly empty sentence sequences
+initial sequent or axiom; derivation root; left and right side; weakening	ابتدائی سیکوئنٹ یا مسلّمہ؛ اخذ دی جڑ؛ کھبا تے سجا پاسا؛ کمزور کرن دا قاعدہ	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; ours for: initial sequent or axiom, derivation root, left and right side, weakening
+natural deduction; proof by cases; indirect proof; conditional proof; introduction and elimination rules	فطری استنباط؛ صورتاں راہیں ثبوت؛ بالواسطہ ثبوت؛ شرطیہ ثبوت؛ تعارفی تے اخراجی قاعدے	Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; ours for: natural deduction, proof by cases, indirect proof, conditional proof, introduction and elimination rules
+premise and conclusion; antecedent and consequent; disjunct	مقدمہ تے نتیجہ؛ مقدم تے تالی؛ فصلی جز	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (نتیجہ) ; ours for: premise and conclusion, antecedent and consequent, disjunct
+assumption; temporary hypothetical assumption; discharge and undischarged assumption	مفروضہ؛ وقتی مفروضہ؛ مفروضہ خارج کرنا تے خارج نہ کیتا مفروضہ	ours
+proof-theoretic semantics; natural-deduction rules taken to give meanings of logical operators	ثبوتی-نظریاتی معنیات؛ فطری استنباط دے قاعدیاں راہیں منطقی رابطیاں دے معنی	Rekhta Dictionary, معنیات https://www.rekhta.org/urdudictionary?keyword=معنیات (معنیات) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (منطقی) ; ours for: natural-deduction rules taken to give meanings of logical operators
+signed formula; truth-value sign; tableau; downward-branching tree	علامت لایا فارمولا؛ صداقتی قدر دی علامت؛ تابلو؛ ہِٹھاں ول شاخاں کڈھن والا درخت	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (فارمولا) ; Urdu Wikipedia, حقیقی عدد https://ur.wikipedia.org/wiki/حقیقی_عدد (قدر) ; Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت, شاخ) ; ours for: signed formula, truth-value sign, tableau, downward-branching tree
+closed and open tableau; matching signed pair; saturated open branch; satisfying structure read-off	بند تے کھلا تابلو؛ میل کھاندی علامتی جوڑی؛ سارے قابلِ اطلاق قاعدیاں والی کھلی شاخ؛ پورا کرن والی بناوٹ پڑھ کے کڈھنا	Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (شاخ) ; ours for: closed and open tableau, matching signed pair, saturated open branch, satisfying structure read-off
+tableau derivability from a finite premise subset; false goal and true premises; tableau inconsistency	متناہی مقدماتی ذیلی سیٹ توں تابلو اخذ؛ نتیجے اُتے کذب تے مقدمیاں اُتے صدق؛ تابلو حساب وچ تضاد	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; Rekhta Dictionary, تضاد https://www.rekhta.org/urdudictionary?keyword=تضاد (تضاد) ; ours for: tableau derivability from a finite premise subset, false goal and true premises, tableau inconsistency
+axiom schema; governing connective; primitive connective; minimal or single-axiom system	مسلّمہ خاکہ؛ رابطے اُتے لاگو مسلّمہ؛ ابتدائی رابطہ؛ گھٹ توں گھٹ یا اک مسلّمے والا نظام	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (مسلّمہ) ; ours for: axiom schema, governing connective, primitive connective, minimal or single-axiom system
+rule of inference; sufficient condition for justification; modus ponens; earlier-line scope	استنباط دا قاعدہ؛ جواز لئی کافی شرط؛ قاعدۂ اثباتِ مقدم؛ پہلاں جواز پائیاں سطراں	Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; ours for: rule of inference, sufficient condition for justification, modus ponens, earlier-line scope
+contrapositive; contraposition	عکسِ نقیض	Rekhta Dictionary, عکس نقیض https://www.rekhta.org/urdudictionary?keyword=عکس نقیض (عکسِ نقیض)
+proof by contradiction; reductio	برہانِ خلف	Rekhta Dictionary, برہان خلف https://www.rekhta.org/urdudictionary?keyword=برہان خلف (برہانِ خلف)
+Frege system; Hilbert system; metatheoretical ease versus practical proof difficulty	فریگ نظام؛ ہلبرٹ نظام؛ نظام بارے ثبوت دی نسبتاً سَوکھ؛ عملی ثبوت لبھن تے لکھن دی اوکھ	Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; ours for: Frege system; Hilbert system; metatheoretical ease versus practical proof difficulty
+Gentzen's standard sequent calculus LK; classical first-order logic; prfLK proof-system material tag	Gentzen دا معیاری سیکوئنٹ حساب LK؛ کلاسیکی پہلے درجے دی منطق؛ prfLK ثبوتی-نظام مواد ٹیگ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (منطق) ; Urdu Wikipedia, ریاضیاتی منطق https://ur.wikipedia.org/wiki/ریاضیاتی_منطق (ثبوت) ; ours for: Gentzen's standard sequent calculus LK, classical first-order logic, prfLK proof-system material tag
+finite possibly empty sequent sides; antecedent; succedent	متناہی، ممکنہ طور تے خالی سیکوئنٹ پاسے؛ مقدم؛ تالی	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی) ; ours for: finite possibly empty sequent sides, antecedent, succedent
+intuitive sequent truth condition; empty antecedent; empty succedent; valid sequent	مقدم دے سارے جملے تاں تالی دا گھٹ توں گھٹ اک جملہ؛ خالی مقدم؛ خالی تالی؛ معتبر سیکوئنٹ	ours
+append to right or left end of a sequence; concatenation in Gamma-then-Delta order	سلسلے دے سجے یا کھبے سرے اُتے شامل کرنا؛ Gamma فیر Delta سلسلیاں دا جوڑ	ours
+initial sequent; identity form; tagged truth-right and falsity-left initial forms	ابتدائی سیکوئنٹ؛ A sequent A روپ؛ prvTrue نال سجے صدق تے prvFalse نال کھبے کذب دے روپ	ours
+logical and structural rules; main operator in lower sequent; left and right rule versions	منطقی تے ساختی قاعدے؛ ہِٹھلے سیکوئنٹ دا مرکزی عامل؛ کھبے تے سجے روپ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (منطقی) ; Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (عامل) ; ours for: logical and structural rules, main operator in lower sequent, left and right rule versions
+propositional LK left/right rule schemata and asymmetric premise shapes	قضیاتی قاعدے؛ نفی، عطف، فصل تے شرطیہ دے کھبے/سجے قاعدے؛ اک یا دو مقدمیاں والے روپ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (قضیاتی) ; ours for: propositional LK left/right rule schemata and asymmetric premise shapes
+closed term; term containing no variables	بند ٹرم؛ اوہ ٹرم جیہدے وچ متغیر نہ ہون	Urdu Wikipedia, متغیر https://ur.wikipedia.org/wiki/متغیر (متغیر) ; ours for: closed term, term containing no variables
+term (of a first-order or lambda-calculus language)	ٹرم	ours
+term, terminology (a word of a vocabulary)	اصطلاح	Rekhta Dictionary, اصطلاح https://www.rekhta.org/urdudictionary?keyword=اصطلاح (اصطلاح)
+eigenvariable; formally a fresh constant absent from the lower sequent; historical name	ایگن متغیر؛ ہِٹھلے سیکوئنٹ وچ نہ آؤن والا ثابتہ نشان؛ تاریخی ناں	ours
+A(x), A(t), capture-aware substitution notation, and one-or-more but not necessarily all reverse occurrence replacement	A(x) آزاد x والا فارمولا؛ A(t) بطور Subst؛ اک یا ودھ پر لازمی نہیں ساریاں t دیاں آمدواں نوں پابند x نال بدلنا	ours
+unrestricted closed-term pair versus eigenvariable freshness in lower and upper sequents	بند t اُتے کوئی ہور پابندی نہیں؛ ایگن مستقل a ہِٹھلے سیکوئنٹ وچ غیر حاضر تے اُتّے والے سیکوئنٹ وچ A(a) توں باہر غیر حاضر	ours
+soundness necessity of the eigenvariable condition and invalid existential-to-universal sequent	صحت مندی لئی ایگن متغیر دی شرط؛ صرف معتبر سیکوئنٹ اخذ کرنا؛ وجودی A توں کلی A والا غیر معتبر سیکوئنٹ	ours
+structural rules; rearrangement needed to place acted-on sentences at a far sequent end	ساختی قاعدے؛ سیکوئنٹ پاسیاں نوں مُڑ ترتیب دینا؛ عامل جملے نوں بالکل کھبے یا سجے سرے اُتے لیانا	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ) ; ours for: structural rules; rearrangement needed to place acted-on sentences at a far sequent end
+Weakening; add an arbitrary sentence on the left or right sequent side	کمزور کرنا (Weakening)؛ کھبے یا سجے پاسے اک جملہ شامل کرنا	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ) ; ours for: Weakening, add an arbitrary sentence on the left or right sequent side
+Contraction; combine two identical sentence occurrences into one on either sequent side	سکیڑنا (Contraction)؛ دو اکّو جیہے جملیاں نوں اک آمد وچ ملا دینا	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ) ; ours for: Contraction, combine two identical sentence occurrences into one on either sequent side
+Exchange; swap adjacent sentences within one sequent side while preserving contexts	تبادلہ (Exchange)؛ اکّے پاسے نال نال آؤندے جملیاں دی تھاں آپو وچ بدلنا	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (جملہ) ; ours for: Exchange, swap adjacent sentences within one sequent side while preserving contexts
+double inference lines as shorthand for a series of weakening, contraction and exchange inferences	دُہریاں استنباطی لیکاں؛ کمزور کرن، سکیڑن تے تبادلے دے استنباطاں دے سلسلے دا مختصر اشارہ	Rekhta Dictionary, استنباط https://www.rekhta.org/urdudictionary?keyword=استنباط (استنباط) ; ours for: double inference lines as shorthand for a series of weakening, contraction and exchange inferences
+Cut rule; reuse and combine derivations; eliminate the shared cut sentence between two premises	قطع دا قاعدہ (Cut)؛ اخذاں نوں مُڑ ورتنا تے اکٹھیاں کرنا؛ سانجھے A نوں وچوں کڈھنا	Rekhta Dictionary, قطع https://www.rekhta.org/urdudictionary?keyword=قطع (قطع) ; ours for: Cut rule, reuse and combine derivations, eliminate the shared cut sentence between two premises
+LK derivation; inductive generation; finite sequent tree; end-sequent; derivable in LK	LK اخذ؛ استقرائی بناوٹ؛ سیکوئنٹاں دا متناہی درخت؛ آخرلا سیکوئنٹ؛ LK وچ اخذ ہون جوگ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (اخذ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (استقرا) ; Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی) ; Urdu Wikipedia, درخت (نظریہ گراف) https://ur.wikipedia.org/wiki/درخت_(نظریہ_گراف) (درخت) ; ours for: inductive generation, finite sequent tree, end-sequent
+rule-schema instantiation by premise matching; metavariable roles; empty sequence contexts	قاعدے دے عام روپ نال مقدمے دا میل؛ علامتی تھاواں وچ خاص جملے رکھنا؛ خالی Gamma/Pi/Delta سیاق	ours
+combine two derivations by right conjunction; premise order determines conjunct order	دو اخذاں نوں سجے عطف نال اکٹھیاں کرنا؛ مقدمیاں دی ترتیب نال C عطف D یا D عطف C	ours
+formal meta-logic; formal methods	رسمی ماورائے منطق (formal meta-logic)؛ رسمی طریقہ کار (formal methods)	Urdu Wikipedia, ما بعد الطبیعیات https://ur.wikipedia.org/wiki/ما_بعد_الطبیعیات (ماورائے) ; Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (منطق) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (رسمی) ; ours for: formal methods
+logical operator; primitive	منطقی عامل (logical operators)؛ بنیادی مانیا گیا (primitive)	Urdu Wikipedia, منطقی عامل https://ur.wikipedia.org/wiki/منطقی_عامل (منطقی عامل) ; ours for: primitive
+sample driver file (LaTeX project)	نمونے دی ڈرائیور فائل (sample driver file)	ours
+Naive Set Theory	سادہ سیٹ نظریہ (Naive Set Theory)	Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: Naive Set Theory
+set-builder notation	مختصر علامتی لکھت (set-builder notation)	ours
+alphabet; finite string; empty string; string length; finite sequence; infinite sequence; one-way infinite list	حرفاں دا مجموعہ؛ متناہی لڑی؛ خالی لڑی؛ لڑی دی لمبائی؛ متناہی سلسلہ؛ لامتناہی سلسلہ؛ اک پاسے ول لامتناہی فہرست	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (متناہی, لامتناہی) ; ours for: alphabet, finite string, empty string, string length, finite sequence, infinite sequence, one-way infinite list
+triple / quadruple / recursive definition / grid / word over a set	تِکڑی / چار-ٹپل / بازگشتی تعریف / قطاراں تے کالماں والا جال / سیٹ اُتے لفظ	Urdu Wikipedia, منطق https://ur.wikipedia.org/wiki/منطق (تعریف) ; Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; ours for: triple, quadruple, recursive definition, grid, word over a set
+self-membered / non-self-membered / set of all sets / naive set theory / rigour	اپنے آپ دا رکن / اپنے آپ دا رکن نہ ہون / سارے سیٹاں دا سیٹ / سادہ سیٹ نظریہ / باقاعدگی	Punjabi Wikipedia article titles (English Wikipedia language links) https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=pnb&format=json&titles=Function_(mathematics)|Set_theory|Algorithm|Syntax|Truth|Inductive_reasoning|Deductive_reasoning|Mathematical_logic|Matrix_(mathematics)|Algebra (سیٹ) ; Urdu Wikipedia, نمونے کا نظریہ https://ur.wikipedia.org/wiki/نمونے_کا_نظریہ (نظریہ) ; ours for: self-membered, non-self-membered, set of all sets, naive set theory, rigour
+Stages-are-key	مرحلے بنیاد نیں	ours
+Stages-are-ordered	مرحلے ترتیب وچ نیں	ours
+Stages-accumulate	مرحلیاں وچ سیٹ اکٹھے ہُندے نیں	ours
+Stages-keep-going	مرحلے جاری رہندے نیں	ours
+Stages-hit-infinity	مرحلے لامتناہیت تک پہنچدے نیں	Urdu Wikipedia, متناہی اور لامتناہی https://ur.wikipedia.org/wiki/متناہی_اور_لامتناہی (لامتناہی) ; ours for: Stages-hit-infinity
+Limitation-of-size	وڈائی دی حد	ours
+Stages-are-inexhaustible	مرحلے مُکدے نہیں	ours
+Stages-are-super-cofinal	ہر سیٹ دے اشاریے والے مرحلیاں توں پچھوں اک مرحلہ اے	ours
+is atomic	$#3$ جوہری اے۔	Rekhta Dictionary, جوہری https://www.rekhta.org/urdudictionary?keyword=جوہری (جوہری)
+exercise.	مشق۔	ours
+counterexample	تردیدی مثال	ours
+numeral (standard numeral of arithmetic)	عددی عبارت	ours
+Church numeral	چرچ عدد	Wiktionary, numeral (Urdu translations) https://en.wiktionary.org/wiki/numeral (عدد)
+countermodel	تردیدی نمونہ	ours
+equation	مساوات	Urdu Wikipedia, خطی الجبرا https://ur.wikipedia.org/wiki/خطی_الجبرا (مساوات)
