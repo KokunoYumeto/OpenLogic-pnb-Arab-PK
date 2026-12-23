@@ -46,10 +46,9 @@
 \end{defn}
 
 ایس لئی $\closureofunder{f}{o}$ اوہناں سارے $f$-بند سیٹاں دا اشتراک
-(intersection) اے جیہناں وچ $o$، !!a{element} اے۔ بدیہی طور تے
-$\closureofunder{f}{o}$، \emph{سب توں چھوٹا} $f$-بند سیٹ، یعنی سب توں
-چھوٹی پیدا کیتی بندش (least generated closure) اے جیہدے وچ $o$،
-!!a{element} اے۔ اگلا نتیجہ ایس بدیہی خیال نوں باقاعدہ درست ثابت کردا اے:
+(intersection) اے جیہناں وچ $o$، !!a{element} اے۔ سو وجدانی طور تے
+$\closureofunder{f}{o}$ اوہ \emph{سب توں چھوٹا} $f$-بند سیٹ اے جیہدے وچ $o$،
+!!a{element} اے۔ اگلا نتیجہ ایس وجدانی خیال نوں ٹھیک ٹھیک بناؤندا اے:
 \begin{lem}\ollabel{closureproperties}
 	ہر فنکشن $f$ تے ہر $o \in A$ لئی:
 	\begin{enumerate}
@@ -62,8 +61,8 @@ $\closureofunder{f}{o}$، \emph{سب توں چھوٹا} $f$-بند سیٹ، یع
 
 \begin{proof}
 پہلاں ویکھو کہ گھٹ توں گھٹ اک $f$-بند سیٹ ایسا اے جیہدے وچ $o$،
-!!a{element} اے: ایہ رینج (range) نال خاص رکن ملا کے بنیا سیٹ
-$\ran{f}\cup \{o\}$ اے۔ ایس لئی ایسے \emph{سارے} سیٹاں دا اشتراک
+!!a{element} اے، یعنی
+$\ran{f}\cup \{o\}$۔ ایس لئی ایسے \emph{سارے} سیٹاں دا اشتراک
 $\closureofunder{f}{o}$ موجود اے۔ ہُن \olref{closurehaselem}--\olref{closuresmallest}
 دیاں تین خاصیتاں جانچدے آں۔
 
@@ -75,16 +74,16 @@ $\closureofunder{f}{o}$ موجود اے۔ ہُن \olref{closurehaselem}--\olref{
 $f(x) \in X$، کیوں جو $X$، $f$-بند اے۔ ایس لئی
 $f(x) \in \closureofunder{f}{o}$۔
 
-\olref{closuresmallest} لئی اشتراک دی عام خاصیت ورتو: جے $X
-\in C$، تاں لازماً $\bigcap C \subseteq X$۔
+\olref{closuresmallest} لئی: بالکل عام طور تے، جے $X
+\in C$ تاں $\bigcap C \subseteq X$۔
 \end{proof}
 
 ایس نتیجے دی مدد نال ہُن ایہ تعریف دِتی جا سکدی اے:
 
 \begin{defn}
-اک \emph{ڈیڈیکائنڈ الجبرا (Dedekind algebra)} اک سیٹ $A$، اوس اُتے
-خود نقشہ (self-map/endofunction) $f \colon A \to A$، تے اک خاص رکن
-$o \in A$ توں بندا اے، جیہڑے ایہ شرطاں پوری کردے نیں:
+اک \emph{ڈیڈیکائنڈ الجبرا (Dedekind algebra)} اک سیٹ $A$ اے، نال اک
+فنکشن $f \colon A \to A$ تے کوئی
+$o \in A$، جیہناں لئی:
 	\begin{enumerate}
 		\item \ollabel{ded:proper} $o \notin \ran{f}$
 		\item \ollabel{ded:injection} $f$ اک !!a{injection} (injective map) اے
@@ -106,14 +105,14 @@ infinite) اے۔ ہور دلچسپ گل ایہ اے کہ الٹ پاسے ہر ڈ
 
 \begin{proof}
 $D$ نوں ڈیڈیکائنڈ لامتناہی منو۔ فیر اک انجیکٹو نقشہ (injective map)
-$g \colon D \to D$ تے اک ایسا رکن $o  \in D \setminus \ran{g}$ اے
-جیہڑا رینج وچ نہیں۔ ہُن $A = \closureofunder{g}{o}$ لو؛
-\olref{closureproperties} مطابق $A$ موجود اے تے $o \in A$۔ اگے فنکشن
-دی تحدید (function restriction) $f = \funrestrictionto{g}{A}$ لو۔
+$g \colon D \to D$ تے اک رکن $o  \in D \setminus \ran{g}$ اے۔
+ہُن $A = \closureofunder{g}{o}$ لو؛
+\olref{closureproperties} مطابق $A$ موجود اے تے $o \in A$۔ منّ لو
+$f = \funrestrictionto{g}{A}$۔
 اسی ثابت کراں گے کہ $A, f, o$ رل کے اک ڈیڈیکائنڈ الجبرا بناؤندے نیں۔
 
 \olref{ded:proper} لئی: $o \notin \ran{g}$ تے $\ran{f}
-\subseteq \ran{g}$؛ ایس رینج شمولیت توں $o\notin \ran{f}$۔
+\subseteq \ran{g}$، سو $o\notin \ran{f}$۔
 
 \olref{ded:injection} لئی: $g$، $D$ اُتے انجیکٹو نقشہ اے؛ ایس لئی
 $f \subseteq g$ وی لازماً اک انجیکشن (injection) اے۔
@@ -124,8 +123,7 @@ $\closureofunder{f}{o} \subseteq A$، \olref{closureproperties} مطابق۔
 دوجے پاسے $\closureofunder{f}{o}$ خود $f$-بند اے، تے چونکہ
 $f = \funrestrictionto{g}{A}$ اے، ایس لئی $\closureofunder{f}{o}$،
 $g$-بند وی اے۔
-پیدا کیتی بندش دی سب توں چھوٹی ہون والی خاصیت نال
-$A \subseteq \closureofunder{f}{o}$، \olref{closureproperties} مطابق۔
+سو $A \subseteq \closureofunder{f}{o}$، \olref{closureproperties} مطابق۔
 \end{proof}
 
 \end{document}

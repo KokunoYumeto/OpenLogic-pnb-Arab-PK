@@ -16,7 +16,7 @@
 \olsection{\usetoken{S}{derivability} دیاں خاصیتاں}
 
 
-\begin{prop}[وڈے سیٹ ول برقرار رہنا] جے $\Gamma \subseteq \Delta$ تے $\Gamma \Proves !A$، تاں $\Delta \Proves !A$ وی اے۔ \end{prop}
+\begin{prop}[یک رُخیت] جے $\Gamma \subseteq \Delta$ تے $\Gamma \Proves !A$، تاں $\Delta \Proves !A$ وی اے۔ \end{prop}
 
 \begin{proof} ہر محدود $\Gamma_0 \subseteq \Gamma$،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ ایس لئی $\Gamma_0 \Proves !A$ دا !!a{derivation} ایہ وی وکھاؤندا اے کہ
 $\Delta \Proves !A$۔ \end{proof}
@@ -74,7 +74,7 @@ $\Gamma \Proves !B$۔}{}
 
 \begin{derivation} 
 1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض\\ 
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & اخذ دا قضیہ\\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & استنباط دا قضیہ\\
 3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ \end{derivation}
 
@@ -83,7 +83,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 
 \begin{derivation} 
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض\\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & اخذ دا قضیہ\\ 
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & استنباط دا قضیہ\\ 
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & فرض\\ 
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\ 
@@ -170,7 +170,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 \lforall[x][( !B \lif !A)] \lif (\lforall[x][ !B] \lif \lforall[x][!A]), \]
 تے MP دو واری لا کے لوڑ مطابق $\Gamma \Proves \lforall[x][!A]$ ملدا اے۔ \end{proof}
 
-\begin{thm}\ollabel{thm:WeakGen} (\emph{ثابتاں اُتے کمزور عام کرن دا قضیہ})
+\begin{thm}\ollabel{thm:WeakGen} (\emph{ثابتہ نشاناں اُتے کمزور عام کرن دا قضیہ})
 جے $\Gamma \Proves !A$ تے $c$ اک !!a{constant} اے جیہڑا $\Gamma$ وچ نہیں آؤندا، تاں اک متغیر $x$ اے جیہڑا $!A$ وچ نہیں آؤندا، ایویں کہ $\Gamma
 \Proves \lforall[x][\Subst{!A}{x}{c}]$، تے ثبوت وچ $c$ نہیں آؤندا۔
 \end{thm}
@@ -182,7 +182,7 @@ $\Gamma \Proves !B$ تے $\Gamma \Proves !B \lif !A$۔ استقرا دی فرض�
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ توں MP نال نکلدا اے۔
 \end{itemize} صاف اے کہ !!{constant} $c$ ہُن نویں لڑی وچ نہیں آؤندا۔ ہُن $\Gamma'$ وچ $\Gamma$ دے اوہ !!{formula}s رکھو جیہڑے $\Subst{!A}{x}{c}$ دے !!{derivation} وچ آؤندے نیں۔ فیر $x$، $\Gamma'$ دے کسے !!{formula} وچ آزاد نہیں تے $\Gamma' \Proves \Subst{!A}{x}{c}$۔
 عام کرن دے قضیے (\olref{thm:Generalization}) نال $\Gamma'
-\Proves \lforall[x][\Subst{!A}{x}{c}]$۔ وڈے سیٹ ول برقرار رہن نال لوڑ مطابق $\Gamma \Proves
+\Proves \lforall[x][\Subst{!A}{x}{c}]$۔ یک رُخیت نال لوڑ مطابق $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$۔
 \end{proof}
 
@@ -212,17 +212,17 @@ $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$ ملدا اے، ایس لئ
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
-تے اخذ دے قضیے نال $\lforall[x][\Subst{!A}{x}{c}] \Proves
+تے استنباط دے قضیے نال $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \Subst{!A}{y}{c}$۔ چونکہ $y$، $!A$ وچ آزاد نہیں، اوہ
 $\lforall[x][\Subst{!A}{x}{c}]$ وچ وی آزاد نہیں۔ سو عام کرن دے قضیے نال
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$،
-تے اخذ دا قضیہ فیر لا کے $\Proves
+تے استنباط دا قضیہ فیر لا کے $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$ ملدا اے۔
 $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$ دا ثبوت عین اُلٹے پاسے ایویں ای اے، سو نتیجہ Taut نال نکلدا اے۔
 \end{proof}
 
-\begin{thm}[ثابتاں اُتے تکڑا عام کرن دا قضیہ]
+\begin{thm}[ثابتہ نشاناں اُتے تکڑا عام کرن دا قضیہ]
 \ollabel{thm:StrongGen}
 جے $\Gamma \Proves !A$، !!{constant} $c$، $\Gamma$ وچ نہیں آؤندا، تے $x$، $!A$ وچ آزاد نہیں پر $c$ دی تھاں پاؤن لئی $!A$ وچ !!{free for} اے، تاں $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$۔
 \end{thm}

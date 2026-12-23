@@ -57,7 +57,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ کسے $!A \in \Delta$ لئی ہووے۔
 \end{thm}
 
 \begin{proof}
-$\pi$، $\Theta \Sequent \Xi$ دی !!a{derivation} ہووے۔ اسیں استنباطاں دی
+$\pi$، $\Theta \Sequent \Xi$ دا !!a{derivation} ہووے۔ اسیں استنباطاں دی
 گنتی~$n$ اُتے استقرا کردے آں، جیہڑی~$\pi$ وچ اے۔
 
 جے استنباطاں دی گنتی~$0$ اے، تاں~$\pi$ صرف اک ابتدائی سیکوئنٹ اُتے مشتمل
@@ -68,7 +68,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 
 جے استنباطاں دی گنتی~0 توں ودھ اے، تاں اسیں سب توں ہِٹھلے استنباط دی
 قسم مطابق صورتاں وکھ کردے آں۔ استقرائی مفروضے کرکے اسیں من سکدے آں کہ
-اوس استنباط دے مقدمے معتبر نیں، کیوں جے کسے وی مقدمے دی !!{derivation}
+اوس استنباط دے مقدمے معتبر نیں، کیوں جے کسے وی مقدمے دے !!{derivation}
 وچ استنباطاں دی گنتی~$n$ توں گھٹ اے۔
 
 پہلاں اسیں صرف اک مقدمے والے ممکن استنباطاں اُتے غور کردے آں۔
@@ -77,7 +77,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   یا تاں $!A, \Gamma \Sequent \Delta$ اے (جے آخرلا استنباط
   \LeftR{\Weakening} اے) یا $\Gamma \Sequent \Delta, !A$ اے (جے اوہ
   \RightR{\Weakening} اے)، تے !!{derivation} ایہناں وچوں کسے اک اُتے
-  ختم ہُندی اے:
+  ختم ہُندا اے:
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta$
@@ -96,10 +96,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   \Delta$ اے جیہدے لئی $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$۔
   
   جے $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ کسے $!C \in \Gamma$ لئی
-  ہووے، تاں $!C \in \Theta$ وی اے: کھبے کمزور کرنے دے قاعدے وچ $\Theta = !A, \Gamma$،
-  تے سجے کمزور کرنے دے قاعدے وچ نتیجے دا کھبا پاسا مقدمے دے کھبے پاسے
-  ورگا ای رہندا اے۔ دوناں صورتاں وچ مقدمے دے کھبے پاسے دا ہر فارمولا
-  نتیجے دے کھبے پاسے وچ رہندا اے۔ سو
+  ہووے، تاں $!C \in \Theta$ وی اے کیوں جے $\Theta = !A, \Gamma$، سو
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ کسے $!C \in \Theta$ لئی اے۔
   ایسے طرح، جے $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ کسے $!C \in
   \Delta$ لئی اے، تاں $!C \in \Xi$ ہون کرکے
@@ -252,7 +249,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   $\Sat/{M}{!C}$۔ سانوں وکھانا اے کہ (a) قائم اے، یعنی
   $\Sat{M}{\lforall[x][!A(x)]}$۔
   \olref[syn][ass]{prop:sat-quant} مطابق ایہ وکھانا کافی اے کہ
-  $\Sat{M}{!A(x)}[s]$ ہر متغیر تعیّن~$s$ لئی۔ سو $s$ نوں کوئی من مانا متغیر تعیّن
+  $\Sat{M}{!A(x)}[s]$ ہر متغیر قدر بندی~$s$ لئی۔ سو $s$ نوں کوئی من مانی متغیر قدر بندی
   من لو۔ اوس ساخت~$\Struct{M'}$ اُتے غور کرو جیہڑی~$\Struct{M}$ ورگی اے،
   پر $\Assign{a}{M'} = s(x)$۔
   \olref[syn][ext]{cor:extensionality-sent} مطابق ہر $!C \in \Gamma$ لئی
@@ -265,7 +262,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
   \olref[syn][ext]{prop:ext-formulas} لاگو ہُندا اے تے سانوں
   $\Sat{M'}{!A(x)}[s]$ ملدا اے۔ چونکہ $a$،~$!A(x)$ وچ نہیں آؤندا،
   \olref[syn][ext]{prop:extensionality} مطابق $\Sat{M}{!A(x)}[s]$۔ چونکہ
-  $s$ من مانا سی، اسیں ہر متغیر تعیّن لئی $\Sat{M}{!A(x)}[s]$ ثابت کر
+  $s$ من مانا سی، اسیں ہر متغیر قدر بندی لئی $\Sat{M}{!A(x)}[s]$ ثابت کر
   دِتّا اے۔
 \item آخرلا استنباط \LeftR{\lexists} اے: مشق۔
 }{}
@@ -360,7 +357,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔
 
 \begin{proof}
 جے $\Gamma \Proves !A$، تاں کسے محدود ذیلی سیٹ $\Gamma_0 \subseteq
-\Gamma$ لئی $\Gamma_0 \Sequent !A$ دی !!a{derivation} اے۔
+\Gamma$ لئی $\Gamma_0 \Sequent !A$ دا !!a{derivation} اے۔
 \olref{thm:sequent-soundness} مطابق ہر
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 یا تاں کسے $!B \in \Gamma_0$ نوں کاذب بناؤندا اے یا $!A$ نوں صادق۔ سو
@@ -374,8 +371,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ وی۔
 \end{cor}
 
 \begin{proof}
-اسیں مقابل نقیض ثابت کردے آں۔ فرض کرو کہ $\Gamma$ بے تضاد نہیں۔ فیر کوئی
-محدود $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_0 \Sequent \quad$ دی
+اسیں عکسِ نقیض ثابت کردے آں۔ فرض کرو کہ $\Gamma$ بے تضاد نہیں۔ فیر کوئی
+محدود $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_0 \Sequent \quad$ دا
 !!a{derivation} اے۔ \olref{thm:sequent-soundness} مطابق
 $\Gamma_0 \Sequent \quad$ معتبر اے۔ دوجے لفظاں وچ، ہر
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}

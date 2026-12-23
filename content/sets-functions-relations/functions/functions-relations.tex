@@ -15,7 +15,7 @@
 اوہ فنکشن (function) جیہڑا~$A$ دے !!{element}s (elements) نوں~$B$ دے
 !!{element}s نال جوڑدا اے، ظاہر اے کہ $A$ تے~$B$ دے وچکار اک تعلق
 (relation) تعریف کردا اے:
-اوہی تعلق جیہڑا $x$ تے $y$ دے وچکار عین اوس ویلے قائم اے جدوں
+اوہی تعلق جیہڑا $x$ تے $y$ دے وچکار اُدوں تے صرف اُدوں قائم اے جدوں
 $f(x) = y$ ہووے۔ اصل وچ، جے مثال لئی ساڈی دلچسپی ریاضی دے بنیادی
 اجزا گھٹاؤن وچ ہووے، تاں اسی فنکشن~$f$ نوں ایس تعلق نال، یعنی جوڑیاں
 (pairs) دے اک سیٹ نال، \emph{اکو سمجھ (identify)} وی سکدے آں۔ فیر ایہ سوال پیدا ہوندا
@@ -33,7 +33,7 @@ R_f = \Setabs{\tuple{x,y}}{f(x) = y}.
 \begin{explain}
 عنصراں نال تعیّن دے اصول (extensionality) کرکے فنکشن دا گراف اکلوتے طور تے طے ہوندا
 اے۔ ہور ایہ کہ، سیٹاں اُتے عنصراں نال تعیّن دا اصول (extensionality on sets) فنکشناں لئی
-ضمنی اصول نوں فوراً ثابت کردا اے: جے $f$ تے~$g$ دا دائرۂ تعریف (domain) تے
+عنصراں نال تعیّن دے ضمنی اصول نوں فوراً ثابت کردا اے: جے $f$ تے~$g$ دا دائرۂ تعریف (domain) تے
 ہدف سیٹ (codomain) سانجھا ہووے، تاں ہر قدر (value) اُتے متفق ہون دی صورت وچ اوہ اکو
 فنکشن نیں۔
 
@@ -42,14 +42,14 @@ R_f = \Setabs{\tuple{x,y}}{f(x) = y}.
 \end{explain}
 
 \begin{prop}\ollabel{prop:graph-function}
-من لو کہ $R \subseteq A \times B$ اک فنکشنی تعلق (functional relation) ایس طرح اے کہ:
+من لو کہ $R \subseteq A \times B$ ایس طرح اے کہ:
 \begin{enumerate}
 \item جے $Rxy$ تے $Rxz$، تاں $y = z$؛ تے
 \item ہر $x \in A$ لئی کوئی $y \in B$ اے جیہدے لئی $\tuple{x,
 y} \in R$۔
 \end{enumerate}
 فیر $R$ اوس فنکشن $f\colon A \to B$ دا گراف اے جیہڑا
-$f(x) = y$ عین اوس ویلے جدوں $Rxy$ راہیں تعریف ہوندا اے۔
+$f(x) = y$ اُدوں تے صرف اُدوں جدوں $Rxy$ راہیں تعریف ہوندا اے۔
 \end{prop}
 
 \begin{proof}
@@ -60,15 +60,14 @@ $f(x) = y$ عین اوس ویلے جدوں $Rxy$ راہیں تعریف ہوند�
 \end{proof}
 
 \begin{explain}
-ہر فنکشن $f\colon A \to B$ دا اک گراف (graph of a function) ہوندا اے، یعنی دائرۂ تعریف
-تے ہدف سیٹ دے وچکار اک تعلق (relation؛ برابر طور تے $A \times B$ دا اک ذیلی سیٹ) جیہڑا
+ہر فنکشن $f\colon A \to B$ دا اک گراف (graph of a function) ہوندا اے، یعنی $A
+\times B$ اُتے اک تعلق (relation) جیہڑا
 $f(x) = y$ راہیں تعریف ہوندا اے۔ دوجے پاسے، ہر تعلق~$R
 \subseteq A \times B$ جیہدے وچ \olref{prop:graph-function} والیاں
 خاصیتاں ہون، اک فنکشن~$f \colon A \to B$ دا گراف اے۔ فنکشناں تے
 اوہناں دے گرافاں دے ایس نیڑے رشتے کرکے اسی فنکشن نوں بس اوہدا گراف
 سمجھ سکدے آں۔ ہور لفظاں وچ، فنکشناں نوں کجھ مخصوص تعلقاں، یعنی
 ٹپلاں (tuples) دے کجھ مخصوص سیٹاں نال شناخت (identify) کیتا جا سکدا اے۔
-% Source correction OLFUN-004: relation between A and B / subset of A times B, not a relation on A times B.
 \oliflabeldef{sfr:rel:ref:sec}{پر ایہ یاد رکھو کہ ایس ``شناخت'' دی
 روح \olref[sfr][rel][ref]{sec} والی اے: ایہ فنکشناں دی مابعد الطبیعی
 حقیقت بارے دعویٰ نہیں، بلکہ ایہ مشاہدہ اے کہ فنکشناں نوں کجھ سیٹاں
@@ -94,16 +93,12 @@ $(\funrestrictionto{f}{C})(x) = f(x)$ راہیں ہر $x \in C$ لئی
 \begin{explain}
 ایہناں تعریفاں توں نکلدا اے کہ حاصل قدراں دا سیٹ (range) $\ran{f} =
 \funimage{f}{\dom{f}}$، ہر فنکشن~$f$ لئی۔
-\oliflabeldef{sfr:rel:ops:sec}{ایہ خیال تعلقاں نال فنکشناں دی شناخت
-تے \olref[sfr][rel][ops]{sec} دیاں تعریفاں نال اوہو طرح جُڑدے نیں
-جِویں توقع اے۔ پر اتھے فنکشن دی تحدید صرف دائرۂ تعریف نوں ذیلی سیٹ
-تک گھٹاؤندی اے تے ہدف سیٹ نوں اوہو رکھدی اے؛ ایس لئی ایہ پہلے
-دتے یکساں سیٹ اُتے تعلق دی دو پاسیاں والی تحدید دا حرف بہ حرف
-اوہی عمل نہیں۔ دوجے دو عمل---اُلٹے (inverses) تے نسبتی حاصل ضرب
+\oliflabeldef{sfr:rel:ops:sec}{\olref[sfr][rel][ops]{sec} دیاں تعریفاں
+تے تعلقاں نال فنکشناں دی شناخت نوں ویکھدیاں ایہ خیال عین اوہو جہے نیں جِویں کوئی توقع کرے گا۔
+پر دوجے دو عمل---اُلٹے (inverses) تے نسبتی حاصل ضرب
 (relative products)---لئی کجھ ہور
 تفصیل دی لوڑ اے۔ اسی اوہ \olref[inv]{sec} تے
 \olref[cmp]{sec} وچ دیواں گے۔}{}
-% Source correction OLFUN-005: domain-only function restriction; earlier homogeneous relation restriction is two-sided.
 \end{explain}
 
 \end{document}

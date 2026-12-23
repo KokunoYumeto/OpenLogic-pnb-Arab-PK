@@ -27,9 +27,9 @@
 \begin{enumerate}
 \item دائرہ $\Domain{M}$ اوہناں ٹرماں دا سیٹ اے جیہڑے~$C$ تے !!{function}s، جیہڑے~$\Gamma \Sequent \Delta$ وچ ہون جے کوئی ہون، نال بن سکدے نیں، پر !!{variable}s توں بناں۔
 \item جے $c \in \Domain{M}$، تاں $\Assign{c}{M} = c$۔
-\item جے $f$، $m$ تھاواں والا !!{function} اے $ \Gamma \Sequent \Delta$ وچ، تے $t_1$, \dots, $t_m \in \Domain{M}$، تاں $\Assign{f}{M}(t_1, \dots, t_m) =
+\item جے $f$، $m$-مقامی !!{function} اے $ \Gamma \Sequent \Delta$ وچ، تے $t_1$, \dots, $t_m \in \Domain{M}$، تاں $\Assign{f}{M}(t_1, \dots, t_m) =
 f(t_1, \dots, t_n)$۔
-\item جے $R$، $m$ تھاواں والا !!{predicate} اے $ \Gamma \Sequent
+\item جے $R$، $m$-مقامی !!{predicate} اے $ \Gamma \Sequent
 \Delta$ وچ، تاں $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
 \Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$۔
 \end{enumerate}
@@ -78,7 +78,7 @@ $\depth{!A}$ اُتے استقرا نال۔
   \Sequent \Lambda_{n+1}$،~\LeftR{\lexists} دا میل کھاندا مقدمہ اے، یعنی $ \Pi_{n+1} = \Pi_n', !B(c)^k$ کسے~$c$ لئی۔ ایس لئی $!B(c) \in \Theta$ تے~$c \in C$۔ استقرا دے مفروضے نال $\Sat{M}{!B(c)}$۔ $\Sat{M}{}$ دی تعریف نال سانوں $ \Sat{M}{\lexists[x][!B(x)]}$ ملدا اے۔
 
   \item $!A \in \Xi$ تے $!A \ident \lexists[x][!B(x)]$۔ تاں کسے $n$ لئی $ \Lambda_n = \Lambda_n', \lexists[x][!B(x)]^i$۔ کیونکہ جدوں وی $ \lexists[x][!B(x)]$ نوں گھٹایا جاندا اے، $\lexists[x][!B(x)]$ اک نویں انڈیکس نال مقدمے والے سیکوئنٹ دے سجّے پاسے رہندا اے، ایس لئی $ \lexists[x][!B(x)]$ نوں ناکامی والی شاخ وچ سجّے پاسے لامحدود واری گھٹایا جاندا اے، جے اوہ اُتھے آؤندا اے۔ ہر ٹرم $t \in
-  \Domain{M}$ آخر اک ناکامی والی شاخ اُتے «پہلا اوہ ٹرم جیہدے وچ صرف~$C_n$ والے مستقل ہون تے جیہڑا سجّے پاسے $ \lexists[x][!B(x)]$ دی تقلیل وچ پہلاں نہ ورتیا گیا ہووے» بن جاندا اے۔ سو ہر $t \in \Domain{M}$ لئی $!B(t) \in \Lambda_n$ کسے~$n$ لئی، تے ایس لئی $!B(t) \in \Xi$۔ استقرا دے مفروضے نال $ \Sat/{M}{!B(t)}$ ہر $t \in
+  \Domain{M}$ آخر اک ناکامی والی شاخ اُتے «پہلا اوہ ٹرم جیہدے وچ صرف~$C_n$ والے ثابتہ نشان ہون تے جیہڑا سجّے پاسے $ \lexists[x][!B(x)]$ دی تقلیل وچ پہلاں نہ ورتیا گیا ہووے» بن جاندا اے۔ سو ہر $t \in \Domain{M}$ لئی $!B(t) \in \Lambda_n$ کسے~$n$ لئی، تے ایس لئی $!B(t) \in \Xi$۔ استقرا دے مفروضے نال $ \Sat/{M}{!B(t)}$ ہر $t \in
   \Domain{M}$ لئی۔ $\Sat{M}{}$ دی تعریف نال سانوں $ \Sat/{M}{\lexists[x][!B(x)]}$ ملدا اے۔
 
   \item $!A \ident \lforall[x][!B(x)]$ والیاں صورتاں ایہناں ورگیاں نیں تے مشقاں لئی چھڈّیاں گئیاں نیں۔
@@ -86,7 +86,7 @@ $\depth{!A}$ اُتے استقرا نال۔
 \end{proof}
 
 \begin{cor}\ollabel{cor:complete}
-\Log{G3c} لئی ثبوت لبھّن دا الگورتھم کامل اے۔ جے ایہ وچّے رُک جاوے یا کدے ختم نہ ہووے، تاں شروع دا سیکوئنٹ~$\Gamma \Sequent \Delta$ معتبر نہیں تے ایس لئی اوہدا کوئی !!{proof} نہیں۔
+\Log{G3c} لئی ثبوت لبھّن دا الگورتھم مکمل اے۔ جے ایہ وچّے رُک جاوے یا کدے ختم نہ ہووے، تاں شروع دا سیکوئنٹ~$\Gamma \Sequent \Delta$ معتبر نہیں تے ایس لئی اوہدا کوئی !!{proof} نہیں۔
 \end{cor}
 
 \begin{proof}
@@ -95,7 +95,7 @@ $\depth{!A}$ اُتے استقرا نال۔
 \end{proof}
 
 \begin{cor}
-\Log{G3c} کامل اے۔ جے $ \Gamma \Sequent \Delta$ معتبر اے، تاں $\Log{G3c} \Proves \Gamma \Sequent \Delta$۔
+\Log{G3c} مکمل اے۔ جے $ \Gamma \Sequent \Delta$ معتبر اے، تاں $\Log{G3c} \Proves \Gamma \Sequent \Delta$۔
 \end{cor}
 
 \begin{proof}

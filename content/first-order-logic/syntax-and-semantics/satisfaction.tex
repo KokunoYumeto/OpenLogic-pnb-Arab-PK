@@ -8,17 +8,17 @@
 
 \olfileid[pnb]{fol}{syn}{sat}
 
-\olsection{\article{formula} \printtoken{S}{formula} دا
-  \article{structure} \printtoken{S}{structure} وچ پورا اترنا}
+\olsection{\printtoken{S}{formula} دا
+  \printtoken{S}{structure} وچ پورا اترنا}
 
 \begin{explain}
 ٹرم تے !!{formula}s اک پاسے، تے !!{structure}s دوجے پاسے
 ہون، تاں انہاں نوں جوڑن والے بنیادی تصور ٹرم دی \emph{!!{value}}
 تے !!a{formula} دا \emph{پورا اترنا} نیں۔ عام لفظاں وچ ٹرم دی
 !!{value} کسے !!a{structure} دا اک !!{element} اے---جے ٹرم صرف
-ثابتہ ہووے تاں اوہدی !!{value} اوہ شے اے جیہڑی !!{structure}
-اُس ثابتہ نوں دیندی اے؛ جے ٹرم !!{function}s نال بنیا ہووے تاں
-اوہدی !!{value} ثابتیاں دیاں !!{value}s تے ٹرم وچلے فنکشناں نوں دتے فنکشناں توں
+ثابتہ نشان ہووے تاں اوہدی !!{value} اوہ شے اے جیہڑی !!{structure}
+اُس ثابتہ نشان نوں دیندی اے؛ جے ٹرم !!{function}s نال بنیا ہووے تاں
+اوہدی !!{value} ثابتہ نشاناں دیاں !!{value}s تے ٹرم وچلے فنکشناں نوں دتے فنکشناں توں
 حساب کیتی جاندی اے۔
 !!^a{formula} کسے
 !!a{structure} وچ \emph{پورا اتردا} اے جے محمولاں نوں دتی
@@ -278,7 +278,7 @@ $\Domain{M} = \{1, 2, 3, 4\}$۔ خاص طور تے $s_1 = s$
   کیوں جے $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$ ہر
   $m \in \Domain M$ لئی۔
   $m = 1$ لئی $\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$ اے،
-  ایس لئی نتیجہ سچ اے؛ $m = 2$، $3$ تے~$4$ لئی
+  ایس لئی تالی سچ اے؛ $m = 2$، $3$ تے~$4$ لئی
   $\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$ اے، ایس لئی مقدم جھوٹا اے۔
   پر
   \[
@@ -309,7 +309,7 @@ $\Domain{M} = \{1, 2, 3, 4\}$۔ خاص طور تے $s_1 = s$
   ایہ اس لئی کہ $\Sat{M}{\lforall[x][\lnot(R(b,x) \land
   R(x,b))]}[s]$؛ کیوں جے کسے وی $m \in \Domain M$ لئی
   $\Sat{M}{R(b,x) \land R(x,b)}[\Subst{s}{m}{x}]$ نہیں۔ انہاں
-  مثالاں توں واضح اے کہ $\Sat{M}{\lexists[x][!A(x)]}[s]$ اُدوں تے
+  مثالاں توں تسیں شاید اندازہ لا سکدے او کہ $\Sat{M}{\lexists[x][!A(x)]}[s]$ اُدوں تے
   صرف اُدوں جدوں $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ گھٹ توں گھٹ
   اک $m \in \Domain M$ لئی۔}{}
 
@@ -335,7 +335,7 @@ $\Domain{M} = \{1, 2, 3, 4\}$۔ خاص طور تے $s_1 = s$
   \]
   کیوں جے $\Sat/{M}{R(a,x) \lif R(x,a)}[\Subst{s}{2}{x}]$،
   تے ایس لئی $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$۔
-  انہاں مثالاں توں واضح اے کہ $\Sat{M}{\lforall[x][!A(x)]}[s]$
+  انہاں مثالاں توں تسیں شاید اندازہ لا سکدے او کہ $\Sat{M}{\lforall[x][!A(x)]}[s]$
   اُدوں تے صرف اُدوں جدوں $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$
   ہر $m \in \Domain M$ لئی۔}{}
 
@@ -344,7 +344,7 @@ $\Domain{M} = \{1, 2, 3, 4\}$۔ خاص طور تے $s_1 = s$
 \lforall[x][(R(a,x) \lif \lexists[y][R(x,y)])].
 \]
 کیوں جے $\Sat/{M}{R(a,x)}[\Subst{s}{3}{x}]$ تے
-$\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$، اس لئی شرطیہ دے نتیجے
+$\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$، اس لئی شرطیہ دی تالی
 بارے سوچن والیاں صورتاں صرف $m = 1$ تے
 $m = 2$ نیں۔ کی $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$
 درست اے؟ ایہ اُدوں درست اے جے گھٹ توں گھٹ اک $n \in \Domain M$

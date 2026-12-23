@@ -7,7 +7,7 @@
 \begin{document}
 
 \begin{editorial}
-  ایہ حصہ سیکوئنٹ حساب (sequent calculus) لئی ثابت پذیری دے تعلق
+  ایہ حصہ فطری استنباط (natural deduction) لئی ثابت پذیری دے تعلق
   (provability relation) تے بے تضادی دیاں تعریفاں اکٹھیاں کردا اے۔
 \end{editorial}
 
@@ -30,7 +30,7 @@
 
 \begin{defn}[قضیے (Theorems)]
 !!^a{sentence}~$!A$ اک \emph{قضیہ (theorem)} اے جے~$\Log{LK}$ وچ
-سیکوئنٹ $\quad \Sequent !A$ دی !!a{derivation} ہووے۔ اسیں $\Proves !A$
+سیکوئنٹ $\quad \Sequent !A$ دا !!a{derivation} ہووے۔ اسیں $\Proves !A$
 لکھدے آں جے $!A$ قضیہ اے، تے جے ایہ قضیہ نہیں تاں
 $\Proves/ !A$ لکھدے آں۔
 \end{defn}
@@ -97,8 +97,8 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 منّ لو $\Gamma \Proves !A$، یعنی کوئی محدود~$\Gamma_0
 \subseteq \Gamma$ ایہو جہا اے کہ $\Gamma_0 \Sequent !A$
 !!{derivable} اے۔ چونکہ $\Gamma \subseteq \Delta$ اے، ایس لئی~$\Gamma_0$
-،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ سو $\Gamma_0 \Sequent !A$ دی
-!!{derivation} ایہ وی وکھاؤندی اے کہ $\Delta \Proves !A$۔
+،~$\Delta$ دا وی محدود ذیلی سیٹ اے۔ سو $\Gamma_0 \Sequent !A$ دا
+!!{derivation} ایہ وی وکھاؤندا اے کہ $\Delta \Proves !A$۔
 \end{proof}
 
 \begin{prop}[تعدیت (Transitivity)]
@@ -109,10 +109,10 @@ $\Gamma_0 \Sequent \quad$ نوں !!{derive} نہیں کردا، تاں اسیں 
 
 \begin{proof}
 جے $\Gamma \Proves !A$ اے، تاں کوئی محدود~$\Gamma_0 \subseteq \Gamma$
-تے کوئی !!a{derivation}~$\pi_0$، $\Gamma_0 \Sequent !A$ دی اے۔ جے
+تے کوئی !!a{derivation}~$\pi_0$، $\Gamma_0 \Sequent !A$ دا اے۔ جے
 $\{!A\} \cup \Delta \Proves !B$ اے، تاں کسے محدود ذیلی سیٹ~$\Delta_0
 \subseteq \Delta$ لئی کوئی !!a{derivation}~$\pi_1$، $!A, \Delta_0
-\Sequent !B$ دی اے۔ ہِٹھلی !!{derivation} ویکھو:
+\Sequent !B$ دا اے۔ ہِٹھلا !!{derivation} ویکھو:
 \begin{prooftree}
   \AxiomC{}
   \RightLabel{$\pi_0$}
@@ -159,7 +159,7 @@ $\Gamma$ اُدوں تے صرف اُدوں متضاد اے جدوں $\Gamma \Pro
   \begin{enumerate}
     \item جے $\Gamma \Proves !A$ اے، تاں کوئی محدود ذیلی سیٹ
       $\Gamma_0 \subseteq \Gamma$ ایہو جہا اے کہ سیکوئنٹ $\Gamma_0
-      \Sequent !A$ دی کوئی !!a{derivation} اے۔ ایس لئی $\Gamma_0
+      \Sequent !A$ دا کوئی !!a{derivation} اے۔ ایس لئی $\Gamma_0
       \Proves !A$۔
     \item جے~$\Gamma$ متضاد اے، تاں کوئی محدود ذیلی سیٹ~$\Gamma_0
       \subseteq \Gamma$ ایہو جہا اے کہ $\Log{LK}$، $\Gamma_0 \Sequent

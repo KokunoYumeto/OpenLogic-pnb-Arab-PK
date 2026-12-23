@@ -24,10 +24,10 @@
 \begin{proof}
 ایہو جہے محدود~$\Gamma_0$ تے~$\Gamma_1 \subseteq \Gamma$ نیں کہ
 $\Log{LK}$، $\Gamma_0 \Sequent !A$ تے $!A, \Gamma_1
-\Sequent \quad$ نوں !!{derive}s کردا اے۔ پہلی~$\Log{LK}$-!!{derivation}،
-یعنی $\Gamma_0 \Sequent !A$ والی، نوں~$\pi_0$ آکھو، تے دوجی
+\Sequent \quad$ نوں !!{derive}s کردا اے۔ پہلے~$\Log{LK}$-!!{derivation}،
+یعنی $\Gamma_0 \Sequent !A$ والے، نوں~$\pi_0$ آکھو، تے دوجے
 ~$\Log{LK}$-!!{derivation}، یعنی $\Gamma_1, !A
-\Sequent \quad$ والی، نوں~$\pi_1$ آکھو۔ فیر اسیں ایہ !!{derive} کر سکدے آں:
+\Sequent \quad$ والے، نوں~$\pi_1$ آکھو۔ فیر اسیں ایہ !!{derive} کر سکدے آں:
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}
@@ -50,15 +50,15 @@ $\Gamma \Proves !A$ اُدوں تے صرف اُدوں جدوں $\Gamma \cup \{\l
 \end{prop}
 
 \begin{proof}
-پہلاں منّ لو $\Gamma \Proves !A$، یعنی $\Gamma \Sequent !A$ دی
+پہلاں منّ لو $\Gamma \Proves !A$، یعنی $\Gamma \Sequent !A$ دا
 !!a{derivation}~$\pi_0$ موجود اے۔ اک
 $\LeftR{\lnot}$ قاعدہ شامل کر کے، سانوں~$\lnot !A, \Gamma
-\Sequent \quad$ دی !!a{derivation} مل جاندی اے، یعنی
+\Sequent \quad$ دا !!a{derivation} مل جاندا اے، یعنی
 $\Gamma \cup \{\lnot !A\}$ متضاد اے۔
 
 جے $\Gamma \cup \{\lnot !A\}$ متضاد اے، تاں $\lnot !A, \Gamma
-\Sequent \quad$ دی !!a{derivation}~$\pi_1$ موجود اے۔ ہِٹھلی
-!!a{derivation}، $\Gamma \Sequent !A$ دی اے:
+\Sequent \quad$ دا !!a{derivation}~$\pi_1$ موجود اے۔ ہِٹھلا
+!!a{derivation}، $\Gamma \Sequent !A$ دا اے:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
@@ -82,7 +82,7 @@ $\Gamma \cup \{!A\}$ متضاد اے۔
 
 \begin{proof}
   منّ لو $\Gamma \Proves !A$ تے $\lnot !A \in \Gamma$۔ تاں کوئی
-  !!a{derivation}~$\pi$ ایہو جہی اے جہدا سیکوئنٹ $\Gamma_0 \Sequent !A$ اے۔
+  !!a{derivation}~$\pi$ ایہو جیہا اے جہدا سیکوئنٹ $\Gamma_0 \Sequent !A$ اے۔
   سیکوئنٹ $\lnot !A, \Gamma_0 \Sequent \quad$ وی !!{derivable} اے:
   \begin{prooftree}
     \AxiomC{}

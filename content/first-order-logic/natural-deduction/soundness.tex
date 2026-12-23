@@ -16,7 +16,7 @@
 !!^a{derivation} نظام، جیویں فطری استنباط، \emph{صحت مند (sound)}
 اُدوں اے جے اوہ اوہ گلاں !!{derive} نہیں کر سکدا جیہڑیاں اصل وچ
 نتیجے دے طور تے نہیں نکلدیاں۔ ایس لئی صحت مندی، !!{derivation} نظاماں
-لئی ضمانت والی حفاظتی خاصیت اے۔ جیہڑی ثبوتی-نظریاتی خاصیت دا سوال ہووے،
+لئی اک طرح دی ضمانت والی حفاظتی خاصیت اے۔ جیہڑی ثبوتی-نظریاتی خاصیت دا سوال ہووے،
 اوہدے مطابق اسیں مثال دے طور تے جاننا چاہواں گے کہ
 \begin{enumerate}
 \item ہر !!{derivable} !!{sentence} \iftag{FOL}{معتبر}{ہمیشہ صادق فارمولا} اے؛
@@ -37,7 +37,7 @@ $\Gamma$ توں !!{derivable} اے، تاں $\Gamma \Entails !A$۔
 \end{thm}
 
 \begin{proof}
-$\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
+$\delta$، $!A$ دا !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
 استنباطاں دی گنتی اُتے استقرا کراں گے۔
 
 استقرا دی بنیاد لئی اسیں اوہ صورت ثابت کردے آں جدوں استنباطاں دی گنتی
@@ -54,7 +54,7 @@ $\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
 !!{derive} ہوندے نیں، تے ہر اک وچ~$n$ توں گھٹ
 استنباط نیں۔ اسیں استقرائی مفروضہ مندے آں: سب توں ہِٹھلے استنباط دے
 مقدمے اوہناں ذیلی !!{derivation}s دے !!{undischarged} مفروضیاں
-توں منطقی طور تے نکلدے نیں جیہڑیاں انہاں مقدمیاں اُتے ختم ہوندیاں نیں۔
+توں منطقی طور تے نکلدے نیں جیہڑے انہاں مقدمیاں اُتے ختم ہوندے نیں۔
 اسیں وکھاؤنا اے کہ نتیجہ~$!A$ سارے ثبوت دے !!{undischarged} مفروضیاں
 توں منطقی طور تے نکلدا اے۔
 
@@ -156,7 +156,7 @@ $\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$، جو تضاد اے۔ ایس لئی
   $\Gamma \Entails !A \lif !B$۔
 
-\item آخری استنباط \FalseInt{} اے: ایتھے $\delta$ ایویں ختم ہوندی اے
+\item آخری استنباط \FalseInt{} اے: ایتھے $\delta$ ایویں ختم ہوندا اے
   \begin{prooftree}
     \AxiomC{$\Gamma$}
     \RightLabel{$\delta_1$}
@@ -193,7 +193,7 @@ $\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
   (\olref[syn][ass]{prop:sat-quant})۔ چونکہ $\Gamma$ سارے دا سارا
   جملیاں اُتے مشتمل اے، $\Sat{M}{!B}[s]$ ہر
   $!B \in \Gamma$ لئی قائم اے، بحوالہ
-  \olref[syn][ass]{defn:sat} تے \olref[syn][ass]{defn:satisfaction}۔ $\Struct{M'}$ اوہو جہی ساخت
+  \olref[syn][sat]{defn:satisfaction}۔ $\Struct{M'}$ اوہو جہی ساخت
   ہووے جیہڑی $\Struct{M}$ توں صرف ایس گل وچ وکھری اے کہ
   $\Assign{a}{M'} = s(x)$۔ چونکہ $a$،~$\Gamma$ وچ نہیں آؤندا،
   \olref[syn][ext]{cor:extensionality-sent} مطابق
@@ -216,7 +216,7 @@ $\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
 \end{enumerate}
 
 ہُن کئی مقدمیاں والے ممکنہ استنباط ویکھدے آں:
-\Elim{\lor}، \Intro{\land}، \Elim{\lnot}، \iftag{FOL}{\Elim{\lif}، تے
+\Elim{\lor}، \Intro{\land}، \iftag{FOL}{\Elim{\lif}، تے
   \Elim{\lexists}}{تے \Elim{\lif}}۔
 \begin{enumerate}
 
@@ -316,8 +316,8 @@ $\delta$، $!A$ دی !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
 \end{cor}
 
 \begin{proof}
-اسیں متقابلِ عکس ثابت کردے آں۔ منّ لو $\Gamma$ بے تضاد نہیں۔
-فیر $\Gamma \Proves \lfalse$، یعنی~$\lfalse$ دی !!a{derivation}
+اسیں عکسِ نقیض ثابت کردے آں۔ منّ لو $\Gamma$ بے تضاد نہیں۔
+فیر $\Gamma \Proves \lfalse$، یعنی~$\lfalse$ دا !!a{derivation}
 موجود اے جیہدے !!{undischarged} مفروضے~$\Gamma$ وچ نیں۔
 \olref{thm:soundness} مطابق ہر
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}

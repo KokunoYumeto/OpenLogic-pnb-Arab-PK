@@ -8,9 +8,9 @@
 
 \olfileid[pnb]{int}{pty}{snd}
 
-\olsection{سیکوئنٹ طرز دا قدرتی اخذ}
+\olsection{سیکوئنٹ طرز دا فطری استنباط}
 
-$ \Gamma \Sequent !A$ لکھو جے قدرتی اخذ دا !!{derivation} اے جیہدے وچ $ \Gamma$، !!{undischarged} مفروضے نیں تے $!A$ نتیجہ اے۔ یا $ \Sequent !A$ لکھو جے $ \Gamma$ خالی اے۔
+$ \Gamma \Sequent !A$ لکھو جے فطری استنباط دا !!{derivation} اے جیہدے وچ $ \Gamma$، !!{undischarged} مفروضے نیں تے $!A$ نتیجہ اے۔ یا $ \Sequent !A$ لکھو جے $ \Gamma$ خالی اے۔
 
 $ \Gamma, !A_1, \dots, !A_n$ اسیں $ \Gamma \cup \{!A_1, \dots,
 !A_n\}$ لئی لکھدے آں، تے $ \Gamma, \Delta$ نوں $ \Gamma \cup \Delta$ لئی۔
@@ -26,7 +26,7 @@ $ \Gamma, !A_1, \dots, !A_n$ اسیں $ \Gamma \cup \{!A_1, \dots,
   \RightLabel{$\Elim{\land}$}
   \UnaryInf$\Gamma \fCenter !B$
 \end{prooftree}
-لیبل $ \Elim{\land}$، قدرتی اخذ وچ اوسے ناں والے قاعدے نال جوڑ ول اشارہ کردا اے۔
+لیبل $ \Elim{\land}$، فطری استنباط وچ اوسے ناں والے قاعدے نال جوڑ ول اشارہ کردا اے۔
 
 ایویں ای منّ لو کہ ساڈے کول $ \Gamma, !A \Sequent !B$ اے، یعنی ساڈے کول !!a{derivation} اے جیہدے !!{undischarged} مفروضے $ \Gamma, !A$ تے آخری !!{formula}~$!B$ اے۔ جے اسیں $ \Intro{\lif}$ قاعدہ لائیے، تاں ساڈے کول !!a{derivation} اے جیہدے وچ $ \Gamma$، !!{undischarged} مفروضے نیں تے $!A
 \lif !B$ آخری !!{formula} اے، یعنی $ \Gamma \Sequent !A \lif
@@ -93,7 +93,7 @@ $ \Gamma, !A_1, \dots, !A_n$ اسیں $ \Gamma \cup \{!A_1, \dots,
   \UnaryInfC{$!A \fCenter !A$}
 \end{prooftree}
 
-ایہ سارے قاعدے رلا کے قدرتی اخذ دے !!{derivation}s وچوں کِہڑے موجود نیں، ایہدے بارے اک حساب منّے جا سکدے نیں۔ ایہ قدرتی اخذ دی نشانیاں والی وکھری صورت وی منّے جا سکدے نیں، جیہدے وچ ہر قدم اُتے !!{formula} جیہڑا !!{derive} ہویا، اوہ وی درج ہوندا اے تے !!{undischarged} مفروضے جیہناں توں اوہ !!{derive} ہویا، اوہ وی۔
+ایہ سارے قاعدے رلا کے فطری استنباط دے !!{derivation}s وچوں کِہڑے موجود نیں، ایہدے بارے اک حساب منّے جا سکدے نیں۔ ایہ فطری استنباط دی نشانیاں والی وکھری صورت وی منّے جا سکدے نیں، جیہدے وچ ہر قدم اُتے نہ صرف اوہ !!{formula} درج ہوندا اے جیہڑا !!{derive} ہویا، سگوں اوہ !!{undischarged} مفروضے وی جیہناں توں اوہ !!{derive} ہویا۔
 
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
