@@ -18,10 +18,10 @@ Where his own text has a slip (330 places), the edition keeps his reading. These
 After the full reading, each point of the edition's term list (one sense of his English written in more than one way) was decided by Claude Opus 5.5 (Anthropic) at effort xhigh on 23 December 2026: one form for each sense, read at every place against his English, with the source the form is taken from. The changes are in the commit that adds these files.
 
 - `term_pass_decisions.tsv`: one row for each decision (84 rows; a point with several senses has a row for each): the sense of his English, the forms the edition had, the decision, the reason, the source and the places changed.
-- `term_pass_changes.tsv`: one row for each change (1,786 rows, in 360 files): the file, the line, the kind, the text before and after, and the reason, which quotes his English at that place. The kinds:
-  - `term` (1,420): a term set to the form decided for its sense;
+- `term_pass_changes.tsv`: one row for each change (1,788 rows, in 361 files): the file, the line, the kind, the text before and after, and the reason, which quotes his English at that place. The kinds:
+  - `term` (1,422): a term set to the form decided for its sense;
   - `grammar` (80): the grammar around a changed term corrected;
   - `more` (3): words he does not have, taken out;
   - `source` (283): the source column of TERMS.tsv filled in.
-- 1 of the rows (photo credits, guide pages, keywords of the PDFs, and places the pass had not reached) were written by Claude Opus 5.5 at effort max, which gave those places the forms decided in the pass; their reasons say so.
+- 3 of the rows (Cantor in one place and Löwenheim–Skolem in two, which the pass had not reached) were written by Claude Opus 5.5 at effort max, which gave those places the forms the edition uses in all its other places; their reasons say so.
 - `TERMS.tsv` (in the top folder) has a column `source`: for each row the work its form is taken from, or `ours` where no source was found.
