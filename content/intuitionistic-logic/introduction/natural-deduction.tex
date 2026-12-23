@@ -160,7 +160,7 @@ $\lnot !A$ نوں $!A \lif \lfalse$ دے طور اُتے متعین کیتا گ�
 \subsection{\usetoken{P}{derivation} دیاں مثالاں}
 
 \begin{enumerate}
-\item $\Proves !A \lif (\lnot !A \lif \lfalse)$, یعنی $\Proves !A
+\item $\Proves !A \lif (\lnot !A \lif \lfalse)$، یعنی $\Proves !A
   \lif ((!A \lif \lfalse) \lif \lfalse)$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A}{2}$}
@@ -190,7 +190,7 @@ $\lnot !A$ نوں $!A \lif \lfalse$ دے طور اُتے متعین کیتا گ�
     \UnaryInfC{$((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$}
   \end{prooftree}
 
-\item $\Proves \lnot(!A \land \lnot !A)$, یعنی $\Proves (!A \land (!A
+\item $\Proves \lnot(!A \land \lnot !A)$، یعنی $\Proves (!A \land (!A
   \lif \lfalse))\lif \lfalse$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A \land (!A \lif \lfalse)}{1}$}
@@ -205,7 +205,7 @@ $\lnot !A$ نوں $!A \lif \lfalse$ دے طور اُتے متعین کیتا گ�
     \UnaryInfC{$(!A \land (!A \lif \lfalse))\lif \lfalse$}
   \end{prooftree}
 
-\item $\Proves \lnot\lnot(!A \lor \lnot !A)$, یعنی $\Proves ((!A \lor
+\item $\Proves \lnot\lnot(!A \lor \lnot !A)$، یعنی $\Proves ((!A \lor
   (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$
   \begin{prooftree}\hskip-3em
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}
