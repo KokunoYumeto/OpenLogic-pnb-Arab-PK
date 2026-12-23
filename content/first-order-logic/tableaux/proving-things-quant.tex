@@ -38,8 +38,8 @@ $\TRule{\False}{\lif}$ لاوندے آں:
 \end{oltableau}
 اگلی لکیر جِہدے نال نبڑنا اے، اوہ~$2$ اے۔ اسیں
 $\TRule{\True}{\lexists}$ ورتدے آں۔ ایس لئی اک نواں
-!!{constant} چاہیدا اے؛ کیوں جے حالے کوئی !!{constant}s نہیں آؤندے،
-اسیں کوئی وی چُن سکدے آں، مثلاً~$a$۔
+!!{constant} چاہیدا اے؛ کوئی وی !!{constant} جیہڑا~$!A(x)$ وچ نہ
+آوے، ٹھیک رہوے گا، مثلاً~$a$۔
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -217,7 +217,7 @@ $\TRule{\True}{\land}$ لکیر~$4$ اُتے لاؤ:
 \begin{ex}
 ہِٹھلے سیٹ لئی !!a{tableau} بناوندے آں:
 \[
-\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)] 
+\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
 ہمیشہ وانگ مفروضے لکھدے آں:
@@ -283,7 +283,7 @@ $\TRule{\True}{\land}$ لکیر~$4$ اُتے لاؤ:
     ]
   ]
 \end{oltableau}
-شاخاں بند کرن لئی سانوں لکیر $1$ تے~$3$ دے !!{signed formula}s
+شاخاں بند کرن لئی سانوں لکیر $1$ تے~$4$ دے !!{signed formula}s
 ورتنے پین گے۔ اوہناں دے متعلقہ قاعدیاں (\TRule{\True}{\lforall}
 تے \TRule{\False}{\lexists}) اُتے ایگن متغیر دی شرط نہیں،
 ایس لئی مناسب ٹرم چُن سکدے آں۔ ایتھے اوہ ترتیب وار

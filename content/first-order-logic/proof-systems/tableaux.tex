@@ -34,17 +34,19 @@
 
 کسے مرکب !!{signed formula} اُتے لایا گیا قاعدہ اوہناں
 !!{signed formula}s دے شامل ہون دا نتیجہ دیندا اے جیہڑے عین ذیلی
-!!{formula}s ہُندے نیں۔ ایہ قاعدے جوڑیاں وچ آؤندے نیں، دوہاں علامتاں وچوں ہر اک لئی اک قاعدہ۔
+!!{formula}s ہُندے نیں\iftag{FOL}{ (یا، مسوّراں دی صورت وچ، اوہناں دیاں بدل نال
+بنیاں مثالاں)}{}۔ ایہ قاعدے جوڑیاں وچ آؤندے نیں، دوہاں علامتاں وچوں ہر اک لئی اک قاعدہ۔
 مثال لئی، $\TRule{\True}{\land}$ دا قاعدہ
 $\sFmla{\True}{!A \land !B}$ اُتے لاگو ہُندا اے، تے ایہ
 دونیں !!{signed formula}s $\sFmla{\True}{!A}$ تے~$\sFmla{\True}{!B}$
 نوں $\sFmla{\True}{!A \land !B}$ والی کسے وی شاخ دے سرے اُتے شامل
-کرن دی اجازت دیندا اے؛ تے $\TRule{\False}{!A \land !B}$ دا قاعدہ
+کرن دی اجازت دیندا اے؛ تے $\TRule{\False}{\land}$ دا قاعدہ
 $\sFmla{\False}{!A}$ تے $\sFmla{\False}{!B}$ نوں نال نال شامل کر کے
 شاخ نوں دو حصیاں وچ ونڈن دی اجازت دیندا اے۔ !!^a{tableau} بند (closed)
 اے جے اوہدی ہر اک شاخ وچ !!{signed formula}s دی اک میل کھاندی جوڑی
 (matching pair)
-$\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ شامل ہووے۔
+$\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$\iftag{prvTrue}{، یا
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{، یا $\sFmla{\True}{\lfalse}$}{} شامل ہووے۔
 
 !!{tableau}s اُتے مبنی $\Proves$ تعلق (tableau derivability) دی تعریف
 ایویں کیتی جاندی اے: $\Gamma \Proves !A$ اُدوں تے صرف اُدوں جدوں کوئی
@@ -60,8 +62,8 @@ $\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ شامل ہووے۔
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -84,10 +86,10 @@ $\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ شامل ہووے۔
 !!a{tableau} اکثر پڑھن وچ اوکھا ہُندا اے تے اوہدا ثبوتاں نال تعلق
 ویکھنا کدی کدی سَوکھا نہیں ہُندا۔ ایہ طریقہ کافی عام وی اے تے بہت
 ساریاں منطقاں دے !!{tableau} نظام نیں۔ !!^{tableau}s سانوں اوہ
-!!{structure}s لبھن وچ وی مدد دیندے نیں جیہڑیاں دتے ہوئے !!{sentence}s
+\iftag{FOL}{!!{structure}s}{!!{valuation}s} لبھن وچ وی مدد دیندے نیں جیہڑیاں دتے ہوئے !!{sentence}s
 (یا اوہناں دے سیٹاں) نوں پورا کردیاں نیں: جے سیٹ پورا ہون جوگ اے تاں
 اوہدے لئی کوئی بند !!{tableau} نہیں ہووے گا، یعنی ہر !!{tableau} وچ
-اک کھلی شاخ (open branch) ہووے گی۔ پورا کرن والی !!{structure} نوں کسے
+اک کھلی شاخ (open branch) ہووے گی۔ پورا کرن والی \iftag{FOL}{!!{structure}}{!!{valuation}} نوں کسے
 کھلی شاخ توں ``پڑھ کے کڈھیا'' (read off) جا سکدا اے، بشرطیکہ اوس شاخ اُتے ہر اوہ قاعدہ
 لاگو کیتا جا چکیا ہووے جیہڑا لاگو ہو سکدا اے۔ سیکوئنٹ حساب نال وی
 ایس دا بہت نیڑا تعلق اے: بنیادی طور تے، بند !!{tableau} سیکوئنٹ حساب

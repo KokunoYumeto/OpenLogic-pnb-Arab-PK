@@ -94,7 +94,7 @@ $\delta$، $!A$ دا !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
   \end{prooftree}
   استقرائی مفروضے مطابق $!A \land !B$، !!{undischarged}
   مفروضیاں~$\Gamma$ توں نکلدا اے جیہڑے~$\delta_1$ دے نیں۔ اک
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ویکھو۔
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$} ویکھو۔
   اسیں ثابت کرنا اے کہ جے
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$، تاں
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$۔ منّ لو
@@ -190,7 +190,7 @@ $\delta$، $!A$ دا !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
   (\olref[syn][ass]{prop:sat-quant})۔ چونکہ $\Gamma$ سارے دا سارا
   جملیاں اُتے مشتمل اے، $\Sat{M}{!B}[s]$ ہر
   $!B \in \Gamma$ لئی قائم اے، بحوالہ
-  \olref[syn][sat]{defn:satisfaction}۔ $\Struct{M'}$ اوہو جہی ساخت
+  \olref[syn][ass]{defn:sat} تے \olref[syn][ass]{defn:satisfaction}۔ $\Struct{M'}$ اوہو جہی ساخت
   ہووے جیہڑی $\Struct{M}$ توں صرف ایس گل وچ وکھری اے کہ
   $\Assign{a}{M'} = s(x)$۔ چونکہ $a$،~$\Gamma$ وچ نہیں آؤندا،
   \olref[syn][ext]{cor:extensionality-sent} مطابق
@@ -213,8 +213,8 @@ $\delta$، $!A$ دا !!a{derivation} ہووے۔ اسیں~$\delta$ وچ
 \end{enumerate}
 
 ہُن کئی مقدمیاں والے ممکنہ استنباط ویکھدے آں:
-\Elim{\lor}، \Intro{\land}، \iftag{FOL}{\Elim{\lif}، تے
-  \Elim{\lexists}}{تے \Elim{\lif}}۔
+\Elim{\lor}، \Intro{\land}، \Elim{\lnot}\iftag{FOL}{، \Elim{\lif}، تے
+  \Elim{\lexists}}{ تے \Elim{\lif}}۔
 \begin{enumerate}
 
 \item آخری استنباط \Intro{\land} اے۔ $!A \land !B$ مقدمیاں $!A$

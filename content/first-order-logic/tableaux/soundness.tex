@@ -32,9 +32,9 @@
 چونکہ ایہ ساریاں ثبوتی-نظریاتی خاصیتاں کسے نہ کسے قسم دے بند
 !!{tableau}s راہیں تعریف کیتیاں گئیاں نیں، ایس لئی اُپرلے (1)--(3)
 ثابت کرن لئی بند !!{tableau}s دیاں معنوی خاصیتاں بارے کجھ ثابت کرنا
-پیندا اے۔ اسیں پہلے تعریف کراں گے کہ کسے ساخت وچ !!a{signed
+پیندا اے۔ اسیں پہلے تعریف کراں گے کہ کسے \iftag{FOL}{!!a{structure}}{!!a{valuation}} وچ !!a{signed
   formula} دے پورا ہون دا کی مطلب اے، تے فیر وکھاواں گے کہ جے کوئی
-!!{tableau} بند ہووے تاں کوئی وی ساخت اوہدے سارے مفروضیاں نوں پورا
+!!{tableau} بند ہووے تاں کوئی وی \iftag{FOL}{!!{structure}}{!!{valuation}} اوہدے سارے مفروضیاں نوں پورا
 نہیں کردی۔ (1)--(3) فیر ایس نتیجے دے ذیلی قضیاں دے طور تے نکلن گے۔
 \end{explain}
 
@@ -69,9 +69,11 @@ $\Gamma$، \emph{پورا ہون جوگ (satisfiable)} اے جے کوئی
 !!{tableau}، صرف~$\Gamma$ دے مفروضیاں اُتے مشتمل ابتدائی
 !!{tableau} اُتے استنباط دے قاعدے لا کے بندا اے۔ سو جے $\Gamma$
 پورا ہون جوگ ہوندا، تاں اوہدے لئی ہر !!{tableau} وی پورا ہون جوگ
-ہوندا۔ پر بند !!{tableau} صاف طور تے پورا ہون جوگ نہیں: ہر شاخ وچ
-$\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ دونیں ہوندے نیں، تے کوئی
-ساخت~$!A$ نوں بیک وقت پورا تے غیر پورا نہیں کر سکدی۔
+ہوندا۔ پر بند !!{tableau} صاف طور تے پورا ہون جوگ نہیں: کوئی وی \iftag{FOL}{!!{structure}}{!!{valuation}}
+$\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ دوہاں نوں بیک وقت پورا نہیں کر
+سکدی۔ \iftag{prvTrue}{اوہ $\sFmla{\False}{\ltrue}$ نوں وی پورا نہیں کر
+سکدی۔}{} \iftag{prvFalse}{اوہ $\sFmla{\True}{\lfalse}$ نوں وی پورا نہیں
+کر سکدی۔}{} سو ہر بند شاخ پورا ہون جوگ نہیں۔
 
 فرض کرو ساڈے کول اک پورا ہون جوگ !!{tableau} اے، یعنی ایہو جہا
 !!a{tableau} جیہدے وچ گھٹّو گھٹ اک پورا ہون جوگ شاخ اے۔ استنباط دا
@@ -83,7 +85,7 @@ $\sFmla{\True}{!A}$ تے $\sFmla{\False}{!A}$ دونیں ہوندے نیں، ت�
 قاعدہ اک پورا ہون جوگ شاخ اُتے لاگو ہوندا اے۔
 
 منّ لو $\Gamma$ اوس شاخ دے !!{signed formula}s دا سیٹ اے، تے
-منّ لو کہ
+\Cut{} توں سوا، منّ لو کہ
 $\sFmla{S}{!A} \in \Gamma$ اوہ !!{signed formula} اے جیہدے اُتے
 قاعدہ لاگو ہوندا اے۔ جے قاعدہ شاخ نوں نہیں ونڈدا، تاں سانوں
 وکھانا اے کہ ودھی ہوئی شاخ، یعنی $\Gamma$ نال قاعدے دے نتیجے
@@ -129,20 +131,20 @@ $\sFmla{S}{!A} \in \Gamma$ اوہ !!{signed formula} اے جیہدے اُتے
 \iftag{FOL}{%
 \item $\TRule{\True}{\lforall}$ نوں
   $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$ اُتے لا کے شاخ ودھائی جاندی اے: ایس نال
-  شاخ اُتے نواں !!{signed formula}~$\sFmla{\True}{!A(t)}$ آ جاندا
+  شاخ اُتے نواں !!{signed formula}~$\sFmla{\True}{!B(t)}$ آ جاندا
   اے۔ فرض کرو $\Sat{M}{\Gamma}$، خاص طور تے
-  $\Sat{M}{\lforall[x][!A(x)]}$۔
-  \olref[syn][sem]{prop:quant-terms} مطابق $\Sat{M}{!A(t)}$۔
-  ایس لئی $\Struct{M}$، $\sFmla{\True}{!A(t)}$ نوں پورا کردی اے۔
+  $\Sat{M}{\lforall[x][!B(x)]}$۔
+  \olref[syn][sem]{prop:quant-terms} مطابق $\Sat{M}{!B(t)}$۔
+  ایس لئی $\Struct{M}$، $\sFmla{\True}{!B(t)}$ نوں پورا کردی اے۔
 
 \item $\TRule{\False}{\lforall}$ نوں
   $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$ اُتے لا کے شاخ ودھائی جاندی اے: ایس نال
-  نواں !!{signed formula}~$\sFmla{\False}{!A(a)}$ آ جاندا اے،
+  نواں !!{signed formula}~$\sFmla{\False}{!B(a)}$ آ جاندا اے،
   جتھے $a$ اک !!a{constant} اے جیہڑا~$\Gamma$ وچ نہیں آؤندا۔
   چونکہ $\Gamma$ پورا ہون جوگ اے، کوئی ساخت~$\Struct{M}$ موجود اے
   جیہدے لئی $\Sat{M}{\Gamma}$، خاص طور تے
   $\Sat/{M}{\lforall[x][!B(x)]}$۔ سانوں وکھانا اے کہ
-  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ پورا ہون جوگ اے۔
+  $\Gamma \cup \{\sFmla{\False}{!B(a)}\}$ پورا ہون جوگ اے۔
   ایس لئی اسیں مناسب ساخت~$\Struct{M'}$ ایویں تعریف کردے آں۔
 
   \olref[syn][ass]{prop:sat-quant} مطابق
@@ -156,12 +158,12 @@ $\sFmla{S}{!A} \in \Gamma$ اوہ !!{signed formula} اے جیہدے اُتے
   $a$،~$\Gamma$ وچ نہیں آؤندا۔
 
   \olref[syn][ext]{prop:extensionality} مطابق
-  $\Sat/{M'}{!A(x)}[s]$۔
+  $\Sat/{M'}{!B(x)}[s]$۔
   \olref[syn][ext]{prop:ext-formulas} مطابق
-  $\Sat/{M'}{!A(a)}[s]$۔ چونکہ $!A(a)$ اک !!a{sentence} اے،
+  $\Sat/{M'}{!B(a)}[s]$۔ چونکہ $!B(a)$ اک !!a{sentence} اے،
   \olref[syn][ass]{prop:sentence-sat-true} مطابق
-  $\Sat/{M'}{!A(a)}$؛ یعنی $\Struct{M'}$،
-  $\sFmla{\False}{!A(a)}$ نوں پورا کردی اے۔
+  $\Sat/{M'}{!B(a)}$؛ یعنی $\Struct{M'}$،
+  $\sFmla{\False}{!B(a)}$ نوں پورا کردی اے۔
 \item $\TRule{\True}{\lexists}$ نوں
   $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$ اُتے لا کے شاخ ودھائی جاندی اے: مشق۔
 \item $\TRule{\False}{\lexists}$ نوں

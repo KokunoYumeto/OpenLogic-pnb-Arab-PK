@@ -56,9 +56,8 @@ $\lforall$ دے قاعدیاں وچ $t$ اک بند ٹرم اے (ایہوجیہ�
 توں سوا)۔ اسیں $a$ نوں \Elim{\lexists} استنباط دا
 \emph{ایگن متغیر} آکھدے آں۔
 
-ایہ شرط کہ ایگن متغیر نہ مقدمیاں وچ آوے تے نہ \Intro{\lforall} یا \Elim{\lexists}
-استنباط دے مقدمیاں تک پہنچن والے !!{derivation}s دے کسے !!{undischarged} مفروضے وچ،
-\emph{ایگن متغیر دی شرط} اکھواندی اے۔
+\Intro{\lforall} تے \Elim{\lexists} دے استنباطاں وچ~$a$ اُتے لگیاں ایہ پابندیاں
+\emph{ایگن متغیر دی شرط} اکھواندیاں نیں۔
 
 \begin{explain}
 ایہ رواج یاد کرو: جے $!A$ اک !!a{formula} اے جیہدے وچ
@@ -96,7 +95,7 @@ $\Atom{\Obj P}{a,a}$ توں~$\Intro\lforall$ نال درست طور تے اخذ 
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 پر $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$۔
