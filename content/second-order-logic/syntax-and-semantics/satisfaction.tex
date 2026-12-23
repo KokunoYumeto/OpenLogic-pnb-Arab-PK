@@ -80,24 +80,24 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   تاں~$\Subst{s}{m}{x}$ اوہ !!{variable}
   قدر بندی اے جیہڑی ایویں تعریف
   ہوندی اے:
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{جے $y \ident x$}\\
     s(y) & \text{ہور صورت وچ،}
   \end{cases}\]
   جے $X$ اک $n$-مقامی تعلقی !!{variable} اے تے $M \subseteq
   \Domain{M}^n$، تاں $\Subst{s}{M}{X}$ !!{variable} قدر بندی
   ایویں تعریف ہوندی اے:
-  \[\Subst{s}{M}{y} = \begin{cases}
-    M & \text{جے $y \ident X$}\\
-    s(y) & \text{ہور صورت وچ.}
+  \[\Subst{s}{M}{X}(Y) = \begin{cases}
+    M & \text{جے $Y \ident X$}\\
+    s(Y) & \text{ہور صورت وچ.}
   \end{cases}\]
   جے $u$ اک $n$-مقامی فنکشنی !!{variable} اے تے
   $f\colon \Domain{M}^n
   \to \Domain{M}$، تاں $\Subst{s}{f}{u}$ !!{variable} قدر بندی
   ایویں تعریف ہوندی اے:
-  \[\Subst{s}{f}{y} = \begin{cases}
-    f & \text{جے $y \ident u$}\\
-    s(y) & \text{ہور صورت وچ.}
+  \[\Subst{s}{f}{u}(v) = \begin{cases}
+    f & \text{جے $v \ident u$}\\
+    s(v) & \text{ہور صورت وچ.}
   \end{cases}\]
   ہر صورت وچ $y$ پہلے یا دوجے درجے دا کوئی وی
   !!{variable} ہو سکدا اے۔
@@ -154,8 +154,8 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   پورا اتردا اے۔
 
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$
-  جدوں وی~$s(X)$ دے !!{element}s،~$s(Y)$ دے !!{element}s نہ ہون،
-  تے ایس دے اُلٹ وی، یعنی اُدوں تے صرف اُدوں جدوں
+  اُدوں تے صرف اُدوں جدوں ہر شے~$s(X)$ تے~$s(Y)$ وچوں بالکل اک وچ ہووے،
+  یعنی اُدوں تے صرف اُدوں جدوں
   $s(Y) = \Domain{M} \setminus s(X)$۔
   مثال لئی $\Domain{M} = \{1, 2, 3\}$ لو۔
   کیوں جے کوئی !!{predicate}s، !!{function}s
@@ -243,8 +243,8 @@ $\varAssign{s'}{s}{x}$ لکھدے آں۔
   \begin{enumerate}
     \item ثابت کرو کہ دوجے درجے دی منطق وچ
     $!A \land !B$،
-    $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$ دے ہم ارز اے۔
+    $\lforall[X][((!A \lif (!B \lif \lforall[x][X(x)])) \lif
+    \lforall[x][X(x)])]$ دے ہم ارز اے، جتھے یک-مقامی تعلقی متغیر~$X$، $!A$ یا~$!B$ وچ آزاد نہیں۔
     \item صرف $\lforall$ تے $\lif$ ورت کے
     $!A \lor !B$ دے ہم ارز دوجے درجے دا
     اک فارمولا لبھو۔

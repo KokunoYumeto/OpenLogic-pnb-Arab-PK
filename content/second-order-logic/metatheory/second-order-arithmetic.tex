@@ -109,8 +109,8 @@ $\le$ دے قابلِ تعریف ہون لئی سانوں اک فارمولا~$!
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-ظاہر اے کہ $!B(\num n, Y)$ کسے سیٹ $Y \subseteq \Nat$ لئی اُدوں تے صرف اُدوں پورا اتردا اے جدوں
-$\Setabs{m}{n \le m} \subseteq Y$، ایس لئی اسیں
+جے $!B(\num n, Y)$ کسے سیٹ $Y \subseteq \Nat$ لئی پورا اتردا اے، تاں
+$\Setabs{m}{n \le m} \subseteq Y$۔ ایہ اخیرلا ٹکڑا آپ وی $!B(\num n, Y)$ نوں پورا کردا اے، ایس لئی اسیں
 $!A_\le(x, y) \ident
 \lforall[Y][(!B(x, Y) \lif Y(y))]$ لے سکدے آں۔
 
@@ -119,9 +119,9 @@ $!A_\le(x, y) \ident
 $u(n')=u(n)'$ ہر $n$ لئی، تے $m = u(l)$ ہووے۔ ایس ہم ارزی
 نال $\Th{PA^{2\dagger}}$ وچ جمع دی تعریف ایس فارمولے نال کر سکدے آں:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
- (x)'] \land u(y)=z)]
-\] 
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
+ (w)'] \land u(y)=z)]
+\]
 ایہ صاف ہونا چاہیدا اے کہ $\Sat{N}{!A_+(\num k, \num l, \num m)}$
 اُدوں تے صرف اُدوں ہووے جدوں $k+l=m$۔
 \end{proof}

@@ -20,9 +20,9 @@
 \begin{prop}
 ایہ فارمولا $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 متغیر قدر بندی~$s$ دے لحاظ نال اُدوں تے صرف اُدوں پورا اتردا اے جدوں
 $s(X)$ لامتناہی ہووے۔
@@ -31,9 +31,10 @@ $s(X)$ لامتناہی ہووے۔
 \begin{prop}
 ایہ فارمولا $\fn{Count}(X) \ident $
 \begin{multline*}
-\lexists[z][\lexists[u][(X(z) \land 
+\lforall[x][\lnot X(x)] \lor {} \\
+\lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 متغیر قدر بندی~$s$ دے لحاظ نال اُدوں تے صرف اُدوں پورا اتردا اے جدوں
 $s(X)$، !!{enumerable} ہووے۔
@@ -51,12 +52,12 @@ $s(X)$، !!{enumerable} ہووے۔
 اے“ ایویں تعریف کر سکدے آں:
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$۔
 سیٹ~$X$ دا سائز~$\aleph_1$ اُدوں تے صرف اُدوں اے جدوں
-اوہدے سارے ذیلی سیٹ یا تاں متناہی ہون یا اوہناں دا
-سائز~$\aleph_0$ ہووے، پر اوہ آپ سائز~$\aleph_0$ دا نہ ہووے۔
+اوہ لامتناہی ہووے، سائز~$\aleph_0$ دا نہ ہووے، تے اوہدا ہر اوہ ذیلی سیٹ
+جیہڑا اوہدے ہم تعداد نہ ہووے، یا تاں متناہی ہووے یا اوہدا سائز~$\aleph_0$ ہووے۔
 ایس لئی اسیں ایہنوں ایس فارمولے نال ظاہر کر سکدے آں:
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$۔ سائز~$\aleph_2$ وی ایس طرح تعریف ہوندا اے، وغیرہ۔
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$۔ سائز~$\aleph_2$ وی ایس طرح تعریف ہوندا اے، وغیرہ۔
 
 اک سائز خاص دلچسپی رکھدا اے: اکھوتی استمرار (continuum) دی کارڈینیلٹی۔
 ایہ~$\Pow{\Nat}$ دا سائز اے، یعنی اوہی سائز جیہڑا~$\Real$ دا اے۔
