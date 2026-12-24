@@ -12,7 +12,7 @@
 
 \olsection{قاعدے تے \usetoken{P}{derivation} (Rules and Derivations)}
 
-اگلی بحث لئی، منّ لو کہ $\Gamma, \Delta, \Pi, \Lambda$، !!{sentence}s
+اگلی بحث لئی، منّ لو کہ $\Gamma, \Delta, \Pi, \Lambda$، جملیاں
 دے متناہی سلسلے (finite sequences) ظاہر کردے نیں۔
 
 \begin{defn}[سیکوئنٹ (Sequent)]
@@ -20,7 +20,7 @@
 \[
 \Gamma \Sequent \Delta
 \]
-جتھے $\Gamma$ تے $\Delta$، زبان $\Lang L$ دے !!{sentence}s دے متناہی
+جتھے $\Gamma$ تے $\Delta$، زبان $\Lang L$ دے جملیاں دے متناہی
 (ممکنہ طور تے خالی؛ possibly empty) سلسلے نیں۔ $\Gamma$ نوں
 \emph{مقدم (antecedent)} آکھیا جاندا اے، جد کہ $\Delta$ نوں
 \emph{تالی (succedent)} آکھیا جاندا اے۔
@@ -28,7 +28,7 @@
 
 \begin{explain}
 سیکوئنٹ دے پچھے وجدانی خیال (intuitive idea) ایہ اے: جے مقدم وچ سارے
-!!{sentence}s قائم ہون تاں تالی دے !!{sentence}s وچوں گھٹ توں گھٹ اک
+!!{sentence}s قائم ہون تاں تالی دے جملیاں وچوں گھٹ توں گھٹ اک
 (at least one) قائم ہووے۔ یعنی، جے
 $\Gamma = \tuple{!A_1, \dots, !A_m}$ تے
 $\Delta = \tuple{!B_1, \dots, !B_n}$، تاں $\Gamma \Sequent \Delta$
@@ -47,12 +47,12 @@ $\lnot(!A_1 \land \dots \land !A_m)$ قائم ہُندا اے۔ اسیں آکھ�
 !!{sentence} (corresponding sentence) معتبر اے۔
 \end{explain}
 
-جے $\Gamma$، !!{sentence}s دا اک سلسلہ اے، تاں اسیں $\Gamma, !A$ اوس
+جے $\Gamma$، جملیاں دا اک سلسلہ اے، تاں اسیں $\Gamma, !A$ اوس
 نتیجے نوں لکھدے آں جیہڑا $!A$ نوں~$\Gamma$ دے سجے سرے اُتے شامل
 (append to the right end) کرن
 نال ملدا اے (تے $!A, \Gamma$ اوس نتیجے نوں جیہڑا $!A$ نوں~$\Gamma$
 دے کھبے سرے اُتے شامل (append to the left end) کرن نال ملدا اے)۔ جے $\Delta$ وی
-!!{sentence}s دا اک سلسلہ اے، تاں $\Gamma, \Delta$ ایس لکھی ترتیب نال
+جملیاں دا اک سلسلہ اے، تاں $\Gamma, \Delta$ ایس لکھی ترتیب نال
 دونیں سلسلیاں نوں جوڑ (concatenation) کے بنیا سلسلہ اے۔
 
 \begin{defn}[ابتدائی سیکوئنٹ (Initial Sequent)]
@@ -64,7 +64,7 @@ $\lnot(!A_1 \land \dots \land !A_m)$ قائم ہُندا اے۔ اسیں آکھ�
     \tagitem{prvFalse}{$\lfalse \Sequent \quad$}{}
   \end{enumerate}}
 {جیہڑا $!A \Sequent !A$ دے روپ دا ہووے}، زبان دے کسے وی
-!!{sentence} $!A$ لئی۔
+جملے $!A$ لئی۔
 \end{defn}
 
 سیکوئنٹ حساب وچ !!^{derivation}s سیکوئنٹاں دے کجھ خاص درخت (trees of
@@ -74,7 +74,7 @@ sequents) نیں، جتھے سب توں اُتّے والے سیکوئنٹ (topm
 قاعدے (rule of inference) راہیں درست طور تے اوہناں توں نکلنا چاہیدا اے۔ $\Log{LK}$ دے
 قاعدیاں دیاں دو وڈیاں قسماں نیں:
 \emph{منطقی (logical)} قاعدے تے \emph{ساختی (structural)} قاعدے۔ منطقی قاعدیاں دے ناں ہِٹھلے
-سیکوئنٹ وچ $!A$ تے/یا $!B$ والے !!{sentence} دے !!{main
+سیکوئنٹ وچ $!A$ تے/یا $!B$ والے جملے دے !!{main
   operator} (main operator) دے ناں اُتے رکھے جاندے نیں۔ ہر اک دے دو روپ ہُندے نیں:
 اک اوس سیکوئنٹ دا استنباط کرن لئی جیہدے کھبے پاسے !!{operator} والا
 !!{sentence} ہووے، تے اک اوس لئی جیہدے سجے پاسے ایہ !!{sentence} ہووے۔

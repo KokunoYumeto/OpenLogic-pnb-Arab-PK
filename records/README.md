@@ -25,3 +25,9 @@ After the full reading, each point of the edition's term list (one sense of his 
   - `source` (283): the source column of TERMS.tsv filled in.
 - 3 of the rows (Cantor in one place and Löwenheim–Skolem in two, which the pass had not reached) were written by Claude Opus 5.5 at effort max, which gave those places the forms the edition uses in all its other places; their reasons say so.
 - `TERMS.tsv` (in the top folder) has a column `source`: for each row the work its form is taken from, or `ours` where no source was found.
+
+## Case forms
+
+In the text the terms are tokens (`!!{formula}s` and so on), which print the word that the configuration sets, always in the direct form. 1,384 places before a postposition need the oblique (فارمولے لئی, جملیاں دا سیٹ); they were corrected on 24 December 2026 by Claude Opus 5.6 (Anthropic) at effort max: where the plural only adds an ending, it stands behind the token (`!!{proof}اں`), the other nouns are written out. 17 headings and 36 names of rules were corrected in the same way.
+
+- `case_forms_changes.tsv`: one row for each place (1,451 rows): the file, the line, and the text before and after, with one word on each side.
