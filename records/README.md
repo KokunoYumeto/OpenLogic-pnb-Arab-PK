@@ -30,4 +30,6 @@ After the full reading, each point of the edition's term list (one sense of his 
 
 In the text the terms are tokens (`!!{formula}s` and so on), which print the word that the configuration sets, always in the direct form. 1,384 places before a postposition need the oblique (فارمولے لئی, جملیاں دا سیٹ); they were corrected on 24 December 2026 by Claude Opus 5.6 (Anthropic) at effort max: where the plural only adds an ending, it stands behind the token (`!!{proof}اں`), the other nouns are written out. 17 headings and 36 names of rules were corrected in the same way.
 
-- `case_forms_changes.tsv`: one row for each place (1,451 rows): the file, the line, and the text before and after, with one word on each side.
+A second look on the same day, at the words beside the tokens, at the textbooks' own texts (introductions and summaries) and at the nouns that are written out, gave 130 more places: 55 tokens in the textbooks, 31 nouns before a postposition (مفروضے نوں, نظریے دا), کسے for the Urdu کسی (18 places), words in the wrong gender beside a token, three headings, blanks before a comma, and one sentence whose formula ran into the margin.
+
+- `case_forms_changes.tsv`: one row for each place (1,584 rows): the file, the line, and the text before and after, with one word on each side.

@@ -1450,3 +1450,136 @@ content/turing-machines/undecidability/trakhtenbrot.tex	13	اسی !!{sentence}s~
 content/turing-machines/undecidability/trakhtenbrot.tex	181	والے !!{sentence}s وچوں	والے جملیاں وچوں
 content/turing-machines/undecidability/verification.tex	255	اُتلے !!{sentence} دے	اُتلے جملے دے
 open-logic-config.sty	141	\RequirePackage{xurl} \setlength{\emergencystretch}{3em} \edef\OLPlocfitrestoreat{\catcode`\noexpand\@=\the\catcode`\@\relax}\makeatletter	\RequirePackage{xurl} \setlength{\emergencystretch}{5em} % the class sets 1.5em (\midsloppy) when the document begins: set the value again after that \AddToHook{begindocument/end}{\setlength{\emergencystretch}{5em}} \edef\OLPlocfitrestoreat{\catcode`\noexpand\@=\the\catcode`\@\relax}\makeatletter
+content/computability/computability-theory/non-comp-set.tex	59	\Setabs{e}{\cfind{e}(e) \fdefined}$ ، !!{c.e.}	\Setabs{e}{\cfind{e}(e) \fdefined}$، !!{c.e.}
+content/computability/recursive-functions/pr-relations.tex	122	x, z)}$ ، $\vec	x, z)}$، $\vec
+content/computability/recursive-functions/primes.tex	14	لئی ``$x$ ، $y$	لئی ``$x$، $y$
+content/counterfactuals/minimal-change-semantics/sphere-models.tex	72	اے۔ فارمولا~$!A$ دا	اے۔ فارمولے~$!A$ دا
+content/first-order-logic/beyond/intuitionistic-logic.tex	224	بارے کسی خاص	بارے کسے خاص
+content/first-order-logic/completeness/compactness-direct.tex	153	اے جیہدی لئی	اے جیہدے لئی
+content/first-order-logic/completeness/compactness-direct.tex	157	ایہی \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ،~$\Gamma$ دے	ایہی \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}، $\Gamma$ دے
+content/first-order-logic/completeness/compactness.tex	52	اے جیہدی لئی	اے جیہدے لئی
+content/first-order-logic/completeness/compactness.tex	55	ایہی $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ ،~$\Gamma$ دے	ایہی $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$، $\Gamma$ دے
+content/first-order-logic/completeness/compactness.tex	242	طرح کسی نظریے	طرح کسے نظریے
+content/first-order-logic/completeness/henkin-expansions.tex	63	وچوں پہلی ایسی !!{constant}	وچوں پہلا ایسا !!{constant}
+content/first-order-logic/completeness/henkin-expansions.tex	64	لو جیہڑی اسیں~$\Lang{L}$	لو جیہڑا اسیں~$\Lang{L}$
+content/first-order-logic/completeness/henkin-expansions.tex	64	شامل کیتی اے	شامل کیتا اے
+content/first-order-logic/completeness/henkin-expansions.tex	65	تے جیہڑی~$!A_0(x_0)$ وچ	تے جیہڑا~$!A_0(x_0)$ وچ
+content/first-order-logic/completeness/henkin-expansions.tex	65	نہیں آوندی۔ فرض	نہیں آوندا۔ فرض
+content/first-order-logic/completeness/henkin-expansions.tex	67	وچوں پہلی ایسی لو	وچوں پہلا ایسا لو
+content/first-order-logic/completeness/henkin-expansions.tex	67	لو جیہڑی نہ	لو جیہڑا نہ
+content/first-order-logic/completeness/introduction.tex	31	ہووے جیہدی لئی	ہووے جیہدے لئی
+content/first-order-logic/completeness/outline.tex	47	اے جیہدی لئی	اے جیہدے لئی
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	49	= y)]]$ ،~$\Struct M$	= y)]]$، $\Struct M$
+content/first-order-logic/natural-deduction/derivations.tex	77	اوس شرطیہ دے	اوس شرطیے دے
+content/first-order-logic/natural-deduction/propositional-rules.tex	119	مفروضے مقدمہ~$!B$ دے	مفروضے مقدمے~$!B$ دے
+content/first-order-logic/natural-deduction/provability-propositional.tex	128	$\Intro{\lif}$ مفروضہ~$!A$ نوں	$\Intro{\lif}$ مفروضے~$!A$ نوں
+content/first-order-logic/proof-systems/introduction.tex	53	سو کسی دِتّی	سو کسے دِتّی
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	98	ایس لئی~$\Gamma_0$ ،~$\Delta$ دا	ایس لئی~$\Gamma_0$، $\Delta$ دا
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	151	وچوں کسی وی	وچوں کسے وی
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	251	جیہڑا فارمولا~$!A$ لئی	جیہڑا فارمولے~$!A$ لئی
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	39	متغیر] فارمولا~$!A$ وچ	متغیر] فارمولے~$!A$ وچ
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	49	$\lforall[x][!B]$، فارمولا~$!A$ وچ	$\lforall[x][!B]$، فارمولے~$!A$ وچ
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	54	$\lexists[x][!B]$، فارمولا~$!A$ وچ	$\lexists[x][!B]$، فارمولے~$!A$ وچ
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	11	\olfileid[pnb]{fol}{syn}{sat} \olsection{\printtoken{S}{formula} دا	\olfileid[pnb]{fol}{syn}{sat} \olsection{فارمولے دا
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	344	لئی شرطیہ دی	لئی شرطیے دی
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	34	M$ جیہڑے لئی	M$ جیہدے لئی
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	82	M$ جیہڑے لئی	M$ جیہدے لئی
+content/first-order-logic/syntax-and-semantics/subformulas.tex	76	اسیں فارمولا~$!A$ دے	اسیں فارمولے~$!A$ دے
+content/first-order-logic/syntax-and-semantics/substitution.tex	152	$\Subst{!A}{t}{x}$ فارمولا~$\lforall[x][!A]$ دی	$\Subst{!A}{t}{x}$ فارمولے~$\lforall[x][!A]$ دی
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	10	\olfileid[pnb]{inc}{art}{frm} \olsection{\printtoken{P}{formula} نوں	\olfileid[pnb]{inc}{art}{frm} \olsection{فارمولیاں نوں
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	374	تہہ شرطیہ دا !!a{derivation}	تہہ شرطیے دے !!a{derivation}
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	120	اسیں مفروضہ~$!A$ نوں	اسیں مفروضے~$!A$ نوں
+content/incompleteness/incompleteness-provability/fixed-point-lemma.tex	54	$n$ فارمولا~$!E(x)$ دا	$n$ فارمولے~$!E(x)$ دا
+content/incompleteness/introduction/definitions.tex	261	کہ $\lforall[x][!A(x)]$ ، $\Struct{N}$	کہ $\lforall[x][!A(x)]$، $\Struct{N}$
+content/incompleteness/introduction/definitions.tex	313	$\Sat{N}{\lnot !A}$ ؛ ایس	$\Sat{N}{\lnot !A}$؛ ایس
+content/incompleteness/introduction/historical-background.tex	209	کتاب \emph{ہندسہ دیاں	کتاب \emph{ہندسے دیاں
+content/incompleteness/introduction/historical-background.tex	210	وچ ہندسہ لئی	وچ ہندسے لئی
+content/incompleteness/introduction/historical-background.tex	215	تے تجزیہ لئی	تے تجزیے لئی
+content/lambda-calculus/introduction/currying.tex	52	پیرامیٹراں والے،کسی ٹرم~$N$	پیرامیٹراں والے،کسے ٹرم~$N$
+content/lambda-calculus/introduction/overview.tex	50	شے کسی فنکشن	شے کسے فنکشن
+content/lambda-calculus/introduction/reduction.tex	30	دے کسی ذیلی	دے کسے ذیلی
+content/lambda-calculus/syntax/free-variables.tex	66	\item $\lambd[g]$	\item ٹرم $\lambd[g][(\lambd[x][g (x x)]) \lambd[x][g (x x)]]$ وچ $\lambd[g]$
+content/lambda-calculus/syntax/free-variables.tex	67	اثر ایس ٹرم وچ لبھو: $\lambd[g][(\lambd[x][g (x x)]) \lambd[x][g (x x)]]$۔ \item	اثر لبھو۔ \item
+content/lambda-calculus/syntax/term-revisited.tex	24	لکھت طبقہ~$M$ دے	لکھت طبقے~$M$ دے
+content/lambda-calculus/syntax/term-revisited.tex	41	ارزیتی طبقہ~$M$ دے	ارزیتی طبقے~$M$ دے
+content/lambda-calculus/syntax/term-revisited.tex	71	اکّو طبقہ وچ	اکّو طبقے وچ
+content/many-valued-logic/syntax-and-semantics/semantic-notions.tex	63	تے شرطیہ دا	تے شرطیے دا
+content/many-valued-logic/three-valued-logics/kleene.tex	43	اے۔ شرطیہ نوں	اے۔ شرطیے نوں
+content/many-valued-logic/three-valued-logics/kleene.tex	139	ہر فارمولا~$!A$ دی	ہر فارمولے~$!A$ دی
+content/methods/proofs/proof-by-contradiction.tex	14	کہ مفروضہ~$p$ توں	کہ مفروضے~$p$ توں
+content/model-theory/basics/overspill.tex	33	\ollabel{inf-not-fo} کسی وی	\ollabel{inf-not-fo} کسے وی
+content/model-theory/interpolation/definability.tex	16	ایسا فارمولے~$!C$ دے	ایسا فارمولا~$!C$ دے
+content/model-theory/interpolation/separation.tex	11	\olfileid[pnb]{mod}{int}{sep} \olsection{\printtoken{P}{sentence} نوں	\olfileid[pnb]{mod}{int}{sep} \olsection{جملیاں نوں
+content/model-theory/models-of-arithmetic/models-of-q.tex	131	صرف~$\prime$ والی کوئی	صرف~$\prime$ والا کوئی
+content/model-theory/models-of-arithmetic/standard-models.tex	196	سیٹ~$M$ کسی معیاری	سیٹ~$M$ کسے معیاری
+content/normal-modal-logic/frame-definability/second-order-definability.tex	16	\emph{معیاری ترجمہ}~$\ST_x(!A)$ دی	\emph{معیاری ترجمے}~$\ST_x(!A)$ دی
+content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex	11	\olfileid[pnb]{nml}{syn}{trw} \olsection{کسی جہان	\olfileid[pnb]{nml}{syn}{trw} \olsection{کسے جہان
+content/proof-theory/natural-deduction/grafting.tex	15	کہ مفروضہ~$!B$ نوں	کہ مفروضے~$!B$ نوں
+content/propositional-logic/syntax-and-semantics/introduction.tex	65	$\pValue{v}(!A)$، کسی وی	$\pValue{v}(!A)$، کسے وی
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	53	\ollabel{prop:noinit} کسی فارمولے	\ollabel{prop:noinit} کسے فارمولے
+content/second-order-logic/metatheory/second-order-arithmetic.tex	67	ایس شرطیہ دا	ایس شرطیے دا
+content/second-order-logic/sol-and-set-theory/introduction.tex	14	سیٹ نظریہ دا	سیٹ نظریے دا
+content/second-order-logic/sol-and-set-theory/introduction.tex	16	سیٹ نظریہ دیاں	سیٹ نظریے دیاں
+content/second-order-logic/sol-and-set-theory/introduction.tex	18	سیٹ نظریہ وچ	سیٹ نظریے وچ
+content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	100	اے۔جے !!{domain}،کسی !!a{denumerable}	اے۔جے !!{domain}،کسے !!a{denumerable}
+content/set-theory/choice/banach.tex	35	توں وڈیا لطیفہ	توں ودھیا لطیفہ
+content/set-theory/z/arbintersections.tex	59	\ni o)(\text{$X$ ، $f$	\ni o)(\text{$X$، $f$
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	33	نیں۔ کسی سیٹ	نیں۔ کسے سیٹ
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	108	کے کسی سیٹ	کے کسے سیٹ
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	146	یعنی~$S$ سارے !!{surjection}s~$f	یعنی~$S$ ساریاں !!{surjection}s~$f
+content/turing-machines/machines-computations/variants.tex	132	وچوں کسی روپ	وچوں کسے روپ
+content/turing-machines/undecidability/enumerating-tms.tex	150	فنکشن کسی نہ	فنکشن کسے نہ
+content/turing-machines/undecidability/enumerating-tms.tex	150	نہ کسی ٹیورنگ	نہ کسے ٹیورنگ
+content/turing-machines/undecidability/verification.tex	199	پچھلے شرطیہ دے	پچھلے شرطیے دے
+textbooks/boxes-and-diamonds/include/introduction.tex	6	جیہڑے !!{formula}s نال	جیہڑے فارمولیاں نال
+textbooks/boxes-and-diamonds/include/introduction.tex	47	وکھرے !!{formula}s نوں	وکھرے فارمولیاں نوں
+textbooks/boxes-and-diamonds/include/introduction.tex	84	مسلّماتی !!{derivation}s، تعلقی	مسلّماتی !!{derivation}اں، تعلقی
+textbooks/incompleteness-computability/ic.tex	170	\begin{defn} !!{sentence}s دا	\begin{defn} جملیاں دا
+textbooks/incompleteness-computability/ic.tex	171	ہووے۔ !!{sentence}s دے	ہووے۔ جملیاں دے
+textbooks/incompleteness-computability/include/ce-theories.tex	30	نمونہ !!{formula}s تے	نمونہ فارمولیاں تے
+textbooks/incompleteness-computability/include/ce-theories.tex	34	سلسلیاں، !!{formula}s تے	سلسلیاں، فارمولیاں تے
+textbooks/incompleteness-computability/include/ce-theories.tex	34	تے !!{derivation}s نوں	تے !!{derivation}اں نوں
+textbooks/incompleteness-computability/include/ce-theories.tex	37	اسیں !!{formula}s تے	اسیں فارمولیاں تے
+textbooks/incompleteness-computability/include/ce-theories.tex	38	مسوّراں، !!{variable}s، !!{predicate}s وغیرہ	مسوّراں، !!{variable}اں، !!{predicate}اں وغیرہ
+textbooks/incompleteness-computability/include/ce-theories.tex	68	تے !!{formula}s دی	تے فارمولیاں دی
+textbooks/incompleteness-computability/include/ce-theories.tex	129	$f$، !!{formula}s دے	$f$، فارمولیاں دے
+textbooks/incompleteness-computability/include/g1-halting-problem.tex	133	وچ !!a{formula}~$!T$ وجوں	وچ فارمولے~$!T$ وجوں
+textbooks/incompleteness-computability/include/preface.tex	133	والے !!{derivation}s دیاں	والے !!{derivation}اں دیاں
+textbooks/incompleteness-computability/include/preface.tex	136	مسلّماتی !!{derivation}s لئی	مسلّماتی !!{derivation}اں لئی
+textbooks/incompleteness-computability/include/preface.tex	150	تے !!{derivation}s نوں	تے !!{derivation}اں نوں
+textbooks/incompleteness-computability/include/summary-1.tex	4	ہر !!{sentence}~$!A$ لئی،	ہر جملے~$!A$ لئی،
+textbooks/incompleteness-computability/include/summary-3.tex	5	یا !!{derivation}s نال	یا !!{derivation}اں نال
+textbooks/incompleteness-computability/include/summary-3.tex	6	کہ !!{formula}s تے	کہ فارمولیاں تے
+textbooks/incompleteness-computability/include/summary-3.tex	6	تے !!{derivation}s توں	تے !!{derivation}اں توں
+textbooks/incompleteness-computability/include/summary-3.tex	7	جاوے۔ !!a{formula} یا	جاوے۔ فارمولے یا
+textbooks/incompleteness-computability/include/summary-3.tex	9	کہ !!{formula}s اُتے	کہ فارمولیاں اُتے
+textbooks/incompleteness-computability/include/summary-3.tex	18	طرح، !!{derivation}s دیاں	طرح، !!{derivation}اں دیاں
+textbooks/incompleteness-computability/include/summary-3.tex	28	والے !!{sentence} دے	والے جملے دے
+textbooks/incompleteness-computability/include/summary-5.tex	20	ہر !!{formula}~$!B(y)$ لئی،	ہر فارمولے~$!B(y)$ لئی،
+textbooks/incompleteness-computability/include/summary-5.tex	24	اسیں !!{formula}~$\lnot\OProv[\Th{T}](y)$ نوں~$!B(y)$	اسیں فارمولے~$\lnot\OProv[\Th{T}](y)$ نوں~$!B(y)$
+textbooks/incompleteness-computability/include/summary-5.tex	27	والے !!{sentence} دے	والے جملے دے
+textbooks/incompleteness-computability/include/summary-5.tex	53	سچے !!{sentence} دا	سچے جملے دا
+textbooks/incompleteness-computability/include/summary-5.tex	54	کسے !!{sentence} لئی،	کسے جملے لئی،
+textbooks/incompleteness-computability/include/summary-7.tex	13	جیہڑا !!{constant}s، !!{function}s، تے	جیہڑا !!{constant}اں، !!{function}اں، تے
+textbooks/incompleteness-computability/include/summary-7.tex	13	تے !!{predicate}s دیاں	تے !!{predicate}اں دیاں
+textbooks/incompleteness-computability/include/summary-8.tex	8	دے !!{formula}s لئی	دے فارمولیاں لئی
+textbooks/intermediate-logic/include/summary-10.tex	29	قضیہ} !!{derivation}s دی	قضیہ} !!{derivation}اں دی
+textbooks/intermediate-logic/include/summary-11.tex	27	قضیہ} !!{derivation}s دی	قضیہ} !!{derivation}اں دی
+textbooks/intermediate-logic/include/summary-14.tex	4	ہر !!{sentence}~$!A$ لئی،	ہر جملے~$!A$ لئی،
+textbooks/intermediate-logic/include/summary-16.tex	5	یا !!{derivation}s نال	یا !!{derivation}اں نال
+textbooks/intermediate-logic/include/summary-16.tex	6	کہ !!{formula}s تے	کہ فارمولیاں تے
+textbooks/intermediate-logic/include/summary-16.tex	6	تے !!{derivation}s توں	تے !!{derivation}اں توں
+textbooks/intermediate-logic/include/summary-16.tex	7	جاوے۔ !!a{formula} یا	جاوے۔ فارمولے یا
+textbooks/intermediate-logic/include/summary-16.tex	9	کہ !!{formula}s اُتے	کہ فارمولیاں اُتے
+textbooks/intermediate-logic/include/summary-16.tex	18	طرح، !!{derivation}s دیاں	طرح، !!{derivation}اں دیاں
+textbooks/intermediate-logic/include/summary-16.tex	28	والے !!{sentence} دے	والے جملے دے
+textbooks/intermediate-logic/include/summary-18.tex	20	ہر !!{formula}~$!B(y)$ لئی،	ہر فارمولے~$!B(y)$ لئی،
+textbooks/intermediate-logic/include/summary-18.tex	24	اسیں !!{formula}~$\lnot\OProv[\Th{T}](y)$ نوں~$!B(y)$	اسیں فارمولے~$\lnot\OProv[\Th{T}](y)$ نوں~$!B(y)$
+textbooks/intermediate-logic/include/summary-18.tex	27	والے !!{sentence} دے	والے جملے دے
+textbooks/intermediate-logic/include/summary-18.tex	53	کسے !!a{sentence} دا	کسے جملے دا
+textbooks/intermediate-logic/include/summary-19.tex	13	جیہڑا !!{constant}s، !!{function}s، تے	جیہڑا !!{constant}اں، !!{function}اں، تے
+textbooks/intermediate-logic/include/summary-19.tex	13	تے !!{predicate}s دیاں	تے !!{predicate}اں دیاں
+textbooks/sets-logic-computation/include/summary-10.tex	29	قضیہ} !!{derivation}s دی	قضیہ} !!{derivation}اں دی
+textbooks/sets-logic-computation/include/summary-11.tex	27	قضیہ} !!{derivation}s دی	قضیہ} !!{derivation}اں دی
+textbooks/what-if/include/introduction.tex	49	جیہڑے !!{formula}s نال	جیہڑے فارمولیاں نال
+textbooks/what-if/include/introduction.tex	78	وکھرے !!{formula}s نوں	وکھرے فارمولیاں نوں
