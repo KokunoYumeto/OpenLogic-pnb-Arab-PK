@@ -48,8 +48,8 @@
   $M$ انپٹ~$w$ اُتے شروع ہو کے~$k$ قدم
   بعد رُکدی اے۔ دائرہ~$\Domain{M'}$ لئی
   سیٹ~$\{0, \dots, n\}$ لو، جتھے
-  $n$، $k$ تے~$w$ دی لمبائی وچوں وڈا
-  عدد اے؛ تے ایہ تعبیر رکھو:
+  $n$، $k$ تے~$w$ دی لمبائی وچوں وڈے
+  عدد وچ~$1$ جمع کر کے ملدا اے؛ تے ایہ تعبیر رکھو:
   \[
     \Assign{\prime}{M'}(x) = 
     \begin{cases}
@@ -98,11 +98,10 @@
   \begin{prob}
     ٹیورنگ مشین~$M$ لو جیہدی
     اکّو حالت~$q_0$ تے اکّو
-    حکم~$\delta(q_0,\TMblank) =
-    \tuple{q,\TMblank,\TMstay}$ اے۔
+    حکم~$\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$ اے۔
     $\Domain{M''} = \{0, 1, 2\}$،
     $\Assign{\prime}{M''}(0) =
-    \Assign{\prime}{M'}(1) = 1$
+    \Assign{\prime}{M''}(1) = 1$
     تے~$\Assign{\prime}{M''}(2) = 2$ رکھو؛
     تے~$\Assign{<}{M''} = \{\tuple{0,1},
     \tuple{1,1}, \tuple{2,2}\}$۔
@@ -117,7 +116,7 @@
     غیر تعریف شدہ اے۔ یقینی بناؤ کہ
     \begin{align*}
     & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
-      \land 
+      \land
       \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad ہر $n \in \Nat$ لئی}\\
     & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
     \end{align*}
@@ -160,7 +159,7 @@ $\delta(q_i, \sigma) =
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -225,14 +224,14 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   وانگ لو، پر ایہ رکھو:
   \begin{align*}
     \Domain{M'} & = \{0, \dots, n\},\\
-    \Assign{\prime}{M'}(x) & = 
+    \Assign{\prime}{M'}(x) & =
     \begin{cases}
       x + 1 &\text{جے $x < n$ ہووے}\\
       n &\text{ورنہ،}
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\quad\text{اُدوں تے صرف اُدوں جدوں $x < y$ یا $x = y = n$}
   \end{align*}
-  جتھے~$n = \max(k,\len{w})$،
+  جتھے~$n = \max(k,\len{w}) + 1$،
   تے~$k$ اوہ سب توں گھٹ عدد اے جیہدے لئی
   مشین~$M$ انپٹ~$w$ اُتے شروع ہو
   کے~$k$ قدم چُکّن توں بعد رُک
@@ -244,7 +243,7 @@ $!T'(M, w)$ آکھو، ٹیورنگ
 \begin{prob}
   \olref[tur][und][tra]{lem:halts-sat}
   دا ثبوت مکمل کرو: ایہ ثابت کرو کہ
-  $\Sat{M'}{!T(M,w) \land E(M,w)}$۔
+  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$۔
 \end{prob}
 
 \begin{lem}\ollabel{lem:sat-halts}
@@ -260,7 +259,7 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   !E(M,w)$ دا سرے توں کوئی نمونہ
   نہ ہووے تاں کم پورا اے۔ ایس لئی
   فرض کرو~$\Struct{M}$،
-  $!T(M,w) \land !E(M, w)$ دا نمونہ
+  $!T'(M,w) \land !E(M, w)$ دا نمونہ
   اے۔ سانوں دکھانا اے کہ ایہ متناہی
   نہیں ہو سکدا۔
   
@@ -268,12 +267,12 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   ثابت کر سکدے آں کہ جے~$M$،
   انپٹ~$w$ اُتے شروع ہو کے
   $n$ قدم بعد ہن تک نہ رُکی ہووے،
-  تاں~$!T'(M,w)
-  \Entails !C(M, w, n) \land
-  !B(\num{n})$۔ چونکہ~$M$ انپٹ~$w$
+  تاں~$!T'(M,w) \Entails !C(M, w, n)$، تے جے
+  $n > 0$ ہووے، تاں
+  $!T'(M,w) \Entails !B(\num{n})$ وی۔ چونکہ~$M$ انپٹ~$w$
   اُتے شروع ہو کے کدی نہیں رُکدی،
   ایس لئی~$!T'(M,w) \Entails !C(M, w, n) \land
-  !B(\num{n})$ ہر~$n \in \Nat$
+  !B(\num{n})$ ہر~$n > 0$
   لئی۔ دھیان دیو کہ
   \olref[rep]{prop:mlessk} مطابق
   $!T'(M,w) \Entails \num{k} < \num{n}$
@@ -295,7 +294,7 @@ $!T'(M, w)$ آکھو، ٹیورنگ
   \olref[tur][und][tra]{lem:sat-halts}
   دا ثبوت مکمل کرو: ایہ ثابت کرو کہ
   جے~$M$ انپٹ~$w$ اُتے شروع ہو کے
-  $n$ قدم بعد نہ رُکی ہووے، تاں
+  $n$ قدم بعد نہ رُکی ہووے تے $n > 0$ ہووے، تاں
   $!T'(M,w) \Entails !B(\num{n})$۔
 \end{prob}
 

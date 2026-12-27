@@ -448,6 +448,8 @@ $\lexists[x][!A(x)]$
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -735,8 +737,10 @@ $\mSat{M}{!A}[w]$
   $\mSat{M}{!A}[w']$ ہون، تاں
   $\mSat{M}{!B}[w']$ وی ہوئے۔
 \end{enumerate}
-چنگی مشق
-ایہ اے
+($\lnot !A$، $\ltrue$، تے $!A \liff !B$ نوں بالترتیب
+$!A \lif \lfalse$، $\lfalse \lif \lfalse$، تے
+$(!A \lif !B) \land (!B \lif !A)$ پڑھو۔)
+چنگی مشق ایہ اے
 کہ ایداں
 دی کرپکے
 !!{structure}

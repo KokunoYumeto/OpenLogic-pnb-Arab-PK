@@ -110,11 +110,16 @@ p}[w_1]$ نکلدا اے۔ اعلان دے نتیجے بارے اسیں ہور �
 کے اچرج ہووے کہ جواب ناں اے۔ اصل وچ ایسے فارمولیاں دا سچا اعلان
 ہو سکدا اے جیہڑے اعلان ہو جان پچھوں سچ نہیں رہندے۔ مثلاً
 $p \land \lnot \Knows_b p$ دا اعلان~$w_1$ اُتے کرن دا اثر ویکھو،
-\olref{fig:announcement-example} وچ۔ اصل وچ، $\mModel M \mid p$ تے
-$\mModel M \mid (p \land \lnot \Knows_b p)$ اکّو نمونہ نیں۔
-پر، جیویں اسیں پہلاں ای ویکھ چکے آں، $\mSat{M \mid p}{\Knows_b
-p}[w'_1]$۔ سو، $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$، ایس لئی ایہ اجیہا !!a{formula}
+\olref{fig:announcement-example} وچ۔ کیوں جے $\mSat{M}{\Knows_b p}[w_3]$، ایس لئی
+$\mModel M \mid (p \land \lnot \Knows_b p)$ اوہی نمونہ
+$\mModel M \mid p$ اے، بس اوہدے وچ~$w'_3$ نہیں۔ دوہاں نمونیاں وچ
+$w'_1$ اکّو جہان اے جیہڑا~$w'_1$ توں $b$ دی رسائی وچ اے؛ سو جیویں
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$، اوویں ای
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ وی۔ سو،
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1],
+\]
+ایس لئی ایہ اجیہا !!a{formula}
 اے جیہڑا اعلان ہوون پچھوں جھوٹ ہو جاندا اے۔
 
 \end{document}

@@ -102,12 +102,11 @@ $\Gamma^* \Proves \Atom{R}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}$
 \begin{defn}
 فرض کرو $\Gamma^*$، زبان~$\Lang L$ وچ اک
 بے تضاد تے !!{complete} سیٹ اے، $t$ اک
-بند ٹرم اے، تے $\approx$ پچھلی تعریف والا
-تعلق اے۔ فیر:
+بند ٹرم اے، تے $\approx$ پچھلی تعریف والا تعلق اے۔ $T_0$ نوں~$\Lang L$ دے بند ٹرماں دا سیٹ لو۔ فیر:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-تے $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$۔
+تے $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$۔
 \end{defn}
 
 \begin{defn}
@@ -118,7 +117,7 @@ $\Gamma^*$ لئی ٹرماں توں بنا نمونہ اے۔
 فیر $\Struct{\equivclass{M}{\approx}}$
 اگلی !!{structure} اے:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$۔
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$۔
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -135,7 +134,7 @@ $\Gamma^*$ لئی ٹرماں توں بنا نمونہ اے۔
 غور کرو کہ
 $\Assign{f}{\equivclass{M}{\approx}}$
 تے $\Assign{R}{\equivclass{M}{\approx}}$
-دی تعریف، $\equivclass{\Trm[L]}{\approx}$
+دی تعریف، $\equivclass{T_0}{\approx}$
 دے عناصر نوں $\equivrep{t}{\approx}$ دی
 صورت وچ لکھ کے کیتی اے؛ یعنی ہر طبقے دے
 \emph{نمائندے}~$t \in \equivrep{t}{\approx}$

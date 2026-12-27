@@ -10,9 +10,9 @@
 
 \olsection{اقلیدسی نمونیاں دیاں فلٹریشناں}
 
-\olref[acc]{sec} دا طریقہ اوہناں نمونیاں لئی نہیں چلدا جیہڑے اقلیدسی، یا ہر جہان توں رسائی والے تے اقلیدسی، نیں۔ \olref{fig:ser-eucl} دے اُتلے نمونے نوں ویکھو، جیہڑا اقلیدسی تے ہر جہان توں رسائی والا دونیں اے۔ منّ لو $\Gamma = \{p, \Box p \}$۔ $\Gamma$ راہیں فلٹریشن لیندیاں
+\olref[acc]{sec} دا طریقہ اوہناں نمونیاں لئی نہیں چلدا جیہڑے اقلیدسی، یا ہر جہان توں رسائی والے تے اقلیدسی، نیں۔ \olref{fig:ser-eucl} دے اُتلے نمونے نوں ویکھو، جیہڑا اقلیدسی تے ہر جہان توں رسائی والا دونیں اے۔ منّ لو \iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$}۔ $\Gamma$ راہیں فلٹریشن لیندیاں
 $[w_1] = [w_3]$، کیوں جے $w_1$ تے $w_3$ ہی اوہ جہان نیں جیہڑے~$\Gamma$ اُتے اکّو فیصلے دیندے نیں۔ ہر فلٹریشن وچ $\mModel{M}$ توں ملے تیر وی ہون گے، جیویں \olref{fig:ser-eucl2} وچ وکھایا اے۔ اوہ نمونہ اقلیدسی نہیں۔ نالے اسیں اوس نمونے وچ تیر ودھا کے اینوں اقلیدسی نہیں بنا سکدے۔ سانوں
-$[w_2]$ تے $[w_4]$ دے وچ دو پاسیاں والے تیر پاؤنے پین گے، تے فیر $w_2$ تے~$w_5$ دے وچ وی۔ پر $\Box
+$[w_2]$ تے $[w_4]$ دے وچ دو پاسیاں والے تیر پاؤنے پین گے، تے فیر $[w_2]$ تے~$[w_5]$ دے وچ وی۔ پر $\Box
 p$،~$w_2$ اُتے سچا ہونا چاہیدا اے، جدکہ $p$،~$w_5$ اُتے جھوٹھا اے۔
 
 \begin{figure}[htpb]
@@ -55,25 +55,26 @@ p$،~$w_2$ اُتے سچا ہونا چاہیدا اے، جدکہ $p$،~$w_5$ ا�
     \node[world] (w1)
           [label={left: \mFalse{p}},
             label={right:$[w_1]=[w_3]$},
-            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$}; 
+            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$};
     \node[world] (w2)
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
-           right=of w1, yshift=1.5cm] {$[w_2]$}; 
+           right=of w1, yshift=1.5cm] {$[w_2]$};
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},
            right=of w1,yshift=-1.5cm] {$[w_4]$};
     \draw[->] (w1) to (w4);
-    \draw[reflexive above] (w4) to (w4);     
+    \draw[reflexive above] (w4) to (w4);
     \node[world] (w5)
          [label={right: \mFalse{p}},
              label=below:$\mSat/{{}}{\Box p}$,
-             right=of w4] {$[w_5]$}; 
+             right=of w4] {$[w_5]$};
     \draw[->, bend left] (w4) to (w5);
     \draw[->, bend left] (w5) to (w4);
-    \draw[reflexive above] (w5) to (w5);     
+    \draw[reflexive above] (w5) to (w5);
   \end{tikzpicture}
   \caption{\olref{fig:ser-eucl} وچلے نمونے دی فلٹریشن۔}
   \ollabel{fig:ser-eucl2}

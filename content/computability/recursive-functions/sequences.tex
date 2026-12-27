@@ -160,7 +160,10 @@ $t$ توں لے کے~$s$ دے آخر جوڑدا اے۔ ایہہ فنکشن بن�
 اسّ زیادہ توں زیادہ $x+1$ ہوندا اے، جدوں~$s$ دی اولی عامل
 بندی لکھی جاندی اے۔ دوجے لفظاں وچ، جے اسی ایویں متعین کریئے:
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{جے $k=0$ ہووے},\\
+p_{k-1}^{k \cdot (x+1)} & \text{جے $k>0$ ہووے},
+\end{cases}
 \]
 تاں اوپر دسے سلسلے~$s$ دا عددی کوڈ زیادہ توں
 زیادہ~$\fn{sequenceBound}(x,k)$ اے۔
@@ -175,8 +178,9 @@ $\fn{concat}$ نوں محدود تلاش نال متعین کر سکدے آں۔
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -200,7 +204,7 @@ $\fn{concat}$ نوں محدود تلاش نال متعین کر سکدے آں۔
   \ollabel{prop:subseq}
 فنکشن $\fn{subseq}(s, i, n)$، جیہڑا $s$ دا اوہ
 ذیلی سلسلہ واپس دیندا اے جیہدی لمبائی~$n$ اے تے
-جیہڑا $i$ویں رکن توں شروع ہوندا اے، بنیادی بازگشتی اے۔
+جیہڑا $i$ویں رکن توں شروع ہوندا اے، یا $0$ جے ایہو جیہا کوئی ذیلی سلسلہ نہ ہووے، بنیادی بازگشتی اے۔
 \end{prop}
 
 \begin{proof}
