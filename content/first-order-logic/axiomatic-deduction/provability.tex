@@ -63,8 +63,8 @@ $\Gamma \Proves !B$۔}{}
 \item منّ لو $\Gamma_0 \cup \{!A\} \Proves \lfalse$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & فرض\\
-2. & $\Gamma_1 \Proves !A$ & فرض\\ 
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & فرض\\*
+2. & $\Gamma_1 \Proves !A$ & فرض\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & قطع\\ \end{derivation}
 
 چونکہ $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_1 \subseteq \Gamma$،
@@ -73,20 +73,20 @@ $\Gamma \Proves !B$۔}{}
 \item اسیں منّنے آں کہ $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض\\ 
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض\\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & استنباط دا قضیہ\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ \end{derivation}
 
 \item اسیں منّنے آں کہ $\Gamma \cup \{ !A \} \Proves \lfalse$ تے
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض\\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض\\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & استنباط دا قضیہ\\ 
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & فرض\\ 
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\ 
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & قطع 3, 5\\\end{derivation}
 
 چونکہ $\Gamma_0 \subseteq \Gamma$ تے $\Gamma_1 \subseteq \Gamma$،
@@ -101,8 +101,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 اسیں منّنے آں کہ $\Gamma_0 \Proves !A$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & فرض\\ 
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A$ & فرض\\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\\end{derivation}
 
 ایس لئی $\Gamma \Proves !A \lor !B$۔ جدوں $\Gamma \Proves
@@ -113,8 +113,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$۔
 منّ لو $\Gamma_0 \Proves !A \land !B$
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A \land !B$ & فرض\\ 
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A \land !B$ & فرض\\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\\end{derivation}
 
 سو $\Gamma \Proves !A$۔ ایہو جیہا !!{derivation} شروع کر کے وکھا سکدے آں کہ
@@ -129,8 +129,8 @@ $\Gamma \Proves !B$۔}}
 $\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & فرض\\ 
-2. & $\Gamma_0 \Proves !A \lif !B $ & فرض\\ 
+1. & $\Gamma_0 \Proves !A$ & فرض\\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & فرض\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\\end{derivation}
 
 چونکہ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$، ایس دا مطلب اے کہ $\Gamma
@@ -141,16 +141,16 @@ $\Gamma_0 \Proves !A$ تے $\Gamma_0 \Proves !A \lif !B $۔
 پہلاں منّ لو $\Gamma \Proves \lnot !A$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lnot !A$ & فرض\\ 
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves \lnot !A$ & فرض\\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
 $\Gamma \Proves !B$ والا ثبوت وی ایہو جیہا اے:
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !B$ & فرض\\ 
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !B$ & فرض\\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\\end{derivation}}}
 \end{enumerate} 
 \end{proof}
@@ -252,8 +252,8 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \tagitem{prvAll} {منّ لو $\Gamma_0 \Proves \lforall[x][!A(x)]$۔
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & فرض\\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\ 
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & فرض\\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\ \end{derivation}}{}
 
 \end{tagenumerate} 

@@ -53,9 +53,12 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
 \end{prop}
 
 \begin{proof}
+ہِیٹھاں جو دتا گیا اے اوہ تکنیکی طور تے اخذ نہیں، کیوں جے ایہدے وچ اخذ کیتے
+قاعدے ورتے گئے نیں۔ اسیں ایہ گل سطر دے شروع وچ $\Log{K} \Proves$ لکھ کے ظاہر
+کردے آں۔
   \begin{derivation}
-    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
+    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\*
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\*
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
@@ -76,8 +79,8 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
 
 ایہ قضیہ خاص کر اُدوں کم آؤندا اے جدوں اسیں $\Diamond$ نوں $\Box$ وچ بدلنا ہووے (یا اُلٹے پاسے)، یا کسے فارمولے دے اندر دوہری نفی ہٹاؤنی ہووے۔ اگے \olref{prop:rewriting} دی ورتوں اُتے اسیں «$!B$، $!A$ دی تھاں» لکھاں گے جدوں وی اک فارمولے~$!C(!B)$ نوں~$!C(!A)$ دی تھاں لکھدے آں۔ دوجے لفظاں وچ «$!B$، $!A$ دی تھاں» ایہدا اختصار اے۔
   \begin{derivation}
-    & $\Proves !C(!A)$ \\
-    & $\Proves !A \liff !B$\\
+    & $\Proves !C(!A)$ \\*
+    & $\Proves !A \liff !B$\\*
     & $\Proves !C(!B)$ & \olref{prop:rewriting} مطابق
   \end{derivation}
 مثال ویکھو۔
@@ -87,16 +90,17 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
 \end{prop}
 
 \begin{proof}
+  اسیں فیر اخذ کیتے قاعدے ورتدے آں:
   \iftag{prvDiamond}{% امکان دا نشان ابتدائی اے۔
   \begin{derivation}
     1. & $\Log{K} \Proves \Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ &
-    \Dual\\
-    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\
+    \Dual\\*
+    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\*
     3. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$، $\lnot\lnot p$ دی تھاں\\
   \end{derivation}
   }{% امکان دا نشان تعریف نال ملدا اے۔
   \begin{derivation}
-    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\
+    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\*
     2. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$، $\lnot\lnot p$ دی تھاں\\
   \end{derivation}
   سطر~$1$ اُتے فارمولا $\lnot q \lif \lnot q$ دی مثال اے، جیہڑی
@@ -107,8 +111,8 @@ $\lnot\lnot !A$ دی تھاں $!A$۔ ایس لئی سارا !!{derivation} لک�
 اُپرلے !!{derivation} وچ آخری قدم «$p$، $\lnot\lnot p$ دی تھاں» ایہدا اختصار اے۔
   \begin{derivation}
     & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot
-    p$\\
-    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\
+    p$\\*
+    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\*
     & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & \olref{prop:rewriting} مطابق
   \end{derivation}
 $!C(q)$، $!A$ تے $!B$ دیاں تھاواں، \olref{prop:rewriting} مطابق، ایتھے بالترتیب $\lnot \Box q \lif \Diamond \lnot p$،
